@@ -1,0 +1,82 @@
+{
+    "PresetNumber": 127,
+    "UUID": "e1003105-a9d8-4493-926b-c9b4c916bc34",
+    "Name": "Death March",
+    "Version": "0.7",
+    "Description": "Rectifier Madness.  This has all the low end growl all you metal heads love.  Pu",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                0.4427
+            ]
+        },
+        {
+            "Name": "LA2AComp",
+            "IsOn": false,
+            "Parameters": [
+                0,
+                0.7126,
+                0.7248
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": true,
+            "Parameters": [
+                0.7951,
+                0.4983,
+                0.7686
+            ]
+        },
+        {
+            "Name": "Rectifier",
+            "IsOn": true,
+            "Parameters": [
+                0.8477,
+                0.8328,
+                0.0476,
+                0.8631,
+                0.7
+            ]
+        },
+        {
+            "Name": "Tremolo",
+            "IsOn": false,
+            "Parameters": [
+                0.4541,
+                0.6999,
+                0.5962
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.3818,
+                0.3983,
+                0.7363,
+                0.6,
+                0
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": false,
+            "Parameters": [
+                0.3593,
+                0.5067,
+                0.4179,
+                0.3008,
+                0.6023,
+                0.5941,
+                0
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

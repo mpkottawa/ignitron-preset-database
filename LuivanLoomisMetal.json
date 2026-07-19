@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521A7B3D3A058A0011000000",
+  "Name": "Luivan Loomis Metal",
+  "Version": "1.0",
+  "Description": "Jeff Loomis Metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.25,
+        0.6,
+        0.7,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.642806,
+        0.745237,
+        0.406251,
+        0.478275,
+        0.607143
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

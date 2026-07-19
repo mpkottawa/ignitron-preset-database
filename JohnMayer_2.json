@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "538A6CA1A6FB4E0018000002",
+  "Name": "John Mayer",
+  "Version": "1.0",
+  "Description": "Clean John Mayer",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.280807,
+        0.128627,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.21998,
+        0.489583,
+        0.937196,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.631115,
+        0.274936,
+        0.777137
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.689655,
+        0.615079,
+        0.353555,
+        0.527092,
+        0.491969,
+        0.439225
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.268974,
+        0.20681,
+        0.414583,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

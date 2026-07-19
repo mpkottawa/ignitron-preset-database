@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5911D5BC6AAED002245D8DC0",
+  "Name": "Fender Bender",
+  "Version": "1.0",
+  "Description": "Cool cleans with this classic.  Just a small amount of chorus with a punchy compressor.  Spiced up with some digital delay and reverb for some great blues fun.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.352107,
+        0.6,
+        0.514192,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52001D90B20EB10018000004",
+  "Name": "rectifier armaggedo",
+  "Version": "1.0",
+  "Description": "extreme tight metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.822928,
+        1,
+        0.575697
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.510154,
+        0.796431,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.35
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.457474,
+        0.6,
+        0.598327,
+        0.7,
+        0.446965,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.60061,
+        0.726478,
+        0.652476,
+        0.445828,
+        0.429599,
+        0.497194,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

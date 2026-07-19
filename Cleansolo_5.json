@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E14EF8E35F230011000004",
+  "Name": "Clean solo",
+  "Version": "1.0",
+  "Description": "Clean solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.872815,
+        0.550449,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.437,
+        0.704545
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.295313,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.33358,
+        0.568878,
+        0.880102,
+        0.364796,
+        0.428571
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.048423,
+        0.474569,
+        0.679065,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.394917,
+        0.055983,
+        0.315018,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52147DA100B3C0000D000000",
+  "Name": "Deka-Ranger",
+  "Version": "1.0",
+  "Description": "Wanna go 2 Sentai",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.714728,
+        0.957375,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.45839,
+        0.623554
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.048939,
+        0.156784,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.736416,
+        0.668351,
+        0.450708,
+        0.37913,
+        0.695833,
+        0.828627,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.338495,
+        0.121634,
+        0.608022,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.296701,
+        0.691247,
+        0.610827,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.330357,
+        0.553572,
+        0.53125,
+        0.464286,
+        0.544643
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5933D6B25BB1F400101E7061",
+  "Name": "Clean",
+  "Version": "1.0",
+  "Description": "Dry AC30",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.006978,
+        0.565928,
+        0.891619
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.051232,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.301751,
+        0.670922,
+        0.362171,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.446598,
+        0.588827,
+        0.59375,
+        0.407739,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.136421,
+        0.6,
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

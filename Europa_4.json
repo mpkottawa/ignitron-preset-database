@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58ED94D4F0EB4D02BDA42DBF",
+  "Name": "Europa",
+  "Version": "1.0",
+  "Description": "BMYD",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.106117,
+        0.476259,
+        0.7,
+        0.321228,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.47713,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.0362,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

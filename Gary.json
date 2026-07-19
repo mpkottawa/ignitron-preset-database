@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53162AC9A7981E0017000004",
+  "Name": "Gary",
+  "Version": "1.0",
+  "Description": "Gary Moore lookalike sound with high sustain and less delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.007838,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.636057,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.57534,
+        0.929372,
+        1,
+        0.397944,
+        0.991535,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.198913,
+        0.35321,
+        0.196112,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.833729,
+        0.626953,
+        0.309801,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

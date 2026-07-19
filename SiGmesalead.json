@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52590DB14EEFE9001C000000",
+  "Name": "SiG mesa lead",
+  "Version": "1.0",
+  "Description": "for emo lead!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.362042,
+        0.525311,
+        0.4
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.397301,
+        0.747517,
+        0.791902
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.831818,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.850353,
+        0.69507,
+        0.6,
+        0.698552,
+        0.851409,
+        0.753169,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.145543,
+        0.250821,
+        0.531904,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

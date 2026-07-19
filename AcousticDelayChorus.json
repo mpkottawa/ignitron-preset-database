@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52631DF47C26260016000002",
+  "Name": "Acoustic Delay/Chorus",
+  "Version": "1.0",
+  "Description": "Little Chorus to fill it up a bit.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.334307,
+        0.326653,
+        0.676234,
+        1
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": false,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.4,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.540178,
+        0.576191,
+        0.542857,
+        0.803571
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.18002,
+        0.605688,
+        0.416558,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

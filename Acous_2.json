@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A8D0FDCD768A6001393F822",
+  "Name": "Acous",
+  "Version": "1.0",
+  "Description": "Adil acousticc",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.740335,
+        0.778769,
+        0.783443
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.218209,
+        0.485027,
+        0.38089,
+        0.351302,
+        0.881395,
+        0.004
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.714111,
+        0.43261,
+        0.506292,
+        0.599787,
+        0.709102
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.385417,
+        0.51565,
+        0.423177,
+        0.28776,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.539479,
+        0.188628,
+        0.45358,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.317187,
+        0.200036,
+        0.174597,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59524CC2455F89047A33FD72",
+  "Name": "Clean funk Rhythm",
+  "Version": "1.0",
+  "Description": "Clean Comp funk rhythm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.501951,
+        0.604969
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.626338,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.646047,
+        0.554651
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.411917,
+        0.463731,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.057292,
+        0.5,
+        0.058594,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

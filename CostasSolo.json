@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "553EAA5F839F080018000001",
+  "Name": "Costas Solo",
+  "Version": "1.0",
+  "Description": "Nice rock tune",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.224122,
+        0.167631,
+        0
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.209017,
+        0.6,
+        0.41271,
+        0.627344,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.476222,
+        0.7,
+        0.562905,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.686102,
+        0.573711
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.336376,
+        0.916924,
+        0.59375,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.24495,
+        0.245034,
+        0.563542,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        0.828982,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

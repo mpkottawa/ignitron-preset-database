@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5746FBFE3A66070E00224BCE",
+  "Name": "Poop punk",
+  "Version": "1.0",
+  "Description": "I use this for most of my pop punk and metalcore. I play it through my studio monitors so they may effect the tone. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.602619
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.327659,
+        0.627082,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.805625,
+        0.118635,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.253017,
+        0.24355,
+        0.269758,
+        0.696758,
+        0.701638,
+        0.843749,
+        0.658631
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.827778,
+        0.463936,
+        0.626938,
+        0.839586,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.738342,
+        0.470515,
+        0.747343,
+        0.345102,
+        0.674472
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

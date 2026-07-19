@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52530B3FA53D520017000000",
+  "Name": "Duff type tone amp 2 (you need two amps)",
+  "Version": "1.0",
+  "Description": "dual amping! run Jamup XT Pro on one slot in Audiobus, Jamup XT on the other",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": false,
+      "Parameters": [
+        0.467033,
+        0.338782,
+        0.164612
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.296773,
+        0.675535,
+        0.708399
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.830972,
+        0.658594,
+        0.832976,
+        0.464453,
+        0.433216,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.015882,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.527216,
+        0.904861,
+        0.19516,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.9,
+        0.4,
+        0.4,
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.807756,
+        0.261418
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

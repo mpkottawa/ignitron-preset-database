@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A52F921F45B2D00138BC5EE",
+  "Name": "Rockabilly Trémolo",
+  "Version": "1.0",
+  "Description": "The Bill Show ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.84071,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.534241,
+        0.949319,
+        0.619531
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.738555,
+        0.459821,
+        0.638392,
+        0.879464,
+        0.616071
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.555078,
+        0.904632,
+        0.791552,
+        0.490625,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.269277,
+        0.279688,
+        0.304993,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.378715,
+        0.654476,
+        0.304385,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

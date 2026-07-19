@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53350A51AB8E01000E00000A",
+  "Name": "Matt Lead",
+  "Version": "1.0",
+  "Description": "Simple Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.211308,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.645834,
+        0.589583,
+        0.839583
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.436268,
+        0.467958,
+        0.64507,
+        0.833803,
+        0.789789,
+        0.694577,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.661905,
+        0.561905,
+        0.442858,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.488268,
+        0.361592,
+        0.551172,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.357683,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

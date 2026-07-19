@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5866D368BCBB550010F80430",
+  "Name": "VOX arthur",
+  "Version": "1.0",
+  "Description": "Arturo mayoral crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.975117,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.296875,
+        0.508496,
+        0.791238,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.63082,
+        0.623958,
+        0.528003,
+        0.34391,
+        0.508251,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.617188,
+        0.59493,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.614583
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.256343,
+        0.265449,
+        0.477944,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.607249,
+        0.861313,
+        0.69375
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

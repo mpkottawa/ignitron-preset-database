@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54641C17830B15000F000002",
+  "Name": "Orange metal",
+  "Version": "1.0",
+  "Description": "Lots of gain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.293662
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.34321,
+        0.346803,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.628526,
+        0.630209,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.521973,
+        0.614285,
+        0.369048,
+        0.506847,
+        0.391369
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.7,
+        0.4,
+        0.6,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

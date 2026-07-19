@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AA44CF4FB5F2E00135B32A6",
+  "Name": "Fingerburner",
+  "Version": "1.0",
+  "Description": "Fnheavy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.490112,
+        0.497472,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        1,
+        0.6,
+        0.45803,
+        0.829427,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.88361,
+        0.431165,
+        0.90625,
+        0.623094,
+        0.433594,
+        0.849202,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.199219,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

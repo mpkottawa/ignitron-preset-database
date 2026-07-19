@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D3E7BED40B050014000002",
+  "Name": "MK Metal Pesado Base",
+  "Version": "1.0",
+  "Description": "Markus rodrigues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.169922,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.23328,
+        0.580072,
+        0.52539,
+        0.6
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.504543,
+        0.601953,
+        0.529502,
+        0.40916,
+        0.783094,
+        0.356836,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.378828,
+        0.50864
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.484766,
+        0.428126,
+        0.056641,
+        0.572166,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.420313,
+        0.211328,
+        0.708049,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

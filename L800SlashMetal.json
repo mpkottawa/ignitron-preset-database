@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B5DABEBF38EFD00138DC6AB",
+  "Name": "L800 Slash Metal",
+  "Version": "1.0",
+  "Description": "Sweet child of mine",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.499817,
+        0.503347,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.19171,
+        0.726804,
+        0.818653,
+        0.746114,
+        0.523316
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.285339,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.609375,
+        0.184375,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.687464,
+        0.6,
+        0.602229,
+        0.603125,
+        0.99375,
+        0.668116,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.15398,
+        0.122237,
+        0.369902,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.089524,
+        0.182949,
+        0.3125,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

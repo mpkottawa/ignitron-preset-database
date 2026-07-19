@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "534C1937B1F92F000F000004",
+  "Name": "Mayerish Clean",
+  "Version": "1.0",
+  "Description": "John Mayer Clean Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.474474,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.267054,
+        0.63,
+        0.6,
+        0.999512,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.742062,
+        0.214285,
+        0.277922,
+        0.621997,
+        0.363839
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.096245,
+        0.453613,
+        0.072994,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.209175,
+        0.6,
+        0.439678
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

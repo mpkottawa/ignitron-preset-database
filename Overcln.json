@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "588A993D2C98D501BA46F545",
+  "Name": "Over / cln",
+  "Version": "1.0",
+  "Description": "Over clean ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.56525,
+        0.495965
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.761195,
+        0.579865,
+        0.177779
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.636066,
+        0.394444,
+        0.699599,
+        0.582847,
+        0.730075
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.435754,
+        0.34993,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.579167,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.386689,
+        0.428138,
+        0.340085,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

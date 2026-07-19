@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54421544DAAA94000F000010",
+  "Name": "dist new-",
+  "Version": "1.0",
+  "Description": "Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.554464,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.505948,
+        0.590315,
+        0.572774
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.217022,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.475246,
+        0.962603,
+        0.640906,
+        0.501784,
+        0.575978,
+        0.520292,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.520301,
+        0.613265,
+        0.080078,
+        0.4
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.58676,
+        0.59375,
+        0.635417,
+        0.575521,
+        0.511341,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.516583,
+        0,
+        0.83476,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

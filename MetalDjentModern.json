@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "544414A5E88F9B001100001A",
+  "Name": "Metal Djent Modern",
+  "Version": "1.0",
+  "Description": "Close to my Polyphia patch but without BIAS and a different EQ ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.775019,
+        0.042346
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.686224,
+        0.221939,
+        0.780612,
+        0.844388,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.811435,
+        0.001012,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.365672,
+        0.796235,
+        1,
+        0.830049,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.744898,
+        0.091837,
+        0.734056,
+        1,
+        0.160714
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

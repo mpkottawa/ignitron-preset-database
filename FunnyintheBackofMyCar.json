@@ -1,0 +1,84 @@
+{
+    "PresetNumber": 127,
+    "UUID": "4cf93954-f793-4e0b-876a-14e2aa457c42",
+    "Name": "Funny in the Back of My Car",
+    "Version": "0.7",
+    "Description": "",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": false,
+            "Parameters": [
+                0.1045,
+                0.2325,
+                0
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": false,
+            "Parameters": [
+                1,
+                0.3273
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": true,
+            "Parameters": [
+                0.6218
+            ]
+        },
+        {
+            "Name": "EVH",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                0.7,
+                0.4366,
+                0.3332,
+                0.8843
+            ]
+        },
+        {
+            "Name": "GuitarEQ6",
+            "IsOn": true,
+            "Parameters": [
+                0.7876,
+                0.5106,
+                0.2546,
+                0.4551,
+                0.5923,
+                0.7243,
+                0.5396
+            ]
+        },
+        {
+            "Name": "DelayRe201",
+            "IsOn": true,
+            "Parameters": [
+                0.0524,
+                0.2542,
+                0.2858,
+                0.4626,
+                0
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.6053,
+                0.4084,
+                0.2895,
+                0.3883,
+                0.5821,
+                0.65,
+                0.2
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "533DD0F5BE1A760018000002",
+  "Name": "Clean JCM Sem Comp BJ",
+  "Version": "1.0",
+  "Description": "J",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.274974,
+        0.48,
+        0.476973,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.806744,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.409601,
+        0.727604,
+        0.75095,
+        0.60151,
+        0.928377,
+        0.396853,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.540999,
+        0.55763,
+        0.522322,
+        0.542857,
+        0.607144
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.146874,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

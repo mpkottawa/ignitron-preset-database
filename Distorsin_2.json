@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A11881D854C240011A96353",
+  "Name": "Distorsión",
+  "Version": "1.0",
+  "Description": "Reforma ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.719141,
+        0.701544
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.116667,
+        0.154167,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.469653,
+        0.258252,
+        0.550902
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.6,
+        0.369017,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.30625,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.242671,
+        0.628906,
+        0.33392,
+        0.7
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

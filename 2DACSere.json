@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56388182F26F610E0041D921",
+  "Name": "2D AC Sere",
+  "Version": "1.0",
+  "Description": "AC Sere",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.584822,
+        0.633929,
+        0.549106,
+        0.553572,
+        0.531981
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.331689,
+        0.520153,
+        1,
+        0.705841
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.524267,
+        0,
+        0.314332,
+        0.616797,
+        0.380841
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.723279,
+        0.637488,
+        0.590007,
+        0.398493,
+        0.676669,
+        0.755409,
+        0.402796
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.426389,
+        0.754557
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

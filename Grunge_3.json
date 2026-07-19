@@ -1,0 +1,83 @@
+{
+  "BPM": 120.0,
+  "Checksum": "CA",
+  "Description": "Midboost Grunge Weezer Nirvana 90 90s",
+  "Icon": "icon.png",
+  "Name": "Grunge",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "bias.noisegate",
+      "Parameters": [
+        0.0,
+        0.5063
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "LA2AComp",
+      "Parameters": [
+        0.0,
+        0.5483,
+        0.6587
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "SABdriver",
+      "Parameters": [
+        0.8591,
+        0.9635,
+        0.7059,
+        0.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Twin",
+      "Parameters": [
+        0.9549,
+        0.7,
+        0.4532,
+        1.0,
+        0.58
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Tremolo",
+      "Parameters": [
+        0.4541,
+        0.6999,
+        0.5962
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "DelayMono",
+      "Parameters": [
+        0.3818,
+        0.3983,
+        0.7363,
+        0.6,
+        0.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "bias.reverb",
+      "Parameters": [
+        0.2857,
+        0.4084,
+        0.2895,
+        0.3883,
+        0.5821,
+        0.65,
+        0.2
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "ee71b7a9-aff5-4875-9723-3c1f73b4940a",
+  "Version": "0.7"
+}

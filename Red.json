@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57A9D6F367C7680E00852ED1",
+  "Name": "Red",
+  "Version": "1.0",
+  "Description": "Red",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.1375,
+        0.297292,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.294317,
+        0.817063
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.236149,
+        0.324219,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.858854,
+        0.454274,
+        0.730208,
+        0.686889,
+        0.423853,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.319048,
+        0.5,
+        0.671429,
+        0.309524
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

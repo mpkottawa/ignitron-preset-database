@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52007175C88E2A0011000002",
+  "Name": "SHINIG VOX-JAZZMASTER CLEAN",
+  "Version": "1.0",
+  "Description": "simple clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.437261,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.616917,
+        0.65,
+        0.651613,
+        0.217925,
+        0.782923,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.176298,
+        0.963331,
+        0.5,
+        0.162757,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

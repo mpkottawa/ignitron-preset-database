@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5351ADD590E73F000C000002",
+  "Name": "Mellow Rock Solo",
+  "Version": "1.0",
+  "Description": "Sweet Dirty Love",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.018295,
+        0.504207,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.000275,
+        0.42155,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.495403,
+        0.523728
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.154484,
+        0.409718,
+        0.775173,
+        0.161241,
+        0.61597,
+        0.825913,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.643446,
+        0.283274,
+        0.172268,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

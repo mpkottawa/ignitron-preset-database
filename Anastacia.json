@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CA5DD1D4C21D000F000004",
+  "Name": "Anastacia",
+  "Version": "1.0",
+  "Description": "auto wah etc",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.664476,
+        0.741877,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.179547,
+        0.108683,
+        0.832242,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.560197,
+        1,
+        0.15578,
+        0.948094,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.208724,
+        0.227896,
+        0.896876,
+        0.8
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.396484,
+        0.234114,
+        0.414062,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.86397,
+        0.745534,
+        0.816964,
+        0.906251,
+        0.318911
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

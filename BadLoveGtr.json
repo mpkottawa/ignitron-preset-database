@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C645161AEE8E0010000004",
+  "Name": "Bad Love Gtr",
+  "Version": "1.0",
+  "Description": "dirty wha",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.662967,
+        0.52306,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.274679,
+        0.473047,
+        0.709682,
+        0.828125,
+        0.63111
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.33028,
+        0.676943
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.906823,
+        0.6,
+        0.481462,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.575893,
+        0.741071,
+        0.678571,
+        0.540179,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.186391,
+        0.313091,
+        0.652105,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

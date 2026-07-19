@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "591CFC949C5B0D02BA909686",
+  "Name": "F.a.t 1ggtt",
+  "Version": "1.0",
+  "Description": "Fat orange",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.905105,
+        0.921421
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.764409,
+        0.705225,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.699429,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.79517,
+        0.752083,
+        1,
+        0.809246,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.747482,
+        0.62654,
+        0.667331,
+        0.768606,
+        0.200427
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.72335,
+        0.5,
+        0.5,
+        0.69797,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

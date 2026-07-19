@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "589E74865D8127028956ADE1",
+  "Name": "Violão",
+  "Version": "1.0",
+  "Description": "Som de violao ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.65
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.026438,
+        0.127912,
+        0.212238,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.630447,
+        0.394791,
+        0.600792,
+        0.521875,
+        0.589383,
+        0.001
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.300512,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.5,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5949E0D354F2CF001046AA81",
+  "Name": "Pure Metal",
+  "Version": "1.0",
+  "Description": "Awesomeness for all metal players.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.518319,
+        0.479257,
+        0.5
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.808785,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.693412,
+        0.407507,
+        0.823047,
+        0.62891,
+        0.820832,
+        0.828134,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.333975,
+        0.8
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.75,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.675682,
+        0.621955,
+        0.576191,
+        0.542857,
+        0.548923
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

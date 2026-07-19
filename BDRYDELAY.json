@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D86F22B3C91380016F0CAAD",
+  "Name": "BDRY DELAY",
+  "Version": "1.0",
+  "Description": "RENDRA OKTA",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.089626,
+        0.066615,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.333433,
+        0.701544
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148649,
+        0.207552,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.917969,
+        0.566308,
+        0.79922,
+        0.457552,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.537013,
+        0.409767,
+        0.280654
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.333333,
+        0.687263,
+        0.15664,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.204137,
+        0.354174,
+        0.671287,
+        0.495676,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

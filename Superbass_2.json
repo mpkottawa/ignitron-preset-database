@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "572E4AB56217D00E00F3269C",
+  "Name": "Superbass",
+  "Version": "1.0",
+  "Description": "SuperBass Ktulkx",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": false,
+      "Parameters": [
+        0.924916
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.851755,
+        0.793444
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.695652,
+        0.461957,
+        0.418478,
+        0.891304,
+        0.23913
+      ]
+    },
+    {
+      "Name": "SuperBassman",
+      "IsOn": true,
+      "Parameters": [
+        0.58515,
+        1,
+        0.969183,
+        0.15339,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

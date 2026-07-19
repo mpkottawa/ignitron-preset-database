@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53326E598E34E3000D000002",
+  "Name": "Ev Crsipy Clean",
+  "Version": "1.0",
+  "Description": "Clean long Delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.297263,
+        0.580078
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.525273,
+        0.791735,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.778137,
+        0.851961,
+        0.669846,
+        0.357669,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.419643,
+        0.398809,
+        0.808036,
+        0.76369,
+        0.69866
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.36912,
+        0.311252,
+        0.714499,
+        0.898259
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.761632,
+        0.758862,
+        0.708897,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.68509,
+        0.615176,
+        0.589766,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

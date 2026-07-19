@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A6274C26420D0017000000",
+  "Name": "Taco Tuesday",
+  "Version": "1.0",
+  "Description": "Heavy and Dry",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.532299,
+        0.541996
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.510897,
+        0.503772,
+        0.547697,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.177255,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.664345,
+        0.862305,
+        1,
+        0.504872,
+        0.723263,
+        0.595547,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.488839,
+        0.700147,
+        0.816964,
+        0.594047,
+        0.859375
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.217821,
+        0.488137,
+        0.473176,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.644775,
+        0.535977,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

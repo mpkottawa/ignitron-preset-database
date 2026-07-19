@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BA471B733C96400128059A2",
+  "Name": "Soft clean 2",
+  "Version": "1.0",
+  "Description": "Soft Cleans 2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.054262,
+        0.645833,
+        0.197597,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.538289,
+        0.39606,
+        0.510178,
+        0.554707,
+        0.925605
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.650511,
+        1
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.555201,
+        0.662631,
+        0.582124,
+        0.15,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.039715,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.22172,
+        1,
+        1,
+        0.638433,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

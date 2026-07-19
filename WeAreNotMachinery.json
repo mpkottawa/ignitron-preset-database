@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58ABA2FBE3EA9C001042FE1B",
+  "Name": "We Are Not Machinery",
+  "Version": "1.0",
+  "Description": "A slow, bass, and metal combo even for thoughts who have not made any in app purchases!!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.39301,
+        0.442707,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.795052,
+        0.498322,
+        0.768555,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        1,
+        0.047583,
+        0.832812,
+        0.847718,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.25,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.38539,
+        0.648377,
+        0.462906,
+        0.176836
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

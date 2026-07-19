@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E8B9F1BFFB71A00168DF043",
+  "Name": "500 clean delay",
+  "Version": "1.0",
+  "Description": "Aluminum ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.29875,
+        0.404163,
+        0.6
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.676845,
+        0.437484,
+        0.431737,
+        0.589363,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.703563,
+        0.853755,
+        0.857819,
+        0.621997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.661018,
+        0.34139,
+        0.150339,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.38359,
+        0.408141,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

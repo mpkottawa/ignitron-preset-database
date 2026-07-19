@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5391D85E1261AA0015000000",
+  "Name": "nickel dub",
+  "Version": "1.0",
+  "Description": "olegis",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.170866,
+        0.6
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.752307,
+        0.786246,
+        0.6,
+        0.506675,
+        0.734662,
+        0.534183,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.42219,
+        0.690692,
+        0.712988,
+        0.247107,
+        0.422971
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

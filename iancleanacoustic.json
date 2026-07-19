@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56C033BCE45D1F0E002E3262",
+  "Name": "ian clean acoustic",
+  "Version": "1.0",
+  "Description": "d",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.386876,
+        0.654034
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.265625,
+        0.241016,
+        0.7,
+        0.740234
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.696094,
+        0.293592,
+        0.655695,
+        0.519658,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.08112,
+        0.208504,
+        0.833984,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.254855,
+        0.666992,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

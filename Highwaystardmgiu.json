@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52887031150511000E000000",
+  "Name": "Highway star dm giu",
+  "Version": "1.0",
+  "Description": "hr",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.508909,
+        0.521832,
+        0.535628,
+        0.210993,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.8125,
+        1,
+        0.857143,
+        0.120536,
+        0.357143
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.175,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.101562,
+        0.208018,
+        0.345596
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

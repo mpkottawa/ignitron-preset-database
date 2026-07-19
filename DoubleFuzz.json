@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DEBC4C1FB5E60018000000",
+  "Name": "Double Fuzz",
+  "Version": "1.0",
+  "Description": "Hard fuzzed solo. Neck position. sound character regulated volume knob fuzz pedals.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.522892,
+        1
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.252237,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.921124,
+        0.6,
+        0.714401,
+        0.599987,
+        0.834049,
+        0.405325
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.713209,
+        0.212642,
+        0.728149,
+        0.029742,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.175402,
+        0.267424,
+        0.188247,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

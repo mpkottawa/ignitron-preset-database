@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "522243623803920012000000",
+  "Name": "patch 1",
+  "Version": "1.0",
+  "Description": "high gain with tape echo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.763238,
+        0.797821,
+        0.608288,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.362943,
+        0.161972,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.724245,
+        0.503739,
+        0.793359,
+        0.306075,
+        0.7,
+        0.88226,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.73253,
+        0.359147,
+        0.108345,
+        0.396164,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

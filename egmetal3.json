@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "523D959665A6E7000E000000",
+  "Name": "eg metal 3",
+  "Version": "1.0",
+  "Description": "petrucci's clean sound ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.879009,
+        0.718568,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.394405,
+        0.181339,
+        0.592237,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.393038,
+        0.922578,
+        0.541438,
+        0.760246,
+        0.69314,
+        0.862084,
+        0.802734,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.319048,
+        0.557142,
+        0.642857,
+        0.680953
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.300352,
+        1,
+        0.26099,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.754868,
+        0.147786,
+        1,
+        0.500067,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

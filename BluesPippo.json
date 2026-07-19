@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "664601AA69E4E5953D764C79",
+  "Name": "Blues Pippo",
+  "Version": "1.0",
+  "Description": "Blues distorsione",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.202087,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.917708
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.628646,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.234727,
+        0.111979,
+        0.934551,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.462431,
+        0.476917,
+        0.464286,
+        0.481506,
+        0.677933
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.116797,
+        0.626953,
+        0.056806,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

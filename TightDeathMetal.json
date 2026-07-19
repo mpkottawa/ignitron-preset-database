@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A07731C62D780019000000",
+  "Name": "Tight Death Metal",
+  "Version": "1.0",
+  "Description": "Good ole gainy metal with a tight tone.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.482322,
+        0.398507,
+        0.35
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.164583,
+        0.501578,
+        0.800001
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.4,
+        0.766667,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.845834,
+        0.527387,
+        0.496664,
+        0.163398,
+        0.143595,
+        0.685772,
+        0.564584
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

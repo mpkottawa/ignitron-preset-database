@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "60934E35E4AF0200169ACE40",
+  "Name": "Bass1s",
+  "Version": "1.0",
+  "Description": "Orange funk",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.649479,
+        0.439135,
+        0.69165,
+        0.622527,
+        0.360171
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.677487,
+        0.359271
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.474005,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.170833,
+        0.6,
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.468751,
+        0.715132,
+        0.1934,
+        0.271759,
+        0.490926,
+        0.261719,
+        0.476563
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.20625,
+        0.441087,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

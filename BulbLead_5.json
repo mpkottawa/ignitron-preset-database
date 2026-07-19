@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5328F92D09F3270010000000",
+  "Name": "Bulb Lead",
+  "Version": "1.0",
+  "Description": "You know what to do!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.842773,
+        0.872446
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.357143,
+        0.497023,
+        0.700893,
+        0.573958,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.161178,
+        0.933594,
+        0
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.970512,
+        0.851082,
+        0.093491,
+        0.63352,
+        0.741924,
+        0.905237
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.098881,
+        1,
+        0.51218
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

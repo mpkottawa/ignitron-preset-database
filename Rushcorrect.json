@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A706C6312ECC001B000000",
+  "Name": "Rush correct",
+  "Version": "1.0",
+  "Description": "Rush",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.530619,
+        0.490777,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.671128,
+        0.678508,
+        0.770831,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.6,
+        0.517969,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.617852,
+        0.886011,
+        0.882143,
+        0.65625,
+        0.575892
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.279167,
+        0.440208,
+        0.382697
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.165286,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

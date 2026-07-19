@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53210230D135A20013000002",
+  "Name": "Urge Overkill",
+  "Version": "1.0",
+  "Description": "Tentative tone for \"Girl You'll Be A Woman Soon.\"",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.086819,
+        0.494374,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.33341,
+        0.383927,
+        0.584821,
+        0.649554,
+        0.606208
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.497722,
+        0.351267,
+        0.729692,
+        0.744428,
+        0.745754,
+        0.614576,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.486438
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.424538,
+        0.418767,
+        0.438756,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.14581,
+        0.520117,
+        0.306614,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

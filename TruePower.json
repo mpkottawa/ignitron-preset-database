@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "535503DF13B01D0013000004",
+  "Name": "True Power",
+  "Version": "1.0",
+  "Description": "Swedish death metal rhythm tone. Experiment with bass amps in Bias for best results",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.970595,
+        0.381339,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.743898,
+        0.661077,
+        0.576364,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.803572,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.871439,
+        0.343666,
+        0.227402
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.407001,
+        0.774973,
+        0.755803,
+        0.842471,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.539808,
+        0.374531
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.541048,
+        1,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

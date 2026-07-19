@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BDCC6A86D1F5D0012C8496F",
+  "Name": "BASS TOP1",
+  "Version": "1.0",
+  "Description": "Lipi BASS active RBX 6JM",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.524473,
+        0.4074
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.051548,
+        1
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.688212,
+        0.488021,
+        0.515348,
+        0.4793,
+        0.510003,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.790156,
+        0.53886,
+        0.487047,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

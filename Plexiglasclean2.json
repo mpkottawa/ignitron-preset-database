@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54C0649F1CF33B001B000000",
+  "Name": "Plexiglas clean 2",
+  "Version": "1.0",
+  "Description": "Beautiful tone ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.194225,
+        0.108495,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.10076,
+        0.104057,
+        0.096675,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.502521,
+        0.298789,
+        0.752416,
+        0.501172,
+        0.554853,
+        0.345527
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

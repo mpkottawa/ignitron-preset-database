@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5720FF276EE0C10E009FBB9B",
+  "Name": "Yes... It does DJENT",
+  "Version": "1.0",
+  "Description": "This is for super heavy stuff, without sounding fizzy like other big name presets. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.001372,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.621875,
+        0.394496,
+        0.239944
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.557621,
+        0.719228,
+        0.711139,
+        0.646305,
+        0.935986
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.564876,
+        0.620756,
+        0.788596,
+        0.6625,
+        0.675,
+        0.54,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.186044,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

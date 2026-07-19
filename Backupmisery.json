@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F75B109DC915000C000000",
+  "Name": "Backup misery",
+  "Version": "1.0",
+  "Description": "Mike hendrycks favourite tone. The workhorse",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.124577,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.553847,
+        0.493812,
+        0.628048,
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        1,
+        0.593827,
+        0.803873,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.087979,
+        0.485403,
+        0.245678,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.28997,
+        0.308307,
+        0.486493,
+        0.570961,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.294083,
+        0.497675
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

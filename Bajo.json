@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B5524ACE25ED20013E94CED",
+  "Name": "Bajo",
+  "Version": "1.0",
+  "Description": "Bajo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1875,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.947266,
+        0.200406,
+        0.48049
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.296773,
+        0.206626,
+        0.560167,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.184188,
+        0.450332,
+        0.828962,
+        0.670703,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.607964,
+        0.566963,
+        0.495535,
+        0.553572,
+        0.45219
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

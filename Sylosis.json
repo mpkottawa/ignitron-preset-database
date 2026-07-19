@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5636E5A2DB2B960E008446CD",
+  "Name": "Sylosis",
+  "Version": "1.0",
+  "Description": "Made while listening to \"awakening\"",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.456781,
+        0.335057,
+        0.947971,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.438128,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.021337,
+        0.7,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.248409,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.125221,
+        0.6,
+        0.6,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.855857,
+        0.014071,
+        0.189236,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

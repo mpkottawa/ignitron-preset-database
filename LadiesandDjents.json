@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "552476C48A805B0011000001",
+  "Name": "Ladies and Djents",
+  "Version": "1.0",
+  "Description": "Versital progressive \"djent\" metal tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.134012,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.703302,
+        0.111275
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.283689
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.830767,
+        0.6,
+        0.3,
+        0.7,
+        1,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.673177,
+        0.544271,
+        0.742651,
+        0.5625,
+        0.601562,
+        0.378906,
+        0.65625
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.310774,
+        0.423326,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.030788,
+        0.109348,
+        0.081772,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

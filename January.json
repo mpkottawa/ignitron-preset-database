@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AF0484F3B27530013E0942A",
+  "Name": "January",
+  "Version": "1.0",
+  "Description": "Math",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.470516,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.279197,
+        0.3999,
+        0.636719,
+        0.819226,
+        0.5,
+        0.297489,
+        0.517429
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.698664,
+        0.637297,
+        0.64528,
+        0.140122,
+        0.049531,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.893118,
+        0.60722
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.504141,
+        0,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.89633,
+        0.044334,
+        0,
+        0.439027,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

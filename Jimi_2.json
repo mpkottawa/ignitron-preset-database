@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A111BC6E35C90014000000",
+  "Name": "Jimi",
+  "Version": "1.0",
+  "Description": "Jimi Hendrix Fuzz Wah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.056119,
+        0.478958,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.182222,
+        0.798461,
+        0.292806,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.690883,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.208969,
+        0.631271,
+        0.666466,
+        0.168509,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.430804,
+        0.325893,
+        0.479911,
+        0.546875
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.833453,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

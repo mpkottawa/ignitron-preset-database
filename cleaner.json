@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "65165163FC8DD1D73D65A414",
+  "Name": "cleaner",
+  "Version": "1.0",
+  "Description": "simple",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.608203,
+        0.6,
+        0.348047
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.668701,
+        0.323888,
+        0.445203,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.551542,
+        0.812369,
+        0.723047,
+        0.929382,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609091,
+        0.357143,
+        0.660207,
+        0.665375,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

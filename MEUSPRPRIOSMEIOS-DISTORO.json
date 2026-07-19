@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5250148A70824A001A000000",
+  "Name": "MEUS PRÓPRIOS MEIOS - DISTORÇÃO",
+  "Version": "1.0",
+  "Description": "JOSAFA GUITARRA - oficina G3",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.960994,
+        0.697459,
+        0.866881,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.6,
+        0.926667,
+        0.925396,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.657882,
+        0.638392,
+        0.410714,
+        0.65625,
+        0.89732
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.002256,
+        0.068457,
+        0.563157,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

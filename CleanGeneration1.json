@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5FB82C88C397A30016382D2D",
+  "Name": "Clean Generation 1",
+  "Version": "1.0",
+  "Description": "Clean Patch for Single Coils",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.167384
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.538976,
+        0.85
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.779313,
+        0.7,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.595627,
+        0.505059,
+        0.410714,
+        0.541237,
+        0.484989
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.097656,
+        0.234957,
+        0.665914,
+        0.551485,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.264895,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

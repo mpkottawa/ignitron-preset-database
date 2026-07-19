@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "650DD1516D4AF0F8F1E2EB82",
+  "Name": "Versatil",
+  "Version": "1.0",
+  "Description": "Clean British AC 30 tone with slight chorus and delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.576428
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.351557,
+        0.688129,
+        0.675001,
+        0.325662,
+        0.641765,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.512182,
+        0.335097,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.425013,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.625786,
+        0.334582,
+        0.6326,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

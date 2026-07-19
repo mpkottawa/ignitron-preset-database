@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54792B77D3FA44001B000010",
+  "Name": "Tremface",
+  "Version": "1.0",
+  "Description": "Nice tremolo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.323586,
+        0.58106
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.868164,
+        0.323005,
+        0.103784,
+        0.572987,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.331068,
+        0.377523,
+        0.49065,
+        0.702719,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.201693,
+        0.387407,
+        1,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "590D1CF73275AC03E9E88D39",
+  "Name": "Metal Chocolate",
+  "Version": "1.0",
+  "Description": "Metal High Gain Tone With Chorus and Verb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.770672
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.485229,
+        0.466394,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.777181,
+        0.6,
+        0.25,
+        0.6,
+        0.7,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.603335,
+        0.35115,
+        0.617807,
+        0.565234,
+        0.303355,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.1,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

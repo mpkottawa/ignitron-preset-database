@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DE3E8188286A001C000000",
+  "Name": "YAM BASS",
+  "Version": "1.0",
+  "Description": "octave",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.748321,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.555289,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.773776,
+        0.986983,
+        1,
+        0.388535,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.530009,
+        0.526785,
+        0.738839,
+        0.549676,
+        0.694196
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.095833,
+        0.102638,
+        0.671287,
+        0.388674,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.41973,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

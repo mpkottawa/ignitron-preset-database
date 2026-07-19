@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57492548C925E80E00E186B0",
+  "Name": "AthenA clean/clunch",
+  "Version": "1.0",
+  "Description": "A",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.274872,
+        0.542622,
+        0.763392,
+        0.621471,
+        0.919643
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.841113,
+        0.658653,
+        0.279334
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.560562,
+        0.510178,
+        0.52099,
+        0.374023,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.237851,
+        0.792542,
+        0.122524,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

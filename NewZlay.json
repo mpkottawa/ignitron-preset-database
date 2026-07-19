@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5ECBECDF3558070016D0892C",
+  "Name": "New Z’lay",
+  "Version": "1.0",
+  "Description": "A Z at the edge w/spring, delay, trem & OD in a small room.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.699565,
+        0.677263,
+        0.442705
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.394514,
+        0.746495,
+        0.561198
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.220257,
+        0.322973,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.209152,
+        0.28422,
+        0.470228,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.334635,
+        0.6,
+        0.5,
+        0.261719,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.493304,
+        0.711886,
+        0.601022,
+        0.470728,
+        0.639368
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59D7BA494011690011BEF376",
+  "Name": "Acoustic -Em-Z",
+  "Version": "1.0",
+  "Description": "Acoustic - with flanger",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.851679,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.186458,
+        0.389616,
+        0.166406,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.578125,
+        0.505535
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.460426,
+        0.004,
+        0.607918,
+        0.400375,
+        0.283086,
+        0.653616,
+        0.004
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.387153,
+        0.275719,
+        0.670483,
+        0.372774,
+        0.520356
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.555204,
+        0.266009,
+        0.555036,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.318436,
+        0.253501,
+        0.665648,
+        0.513445,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

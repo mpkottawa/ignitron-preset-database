@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C75A54B480B000F000000",
+  "Name": "CJ Black Lux Blues",
+  "Version": "1.0",
+  "Description": "Blues-rig on a Black Lux",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.723403,
+        0.821229
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.604899,
+        0.299148,
+        0.315018,
+        0
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.7667,
+        0.7,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609091,
+        0.357143,
+        0.5,
+        0.5,
+        0.383929
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

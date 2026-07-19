@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "604E4466732D360016A0A219",
+  "Name": "For the love",
+  "Version": "1.0",
+  "Description": "Vai for the Love of the God",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.836942,
+        0.313753,
+        0.807031
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.2,
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.476549,
+        0.442707,
+        0.342669,
+        0.496202,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.377394,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

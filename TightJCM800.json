@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55AF8FFC310E140F00A0C642",
+  "Name": "Tight JCM800",
+  "Version": "1.0",
+  "Description": "My tight JCM800 preset. I've also included a pretty extensive pedalboard for lead tones. The filter basically acts as a mid-boost. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.32952,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.552337,
+        0.484083,
+        0.785206,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.44434,
+        0.608538,
+        0.753966,
+        0.457035,
+        0.743441
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.674375,
+        0.803125,
+        0.78125,
+        0.71875,
+        0.571875,
+        0.78373,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.677674,
+        0.80962,
+        0.441022,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.425106,
+        0.281335,
+        0.464858,
+        0.50833,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.3625,
+        0.387133,
+        0.296875,
+        0.600601
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

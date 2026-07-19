@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54E0835B444897001D000000",
+  "Name": "Post-Metal",
+  "Version": "1.0",
+  "Description": "Post HardCore preset. Feel free guys!!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.235677,
+        0.249651,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.864695,
+        0.5,
+        0.248484,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.381679,
+        0.572519,
+        0.75,
+        0.885204,
+        0.729994
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.494542
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.80451,
+        0.653385,
+        0.227083,
+        0.757292,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.30417,
+        0.191003,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

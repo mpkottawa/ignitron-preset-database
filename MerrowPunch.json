@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5375643A27B2960017000002",
+  "Name": "Merrow Punch",
+  "Version": "1.0",
+  "Description": "Skidrigo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.156985,
+        0.488279,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.820574,
+        0.486015,
+        0.179428
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.386568,
+        0.659339,
+        0.680603,
+        0.816377,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.71875,
+        0.459821,
+        0.566964,
+        0.392858,
+        0.571501
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.792813,
+        0.109769
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.161296,
+        0.251292,
+        0.431611,
+        0.4,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

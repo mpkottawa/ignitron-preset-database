@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527DF9A42CEAEB0017000002",
+  "Name": "Funk Bass OG",
+  "Version": "1.0",
+  "Description": "Groovy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.001,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.810754,
+        0.681939,
+        0.603166,
+        0.778572,
+        0.661769
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.666532,
+        0.698132,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.56,
+        0.6,
+        0.4,
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

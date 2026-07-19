@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C96513A904C1000E000002",
+  "Name": "DB 900 Pounds",
+  "Version": "1.0",
+  "Description": "Heavy lead and rhythm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.403011,
+        0.581684,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.337662,
+        0.662013,
+        0.490179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.31582,
+        0.250444,
+        0.49707,
+        0.647985,
+        0.57461,
+        0.608687
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.449474,
+        0.545798,
+        0.697651,
+        0.606705,
+        0.856569
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.173794,
+        0.19405,
+        0.732126,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

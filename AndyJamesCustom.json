@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56BE361DD6C8560E00180218",
+  "Name": "Andy James Custom",
+  "Version": "1.0",
+  "Description": "Andy James lead tone for Torn in two song",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.843369,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.998737,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.519688,
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.52291,
+        0.638392,
+        1,
+        0.832721,
+        0.856169
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.330053,
+        0.147251,
+        0.975723,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.687741,
+        0.628906,
+        0.165286,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

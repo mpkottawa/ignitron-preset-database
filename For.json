@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D3BA10D5B39F000B000000",
+  "Name": "For 聖宏",
+  "Version": "1.0",
+  "Description": "preset for sh",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.277778,
+        0.661993,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.550466,
+        1
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.63,
+        0.65,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.629465,
+        0.625,
+        0.392857
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.314157,
+        0.427873,
+        0.006014,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.650492,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

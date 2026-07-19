@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A4794CF8A59B001B000000",
+  "Name": "Light Flanger",
+  "Version": "1.0",
+  "Description": "Light Flanger",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.740683,
+        0.445959,
+        0.487651,
+        0.641667,
+        0.651524,
+        0.514206
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.493144,
+        0.479429,
+        0.521465,
+        0.239826
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.5,
+        0.5,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.316667,
+        0.5,
+        0.281518,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

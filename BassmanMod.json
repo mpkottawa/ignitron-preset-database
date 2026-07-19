@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "543A94AF152A07000F000000",
+  "Name": "Bassman Mod",
+  "Version": "1.0",
+  "Description": "Fender Bassman sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.738906,
+        0.828516
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.359672,
+        0.337078,
+        0.398308,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.620536,
+        0.53125,
+        0.508929,
+        0.776786,
+        0.477679
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.387532,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.50975,
+        0.664047,
+        0.704882,
+        0.752757,
+        0.453244
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

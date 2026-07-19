@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "571ABF1B45C898BC009C1F89",
+  "Name": "Little Wing",
+  "Version": "1.0",
+  "Description": "Clean Acustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.596571,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.731142,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.482346,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.347728,
+        0.3,
+        0.325,
+        0.727273,
+        0.372727
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.152691,
+        0.434961
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.138086,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "62BA139FF9336E0015DBD1C2",
+  "Name": "Worship",
+  "Version": "1.0",
+  "Description": "Um preset pra quem não tem a versão completa",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.496482,
+        0.495506,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.047712,
+        0.501715,
+        0.473722
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.085572,
+        0.689927,
+        0.566667,
+        0.289069,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.403251,
+        0.504047,
+        0.6,
+        0.253913,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.497961,
+        0.499656,
+        0.613053,
+        0.6
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.608372
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

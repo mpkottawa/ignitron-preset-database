@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E337BB75CC19000D000000",
+  "Name": "rippin rag",
+  "Version": "1.0",
+  "Description": "mean and soulfully laid back and ready to run",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.450084,
+        0.20652,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Deluxe57",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.659004,
+        0.825421,
+        0.686517
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.352537,
+        0.475198,
+        0.865136,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.371315,
+        0.425992,
+        0.892578,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.66,
+        0.224264,
+        0.159548,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.05748,
+        0.194922,
+        0.193345,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

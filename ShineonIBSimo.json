@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "549C7F1B16B1180019000005",
+  "Name": "Shine on IB Simo",
+  "Version": "1.0",
+  "Description": "Gilmour tone x Ibanez",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        2.8e-05
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.522816,
+        0.382888,
+        0.617985,
+        0.702806,
+        0.541509
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.75,
+        0.328732
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.604047,
+        0.617622,
+        1,
+        0.993555
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.264895,
+        0.4
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.957975,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Hiwatt103",
+      "IsOn": true,
+      "Parameters": [
+        0.359853,
+        0.448441,
+        0.7,
+        0.52573,
+        0.572536,
+        0.893612,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

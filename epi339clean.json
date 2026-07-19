@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DC844086E6AEC0016AF95CA",
+  "Name": "epi 339 clean",
+  "Version": "1.0",
+  "Description": "just a clean sound for neck pup of Epi 339",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.329167,
+        0.770573,
+        0.522806,
+        0.098958,
+        0.547945
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.350839,
+        0.637334,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.199219,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

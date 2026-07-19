@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55063B6850CE6C001A000005",
+  "Name": "Overdrive fuerte",
+  "Version": "1.0",
+  "Description": "Over fuerte",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.895752,
+        0.79341,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.320817,
+        0.5,
+        0.718783,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.539623,
+        0.671354,
+        0.725237,
+        0.504563,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.852605
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.242138,
+        0.904954
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.264895,
+        0.4
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.662669
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

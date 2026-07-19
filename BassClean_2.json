@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "532D8F776EEDCD0013000000",
+  "Name": "Bass Clean",
+  "Version": "1.0",
+  "Description": "A Clean Deep Bass Sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.699219,
+        0
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        1,
+        0.492674,
+        0.600779,
+        0.835358,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.34375,
+        0.6875,
+        0.522321,
+        0.522322,
+        0.549107
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.535185,
+        0.379975,
+        0.419542,
+        0.289866
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.150391,
+        0.728348,
+        0.636115
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.211945,
+        0.322118,
+        0.335938,
+        0.239972,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

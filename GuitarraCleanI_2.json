@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D8EA09CC10F40017000002",
+  "Name": "Guitarra Clean I",
+  "Version": "1.0",
+  "Description": "Guitarra limpa",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.502381,
+        0.526785,
+        0.513691,
+        0.111607,
+        0.53125
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.767231,
+        0.510156,
+        0.435156,
+        0.576563,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

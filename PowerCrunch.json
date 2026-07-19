@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D6684DCAE06D000C000002",
+  "Name": "Power Crunch",
+  "Version": "1.0",
+  "Description": "Gerardo Pulgar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.355129,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.938137,
+        0.644292
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.657377,
+        0.447678,
+        0.228967,
+        0.680164,
+        0.922265,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.316964,
+        0.6875,
+        0.848214,
+        0.401786,
+        0.276784
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.178894,
+        0.484766,
+        0.335864,
+        0.366314,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.757285,
+        0.177442,
+        0.68512,
+        0
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": false,
+      "Parameters": [
+        0.823598,
+        0.025119,
+        0.6,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

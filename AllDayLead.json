@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "557C5EF8640DD60019000011",
+  "Name": "All Day Lead",
+  "Version": "1.0",
+  "Description": "GNFB",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.496368,
+        0.062008,
+        0.471881,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.686416,
+        0.569725,
+        0.724315,
+        0.447287,
+        0.542755,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.196708,
+        0.32453,
+        0.6,
+        0.616065,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.484626,
+        0.596752,
+        0.738888,
+        0.72922,
+        0.712686
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

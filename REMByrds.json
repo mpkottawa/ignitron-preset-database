@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C62C5B105F81000F000002",
+  "Name": "REM/Byrds",
+  "Version": "1.0",
+  "Description": "Use with a Ric to get the special bright jangling tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.609907,
+        0.65
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.497238,
+        0.446149,
+        0.479745,
+        0.366917
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.19301,
+        0.679688,
+        0.477496,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.705912,
+        0.65039,
+        0.66165,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.526985,
+        0.5,
+        0.607817,
+        0.629152,
+        0.579384,
+        0.718702,
+        0.502263
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.443378,
+        0.287114,
+        0.333974,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

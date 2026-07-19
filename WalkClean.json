@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53162B015D2D090016000000",
+  "Name": "Walk Clean",
+  "Version": "1.0",
+  "Description": "Great sound for fingerpicking with a little gain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.495257,
+        0.491528,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.695455
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.271302,
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.298242,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.42257,
+        0.7,
+        0.620732,
+        0.6,
+        0.702148,
+        0.69414,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.169684,
+        0.2,
+        0.262441,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.09919,
+        0.244206,
+        0.300851,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

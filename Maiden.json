@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BCE7BF4586CE20012FDCE1E",
+  "Name": "Maiden",
+  "Version": "1.0",
+  "Description": "Kro_6",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.317907,
+        0.596412,
+        0.559275
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.496024,
+        0.523202,
+        0.486395,
+        0.484333,
+        0.491954,
+        0.883628,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.437072,
+        0.51039,
+        0.746591,
+        0.668264,
+        0.405113
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.816406,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.064022,
+        0.215168,
+        0.691797,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

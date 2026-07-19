@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F15FE40E3A1F0019000000",
+  "Name": "Hendrixiana",
+  "Version": "1.0",
+  "Description": "fat classic tone, engage Phaser for some swirl. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.870298
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.949192,
+        0.804492,
+        0.427804,
+        0.203101,
+        0.581676,
+        0.817339,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.052674,
+        0.138761,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.291315,
+        0.17502,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.246526,
+        0.754464,
+        0.522322,
+        0.419644,
+        0.75
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.492578,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.169484,
+        0.474289,
+        0.150882,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

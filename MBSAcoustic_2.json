@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B3215933E50D30013CCE5E0",
+  "Name": "MBS Acoustic",
+  "Version": "1.0",
+  "Description": "Acoustic sim for 7 string",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.357143,
+        0.497023,
+        0.700893,
+        0.573958,
+        0.386598
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.4,
+        0.6,
+        0.62305,
+        0.7,
+        0.005
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.161178,
+        0.933594,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.442114,
+        0.6125,
+        0.615418
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.634644,
+        0.329601,
+        0.198203,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.842773,
+        0.872446
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

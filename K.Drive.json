@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "563B5D589C1CF40E00A262D6",
+  "Name": "K.Drive",
+  "Version": "1.0",
+  "Description": "Thank You Lord EG1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.603627,
+        0.751295,
+        0.792746,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        1,
+        0.6,
+        0.3,
+        0.7,
+        0.276452,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.252206,
+        0.349729,
+        0.887188,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

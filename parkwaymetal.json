@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527E89382AE9E5001B000000",
+  "Name": "parkway metal",
+  "Version": "1.0",
+  "Description": "parkway drive sound ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.646603,
+        0.33331,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.838607,
+        0.5,
+        0.752689,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.633226,
+        0.625613,
+        0.427103
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.4,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.480902,
+        0.375,
+        0.678572,
+        0.486608,
+        0.580357
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.365234,
+        0.4
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

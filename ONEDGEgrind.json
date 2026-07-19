@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5250FB86EFDDAC001C000000",
+  "Name": "ONEDGE grind",
+  "Version": "1.0",
+  "Description": "just like home",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.7,
+        0.809386,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.517428,
+        0.38539,
+        0.648377,
+        0.462906,
+        0.479788
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.345908,
+        0.60604,
+        0.01124,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.145707,
+        0.266544,
+        0.30986,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BE16A36C1DEC900124026E1",
+  "Name": "海阔天空",
+  "Version": "1.0",
+  "Description": "the preset come from bilibili，is very nice！",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.430923,
+        0.622735,
+        0.676234
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.35625,
+        0.176371,
+        1,
+        1,
+        0.7,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.495337,
+        1,
+        0.958477,
+        1,
+        0.147059
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.360417,
+        0.25625,
+        0.180598,
+        0.235942
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.490376,
+        0.627341,
+        0,
+        0.324148,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.471679,
+        0.240924,
+        0.39959,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

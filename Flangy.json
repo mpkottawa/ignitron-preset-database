@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D786185CDFDF700169F496F",
+  "Name": "Flangy",
+  "Version": "1.0",
+  "Description": "MarkS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.671373,
+        0.103125,
+        0.681956,
+        0.855007,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.510862
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.137957,
+        0.934375,
+        0.831812,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.116486,
+        0.48125,
+        0.223205,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": false,
+      "Parameters": [
+        0.403125,
+        0.075,
+        0.156876,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

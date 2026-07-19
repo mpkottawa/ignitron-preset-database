@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E5589A46A10700016D9A1F5",
+  "Name": "Akustika",
+  "Version": "1.0",
+  "Description": "Akustikaa",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.298686,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.640625,
+        0.640625,
+        0.658394,
+        0.653125,
+        0.628125,
+        0.28377,
+        0.637195
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.427451,
+        0.12376,
+        0.413532,
+        0.3121,
+        0.5897
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

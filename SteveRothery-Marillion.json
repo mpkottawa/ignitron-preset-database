@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55A66465E9F2650F0026CC8A",
+  "Name": "Steve Rothery - Marillion",
+  "Version": "1.0",
+  "Description": "Heavy Treble boosted, flanged like in The Great Escape. Change amp to JC 210 if you have it",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.489991,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.797917,
+        0.731651,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.507135,
+        0.268089,
+        0.80809,
+        0.731551
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.208882,
+        0.550521,
+        0.202803
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.392404,
+        0.203183,
+        0.671287,
+        0.818367,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

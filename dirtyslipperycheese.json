@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FFE47CC88E2A000C000000",
+  "Name": "dirty slippery cheese",
+  "Version": "1.0",
+  "Description": "slightly delayed tremolo n cheese of course ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.329287,
+        0.348551,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.769601,
+        0.615416
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.597954,
+        0.496619,
+        0.497367,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.26875,
+        0.366666,
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.249728,
+        0.225,
+        0.512196,
+        0.640021,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.083333,
+        1,
+        0.331467
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.390476,
+        0.619047,
+        0.776192,
+        0.633334,
+        0.509524
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

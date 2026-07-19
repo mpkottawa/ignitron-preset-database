@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F4F96FCDD0EE00016E787B7",
+  "Name": "Ola Peace",
+  "Version": "1.0",
+  "Description": "Metallica clean tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.285335,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.583568,
+        0.498953,
+        0.732983
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.6,
+        0.63,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.657724,
+        0.509565,
+        0.430585,
+        0.44992,
+        0.477273,
+        0.599685,
+        0.77128
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

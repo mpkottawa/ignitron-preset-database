@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E8009F9759100015000002",
+  "Name": "Gilmour",
+  "Version": "1.0",
+  "Description": "Gilmourish",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.646264,
+        0.411026,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.509467,
+        0.5
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.578944,
+        0.2904,
+        0.344718,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.478492,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.054225,
+        0.206428,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.213501,
+        0.10089,
+        0.551172,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56EF28DB63EA8B0E0054E492",
+  "Name": "Great strat sound",
+  "Version": "1.0",
+  "Description": "A a nice rhythm and lead single coil tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.872313,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.6,
+        0.858828,
+        0.764063
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.493304,
+        0.5,
+        0.513393,
+        0.339285,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

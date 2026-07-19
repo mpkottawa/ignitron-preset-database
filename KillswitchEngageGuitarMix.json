@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5421BCC0745CC40011000006",
+  "Name": "Killswitch Engage Guitar Mix",
+  "Version": "1.0",
+  "Description": "Especially tailored for playing Killswitch Engage, adjust if needed. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.061067,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.670697,
+        0,
+        0.711066,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.365397,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.714572,
+        0.642254,
+        1,
+        0.761948,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.423473,
+        0.240374,
+        0.852412,
+        0.832394,
+        0.832187
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.246486,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.742958,
+        0.441901,
+        0.607394,
+        0.605634,
+        0.648535,
+        0.55986,
+        0.535211
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

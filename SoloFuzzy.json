@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D785FFDEB3FEC00164D0755",
+  "Name": "Solo Fuzzy",
+  "Version": "1.0",
+  "Description": "MarkS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.245521,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.56,
+        0.5,
+        0.807765,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.37211,
+        0.097134,
+        0.839079,
+        0.706485,
+        0.636399,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.137957,
+        0.934375,
+        0.831812,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.340625,
+        0.104345,
+        0.117671,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": false,
+      "Parameters": [
+        0.403125,
+        0.075,
+        0.156876,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55069B944B8A500014000001",
+  "Name": "SOLO DLY",
+  "Version": "1.0",
+  "Description": "Solo dly",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.998047,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.586416,
+        0.547649,
+        0.330599,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.189844,
+        0.844236,
+        0.866378,
+        0.828457,
+        0.665391,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.242906,
+        0.539853,
+        0.519805,
+        0.477679,
+        0.158035
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.330053,
+        0.110923,
+        0.665914,
+        0.312186,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.372299,
+        0.628906,
+        0.165286,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "60F96FB2016A16001660BCC6",
+  "Name": "Smooth Jazz",
+  "Version": "1.0",
+  "Description": "Smooth Jazz",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.780404,
+        0.4,
+        0.922071,
+        0.4,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.710039,
+        0.428571,
+        0.576191,
+        0.741311,
+        0.482507
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.31,
+        0.774476,
+        0.803504,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

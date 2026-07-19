@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FB3B4E371C800011D2E14B",
+  "Name": "CJ Rampage",
+  "Version": "1.0",
+  "Description": "Hard rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.480808,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.433567,
+        0.48,
+        0.154663,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.597656,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.314607,
+        0.6,
+        0.6,
+        0.2,
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.632687,
+        0.736606,
+        0.700893,
+        0.702806,
+        0.517858
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.63,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

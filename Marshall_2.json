@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "560F9EF5BD9FB40F002AE0DB",
+  "Name": "Marshall",
+  "Version": "1.0",
+  "Description": "Blues Rock Solo Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.253859,
+        0.233906
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.654727,
+        0.514807,
+        0.911447,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.488888,
+        0.146625,
+        0.290062,
+        0.364189
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.437761,
+        0.52281,
+        0.933018,
+        0.624479,
+        0.819353,
+        0.615109,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.630121,
+        0.617049,
+        0.591603,
+        0.563138,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.129725,
+        0.509375,
+        0.470228,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.125752,
+        0.26355,
+        0.330064,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E0994448AAE90014000000",
+  "Name": "Mu-Bass-Eco",
+  "Version": "1.0",
+  "Description": "could use for a soundscape...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.694346,
+        0.339286,
+        0.656548,
+        0.533928,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.700467,
+        0.763399
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.802619,
+        0.099805,
+        0.482947,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.66,
+        0.322624,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.330183,
+        0.582301,
+        0.742047,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.278776,
+        0.258754,
+        0.408725,
+        0.958933,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "523257105F9519000F000002",
+  "Name": "ME",
+  "Version": "1.0",
+  "Description": "AC30 a little on the chunky side",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.16625,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.81875,
+        0.185417
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.558332,
+        0.568751,
+        0.324502,
+        0,
+        0.53125,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.218359,
+        0.188917,
+        0.897285,
+        0.591623,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.242671,
+        1,
+        0.943627,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55D41EAA0CFFDD0F0032B288",
+  "Name": "FPX",
+  "Version": "1.0",
+  "Description": "Piezo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.656073,
+        0.417156,
+        0.51257,
+        0.461,
+        0.709816,
+        0.502052,
+        0.730549
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.438802,
+        0.13017,
+        0.237369,
+        0.690104
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.204135,
+        0.098958,
+        0.625268,
+        0.643605,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.239011,
+        0.554378,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.434439,
+        0.278712,
+        0.257282,
+        0.881225,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

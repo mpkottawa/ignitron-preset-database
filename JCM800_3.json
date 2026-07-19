@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5959A1A59411E30010FC37D6",
+  "Name": "JCM 800",
+  "Version": "1.0",
+  "Description": "Noiz Faktory JCM 800",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.454082,
+        0.5,
+        0.627551,
+        0.375,
+        0.640306
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.49711,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.666617,
+        0.588973,
+        0.295962,
+        0.692082,
+        0.694421,
+        0.390754,
+        0.583125
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.555729,
+        0.365052,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.715521,
+        0.723696,
+        0.371354,
+        0.689584,
+        0.837726,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.436025,
+        0.581715,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.164063,
+        0,
+        0.836241,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

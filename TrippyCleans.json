@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55763E61D77DA80011000004",
+  "Name": "Trippy Cleans",
+  "Version": "1.0",
+  "Description": "w/ 2 variable TS's for dirtier sounds!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.234354,
+        0.631605,
+        0.628874,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.694033,
+        0.646578,
+        0.690673,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.782465,
+        0.66366,
+        0.532658,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.566353,
+        0.386282,
+        0.516362,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.444845,
+        0.420395,
+        1,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

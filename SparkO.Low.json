@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C7C29A8EB7C8000146CBDE5",
+  "Name": "Spark O.Low",
+  "Version": "1.0",
+  "Description": "2kolot.com",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.332041,
+        0.5,
+        0.616279,
+        0.5,
+        0.611111
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.847359,
+        0.196329
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.565122,
+        0.558054,
+        0.44114,
+        0.303038,
+        0.844111,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.358073,
+        0.658176,
+        0.508854
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.421875,
+        0.2,
+        0.427865,
+        0.70625
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.111184,
+        0.14113,
+        0.695398,
+        0.373154,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.466146,
+        0.723552,
+        0.754205
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

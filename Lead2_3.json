@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5419A68F6C2E980011000000",
+  "Name": "Lead 2",
+  "Version": "1.0",
+  "Description": "Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.617499,
+        0.477915,
+        0.744472,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.649991,
+        0.074039,
+        0.337944,
+        0.262155,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.318629,
+        0.271296,
+        0.247318,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.621207,
+        0.481504,
+        0.660715,
+        0.358419,
+        0.723214
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.459743,
+        0.542969,
+        0.613281,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.762109,
+        0.63,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

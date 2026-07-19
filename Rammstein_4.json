@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "548DDB5875E2A90017000002",
+  "Name": "Rammstein +",
+  "Version": "1.0",
+  "Description": "Rammstein +",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.616587,
+        0.34632,
+        0.23068,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.466229,
+        0.715366,
+        0.668501,
+        0.739049,
+        0.647916,
+        0.804103,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.664063,
+        0.637847,
+        0.726563,
+        0.557292,
+        0.640625,
+        0.5,
+        0.466146
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.804311,
+        0.275096,
+        0.732813,
+        0.63,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

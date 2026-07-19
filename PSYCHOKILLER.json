@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52100A8ECB3DDA0009000000",
+  "Name": "PSYCHO KILLER",
+  "Version": "1.0",
+  "Description": "Ricarteaga",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.514989,
+        0.754218,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.217159,
+        0.591726
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.580357,
+        0.53125,
+        0.475446,
+        0.408482,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.756055,
+        0.742374,
+        0.26239,
+        0.363469
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.269141,
+        0.24375,
+        0.352421,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.164727,
+        0.423629,
+        0.137695,
+        0.323607,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F0B432458C3E70016741410",
+  "Name": "Bassy clean delay",
+  "Version": "1.0",
+  "Description": "Ktulkx bassy clean delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.096875,
+        0.431776,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.996875,
+        0.104028,
+        0.7
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        1,
+        0,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.9,
+        0.6,
+        0.4,
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.775757,
+        0.904959,
+        0.397126,
+        0.096343,
+        0.84296
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

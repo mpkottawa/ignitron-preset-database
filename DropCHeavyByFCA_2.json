@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "576F697ADFEC820E00EFFA67",
+  "Name": "Drop C Heavy ! By FCA!",
+  "Version": "1.0",
+  "Description": "! By FCA!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1125,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.71375,
+        1,
+        0.747093,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.836305,
+        0.694925,
+        0.063536,
+        0.238765,
+        0.875536,
+        0.728655
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.105025,
+        0.69448,
+        0.749139,
+        0.725896,
+        0.509064
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.068554,
+        0.30599,
+        0.525467,
+        0.498055,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.376335,
+        0.473191,
+        0.553717,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

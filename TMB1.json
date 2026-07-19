@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57D8D957F74C430F00F88FCB",
+  "Name": "TMB1",
+  "Version": "1.0",
+  "Description": "For sexy, dry vocals",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.73738,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.231493,
+        0.685938,
+        0.241939,
+        0.879915,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.441605,
+        0.491956,
+        0.839471,
+        0.720114,
+        0.754472,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.270583,
+        1,
+        0.862109,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

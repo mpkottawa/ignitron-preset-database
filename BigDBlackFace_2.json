@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521D52C29D00A2000E000002",
+  "Name": "Big D Black Face",
+  "Version": "1.0",
+  "Description": "Fender Black Duo Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.0625,
+        0.816139,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.139762,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.295681,
+        0.80293,
+        0.6,
+        0.523685,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.648511,
+        0.522619,
+        0.621727,
+        0.768304,
+        0.785714
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.075125,
+        0.138383,
+        0.551172,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.153869,
+        0.626953,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

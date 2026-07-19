@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D5212EAC57AC0011000004",
+  "Name": "Toyo - Cln w/z Chr&Tre",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.821618,
+        0.742833,
+        0.880861,
+        0.697237
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.664099,
+        0.508962,
+        0.505162
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.851973,
+        0.790346
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.430804,
+        0.649554,
+        0.591518,
+        0.435267,
+        0.79241
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.295264,
+        0.481131,
+        0.426001,
+        0.587706
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.486782,
+        0.402928,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.743513,
+        0.636888,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

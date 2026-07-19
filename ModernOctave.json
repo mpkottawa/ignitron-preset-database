@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F2C0895B05450010000000",
+  "Name": "Modern Octave",
+  "Version": "1.0",
+  "Description": "Octaver+Fuzz+Rectifier",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.260098,
+        0.518444,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.229313,
+        0.494531,
+        0.784577
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.380754,
+        0.5823
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.269277,
+        0.279688,
+        0.304993,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.653734,
+        0.375,
+        0.446428,
+        0.723214,
+        0.558036
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.2,
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

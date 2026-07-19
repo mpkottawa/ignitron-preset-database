@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D2D037498908100162464A4",
+  "Name": "Fireball",
+  "Version": "1.0",
+  "Description": "Lead Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.177691,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.342925,
+        0.9375,
+        0.66875
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.22276,
+        0.6,
+        0.4,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.127065,
+        0.348305,
+        0.225931,
+        0.498392,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.497652,
+        0.499499,
+        0.496244,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

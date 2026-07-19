@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "573E4963FBCB1F0E005B7314",
+  "Name": "Orange",
+  "Version": "1.0",
+  "Description": "Ktulfukk Orange",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.83125,
+        0.75625,
+        0.740578,
+        0.336025,
+        0.865625,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.297927,
+        0.810881,
+        0.686529,
+        0.800518,
+        0.793814
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "536AE713D23262001C000000",
+  "Name": "dirty low tone",
+  "Version": "1.0",
+  "Description": "sounds like a broken speaker, with lots of grid",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.891074,
+        0.987698
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.787924,
+        0.692032,
+        0.819567,
+        0.38304,
+        0.284537,
+        0.180749
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.295459,
+        0.092335,
+        0.31168,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.109425,
+        0.04319,
+        0.400467,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

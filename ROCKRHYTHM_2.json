@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "532B5D6748943F000A000002",
+  "Name": "ROCK RHYTHM",
+  "Version": "1.0",
+  "Description": "MCV",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.044023,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.331005,
+        0.240647,
+        0.998047,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.780078,
+        0.641979,
+        0.70419,
+        0.432801,
+        0.46038,
+        0.748438,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.131213,
+        0.111405,
+        0.205441,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.180857,
+        0.458639,
+        0.275509,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

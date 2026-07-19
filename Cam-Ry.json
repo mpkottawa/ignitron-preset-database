@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5479D5576742FC0020000000",
+  "Name": "Cam-Ry",
+  "Version": "1.0",
+  "Description": "Rythm Tones ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.419499
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.416412,
+        1,
+        0.517016
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        1,
+        0.41033,
+        0.857155,
+        0.742561,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.03755,
+        0.707447,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.610645,
+        0.867838,
+        0.801902,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.592012,
+        0.352278,
+        0.467105,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

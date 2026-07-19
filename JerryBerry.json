@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A1A6AA32106C60013CEE270",
+  "Name": "Jerry Berry",
+  "Version": "1.0",
+  "Description": "Sounds like JGB through middle pup on my Squier",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1375,
+        0.297292,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.766197,
+        0.715953
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.307204,
+        0.324219,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.434061,
+        0.438515,
+        0.325
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.730754,
+        0.704859,
+        0.807601,
+        0.614974,
+        0.620795,
+        0.722009,
+        0.528704
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

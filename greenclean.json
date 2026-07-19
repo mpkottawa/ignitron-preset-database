@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D3B5B2E64B790019000000",
+  "Name": "green clean",
+  "Version": "1.0",
+  "Description": "clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.58442,
+        0.811442,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.180979,
+        0.500008,
+        0.668057,
+        0
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.461563,
+        0.36977,
+        0.543054,
+        0.604887,
+        0.916288,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.50611,
+        0.155335,
+        0.640625,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.794294,
+        0.316964,
+        0.607143,
+        0.441965,
+        0.395833
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

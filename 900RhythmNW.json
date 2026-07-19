@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F3E817EF53560013000004",
+  "Name": "900 Rhythm NW",
+  "Version": "1.0",
+  "Description": "Classic Marshall Sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.724885,
+        0.56819,
+        0.513793,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.717011,
+        1,
+        0.587226,
+        1,
+        0.667773,
+        0.995703
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.473759,
+        0.389177,
+        0.722512,
+        0.473093,
+        0.643587
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.757726,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.26273,
+        0.830873,
+        0.760417,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

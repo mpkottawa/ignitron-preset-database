@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54A5B6CBE3CE810013000004",
+  "Name": "Mastodon Drop A",
+  "Version": "1.0",
+  "Description": "Boosted Orange, works nice with some Mastodon tunes such as Curl of the Burl",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.779139,
+        0.069458,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.764485,
+        0.596742,
+        0.811405,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.805174,
+        0.721042,
+        0.236583,
+        0.359859,
+        0.806134,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.509298,
+        0.502409,
+        0.542966,
+        0.591293,
+        0.333265
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

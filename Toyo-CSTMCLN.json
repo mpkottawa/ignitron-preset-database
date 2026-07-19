@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "532CC8E56CB601001A000002",
+  "Name": "Toyo-CSTM CLN",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.07553,
+        0.051629,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.854599,
+        0.522699
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.753615,
+        0.647101,
+        0.24668,
+        0.6
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.214374,
+        0.347128,
+        0.315325,
+        0.656624,
+        0.485882,
+        0.936349
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.277492,
+        0.306565,
+        0.466546,
+        0.638383,
+        0.466975,
+        0.556214,
+        0.665456
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.04691,
+        0.130719,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.296525,
+        0.634128,
+        0.839928,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

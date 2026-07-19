@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57537B5EFE88160E001245B3",
+  "Name": "Overdrive 1",
+  "Version": "1.0",
+  "Description": "KS_Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.414504,
+        0.428837,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.5375,
+        0.48,
+        0.877376,
+        0.899223
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.61481,
+        0.80104,
+        0.480712,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.309714,
+        1,
+        0.914062,
+        1,
+        0.950486,
+        0.502533,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.690698,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.803571,
+        0.652543,
+        0.527423
+      ]
+    },
+    {
+      "Name": "MiniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.6,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

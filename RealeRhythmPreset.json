@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51DC577CEE426F0016000000",
+  "Name": "Reale Rhythm Preset",
+  "Version": "1.0",
+  "Description": "Rhythm preset for hard rock music",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.485047,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.386716,
+        0.361257,
+        0.407644,
+        0.477808,
+        0.694676,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.493304,
+        0.5,
+        0.513393,
+        0.339285,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.336357,
+        0.508203,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.164299,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

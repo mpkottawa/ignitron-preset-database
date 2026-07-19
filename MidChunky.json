@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52AFBDE21E8C0F0013000001",
+  "Name": "Mid Chunky",
+  "Version": "1.0",
+  "Description": "Orange Djent tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.822266,
+        0.784063
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.333162,
+        0.587891,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.223214,
+        0.272322,
+        0.611607,
+        0.700893,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.644619,
+        0.315229,
+        0
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.929745,
+        0.7,
+        0.452402,
+        0.588281,
+        0.873047,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.268032,
+        0.6,
+        0.426112,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

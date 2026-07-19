@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539840C3E44C20000E000000",
+  "Name": "Hoo - Tread",
+  "Version": "1.0",
+  "Description": "Treadplate",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.410002,
+        0.857775,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.797183,
+        0.639084,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.326995,
+        0.647253,
+        0.365375,
+        0.818977
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.534506,
+        0.772535,
+        0.6,
+        0.2,
+        0.7,
+        0.929947,
+        1
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.338522
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.799697,
+        0.733792,
+        0.328454,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.212412,
+        0.263625,
+        0.792254,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "542D5D29C6E952000D000000",
+  "Name": "acoustic -Dave",
+  "Version": "1.0",
+  "Description": "Acoustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.183228,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.547087,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.095913,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.992943,
+        0.770803,
+        0.558508,
+        0.462164,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.64608,
+        0.428571,
+        0.527922,
+        0.590747,
+        0.595698
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.315911,
+        0.61735,
+        0.715784,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A20E59F3218D20115E9D98F",
+  "Name": "Evidence",
+  "Version": "1.0",
+  "Description": "Faith no More",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.60687,
+        0.71883,
+        0.871417,
+        0.492366,
+        0.352417
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.306859,
+        0.688365
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.503645,
+        0.8,
+        1,
+        0,
+        0.822396
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.24681,
+        0.169295,
+        0.140339,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.727557,
+        0.494082,
+        0.168359,
+        0.330729
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.160085,
+        0.133148,
+        0.374739,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.252695,
+        0.142801,
+        0.497505,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

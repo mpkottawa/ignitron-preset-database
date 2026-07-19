@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B0034D96F545300138D9A70",
+  "Name": "Josh’s RectumFryer",
+  "Version": "1.0",
+  "Description": "Heavy rectifier setup. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.322703,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.451563,
+        0.7,
+        0.6,
+        0.19375,
+        0.7,
+        0.697656,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.624904,
+        0.697051,
+        0.614142,
+        0.488105,
+        0.499918
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.346164,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.142064,
+        0.81875,
+        0.497792,
+        0.5023,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.22926,
+        0.372656,
+        0.173228,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

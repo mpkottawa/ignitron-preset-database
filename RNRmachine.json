@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "520A53A9FFAFB8001B000000",
+  "Name": "RNR machine",
+  "Version": "1.0",
+  "Description": "roarin' rhythm, great for high energy punknroll. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.7,
+        0.4,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.439323
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.199372,
+        0.028955,
+        0.272631,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5579DE015CEF01001800000D",
+  "Name": "All Day",
+  "Version": "1.0",
+  "Description": "The Bill Show",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.990616,
+        0.6,
+        0.493964,
+        0,
+        0.583979
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.519701,
+        0.588411,
+        0.673377,
+        0.458361,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.248606,
+        0.266992,
+        0.576124,
+        0.62529,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.340762,
+        0.480469,
+        0.347317,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

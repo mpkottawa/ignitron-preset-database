@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5632C100194DE30E00FB125F",
+  "Name": "Acoustic",
+  "Version": "1.0",
+  "Description": "Great acoustic delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.491776,
+        0.65867,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.51213,
+        0.640297,
+        0.353289,
+        0.219858,
+        0.5,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.571917,
+        0.178736,
+        0.396706,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.495975,
+        1,
+        0.65
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.6,
+        0.6,
+        0,
+        0.004
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

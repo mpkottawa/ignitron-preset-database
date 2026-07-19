@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54C9160732713A001A000004",
+  "Name": "Flip Top no lim",
+  "Version": "1.0",
+  "Description": "Ampeg tube flip top no processing",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.698337,
+        0.504773,
+        0.30208,
+        0.296688,
+        0.399873,
+        0.495896
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.274827,
+        0.800477
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.491885,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.696888,
+        0.198894,
+        1,
+        0.4973
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.600037,
+        1,
+        0.397842,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.697266,
+        0.297162
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

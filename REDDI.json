@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54497B57F358BE0012000018",
+  "Name": "REDDI",
+  "Version": "1.0",
+  "Description": "REDDI Clone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.610578,
+        0.703202,
+        0.793698,
+        0.75651,
+        0.5,
+        0.384114,
+        0.195082
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.580161,
+        0.6889,
+        0.676684,
+        0
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.544271,
+        0.705729,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.697067,
+        0.70377,
+        0.792621,
+        1,
+        0.51722
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

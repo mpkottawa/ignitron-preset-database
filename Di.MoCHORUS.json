@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "65200252176FB17BB5C3A447",
+  "Name": "Di.Mo CHORUS",
+  "Version": "1.0",
+  "Description": "80’s chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.366518,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6625,
+        0.922714,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.500324,
+        0.500736,
+        0.528719,
+        0.62523,
+        0.607741
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.890875,
+        0.2,
+        0.833225,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.344468,
+        0.422533,
+        0.664337,
+        0.708578,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.502414,
+        0.643229,
+        0.672526,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

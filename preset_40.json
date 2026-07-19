@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "69757B9C63994961E10B0217",
+  "Name": "过载布鲁斯",
+  "Version": "1.0",
+  "Description": "萌芽音乐工作室",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.497067,
+        0.701653,
+        0.702276
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.497794,
+        0.696462,
+        0.696721,
+        0.594216,
+        0.804683,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.104408,
+        0.299479,
+        0.399479,
+        0.589692,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.398958,
+        0.698136,
+        0.696615,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.297657,
+        0.302865,
+        0.203396,
+        0.295478
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.505498,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

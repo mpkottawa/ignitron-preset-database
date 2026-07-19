@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AB43A97F658C30013BF3576",
+  "Name": "Derek Leka lead 3",
+  "Version": "1.0",
+  "Description": "Same as heavy 3 with chorus and delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.407205,
+        0.476211,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.199394,
+        0.127564,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.664289,
+        0.678424,
+        0.584251
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.527885,
+        0.571172,
+        0.102807,
+        0.469446,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.591766,
+        0,
+        0.071163,
+        0.5637
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.606599,
+        0.088832,
+        0.535533,
+        0.353439,
+        0.606598
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.345831,
+        0.34631,
+        0.383854,
+        0.447941,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

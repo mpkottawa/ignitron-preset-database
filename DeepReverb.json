@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "584CF34CBFE10D0010658B87",
+  "Name": "Deep Reverb",
+  "Version": "1.0",
+  "Description": "Very deep, butts go sleep",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.148099,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.413707,
+        0.324609,
+        0.594401
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.633333,
+        0.499236,
+        0.295765,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.340909
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.634358,
+        0.754638,
+        0.557382,
+        0.297817,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.685992,
+        0.685492,
+        0.773215,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539872B8D30C6B001B000000",
+  "Name": "Classical image",
+  "Version": "1.0",
+  "Description": "Classical-electric ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.45819,
+        0.459374,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.875068,
+        0.83125,
+        0.569091,
+        0.5,
+        0.517333,
+        0.816667,
+        0.42906
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.371443,
+        0.342316
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.170122,
+        0.298204,
+        0.050215,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.002,
+        0.7,
+        1,
+        0.728303,
+        0.706927,
+        0.002
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.225649,
+        0.2,
+        0.200332,
+        0.53125
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.398546,
+        0.75477,
+        0.538674
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

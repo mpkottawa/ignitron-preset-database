@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58A674BD7DB1CA0010F9E15B",
+  "Name": "Hulk",
+  "Version": "1.0",
+  "Description": "Shiv",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.729808,
+        0.865449,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.304592,
+        0.627293,
+        0.947971
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.650596,
+        0.641615,
+        0.849552,
+        0.493834,
+        0.645097,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.8625,
+        0.670438,
+        0.503015,
+        0.824925,
+        0.512303,
+        0.71203,
+        0.466374
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.582768
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.117631,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.674508,
+        0.29243,
+        0.635648,
+        0.903646,
+        0.879031,
+        0.449951
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

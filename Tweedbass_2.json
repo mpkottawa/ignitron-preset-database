@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AEB66CB1F787700131F080B",
+  "Name": "Tweed bass",
+  "Version": "1.0",
+  "Description": "F",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.57942,
+        0.439151,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.729765,
+        0.539933,
+        0.6,
+        0.6,
+        0.498177
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.515409,
+        0.5,
+        0.23106
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.717597
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.5,
+        0.5,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.258474,
+        0.626953,
+        0.365234,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

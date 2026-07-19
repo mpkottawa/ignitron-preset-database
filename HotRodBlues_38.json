@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55780285C080850019000008",
+  "Name": "Hot Rod Blues 💀",
+  "Version": "1.0",
+  "Description": "Hard (rock duro)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.768671,
+        0.098591,
+        1
+      ]
+    },
+    {
+      "Name": "LaneyGH50",
+      "IsOn": true,
+      "Parameters": [
+        0.502103,
+        0.295775,
+        0.451057,
+        0.297535,
+        1,
+        0.496232,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.198364,
+        0.361297,
+        0.408107,
+        0.508515,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.191901,
+        0.180397,
+        0.211268,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

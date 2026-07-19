@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B3BFD3ECD4B44001368CF2F",
+  "Name": "Death Metal",
+  "Version": "1.0",
+  "Description": "Heavy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.693461,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.4,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.677364,
+        0.874422
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.576389,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.577321,
+        0.702803
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.099609,
+        0.253501,
+        0.665914,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

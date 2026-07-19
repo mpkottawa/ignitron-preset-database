@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52952944E3397C0013000000",
+  "Name": "death lead long",
+  "Version": "1.0",
+  "Description": "death",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.398425,
+        0.058077,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.295833,
+        0.180548,
+        0.91296,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.689583,
+        0.435634,
+        0.396108,
+        0.517037,
+        0.559319,
+        0.547876,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.189246,
+        0.570062,
+        0.704859,
+        0.78612,
+        0.372475,
+        0.502048,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.414286,
+        0.509524,
+        0.590476,
+        0.590476,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.285696,
+        0.381324,
+        0.6,
+        0.539903,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C3C2887CDD78A0014411A06",
+  "Name": "Dlm Acoustic Echo 4",
+  "Version": "1.0",
+  "Description": "Acoustic Echo for Power Tele",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.530173,
+        0.678508,
+        0.845498
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.788592,
+        0.6,
+        0.3,
+        0.6,
+        0.674219,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.416533,
+        0.860018,
+        0.413714,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.865471,
+        0.638392,
+        0.410714,
+        0.65625,
+        0.575892
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.612866,
+        0.54978,
+        0.665914,
+        0.99896,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

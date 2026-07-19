@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B0B15D61032810013A085D1",
+  "Name": "Math Rock Delay",
+  "Version": "1.0",
+  "Description": "Dreamy sounding preset for math rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.423399,
+        0.498061,
+        0.5
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.145701,
+        0.683333,
+        0.792044,
+        0.714635,
+        0.685156,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.383992,
+        0.765348,
+        0.375647
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.693185,
+        0.673939,
+        0.663036,
+        0.462842
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.458073,
+        0.636314,
+        0.218272,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.39313,
+        0.469466,
+        0.291349,
+        0.685751,
+        0.613232
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

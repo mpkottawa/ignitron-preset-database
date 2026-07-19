@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56E67D607B89FA0E004C7814",
+  "Name": "Red Hot Chili Peppers",
+  "Version": "1.0",
+  "Description": "Under The Bridge",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.276522,
+        0.7282
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.090121,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.819569,
+        0.7,
+        0.873171,
+        0.425003,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.493181,
+        0.275,
+        0.363636,
+        0.652273,
+        0.436364
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.346539,
+        0.0803,
+        0.085864
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53C967C438AF440017000000",
+  "Name": "Deathcor Preset",
+  "Version": "1.0",
+  "Description": "For those deathcore and metalcore fans out there, enjoy this heavy preset :)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.31861,
+        0.63544,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.406435,
+        0.085938
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.793606,
+        0.758343,
+        0.790947,
+        0.494102,
+        0.711378,
+        0.803711
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.579082,
+        0.839286,
+        1,
+        0.265306
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.01517,
+        0,
+        0.003434,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

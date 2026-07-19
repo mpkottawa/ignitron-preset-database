@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54499B0BB590AE001300001A",
+  "Name": "LMTF",
+  "Version": "1.0",
+  "Description": "This is a very similar guitar tone to the one used on An Eye For An Eye by Like Moths To Flames. Double track and add some bass and it's nearly identical",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.559959,
+        0.625959,
+        0.511472,
+        0,
+        0.75019
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.626966,
+        0.51091,
+        0.40261,
+        0.749719,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.209523,
+        0,
+        0,
+        0.550243
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.171615,
+        0.088542,
+        0.770169,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.412501,
+        0.626953,
+        0.597456,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

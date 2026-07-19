@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521014AB38282F0043000002",
+  "Name": "ESTAS DORMIDA",
+  "Version": "1.0",
+  "Description": "Ricarteaga",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.514989,
+        0.754218,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.668018,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.556055,
+        0.28299,
+        0,
+        0.458282
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.011366,
+        0.419336,
+        0.673727,
+        0.232408,
+        1,
+        0.350025
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.484375,
+        0.53125,
+        0.564732,
+        0.352678,
+        0.5
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.104358,
+        0.430021,
+        0.5,
+        0.162109,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

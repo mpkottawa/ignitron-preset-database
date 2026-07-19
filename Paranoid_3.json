@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A41296AA07C380013FACAB9",
+  "Name": "Paranoid",
+  "Version": "1.0",
+  "Description": "Paranoid black sabbath",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.507927,
+        0.323456,
+        0.38862,
+        0.255799
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.660623,
+        0.403052,
+        0.193644
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.767709,
+        0.7,
+        0.567765,
+        0.433661,
+        0.824007,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.533094,
+        0.595211,
+        0.641403,
+        0.660946,
+        0.551866
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.038834,
+        0.249545,
+        0.549162,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.190245,
+        0.702048,
+        0.278031,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

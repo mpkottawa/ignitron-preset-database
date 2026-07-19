@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "520ED0EF3F81F60019000000",
+  "Name": "PELIGRO",
+  "Version": "1.0",
+  "Description": "ricarteaga",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.507797,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.823456,
+        0.815317
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.504805,
+        0.501321
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.306985,
+        0.363118,
+        0.389182,
+        0.561765,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.430804,
+        0.506697,
+        0.497768,
+        0.582589,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.2843,
+        0.303733,
+        0.186634,
+        0.339965,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.057076,
+        0.609305,
+        0.049213,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

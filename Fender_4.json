@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B3DBB70EFCF8A00134CD83C",
+  "Name": "Fender",
+  "Version": "1.0",
+  "Description": "Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.222806,
+        0.15,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.454828,
+        0.308112,
+        0.62191,
+        0.647683
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.7333,
+        0.307462,
+        0.429875
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.825422,
+        0.684735,
+        0.395564,
+        0.34916,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.236203,
+        0.200864,
+        0.686342,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.322173,
+        0.543567,
+        0.386698,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.416955,
+        0.551903,
+        0.603806,
+        0.448097,
+        0.496618
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

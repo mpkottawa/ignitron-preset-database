@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54611D83158A480013000008",
+  "Name": "CLEAN sup7,6xyz5 o 4",
+  "Version": "1.0",
+  "Description": "Alè",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.618855,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.846945,
+        0.664804,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.529168,
+        0.513281,
+        0.764063,
+        0.55,
+        0.547945
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.537013,
+        0.590179,
+        0.34443
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.168359,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.409111,
+        0.252611,
+        0.671287,
+        0.951508,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

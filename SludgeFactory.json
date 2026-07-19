@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531174B65EA58F001B000000",
+  "Name": "Sludge Factory",
+  "Version": "1.0",
+  "Description": "Grunge rhythm guitar inspired by Alice in Chains.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.499626,
+        0.497345,
+        0
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.3
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.698242,
+        0.803399,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.80957,
+        0.696334,
+        0.298455,
+        0.298242,
+        0.698242,
+        0.698047,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.5,
+        0.5,
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.152409,
+        0.205913,
+        0.332873,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.051934,
+        0.304223,
+        0.107903,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

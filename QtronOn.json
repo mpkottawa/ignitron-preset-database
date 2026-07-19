@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E8B9EADDE001500164DD72A",
+  "Name": "Qtron On",
+  "Version": "1.0",
+  "Description": "Aluminum ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.647814,
+        0.315516,
+        0.642667
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.63241,
+        0.437484,
+        0.431737,
+        0.644744,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.703563,
+        0.853755,
+        0.857819,
+        0.621997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.571322,
+        0.265866,
+        0.525405,
+        0.816437,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.57449,
+        0.408141,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

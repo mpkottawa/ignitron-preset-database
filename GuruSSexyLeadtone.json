@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B96B310875550013000004",
+  "Name": "GuruS Sexy Lead tone",
+  "Version": "1.0",
+  "Description": "GuruS sexy with delay and reverb. Desirable for the solo tones",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.680545,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.88638
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "SexyChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.941214,
+        0.304403,
+        0.716403,
+        0.351971,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.760069,
+        0.466666,
+        0.600002,
+        0.759227,
+        0.315178
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.335564,
+        0.131211,
+        0.397873,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.216961,
+        0.698908,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55069B67C02DA9001D000000",
+  "Name": "FUNK",
+  "Version": "1.0",
+  "Description": "Funk",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.138672,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.168793,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.547139,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.329167,
+        0.770573,
+        0.522806,
+        0.742004,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.418402,
+        0.513392,
+        0.631331,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.113259,
+        0.660302,
+        0.075023,
+        0.933428
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

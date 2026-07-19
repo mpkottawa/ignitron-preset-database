@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5877F59ABCD20A063C71F899",
+  "Name": "火葬",
+  "Version": "1.0",
+  "Description": "kasou",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.424533,
+        0.28599,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.561222,
+        0.570929,
+        0.344216
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.536995,
+        0.450464,
+        0.749374,
+        0.635229,
+        0.445853,
+        0.115275
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.375433,
+        0.583045,
+        0.520762,
+        0.531142,
+        0.634948
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.112323,
+        0.600763,
+        0.721238,
+        0.314057,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.41875,
+        0.6736,
+        0.386645,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.389526,
+        0.124567,
+        0.534536,
+        0.845711
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

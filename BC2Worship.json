@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "599695E52259FC0010043949",
+  "Name": "BC2 Worship",
+  "Version": "1.0",
+  "Description": "Worship",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.16892,
+        0.347015,
+        0
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.532292
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.480967,
+        0.645573
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.889501,
+        0.509467,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.646469,
+        0.664047,
+        0.299978,
+        0.614323,
+        0.698078
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.527922,
+        0.621997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.447554,
+        0.32683,
+        0.671287,
+        0.532217,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

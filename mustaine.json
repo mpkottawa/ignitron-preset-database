@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "528132A51A138C0009000002",
+  "Name": "mustaine",
+  "Version": "1.0",
+  "Description": "with my set I play all his songs ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.848293,
+        0.0049,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.000503,
+        0.441787,
+        0.142104,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.448948,
+        0.052888,
+        0.587173,
+        0.440477
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.2,
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.614445,
+        0.480603,
+        0.007585,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.496532,
+        0.571427,
+        0.69026,
+        0.859821,
+        0.852679
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.5,
+        0.5,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

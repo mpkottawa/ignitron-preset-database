@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5744AAB71E924B0E00A9C77E",
+  "Name": "❌Triple",
+  "Version": "1.0",
+  "Description": "Mesa dual 80's chorus ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.798727,
+        0.023834,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": true,
+      "Parameters": [
+        0.068445,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.293328,
+        0.396875,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.14252,
+        0,
+        0.13904,
+        0.6
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.791813,
+        0.858876,
+        0.705784,
+        0.214655,
+        0.685145,
+        0.666709,
+        1
+      ]
+    },
+    {
+      "Name": "MiniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.153463,
+        0.741489,
+        0.6,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

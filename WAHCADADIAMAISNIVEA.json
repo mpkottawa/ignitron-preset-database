@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5246CB5B8F4435000C000000",
+  "Name": "WAH CADA DIA MAIS NIVEA",
+  "Version": "1.0",
+  "Description": "Ritmo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.860102,
+        0.397003,
+        0.612777,
+        0
+      ]
+    },
+    {
+      "Name": "Deluxe57",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.740842,
+        0.729341
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.824609,
+        0.582807,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.638393,
+        0.738839,
+        0.53125,
+        0.805803,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

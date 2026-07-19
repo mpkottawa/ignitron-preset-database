@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "60213E7BA0172200163517B6",
+  "Name": "合唱",
+  "Version": "1.0",
+  "Description": "Clean British AC 30 tone with slight chorus and delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.73738,
+        0.880776
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0.386453,
+        0.208333
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.625974,
+        0.748143,
+        0.928558,
+        0.95625,
+        0.9375,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.503732,
+        0.218291,
+        0.237502,
+        0.24502,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.441934,
+        0.31244,
+        0.440736,
+        0.503908
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

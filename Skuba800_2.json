@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B99A939F1032100139FA56B",
+  "Name": "Skuba 800",
+  "Version": "1.0",
+  "Description": "D",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.814192,
+        0.198058,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.104743,
+        0.5,
+        0.860676
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.7,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.720081,
+        0.728374,
+        0.790657,
+        0.740949,
+        0.458478
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.005515,
+        0.042853,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.151791,
+        0.431279,
+        0.301478,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52556F79B0BDC70014000000",
+  "Name": "kw",
+  "Version": "1.0",
+  "Description": "great clean tones",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.872313,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.6,
+        0.6,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.720982,
+        0.5,
+        0.5,
+        0.34375,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.515731,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.224777,
+        0.509375,
+        0.470228,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

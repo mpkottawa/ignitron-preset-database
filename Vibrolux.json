@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "551954DD7E93D9000F000005",
+  "Name": "Vibrolux",
+  "Version": "1.0",
+  "Description": "Switch out amp for Bias 65 Vibro",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.669954,
+        0.899455,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.416593,
+        0.737766,
+        0.759813,
+        0.700142,
+        0.5,
+        0.653488,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolator",
+      "IsOn": false,
+      "Parameters": [
+        0.240588,
+        0.219288,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.846862,
+        0.004895,
+        0.4
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": false,
+      "Parameters": [
+        0.062994,
+        0.20302,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.21986,
+        0.201288,
+        0.149968,
+        0.190272,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

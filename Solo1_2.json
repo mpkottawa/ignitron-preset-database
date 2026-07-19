@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56FAEFF1963E400E00C8F646",
+  "Name": "Solo 1",
+  "Version": "1.0",
+  "Description": "Solo 1 K",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.265912,
+        0.264371,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.30012,
+        0.481465,
+        0.484593,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.70625,
+        0.624056,
+        0.5,
+        0.796113
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.557227,
+        0.678673,
+        0.557617,
+        0.834529,
+        0.767008,
+        0.811864,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.623986,
+        0.46875,
+        0.559896,
+        0.494946,
+        0.536458,
+        0.546875,
+        0.587672
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.575,
+        0.22924,
+        0.358962,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.20832,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

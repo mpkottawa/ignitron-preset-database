@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E6FC6554C77A20016D87629",
+  "Name": "Acoustic flat",
+  "Version": "1.0",
+  "Description": "Acoustic flat",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.236539,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.0732
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.453012,
+        0.5,
+        0.497075,
+        0.826279,
+        0.463868,
+        0.5,
+        0.470403
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.819391,
+        0,
+        0.560558,
+        0.326111,
+        0.558029,
+        0.71582,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.68999,
+        0.305008,
+        0.084961,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.524539,
+        0.412276,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.395143,
+        0.6,
+        0,
+        0.298893,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

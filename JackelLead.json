@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DE3F7F1FB5E60016000000",
+  "Name": "Jackel Lead",
+  "Version": "1.0",
+  "Description": "For Solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.207795,
+        0.841659,
+        0.367958,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.167969,
+        0.201081,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.19931,
+        0.286268,
+        0.820373,
+        0.855005,
+        0.895455
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.28169,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.728916,
+        0.650027,
+        0.494037,
+        0.663183,
+        0.703986,
+        0.449263,
+        0.255413,
+        0.412727
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.371088,
+        0.471842,
+        0.002202,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.45554,
+        0.585385,
+        0.429499,
+        0.352955,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

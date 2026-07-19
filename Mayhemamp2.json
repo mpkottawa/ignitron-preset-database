@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55B1BFC54CDA2F0F0065D749",
+  "Name": "Mayhem amp 2",
+  "Version": "1.0",
+  "Description": "AA",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.288015,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.695834,
+        0.589583,
+        0.814821
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.847472,
+        0.561905,
+        0.571724,
+        0.702651,
+        0.5
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.700721,
+        0.496875,
+        0.157007,
+        0.775,
+        0.579797,
+        0.568375
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.488268,
+        0.361592,
+        0.551172,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.357683,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

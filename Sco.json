@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51CD89A63AF65F000F000000",
+  "Name": "Sco",
+  "Version": "1.0",
+  "Description": "John Scofield type modulation",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.437422,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.221973,
+        0.477678,
+        0.616072,
+        0.540179,
+        0.428571
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.756481,
+        0.351563,
+        0.551172,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.531715,
+        0.717748,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.455477,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

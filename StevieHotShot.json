@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F2C59C8F20310014000002",
+  "Name": "Stevie Hot Shot",
+  "Version": "1.0",
+  "Description": "Overdrive+Chorus+AC30",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.260098,
+        0.518444,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.738555,
+        0.459821,
+        0.638392,
+        0.879464,
+        0.616071
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.32249,
+        0.297457,
+        0.7,
+        0.727734
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.269277,
+        0.279688,
+        0.304993,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.095032,
+        0.617366,
+        0.644793,
+        0.3
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.536328,
+        0.786719,
+        0.634931,
+        0.313672,
+        0.805469,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

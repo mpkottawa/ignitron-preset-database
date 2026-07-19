@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521D529BE3FB20000B000000",
+  "Name": "Big D JVM Orange",
+  "Version": "1.0",
+  "Description": "Classic Marshall",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.595047,
+        0.488976,
+        0.704052,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.739575,
+        0.610005,
+        0.570715,
+        0.689844,
+        0.517969,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609965,
+        0.676487,
+        0.694047,
+        0.525893,
+        0.270089
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.361492,
+        0.2,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.116411,
+        0.0841,
+        0.665914,
+        0.503249,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.16024,
+        0.628906,
+        0.170237,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53AE1AEE166B390013000004",
+  "Name": "JS Rangemaster",
+  "Version": "1.0",
+  "Description": "My queen",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.802557,
+        0.883694,
+        0.090788,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.198817,
+        0,
+        0.129032,
+        0.8
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.042455,
+        0.001291,
+        0.020703,
+        0.716633,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.146875,
+        0.551172,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

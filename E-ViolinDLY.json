@@ -1,0 +1,81 @@
+{
+  "BPM": 120.0,
+  "Checksum": "33",
+  "Description": "muted electric violin With Delay",
+  "Icon": "icon.png",
+  "Name": "E-Violin DLY",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "BiasAmp",
+      "Parameters": [
+        0.7253,
+        0.3965,
+        0.2274,
+        0.3416,
+        0.1995,
+        0.9983
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "NoiseFilter",
+      "Parameters": [
+        0.9961
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "GraphicalEQ7",
+      "Parameters": [
+        0.722,
+        0.4286,
+        0.4643,
+        0.5402,
+        0.6607
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "LA2AComp",
+      "Parameters": [
+        0,
+        0.7305,
+        0.3993
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "DelayMono",
+      "Parameters": [
+        0.0904,
+        0.1469,
+        0.5512,
+        0.7,
+        1
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Tremolo",
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "FreeVerb",
+      "Parameters": [
+        0.6348,
+        0.627,
+        0.3652,
+        0.4
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "5303ABBEB2DACD000A000000",
+  "Version": "0.7"
+}

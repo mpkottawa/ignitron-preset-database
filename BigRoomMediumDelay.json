@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5435A2BD39195F000D000002",
+  "Name": "Big Room & Medium Delay",
+  "Version": "1.0",
+  "Description": "BIG Reverb& Medium Delay - FX ONLY",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.208512,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5903,
+        0.490371,
+        0.447263,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.566887,
+        0.706581,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.32272,
+        1,
+        0.239937
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": false,
+      "Parameters": [
+        0.391407,
+        0.806366,
+        0.365762,
+        0.334813,
+        0.59375,
+        0.651672,
+        0.397102
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

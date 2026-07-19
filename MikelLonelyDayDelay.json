@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57FABFE949B0AC000FE424A9",
+  "Name": "Mikel Lonely Day Delay",
+  "Version": "1.0",
+  "Description": "AC30 top boost with delay reverb and chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.50205,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        0.633334,
+        0.120833,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.551795,
+        0.701184,
+        0.41438,
+        0.355955,
+        0.65489,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.250044,
+        0.852083,
+        0.833236,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.302083,
+        0.269151,
+        0.327393
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.377394,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

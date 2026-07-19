@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57156D4A4317CC0E0004A06B",
+  "Name": "crazy train TH",
+  "Version": "1.0",
+  "Description": "Crazy train",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.36463,
+        0.096535,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.85909,
+        0,
+        0.279872,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.318239,
+        0.700893,
+        0.535714,
+        0.357143,
+        0.636445
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.26324,
+        0.850281
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.651958,
+        0.475464,
+        0.186077,
+        0.341384,
+        0.759254,
+        0.696061
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.09201,
+        0.245368,
+        0.054688,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

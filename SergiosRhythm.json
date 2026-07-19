@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55CB6C83DFFD9A0F00E797B5",
+  "Name": "Sergio's Rhythm",
+  "Version": "1.0",
+  "Description": "Tight and aggressive, it dents!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.96224,
+        0.006473,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.301378,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.71428,
+        0.837214,
+        0.383617,
+        0.829658,
+        0.7,
+        0.726457,
+        0
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.519828,
+        0.36348,
+        0.85887
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.720624,
+        0.595697,
+        0.718885
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.460901,
+        0.333902,
+        0.634702,
+        0.4,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

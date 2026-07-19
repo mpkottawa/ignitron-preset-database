@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56109C0F5E10410F008C8023",
+  "Name": "Trower",
+  "Version": "1.0",
+  "Description": "Bridge of Sighs",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.454626,
+        0.50276,
+        0.336671,
+        0.860219,
+        0
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.578009,
+        1,
+        0.595803
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721374,
+        0.657313,
+        0.629771,
+        0.700661,
+        0.753181
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.437556,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.972672,
+        0.854133,
+        0.499241,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

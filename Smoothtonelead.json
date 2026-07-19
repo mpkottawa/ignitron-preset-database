@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "542668460A8353000F000004",
+  "Name": "Smooth tone +lead",
+  "Version": "1.0",
+  "Description": "Dude!!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.81875,
+        0.803673
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.75625,
+        0.396875,
+        0.534289
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.521875,
+        0.7,
+        0.492376,
+        0.46875,
+        0.5,
+        0.8625,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.692785,
+        0.566963,
+        0.809278,
+        0.553572,
+        0.59698
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.480053,
+        0.174493,
+        0.100256,
+        0.528822,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.317656,
+        0.220105,
+        0.676024,
+        0.6
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": false,
+      "Parameters": [
+        0.256773,
+        0.302706,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

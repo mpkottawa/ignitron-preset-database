@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F7C261EBD58F0014000000",
+  "Name": "Strat Ambience II",
+  "Version": "1.0",
+  "Description": "Smooth icy tone. Strat, middle pickup, tone 6, volume 10.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.394192,
+        0.652381,
+        0.481102,
+        0.338691,
+        0.757142
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.724096,
+        0.104638,
+        0.848592,
+        0.360497
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.4575,
+        0.446459,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.807997,
+        0.854081,
+        0.076263,
+        0.7
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.10131,
+        0.552106,
+        0.69866,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.3145,
+        0.758598,
+        0.962438,
+        0.122387,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.833333,
+        0.5,
+        0.847619,
+        0.666667,
+        0.457143
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

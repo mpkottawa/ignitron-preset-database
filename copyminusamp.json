@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E5BF559867B80011000002",
+  "Name": "copy minus amp",
+  "Version": "1.0",
+  "Description": "copy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.495257,
+        0.491528,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.501953,
+        0.239785,
+        0.469727,
+        0.598632,
+        0.451056,
+        0.522461,
+        0.629933
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.667474,
+        0.666334
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.972656,
+        0.429358,
+        0.198127
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.4,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.625686,
+        0.557483,
+        0.593824,
+        0.642467
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.251451,
+        0.244206,
+        0.582622,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

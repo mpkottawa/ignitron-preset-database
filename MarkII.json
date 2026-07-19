@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55E8551121F1880F00CB371F",
+  "Name": "久保田未夢の脇MarkII",
+  "Version": "1.0",
+  "Description": "Sound like Miyu Kubota.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.615908,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.358261,
+        0.459091,
+        0.754781,
+        0.695455,
+        0.736045
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.126852,
+        0.504618,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.7,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.671348,
+        0.293978,
+        0.700092,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.120263,
+        0.149296,
+        0.777462,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

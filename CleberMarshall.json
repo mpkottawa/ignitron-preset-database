@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "556E2E9ECD1EE40050000002",
+  "Name": "Cleber Marshall",
+  "Version": "1.0",
+  "Description": "cleber modulações pedalboard",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.26233,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.77279,
+        0.337507,
+        0.375319,
+        0.707345,
+        0.752617
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.251563,
+        0.783321,
+        0.685622,
+        0.695998,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.277344,
+        0.241016,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.313516,
+        0.699959,
+        0.23479,
+        0.167365,
+        0.804746,
+        0.155303,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

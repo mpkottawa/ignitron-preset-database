@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54365D2DDACA96000D000009",
+  "Name": "Vanilla Lead",
+  "Version": "1.0",
+  "Description": "Vanilla Metal OR30",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.842773,
+        0.872446
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.893751,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.175,
+        0.733333,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.427795,
+        0,
+        0.462474,
+        0.680952,
+        0.77619
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.730392,
+        0.658719,
+        0.110283,
+        0.164849,
+        0.70625,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.502083,
+        0.727084,
+        0.779168,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.134321,
+        0.249211,
+        0.177083,
+        0.501634,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

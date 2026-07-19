@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "563765976E00C30E00E4D1AE",
+  "Name": "Cisco Rythm 2",
+  "Version": "1.0",
+  "Description": "Tight for Metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.364692,
+        0.312449,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.660605,
+        0.510517,
+        0.558257,
+        0.288562,
+        0.607259,
+        0.790321,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.701562,
+        0.188696,
+        0.326349,
+        0.295931,
+        0.301291,
+        0.00146,
+        0.589578
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.075773,
+        0.24524,
+        0.750669,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5397C373D30C6B000C000002",
+  "Name": "Underwater",
+  "Version": "1.0",
+  "Description": "Atmospheric sound to add some moody vibe",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.482211,
+        0.449873
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.302083,
+        1,
+        0.145833
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.294442,
+        1,
+        0.83867
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.669057,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.635417,
+        0,
+        0.670833,
+        1
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        1,
+        0.814766,
+        0.749647,
+        0.690867,
+        0.441999
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.752032,
+        0.197606
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

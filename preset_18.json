@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BEADE97EFEF9F0013703D97",
+  "Name": "故乡",
+  "Version": "1.0",
+  "Description": "故乡",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.867952,
+        0.805499,
+        1,
+        0.590171
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.25,
+        0.6,
+        0.7,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.182181,
+        0.521997,
+        0.713421,
+        0.933282,
+        0.559271
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.664028,
+        0.6,
+        0.276837,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.706624,
+        0.786345,
+        0.261103,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

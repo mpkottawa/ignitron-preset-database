@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "528B8D68DA7EB3000C000000",
+  "Name": "Slap Ev",
+  "Version": "1.0",
+  "Description": "Erdzan Aliov",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.496819,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.440827,
+        0.36565
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.796875,
+        0.310268,
+        0.627232,
+        1,
+        0.276786
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0.7,
+        0.4,
+        0.215094,
+        0.4,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.87793,
+        0.14913,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.041992,
+        0.610441,
+        0.244043
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.317969,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

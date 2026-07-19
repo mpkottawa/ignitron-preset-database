@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "586BDD75F8BDA10010277ACB",
+  "Name": "Veleno rit 125",
+  "Version": "1.0",
+  "Description": "SuperMe ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.758586
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.26875,
+        0.4425,
+        0.6,
+        0.730469,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.287016,
+        0.479275,
+        0.625337,
+        0.876289,
+        0.521953
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.56875,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.657812,
+        0.636625,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.15017,
+        0.297602,
+        0.6,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.773292,
+        0.812917
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

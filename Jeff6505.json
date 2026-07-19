@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54DC6241042D730012000002",
+  "Name": "Jeff 6505",
+  "Version": "1.0",
+  "Description": "Peavey 6505",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.76679,
+        0.165625,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.710882,
+        0.182975,
+        0.724976
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.564247,
+        0.538852,
+        0.713703,
+        0.652083,
+        0.473991
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.68997,
+        0.607003,
+        0.808592,
+        0.659699,
+        0.656242,
+        0.774375,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.51087,
+        0.608696,
+        0.548913,
+        0.586957,
+        0.527174
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.05625,
+        0.775123,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

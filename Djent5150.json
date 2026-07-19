@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D8F90A668B8B0013000002",
+  "Name": "Djent 5150",
+  "Version": "1.0",
+  "Description": "For Djentlmen",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.447657
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.701555,
+        0.009872,
+        0
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.20253,
+        0.003295,
+        0.4
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.26486,
+        0.476332,
+        0.647805,
+        1,
+        0.23053,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.471561,
+        0.723621,
+        0.46714,
+        0.220899,
+        0.734008,
+        0.91755,
+        0.35874
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.017575,
+        1,
+        0.00746,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

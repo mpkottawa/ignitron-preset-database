@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AA7094D2CF5EB0013A3C694",
+  "Name": "Acoustic guitar sim",
+  "Version": "1.0",
+  "Description": "Acoustic guitar simulator",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.104369,
+        0.5,
+        0.65
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.651091,
+        0.049601
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.375596,
+        0.455264,
+        0.701187
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.503895,
+        0.2,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.342645,
+        0.538802,
+        0.619717,
+        0.802502,
+        0.743555,
+        0.002
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.541311,
+        0.428571,
+        0.698602,
+        0.714854,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.095833,
+        0.143723,
+        0.671287,
+        0.503835,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

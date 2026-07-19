@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E3025B8014980010000000",
+  "Name": "Sultan of tango",
+  "Version": "1.0",
+  "Description": "clean Knopfler sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.515774,
+        0.495536,
+        0.263691,
+        0.716964,
+        0.763393
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.516016,
+        0.48,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.395253,
+        0.6,
+        0.743755,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.013593,
+        0.446163,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.85131,
+        0.864772,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.444026,
+        0.338279,
+        0.501714,
+        0.20727,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530C1E934DF21B0018000000",
+  "Name": "wet delay big solo",
+  "Version": "1.0",
+  "Description": "Scott Gailor ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.617969,
+        0.6,
+        0.348047
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.04285,
+        0.831953,
+        0.5
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.919824,
+        0.713516,
+        0.399444,
+        0.716707,
+        0.719519,
+        0.86698
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.157692,
+        0.198759,
+        0.778671,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.692785,
+        0.566963,
+        0.495535,
+        0.553572,
+        0.282547
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

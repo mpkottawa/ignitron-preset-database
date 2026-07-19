@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56FC489BF6FC560E00607873",
+  "Name": "Bajo sansamp",
+  "Version": "1.0",
+  "Description": "Prueba bank 1b",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.510446,
+        0.361091,
+        0.609793,
+        1,
+        0.53951,
+        0.527957
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.713606,
+        0.47724,
+        0.492289,
+        0.300409,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.658345,
+        0.621696,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.116807,
+        0.503841,
+        0.827639,
+        0.377786,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.492187,
+        0.303787,
+        0.806691,
+        0.481908
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.69797,
+        0.327411,
+        0.337563,
+        0.27665,
+        0.540609
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.656091,
+        0.506895,
+        0.210508,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58F9C2FEABAE590011DC1165",
+  "Name": "CJ Waikiki",
+  "Version": "1.0",
+  "Description": "Traditional Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.310444
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.222209,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.393569,
+        0.6619,
+        0.827209,
+        0.853823
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.16392,
+        0.179297,
+        0.492578,
+        0
+      ]
+    },
+    {
+      "Name": "SexyChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.867059,
+        0.724727,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.204006,
+        0.509215
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

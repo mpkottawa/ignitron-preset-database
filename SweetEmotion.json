@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "60934E96A240B600161A9A03",
+  "Name": "Sweet Emotion",
+  "Version": "1.0",
+  "Description": "Sweet Emotion Bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.20625,
+        0.441087,
+        0
+      ]
+    },
+    {
+      "Name": "SuperBassman",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6,
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.474005,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.282813,
+        0.6,
+        0.170167,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

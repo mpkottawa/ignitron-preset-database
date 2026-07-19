@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "582CF5581F05A60010F73E98",
+  "Name": "5153 2",
+  "Version": "1.0",
+  "Description": "5153, use a Aux cord to an amp or speakers. Don't use with headphones .",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.705029,
+        0.59707,
+        0.483921,
+        0.984206,
+        0.569023,
+        0.789329,
+        0.304224
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.326887,
+        0.301399,
+        0.4
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.576919,
+        0.262882,
+        0.65
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.809611
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.509127,
+        0.490554,
+        0.354811,
+        0.514208,
+        0.635068,
+        0.766865,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.501739,
+        0.115117,
+        0.151526,
+        0.85922,
+        0.650054,
+        0.773588,
+        0.499784
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

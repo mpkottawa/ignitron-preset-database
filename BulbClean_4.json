@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54DED95E7DAC020010000000",
+  "Name": "Bulb Clean",
+  "Version": "1.0",
+  "Description": "Turn on the TS for butter ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.585938,
+        0.580078
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.754528,
+        0.699994,
+        0.782676,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.679565,
+        0.791735,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.745536,
+        0.411957,
+        1,
+        0.461089,
+        0.787946
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.55,
+        1,
+        0.45,
+        0.05,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

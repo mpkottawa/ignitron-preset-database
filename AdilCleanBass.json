@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56D91EBAD021770E0072ECB6",
+  "Name": "Adil Clean Bass",
+  "Version": "1.0",
+  "Description": "Adil bass3",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.387987,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.505846,
+        0.732613,
+        0
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.613168,
+        0.682183,
+        0.830483,
+        0.632552
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.681261,
+        0.384224,
+        0.610687,
+        0.495466,
+        0.56824
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.53099,
+        0.122261,
+        0.013915,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.199219,
+        0.325064,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

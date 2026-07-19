@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5436F824F64C34001600000C",
+  "Name": "novak2",
+  "Version": "1.0",
+  "Description": "vibrating sunsut",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.8,
+        0.6,
+        0.8,
+        0.547945
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.653133,
+        0.505059,
+        0.410714,
+        0.65625,
+        0.366368
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.264895,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59FDD376063AF90011FE9930",
+  "Name": "EQ2D",
+  "Version": "1.0",
+  "Description": "Bank2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.32966,
+        0.350301,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.680989,
+        0.909368,
+        0.657478
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.557326,
+        0.346521,
+        0.315377,
+        0.572159,
+        0.585654,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.580458,
+        0.863938,
+        0.632771,
+        0.783157,
+        0.832263
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.347786,
+        0.342122,
+        0.572051,
+        0.737751
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.512067,
+        0.598287,
+        0.309962,
+        0.280685,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.421053,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

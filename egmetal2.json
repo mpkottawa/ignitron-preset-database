@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "523D968B65A6E70009000004",
+  "Name": "eg metal 2",
+  "Version": "1.0",
+  "Description": "metal sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.727603,
+        0.42926,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.789509,
+        0.421035,
+        0.808594,
+        0.395833,
+        0.44718,
+        0.878717,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.206459,
+        0.472701,
+        0.17174,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.485366,
+        0.428571,
+        0.464286,
+        0.705358,
+        0.486607
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.50625,
+        0.493202,
+        0.498856,
+        0.478905
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

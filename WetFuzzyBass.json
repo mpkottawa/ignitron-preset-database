@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C5584E817D040017000000",
+  "Name": "Wet Fuzzy Bass",
+  "Version": "1.0",
+  "Description": "Groovie Bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.872313,
+        0.627688,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.808324,
+        0.62793,
+        0.810344,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.4,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.841518,
+        0.720983,
+        0.513393,
+        0.774553,
+        0.484375
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.142239,
+        0.622834,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.448025,
+        0.508203,
+        0.855435,
+        0.3,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

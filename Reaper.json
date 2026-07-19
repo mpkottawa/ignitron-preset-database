@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57990B62600A850E000BA344",
+  "Name": "Reaper",
+  "Version": "1.0",
+  "Description": "Heavy Metal all the way",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.153125,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.693322,
+        0.6,
+        0.3,
+        0.7,
+        0.59375,
+        0.50816,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.397767,
+        0.603565,
+        0,
+        0.146875
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.303125,
+        0.053125,
+        0.803125,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.150403,
+        0.303025,
+        0.33481,
+        0.5,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

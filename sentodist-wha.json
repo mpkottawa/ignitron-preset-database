@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BD9102D45C860018000006",
+  "Name": "sento dist - wha",
+  "Version": "1.0",
+  "Description": "j harp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.210848,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.576069,
+        0.777577,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.722204,
+        1,
+        0.71731
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.61501,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.34,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.625,
+        0.69767,
+        1,
+        0.41754,
+        0.320834
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.778606,
+        0.80793
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F2C1E05B05450012000002",
+  "Name": "Stone Age Rock",
+  "Version": "1.0",
+  "Description": "Vox+Tube Driver - Anyone Knows?",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.279629,
+        0.451326,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.78848,
+        0.379526,
+        0.530797,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.00388,
+        0.668278,
+        0.675456
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.269277,
+        0.279688,
+        0.304993,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.734091,
+        0.691965,
+        0.857142,
+        0.714285,
+        0.589286
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.769316,
+        0.566955,
+        0.45,
+        0.420817,
+        0.542291,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

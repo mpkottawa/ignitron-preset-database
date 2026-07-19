@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "90813bad-537e-462d-8521-9303f422d855",
+  "Name": "Ozzy CrazyTrain1",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.9108,
+        1.0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5934,
+        0.5876
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.5052,
+        0.9025,
+        0.2804
+      ]
+    },
+    {
+      "Name": "SwitchAxeLead",
+      "IsOn": true,
+      "Parameters": [
+        1.0,
+        1.0,
+        1.0,
+        0.507,
+        1.0
+      ]
+    },
+    {
+      "Name": "GuitarEQ6",
+      "IsOn": true,
+      "Parameters": [
+        1.0,
+        0.2767,
+        0.0777,
+        0.2724,
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.0268,
+        0.2815,
+        0.4116,
+        0.1928,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": false,
+      "Parameters": [
+        0.1036,
+        0.7209,
+        0.5313,
+        0.1899,
+        0.6311,
+        0.381,
+        0.2
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

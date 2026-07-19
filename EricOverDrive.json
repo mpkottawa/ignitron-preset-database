@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5434550289D6AE000D000004",
+  "Name": "Eric Over Drive",
+  "Version": "1.0",
+  "Description": "Over",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.337662,
+        0.662013,
+        0.490179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.709375,
+        0.553711,
+        0.574219,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.769474,
+        0.823047,
+        0.609285,
+        0.6,
+        0.696209,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.334783,
+        0.527355,
+        0.438901,
+        0.501263,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540EA8445497F70040000000",
+  "Name": "Red Hot Chili Solo wah",
+  "Version": "1.0",
+  "Description": "Red hot solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.214954,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.584949,
+        0.686457,
+        0.453574,
+        0.527991,
+        0.589326,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0,
+        0.564286,
+        0.554464,
+        0.486607
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        0.92126
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.659428,
+        0.739896,
+        0.653653,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

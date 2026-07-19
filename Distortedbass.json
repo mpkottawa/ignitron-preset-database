@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E70495B319EB0009000000",
+  "Name": "Distorted bass",
+  "Version": "1.0",
+  "Description": "Perfect for tight bass lines, DJENT",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.254464,
+        0.517112,
+        0.816964,
+        0.652083,
+        0.919643
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.70886,
+        0.477404,
+        0.8,
+        0.664504
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

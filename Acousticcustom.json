@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "63028305E189190015E43CEC",
+  "Name": "Acoustic custom",
+  "Version": "1.0",
+  "Description": "For piezo bridge",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.856985
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.79375,
+        0.5
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.834649
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.71187,
+        0.5,
+        0.5,
+        0.495845,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.484485,
+        0.536279,
+        0.207325,
+        0.147629,
+        0.158281,
+        0.001
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.631957,
+        0.305712,
+        0.754262
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": false,
+      "Parameters": [
+        0.578309,
+        0.133277,
+        0.237139,
+        0.131909,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

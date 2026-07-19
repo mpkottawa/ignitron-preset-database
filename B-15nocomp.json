@@ -1,0 +1,82 @@
+{
+  "BPM": 120.0,
+  "Checksum": "33",
+  "Description": "Flip-top Bass for 60's sound",
+  "Icon": "icon.png",
+  "Name": "B-15, no comp",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "Noisegate",
+      "Parameters": [
+        0.3,
+        0.3,
+        0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "B15",
+      "Parameters": [
+        0.7176,
+        0.6367,
+        0.5339,
+        1
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "LA2AComp",
+      "Parameters": [
+        0,
+        0.5845,
+        0.2563
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "DelayRe201",
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0.8,
+        1
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "FreeVerb",
+      "Parameters": [
+        0.4,
+        0.6,
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "GraphicalEQ7",
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "ChorusAnalog",
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "53ADADB4CB8A460018000002",
+  "Version": "0.7"
+}

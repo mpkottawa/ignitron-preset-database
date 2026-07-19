@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E2E1CD4DE924000A000003",
+  "Name": "Double delay",
+  "Version": "1.0",
+  "Description": "JC120 with 2 delay times",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.6,
+        0.4,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.283178
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.704762,
+        0.428571,
+        0.204762,
+        0.542857,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.135417,
+        1,
+        0.55101
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.088017,
+        0.204167,
+        0.488932,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.310417,
+        0.209333,
+        0.563736,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

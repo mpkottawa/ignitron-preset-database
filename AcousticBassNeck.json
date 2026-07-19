@@ -1,0 +1,91 @@
+{
+  "PresetNumber": 127,
+  "UUID": "61A22358346C770017DAB01B",
+  "Name": "Acoustic Bass Neck",
+  "Version": "1.0",
+  "Description": "Acoustic Bass Neck",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.164718,
+        0.144138,
+        0.291253,
+        1,
+        0.695305,
+        0,
+        0.164307
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.65276,
+        0.499885,
+        0.639774,
+        0.365684,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.497807,
+        0.202146,
+        0.168338,
+        1,
+        0.501527,
+        0.498951
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.149569,
+        0.498582,
+        0.499469,
+        0.958396,
+        1,
+        0.001
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.001221,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

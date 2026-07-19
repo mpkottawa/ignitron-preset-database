@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51CA0744B2CAAB000D000000",
+  "Name": "Tim's SuperBass",
+  "Version": "1.0",
+  "Description": "SuperBass with chorus ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.384579,
+        0.603908,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.73738,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.548518,
+        0.238639,
+        0.280855,
+        0.878125
+      ]
+    },
+    {
+      "Name": "SuperBassman",
+      "IsOn": true,
+      "Parameters": [
+        0.332008,
+        0.5,
+        0.702452,
+        0.386328,
+        0.189722,
+        0.625391,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.848364,
+        0.714285,
+        0.665476,
+        0.799554,
+        0.495536
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.377394,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

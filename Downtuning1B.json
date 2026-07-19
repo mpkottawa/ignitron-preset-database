@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "523B7A081ED8CF0010000002",
+  "Name": "Downtuning1B",
+  "Version": "1.0",
+  "Description": "First custom preset - Self-Explanatory",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.337891,
+        0.442707,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.804212,
+        0.385219,
+        0.581801
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.828155,
+        0.730284,
+        0.563563,
+        0.715658,
+        0.766821,
+        0.792084,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.503142,
+        0.537771,
+        0.60552,
+        0.562906,
+        0.581303
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.064022,
+        0.215168,
+        0.691797,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

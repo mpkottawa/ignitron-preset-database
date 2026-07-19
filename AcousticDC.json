@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5293E6D1C7D562000D000000",
+  "Name": "Acoustic (DC)",
+  "Version": "1.0",
+  "Description": "For My Acoustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.502295,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.314518,
+        0.757812,
+        0.695861,
+        0.4
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.204525,
+        0.157119,
+        0.281322,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.244909,
+        0.090625,
+        0.133594,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.451884,
+        0,
+        0.537947,
+        0.676339,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.164062,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

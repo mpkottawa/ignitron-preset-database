@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53DAF1ECD94A2F000B000000",
+  "Name": "Peavey",
+  "Version": "1.0",
+  "Description": "peavey5153",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.262324,
+        0.346007,
+        0.4
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.499648
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.423448,
+        0.683583,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.754658,
+        1,
+        0.922536,
+        0.564437,
+        0.696479,
+        0.652696,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.592784,
+        0.659794,
+        0.762887,
+        0.716495
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.999287,
+        1,
+        0.656061,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

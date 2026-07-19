@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5545CFB21F48FB0013000000",
+  "Name": "Cigar Box",
+  "Version": "1.0",
+  "Description": "Cigar Box warm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.590452,
+        0.532552,
+        0.504663,
+        0.428385,
+        0.574219,
+        0.729167,
+        0.509053
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.685609,
+        0.903733,
+        0.773377,
+        0.637906,
+        0.345616
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.525077,
+        0.5,
+        0.840767,
+        1
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.717089,
+        0.6,
+        0.595859,
+        0.304814,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        1,
+        0.6,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.733194,
+        0.6,
+        0.5,
+        0.5,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

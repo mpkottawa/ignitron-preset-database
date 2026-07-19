@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BAE06913B9E1D0012B526E5",
+  "Name": "360",
+  "Version": "1.0",
+  "Description": "Deep 360",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.811523,
+        0.704834
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0.220289
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.254464,
+        0.517112,
+        0.816964,
+        0.652083,
+        0.919643
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0,
+        0,
+        0.376909,
+        0.51875,
+        0.36,
+        0.529675
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.04375,
+        1,
+        0.235955,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

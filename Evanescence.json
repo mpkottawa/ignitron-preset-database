@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "533A3FE15772940014000002",
+  "Name": "Evanescence",
+  "Version": "1.0",
+  "Description": "For rockin out!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.505944,
+        0.402378,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.267323,
+        0.303856,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.597662,
+        0.503723,
+        0.387076,
+        0.425574,
+        0.696279,
+        0.59722,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.7778,
+        0.523255,
+        0.499026,
+        0.840139,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.044095,
+        0.508789,
+        0.04515,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.391983,
+        0.447698,
+        0.479473,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

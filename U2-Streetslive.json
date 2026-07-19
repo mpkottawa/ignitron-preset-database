@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E8209586621060016EC7BF6",
+  "Name": "U2 - Streets (live)",
+  "Version": "1.0",
+  "Description": "Syncs w/ Slane Castle performance, etc.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.559541
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.581621,
+        0.570317,
+        0.588747,
+        0.004933,
+        0.539786,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.439712,
+        0.207392,
+        0.363503,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.303795,
+        0.514375,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.391131,
+        0.492782,
+        0.532668,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.204082,
+        0.413265,
+        0.770214,
+        0.836475,
+        0.950823
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

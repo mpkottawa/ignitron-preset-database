@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56265477C0FE4B0E005729FB",
+  "Name": "retina clean",
+  "Version": "1.0",
+  "Description": "Retina clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.497213,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.790671,
+        0.3375,
+        0.8,
+        0.430078
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.670084,
+        0.834879,
+        0.705469,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.549928,
+        0.42857,
+        0.495535,
+        0.553572,
+        0.282547
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.293205,
+        0.427008,
+        0.499492,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.762734,
+        0.5,
+        0.604502,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.06819,
+        0.64875,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

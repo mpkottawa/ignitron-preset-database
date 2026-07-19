@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58AF83BB9E1745063C2A24FF",
+  "Name": "Clean & vibe & delay450ms",
+  "Version": "1.0",
+  "Description": "Dly450",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.552084,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": false,
+      "Parameters": [
+        0.7,
+        0.457859,
+        0.4,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.321286,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.318634,
+        0.6,
+        0.66411,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.432798,
+        0.240108,
+        0.834599,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.153644,
+        0.5,
+        0.166667,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

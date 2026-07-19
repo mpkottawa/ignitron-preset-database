@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5431E1BC733D740010000006",
+  "Name": "Alchemy Intro",
+  "Version": "1.0",
+  "Description": "Girls Dead Monster",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.677585,
+        0.739904
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.654337
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.324536,
+        0.190625,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.864584,
+        0.626042,
+        0.494061,
+        0.735469,
+        0.661719,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.272066,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.929684,
+        0.207323,
+        0.128943,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

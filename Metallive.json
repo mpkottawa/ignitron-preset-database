@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AB036CD2F78B00013C7E2BC",
+  "Name": "Metal live",
+  "Version": "1.0",
+  "Description": "If you wanna play live, with leads without changing patch. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.994703,
+        0.4
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.630073,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.680877,
+        0.213528,
+        0.475244
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.143593,
+        0.493822,
+        0.4
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.675305,
+        0.6,
+        0.942686,
+        0.67272,
+        0.388339,
+        0.945539,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.644583,
+        0.258012,
+        0.297106,
+        0.308263,
+        0.309769,
+        0.389721,
+        0.578557
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.770966,
+        0.450089,
+        0.345304,
+        0.015768,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

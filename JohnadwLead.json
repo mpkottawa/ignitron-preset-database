@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58773702AE1A6F06CD3CF6B0",
+  "Name": "Johnadw Lead",
+  "Version": "1.0",
+  "Description": "Delay Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.679167,
+        0.729167,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.748476,
+        0.4915,
+        0.543293,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.742222,
+        0.590515,
+        0.615273,
+        0.170833,
+        0.784197,
+        0.82094,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.612882,
+        0.252273,
+        0.238636,
+        0.585633,
+        0.502516
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.271484,
+        0,
+        1,
+        0.515858
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.274401,
+        0.182016,
+        0.315778,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.341955,
+        0.176433,
+        0.417317,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

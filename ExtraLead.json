@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53FA7116068D940013000002",
+  "Name": "Extra Lead",
+  "Version": "1.0",
+  "Description": "Rex",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.393074,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.492188,
+        0.665521
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.508446,
+        0.259221,
+        0.982134,
+        0.696852,
+        0.110976,
+        0.848005,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.498758,
+        0.620535,
+        0.620536,
+        0.502233,
+        0.462054
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.147263,
+        0.504837,
+        0.217288,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.312546,
+        0.091361,
+        0.367879,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

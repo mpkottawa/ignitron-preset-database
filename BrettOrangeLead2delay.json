@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5445D8326E5804001600000C",
+  "Name": "Brett Orange Lead 2 delay",
+  "Version": "1.0",
+  "Description": "Heavy sustain with delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.427447,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.530358,
+        0.5,
+        0.563929
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.744792,
+        0.48,
+        1,
+        0.958984
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.9843,
+        0.7,
+        1,
+        0.6,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.701815,
+        0.633928,
+        0.620536,
+        0.65625,
+        0.404463
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.424058,
+        0.589412,
+        0,
+        0.525562,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

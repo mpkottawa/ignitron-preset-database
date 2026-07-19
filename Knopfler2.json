@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "508EFEF78D883A0013000000",
+  "Name": "Knopfler 2",
+  "Version": "1.0",
+  "Description": "Mark Knopfler dirty sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.210765,
+        0.390213,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.586819,
+        0.611851,
+        0.636164,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.623068,
+        0.788924,
+        0.631526,
+        0.171782,
+        0.293779,
+        0.556011,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.436493,
+        0.720968,
+        0.526217,
+        0.378247,
+        0.439907
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.254905,
+        0.148367
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.286517,
+        0.212054,
+        0.406443,
+        0.551314,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.253256,
+        0.628906,
+        0.339445,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

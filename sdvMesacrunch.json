@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E82069A7495EA00164AFB8D",
+  "Name": "sdv Mesa crunch",
+  "Version": "1.0",
+  "Description": "sdv Mesa crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.198763,
+        0.325302,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.101562,
+        0.332446,
+        0.599882
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.402013,
+        0.44826,
+        0.748468,
+        0.601978,
+        0.546895,
+        0.32669,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.600482,
+        0.4677,
+        0.554554,
+        0.607856,
+        0.501039
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.00625,
+        0.009885,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.104248,
+        0.09985,
+        0.604125,
+        0.334849,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.053125,
+        0.602563,
+        0.096875,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

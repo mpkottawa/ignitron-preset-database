@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "537F595C735AC80009000000",
+  "Name": "DL Tight",
+  "Version": "1.0",
+  "Description": "is it tight Enough?",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.117451,
+        0.559219,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.559226,
+        1,
+        0.726488,
+        0.580654,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.490755,
+        0.626235,
+        1,
+        0.7,
+        0.7,
+        0.725094,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.050463,
+        0.046928,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.538095,
+        0.509523,
+        0.766667,
+        0.633334,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

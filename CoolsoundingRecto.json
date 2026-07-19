@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "584C5254BD277A02B2DE7A3B",
+  "Name": "Cool sounding Recto",
+  "Version": "1.0",
+  "Description": "I used this on Jason Richardson's solo of \"Aviator\", tight Ola England recto with Merrow Drive boost",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.239016,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.677579,
+        0.997396,
+        0.774479,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.691194,
+        0,
+        0.654688
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.863484,
+        0.855323,
+        0.289859,
+        0.815104,
+        0.738021,
+        0.4,
+        0.678125
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.692207,
+        0.308237,
+        0.623017,
+        0.586455,
+        0.5,
+        0.690104,
+        0.5
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.917984,
+        0.230427,
+        0.323546,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.559349,
+        0.6,
+        0.268032,
+        0.217948,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

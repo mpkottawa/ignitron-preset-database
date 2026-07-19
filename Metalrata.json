@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5915C0FC5F6EDC0222E1E314",
+  "Name": "Metal rata",
+  "Version": "1.0",
+  "Description": "Hight Gain distorsión ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.301764,
+        0.34152,
+        0.4
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.342583,
+        0.534359,
+        0.312246,
+        1
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.519979,
+        0.321896,
+        0.340891
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.819866,
+        0.650723,
+        0.878438
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.631758,
+        0.538276,
+        0.603177,
+        0.758963,
+        0.45625,
+        0.825074
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.406926,
+        0.48539,
+        0.600749,
+        0.482349,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.624951,
+        0.569533,
+        0.561826,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

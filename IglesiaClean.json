@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53FF9DA1410B300014000000",
+  "Name": "Iglesia Clean",
+  "Version": "1.0",
+  "Description": "Worship clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.638585,
+        0.007242,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.717305,
+        0.672802
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.346568,
+        0.526189,
+        0.511328,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.457708,
+        0.399941,
+        0.291072,
+        0.851105,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.514368,
+        0.768411,
+        0.692733,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F15F45CEF99C0019000003",
+  "Name": "Pysch delay",
+  "Version": "1.0",
+  "Description": "Lots of dreamy sounding delay, taken from the song Rosemary by Deftones ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.1375,
+        0.297292,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.294317,
+        0.817063
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.439976,
+        0.324219,
+        0.778541,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.662949,
+        0.7,
+        0.6,
+        0.8,
+        0.547945
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.319048,
+        0.5,
+        0.671429,
+        0.64973
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.675
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.752105,
+        0.672863,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

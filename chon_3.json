@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58CC25E47D91110010F5F36E",
+  "Name": "chon",
+  "Version": "1.0",
+  "Description": "Osklean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.967891,
+        1,
+        0.840625,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.450748,
+        0.749099,
+        0.689618,
+        0.859296,
+        0.542317,
+        0.91073
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.447164,
+        0.448927,
+        0.495962,
+        0.297911,
+        0.775267
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.147074,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.167431,
+        0.2,
+        0.399407,
+        0.551954
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.223698,
+        0.757812,
+        0.087449,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

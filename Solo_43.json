@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D483B8403298C0016BBFF54",
+  "Name": "Solo",
+  "Version": "1.0",
+  "Description": "闫鹏",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.534813,
+        0.55622,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.51457,
+        0.5,
+        0.615433
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.383898,
+        0.773528,
+        0.6,
+        0.2,
+        0.948982,
+        0.903487,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.673399,
+        0.655279,
+        0.5,
+        0.432421,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.6,
+        0.382404
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.071075,
+        0.274056,
+        0.309824,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.287905,
+        0.384797,
+        0.313815,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C6B5B4B480B0011000002",
+  "Name": "CJ Plexi Blues Lab",
+  "Version": "1.0",
+  "Description": "Blues-rig with a lot of power",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.326653,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.074043,
+        0.360773,
+        0.308025,
+        0
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.141117,
+        0.608272,
+        0.382357,
+        0.5981,
+        0.623828,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.889904,
+        0.634407
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.439844,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

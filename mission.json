@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D0A528B8D1750009000000",
+  "Name": "mission",
+  "Version": "1.0",
+  "Description": "_",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.295833,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.402083,
+        0.746511,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.399842,
+        0.551695,
+        0.651866,
+        0.38125,
+        0.747916,
+        0.625
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.360416,
+        0.540352,
+        1,
+        0.555443,
+        0.306012,
+        0.514583,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.151161,
+        0.052083,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.101636,
+        0.39599,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

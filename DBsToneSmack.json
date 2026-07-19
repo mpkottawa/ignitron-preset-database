@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54AEC580D2E691001B00000C",
+  "Name": "DB's ToneSmack",
+  "Version": "1.0",
+  "Description": "Pair this with my DB's ToneSmack amp in Bias",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.586979,
+        0.618489,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.346939,
+        0.517857,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.212932,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.309635,
+        0.471094,
+        0.486817,
+        0.498491,
+        0.382292,
+        0.55276,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.153416,
+        0,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.040609,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.111562,
+        0.269217,
+        0.538465,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A5EFA2CA7D0E000A000000",
+  "Name": "Judas Priest clean guitar",
+  "Version": "1.0",
+  "Description": "judas p",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.432417,
+        0.409374,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.054455,
+        0.185722,
+        0.6,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.187929,
+        0.6,
+        0.63,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.109234,
+        0.541016,
+        0.365234,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5287E789A8C31F0012000000",
+  "Name": "DISTORT INSANE",
+  "Version": "1.0",
+  "Description": "STP",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.588049,
+        0.50515,
+        0.597526,
+        0.395833,
+        0.695833,
+        0.820888,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.492062,
+        0.508928,
+        0.58259,
+        0.415179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.285606,
+        0.390191
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.054297,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

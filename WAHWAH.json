@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55069BA850CE6C0014000003",
+  "Name": "WAH WAH",
+  "Version": "1.0",
+  "Description": "Wah wah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.486747,
+        0.154167,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.785156,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.583639,
+        0.508184,
+        0.487701,
+        0.470543,
+        0.274656
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.530009,
+        0.428571,
+        0.55065,
+        0.4375,
+        0.098214
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.099609,
+        0.253501,
+        0.665914,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.510381,
+        0.64213,
+        0.33392,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

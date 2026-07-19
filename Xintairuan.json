@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D664B778B8D0200160AA66E",
+  "Name": "Xintairuan",
+  "Version": "1.0",
+  "Description": "Xtr ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.515079,
+        0.689204,
+        0.507084
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.503213,
+        0.311426,
+        0.685386,
+        0.818489,
+        0.85625,
+        0.718229,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.298922,
+        0.463609,
+        0.451209,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.198437,
+        0.409896,
+        0.151562,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

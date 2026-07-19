@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A4124CDB685480013B58723",
+  "Name": "crunchy rock",
+  "Version": "1.0",
+  "Description": "Basic heavy rock sound ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.005009,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.895597,
+        0.339666,
+        0.893988
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.647742,
+        0.762164,
+        0.414188,
+        0.601219,
+        0.862109,
+        0.782257,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.517428,
+        0.565747,
+        0.619887,
+        0.597971,
+        0.564204
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.097777,
+        0.103247,
+        0.29577,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.224623,
+        0.801667,
+        0.247413,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55DD64D302385D0F00A0B8E6",
+  "Name": "Orange metal",
+  "Version": "1.0",
+  "Description": "Tight orange tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.432417,
+        0.409374,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.740272,
+        0.279329
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.571354,
+        0.25,
+        0.25,
+        0.6,
+        0.54247
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.99134,
+        0.7,
+        0.363542,
+        0.919271,
+        0.795313,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.517428,
+        0.38539,
+        0.648377,
+        0.462906,
+        0.54797
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.148032,
+        0.125605,
+        0.335475,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

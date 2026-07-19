@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "551F5DCECB4624001A000005",
+  "Name": "Distro",
+  "Version": "1.0",
+  "Description": "Duke metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.677154,
+        0.841691,
+        0.611098
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.567394,
+        0.6,
+        0.4,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.608668,
+        0.032913,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.74745,
+        0.755106,
+        0.864599,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.54158,
+        0.740583,
+        0.516691,
+        0.596533,
+        0.584446,
+        0.6056,
+        0.630448,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.583266,
+        0.448677,
+        0.386706,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

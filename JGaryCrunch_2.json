@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531C81B54F6D540018000004",
+  "Name": "J Gary Crunch",
+  "Version": "1.0",
+  "Description": "distortion ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.291186,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.258701,
+        0.41118,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.429881,
+        0.873239,
+        0.597526,
+        0.395833,
+        1,
+        0.818485,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.689732,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.098698,
+        0.262465,
+        0.17356,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.702161,
+        0.657036
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.421701,
+        0.626953,
+        0.263054,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

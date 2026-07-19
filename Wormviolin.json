@@ -1,0 +1,73 @@
+{
+  "PresetNumber": 127,
+  "UUID": "548A20F2A568DD001E000005",
+  "Name": "Worm violin",
+  "Version": "1.0",
+  "Description": "New",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.020234,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.532995,
+        0.974619,
+        0.568942
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.33,
+        0.4,
+        0.6,
+        0.148778,
+        0.591146,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.448473,
+        0.12847,
+        0.481421,
+        0.532052,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.908749,
+        0.579004
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

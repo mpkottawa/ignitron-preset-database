@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55059404254FB5001C000003",
+  "Name": "clean rev od",
+  "Version": "1.0",
+  "Description": "My clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.716907,
+        0.676772,
+        0.453009,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.760442,
+        0.570757,
+        0.38113,
+        0.519925,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.318116,
+        0.327819,
+        0.620831,
+        0.560647,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.37915,
+        0.287137,
+        0.293372,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

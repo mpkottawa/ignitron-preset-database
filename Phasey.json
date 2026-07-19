@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D7860752CD5E90016A65563",
+  "Name": "Phasey",
+  "Version": "1.0",
+  "Description": "MarkS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.003141,
+        0.626791,
+        0
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.773894,
+        0.647584,
+        0.109537,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.309994,
+        0.757862,
+        0.199776,
+        0.159826,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.653745,
+        0.116658,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.548602,
+        0.777011,
+        0.3
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.801166
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

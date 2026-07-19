@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52212970878E7F000D000000",
+  "Name": "NOCTIFER",
+  "Version": "1.0",
+  "Description": "Bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.333676,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.697018
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.323672,
+        1,
+        0.890308,
+        1,
+        1,
+        0.106297
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.382687,
+        0.540178,
+        0.477679,
+        0.325893,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

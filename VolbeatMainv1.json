@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56454070CA87210E0054C2E2",
+  "Name": "Volbeat Main v1",
+  "Version": "1.0",
+  "Description": "Michael Poulsen Overdrive Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.633203
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.366744,
+        0.592611
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.718125,
+        0.568999,
+        0.251563,
+        0.754624,
+        0.685291,
+        0.729511,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.193436,
+        0.794309,
+        0.077702,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.665487,
+        0.165487,
+        0.040769,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.196952,
+        0.321623,
+        0.143906,
+        0.083379,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

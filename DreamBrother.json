@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53FE9C236FDE470012000000",
+  "Name": "Dream Brother",
+  "Version": "1.0",
+  "Description": "Reverb drenched clean tone from Jeff Buckley's \"Grace\".",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.608203,
+        0.6,
+        0.348047
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.447186,
+        0.480953,
+        0.47619,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.430078,
+        0.712109,
+        0.362113,
+        0.762891,
+        0.547945
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.60625,
+        0.718639,
+        0.050377,
+        0.560417,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.152083,
+        0.312608,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.965541,
+        0.772266,
+        0.770952,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6554E2FF21AD00FDE2ED8F0E",
+  "Name": "DNA Vox Drv Base",
+  "Version": "1.0",
+  "Description": "Vox AC-30 top Boost + Tube Screamer para base",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.384049,
+        0.515257,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.623438,
+        0.5,
+        0.348673
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.535159,
+        0.505658,
+        0.688378,
+        0.323087,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.176823,
+        0.277943,
+        0.798018,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.350726,
+        0.331816,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.788983,
+        0.786819,
+        0.734905,
+        0.449972,
+        0.664442
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BAD300FF653E6001292522A",
+  "Name": "Te Doy Gloria",
+  "Version": "1.0",
+  "Description": "Colman",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        1,
+        0.571556
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.808092,
+        0.265856,
+        0.400605,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.755348,
+        0.077677,
+        0.800058,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.6,
+        0.517969,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.165286,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

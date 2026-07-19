@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55069BD9B20DDB0014000001",
+  "Name": "SOLO 2",
+  "Version": "1.0",
+  "Description": "Solo 2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.744285,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.490625,
+        0.579631,
+        0.6,
+        0.9049,
+        0.4
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.447459,
+        0.586417,
+        0.191067,
+        0.367188,
+        0.616655,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.267996,
+        0.381168,
+        0.464286,
+        0.540179,
+        0.435633
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.571322,
+        0.092661,
+        0.671287,
+        0.274877,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.491483,
+        0.101401,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.147526,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

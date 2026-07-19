@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "558151AD51401F0F00F963F4",
+  "Name": "Blackface OD",
+  "Version": "1.0",
+  "Description": "P.W.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.183703,
+        0.197917,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.777083,
+        0.339375,
+        0.273712,
+        0.650794
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.556342,
+        0.60089
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.527344,
+        0.377343,
+        0.698958
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.726953,
+        0.783724,
+        0.723047,
+        0.558187,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.604899,
+        0.299148,
+        0.315018,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.149722,
+        0.155157,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

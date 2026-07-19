@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B477415EEE6B000A000000",
+  "Name": "Van halen fl",
+  "Version": "1.0",
+  "Description": "Doble",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.067097,
+        0.190178,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.432258,
+        0.914062
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.783041,
+        0.404456,
+        0.193479,
+        0.860642,
+        0.731974,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.05957,
+        0.291052,
+        0.288086
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.573179,
+        0.504464,
+        0.477241,
+        0.420918,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.496999,
+        0,
+        0.513351,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.377261,
+        0.552734,
+        0.235599,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

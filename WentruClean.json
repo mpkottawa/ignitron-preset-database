@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BC23BE9B0EF9000122E3C8B",
+  "Name": "Wentru Clean",
+  "Version": "1.0",
+  "Description": "Metal clean tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.630086,
+        0.582292
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.207688,
+        0.022311,
+        0.664448,
+        0.660012,
+        0.853919,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.775143,
+        0.667,
+        0.608073,
+        0.5,
+        0.5,
+        0.5,
+        0.553385
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

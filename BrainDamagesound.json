@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53050B4FDBE777000B000000",
+  "Name": "Brain Damage sound",
+  "Version": "1.0",
+  "Description": "Chitarra Gilmour",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.261687,
+        0.329314
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.542857,
+        0.385715,
+        0.542857,
+        0.719048
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.064681,
+        0.3507,
+        0.6
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.636729,
+        0.63,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.529121,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.309606,
+        0.377638,
+        0.492895,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.531569,
+        0.6,
+        0.3,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5713D160E8967B0E00247090",
+  "Name": "AC30 soft drive",
+  "Version": "1.0",
+  "Description": "For Strat, nice dirty",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.113707,
+        0.318226,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.34584,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.637739,
+        0.18519,
+        0.6
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.361719,
+        0.571875,
+        0.554297,
+        0,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.701815,
+        0.535714,
+        0.526786,
+        0.65625,
+        0.85567
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.178277,
+        0.204703,
+        0.812038,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.141327,
+        0.69166,
+        0.300099,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

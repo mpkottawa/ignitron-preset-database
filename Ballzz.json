@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5535961D2A239C0010000008",
+  "Name": "Ballzz",
+  "Version": "1.0",
+  "Description": "Machine Head type of high gain metal tone. You may have to adjust the treble a little to suit your pickups. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.638791,
+        0.615451
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.7375,
+        0.35
+      ]
+    },
+    {
+      "Name": "LeadChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.818749,
+        0.6375,
+        0.747932,
+        0.675,
+        0.65936,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.396535,
+        0.732857,
+        0.75917
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.333495,
+        0.348928,
+        0.34112,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.65,
+        0.047588,
+        0.099476,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.336921,
+        0.499948,
+        0.293624,
+        0.308027,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

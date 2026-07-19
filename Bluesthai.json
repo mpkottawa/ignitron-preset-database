@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "576BF08AD25BA10E005F5A58",
+  "Name": "Blues thai",
+  "Version": "1.0",
+  "Description": "test",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.64332,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.317702,
+        0.330716,
+        0.694721,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.394616,
+        0.65,
+        0.542031,
+        0.05,
+        0.7875,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.607843,
+        0.428571,
+        0.524069,
+        0.556483,
+        0.486607
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.046875,
+        0.626953,
+        0.290921,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.255078,
+        0.248911,
+        0.632244,
+        0.874076,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.265625,
+        0.1625,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5FCD24DDB509780016374A50",
+  "Name": "Rock",
+  "Version": "1.0",
+  "Description": "Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.107691,
+        0.089461,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.206042,
+        0.659505,
+        0.867503
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.573814,
+        0.778024,
+        0.698627,
+        0.652539,
+        0.719549
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.125246,
+        0.515762,
+        0.449983,
+        0.7,
+        0.605922,
+        0.551727,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.001525,
+        0.142323,
+        0.449028,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.364524,
+        0.292143,
+        0.578108,
+        0.3
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.175587,
+        0.864427,
+        0.850841
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

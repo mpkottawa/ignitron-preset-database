@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5367974FAC2130000C000002",
+  "Name": "ZZ 70",
+  "Version": "1.0",
+  "Description": "70",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.770397,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.501652,
+        0.638944,
+        0.750116,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.00083,
+        0,
+        0.017578,
+        0.623211,
+        0
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.7,
+        0.4,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.555307,
+        0.37619,
+        0.657144,
+        0.29256,
+        0.596131
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.141617,
+        0.275923,
+        0.273924,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.324897,
+        0.345847,
+        0.5,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A1145E23077C0019000000",
+  "Name": "Lush",
+  "Version": "1.0",
+  "Description": "Frisellian",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.1375,
+        0.297292,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.211315,
+        0.483109
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.319048,
+        0.5,
+        0.671429,
+        0.309524
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": true,
+      "Parameters": [
+        0.171792,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.643921,
+        0.7,
+        0.6,
+        0.8,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.489822,
+        0.571359,
+        0.280256,
+        0.4
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.59283,
+        0.30017,
+        0.293201,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

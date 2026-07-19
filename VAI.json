@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "522FC5C10B86ED000F000002",
+  "Name": "VAI",
+  "Version": "1.0",
+  "Description": "Evo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.471429,
+        0.82381,
+        0.490476
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.995095
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.7,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.639341,
+        0.174214,
+        1,
+        0.702536,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.301122,
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.496972,
+        0.027448,
+        0.297692,
+        0.592976,
+        0.653641,
+        0.972917
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

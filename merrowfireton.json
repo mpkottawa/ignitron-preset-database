@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5219DB7BC35F8E0014000000",
+  "Name": "merrow fire ton",
+  "Version": "1.0",
+  "Description": "creamy metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.151324,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.84744,
+        0.843937,
+        0.87936,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.112625,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.819718,
+        0.748574,
+        0.170361,
+        0.704573,
+        0.7,
+        0.576804
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.65,
+        0.659091,
+        0.5,
+        0.627273,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.53098,
+        0.123545,
+        0.266049,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.265179,
+        0.287283,
+        0.339789,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

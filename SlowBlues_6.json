@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6242C7738D3FCC00176116E0",
+  "Name": "Slow Blues",
+  "Version": "1.0",
+  "Description": "Lac rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.011887,
+        0.174258,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.861591,
+        0.832195,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.479582,
+        0.6,
+        0.6,
+        0.2,
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.479143,
+        0.797958,
+        0.581884,
+        0,
+        0.616473
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.450108,
+        0.195137,
+        0.632838,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.187363,
+        0.158487,
+        0.669998,
+        0.486802,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

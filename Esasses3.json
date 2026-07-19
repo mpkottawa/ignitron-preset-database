@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "65427ECB57FFAD24E4592EF3",
+  "Name": "Esas ses 3",
+  "Version": "1.0",
+  "Description": "Teymur Esas ses 3",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.005107,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.832039
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.817171,
+        0.003296,
+        0.478535,
+        0.639312,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.193979,
+        0.18863,
+        0.320413,
+        0.428321,
+        0.47372
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.885488,
+        0.5
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.261131,
+        0.630274,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

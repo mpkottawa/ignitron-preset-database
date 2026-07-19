@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56FC48C639F2180E0020CA0A",
+  "Name": "Delay",
+  "Version": "1.0",
+  "Description": "Prueba bank 1d",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.548995,
+        0.304747,
+        0.497491,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.339375,
+        0.675477,
+        0.485478,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.170239,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.256961,
+        0.353391,
+        0.901042,
+        0.729659
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.45805,
+        0.453846,
+        0.676383,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.389613,
+        0.737449,
+        0.511748,
+        0.551967,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.116807,
+        0.503841,
+        0.827639,
+        0.377786,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

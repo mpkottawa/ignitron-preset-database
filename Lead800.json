@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55B4DF73BC7C650F009CA5C9",
+  "Name": "Lead 800",
+  "Version": "1.0",
+  "Description": "Francisco Tomás Marshall Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.401056,
+        0.519366,
+        0.801056,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.527324,
+        0.095775,
+        0.417606,
+        0.54912,
+        0.960562,
+        0.60493,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.202868,
+        0.2,
+        0.405829,
+        0.604578
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.038199,
+        0.308803,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.303976,
+        0.149296,
+        0.353873,
+        0.587523,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.097198,
+        0.152982,
+        0.346479,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

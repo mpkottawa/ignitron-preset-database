@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58C5F04C61D13600D6571F8B",
+  "Name": "Drive 1",
+  "Version": "1.0",
+  "Description": "APJ drive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.450084,
+        0.20652,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.259906,
+        0.617188,
+        0.947971,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.346605,
+        0.496603,
+        0.588669,
+        0.368127,
+        0.7,
+        0.40447,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.248409,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.125221,
+        0.6,
+        0.6,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.232086,
+        0.5,
+        0.357932,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.855857,
+        0.014071,
+        0.189236,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

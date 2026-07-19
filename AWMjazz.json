@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D12C8BB72823000E000003",
+  "Name": "AWM jazz",
+  "Version": "1.0",
+  "Description": "looms jc jazz tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.432417,
+        0.409374,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.611719,
+        0.358333,
+        0.547722,
+        1
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.4,
+        0.429176,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.357143,
+        0.754464
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.112115,
+        0.215168,
+        0.691797,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.203683,
+        0.4,
+        0.333289,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

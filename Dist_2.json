@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "546D88F910F9760016000000",
+  "Name": "Dist",
+  "Version": "1.0",
+  "Description": "Amazing Engle distortion with a barking (not growling) scream - sounds awesome through small and large PAs",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.605048,
+        0.235432,
+        0.99375,
+        0.371902,
+        0.812243,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.527898,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.144792,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.536592,
+        0.667578,
+        0.272171,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

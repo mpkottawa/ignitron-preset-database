@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540902C139499A000D000006",
+  "Name": "Orange JG",
+  "Version": "1.0",
+  "Description": "Parker fly deluxe bridge for solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.485047,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.663419,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.876953,
+        0.303058,
+        0.488737,
+        0.5183,
+        0.641016,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.493304,
+        0.5,
+        0.513393,
+        0.339285,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.183113,
+        0.508203,
+        0.876253,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.054669,
+        0.205964,
+        0.768596
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

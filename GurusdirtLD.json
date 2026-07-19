@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A8653625521D0015000000",
+  "Name": "Gurus dirt LD",
+  "Version": "1.0",
+  "Description": "Marc Gurus dirt LD",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.284981,
+        0.301232,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.203075,
+        0.2,
+        0.352943,
+        0.379315
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "LeadChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.458185,
+        0.6,
+        0.4,
+        0.7,
+        1,
+        0,
+        0.64
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.458673,
+        0.471591,
+        0.590584,
+        0.492045,
+        0.42028
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.142544,
+        0.164753,
+        0.732126,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.167828,
+        0.541016,
+        0.068359,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

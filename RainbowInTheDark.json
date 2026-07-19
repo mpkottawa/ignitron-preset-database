@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "545730665499390015000005",
+  "Name": "Rainbow In The Dark",
+  "Version": "1.0",
+  "Description": "Dio",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.533264,
+        0.336557,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.554042,
+        0.583333,
+        0.541667,
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.384155,
+        0.636458,
+        0.6,
+        0.54642,
+        0.7,
+        0.6565
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.394558,
+        0.742888,
+        0.494156,
+        0.345455,
+        0.464286
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.488268,
+        0.361592,
+        0.569401,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.173958,
+        0.713021,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.3681,
+        0.626953,
+        0.190921,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

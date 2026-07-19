@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "573A913F93721E0E004E4908",
+  "Name": "Drop and Drive",
+  "Version": "1.0",
+  "Description": "Heavy driven tone for drop tuning metal.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.833581,
+        0.136719,
+        0.65
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.870039,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.822572
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.76948,
+        0.165698
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.790104,
+        0.14974,
+        0.6,
+        0.589148,
+        0.806771,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.308379,
+        0.269623,
+        0.260734,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0.8,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52288B510CF04A0015000000",
+  "Name": "Presence of Mind",
+  "Version": "1.0",
+  "Description": "metal gain with some brightness",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.113651,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.507164,
+        0.690596,
+        0.703125,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.716966,
+        0.517245,
+        0.766687,
+        0.159375,
+        0.7,
+        0.794332,
+        0.707676,
+        0.783594
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.69881,
+        0.549107,
+        0.608009,
+        0.685389,
+        0.4375
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.256043,
+        0.123828,
+        0.603776,
+        0.659952
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.131891,
+        0.586328,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.350265,
+        0.6,
+        0.485431,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

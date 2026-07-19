@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "542AD6E71A00BB0015000000",
+  "Name": "effected clean",
+  "Version": "1.0",
+  "Description": "effected clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.008604,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.269454,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.8,
+        0.6,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.500034,
+        0.303571,
+        0.5,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0.054365,
+        0.754982,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.260832,
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

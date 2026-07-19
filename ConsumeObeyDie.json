@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B83B368EF962000B000004",
+  "Name": "Consume Obey Die",
+  "Version": "1.0",
+  "Description": "2014 Orange tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.799578,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.75,
+        0.78211
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.619792,
+        0.685203,
+        0.952196
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.774778,
+        0.487534,
+        0.496354,
+        0.497791,
+        0.786459,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.617188,
+        0.5,
+        0.5,
+        0.5,
+        0.632813,
+        0.726562,
+        0.601562
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.163672,
+        0.580078,
+        0.383929,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "586A48DEB38F950113512886",
+  "Name": "幼女drive",
+  "Version": "1.0",
+  "Description": "ぷいきゅあ〜〜！！",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.62069,
+        0.656134,
+        0.602306,
+        0.598031,
+        1,
+        0.974991,
+        0.368497
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.479275,
+        0.564767,
+        0.751295,
+        0.585492,
+        0.699482
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.802634,
+        0.494894,
+        0.506934,
+        0.484235,
+        1,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.1875,
+        0,
+        0.75,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

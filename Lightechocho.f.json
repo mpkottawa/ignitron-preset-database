@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5897F2FE377186044150E8FA",
+  "Name": "Light echo/cho.f",
+  "Version": "1.0",
+  "Description": "Worship ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.022956,
+        0.620423,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.835286,
+        0.30036
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.636406,
+        0.304492,
+        0.161757
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.029015,
+        0.788642,
+        0.311089,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.262067,
+        0.354863,
+        0.740563,
+        0.506486,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.002712,
+        0.07604,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.286853,
+        0.565234,
+        0.557183,
+        0.413632,
+        0.406003
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

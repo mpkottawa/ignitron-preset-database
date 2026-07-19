@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "612D23D872F742001791AE76",
+  "Name": "Delicious",
+  "Version": "1.0",
+  "Description": "Delicious distortion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.230582,
+        0.268931,
+        0.4
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.803678,
+        0.79172,
+        0.657327,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.62895,
+        0.407945,
+        0.692318,
+        0.746574
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.601237,
+        0.834106,
+        0.456336,
+        0.417319,
+        0.625557,
+        0.710598,
+        1
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

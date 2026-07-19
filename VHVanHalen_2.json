@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C8867199A7BFF0014D15068",
+  "Name": "=VH=    Van Halen",
+  "Version": "1.0",
+  "Description": "Opted for the flanger for less overall color",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.379852,
+        0.120096,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.706249,
+        0.518921,
+        0.95547
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.363153,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.610571,
+        0.772157,
+        0.689045,
+        0.52797,
+        0.538027,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.523312,
+        0.537946,
+        0.604911,
+        0.330358,
+        0.484375
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.12266,
+        0.481427
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.334789,
+        0.268998,
+        0.658871,
+        0.585041,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52825F25BB8DB70015000000",
+  "Name": "main patch",
+  "Version": "1.0",
+  "Description": "clean amp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.918402,
+        0.850446,
+        0.46875,
+        0.265625,
+        0.580357
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.881896,
+        0.05917,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.395508,
+        0.6,
+        0.5,
+        0.214334,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

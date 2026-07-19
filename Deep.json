@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C7147ED23110001B000000",
+  "Name": "Deep",
+  "Version": "1.0",
+  "Description": "Just a deep and undefined-noted sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.050072,
+        0.004064,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.264711,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.077007,
+        0.936519,
+        0.836965,
+        0.559919,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.526758,
+        0.755623,
+        0.380989,
+        0.415987,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.939733,
+        0.591518,
+        0.379465,
+        0.745536,
+        0.863839
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+    "PresetNumber": 127,
+    "UUID": "fda5f239-92f8-4150-8863-e2912149cbc6",
+    "Name": "Randy Rhoads Live Tribute",
+    "Version": "0.7",
+    "Description": "1-Clean",
+    "Icon": "icon.png",
+    "BPM": 132,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.1484,
+                0.9453,
+                1
+            ]
+        },
+        {
+            "Name": "BlueComp",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                1,
+                0.9892,
+                1
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": true,
+            "Parameters": [
+                1
+            ]
+        },
+        {
+            "Name": "AmericanHighGain",
+            "IsOn": true,
+            "Parameters": [
+                0.7617,
+                0.9144,
+                0.1871,
+                0.5556,
+                0.8888
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": true,
+            "Parameters": [
+                0.3144,
+                0.4553,
+                0.4039,
+                0.856
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": true,
+            "Parameters": [
+                0.0842,
+                0.2918,
+                0.4982,
+                0.3,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.6239,
+                0.6438,
+                0.5208,
+                0.2813,
+                0.4695,
+                0.4555,
+                0.6,
+                1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "532EF74D1FEFBF0011000000",
+  "Name": "My Djent Tone",
+  "Version": "1.0",
+  "Description": "clean chorus ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.829104,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.280954,
+        0.820312,
+        0.251928,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.673698,
+        0.658829,
+        0.24855,
+        0.681629,
+        0.684035,
+        0.504836
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.392857,
+        0.361607,
+        0.825893,
+        0.6875,
+        0.604786
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.15482,
+        0.5,
+        0.761354,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

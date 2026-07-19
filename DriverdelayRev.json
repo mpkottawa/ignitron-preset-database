@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59ECA3BDF0EF070011976257",
+  "Name": "Driver+delay+Rev",
+  "Version": "1.0",
+  "Description": "Pop",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.500342,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.517687,
+        0.514865,
+        0.515277,
+        0.545918,
+        0.837563
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.24715,
+        0.605371,
+        0.767251
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.516306,
+        0.2,
+        0.802017,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.192094,
+        0.869236,
+        0.488887,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.169363,
+        0.803599,
+        0.661305,
+        2.2e-05,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

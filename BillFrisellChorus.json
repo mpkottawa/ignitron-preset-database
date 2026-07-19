@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53643C5579993C0010000000",
+  "Name": "Bill Frisell Chorus",
+  "Version": "1.0",
+  "Description": "Lush Chorus, Spacious Ambience",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.633789,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.794075,
+        0.267383,
+        0.875677,
+        0.729688
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.119886,
+        0.688508,
+        0.604821,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.524059,
+        0.439194,
+        0.673136,
+        0.446158,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.454116,
+        0.428571,
+        0.527922,
+        0.621997,
+        0.671875
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.691133,
+        0.339897,
+        0.16916,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.511426,
+        0.6,
+        0.732807,
+        0.416759,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

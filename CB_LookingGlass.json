@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BAFB93F2ADDF0014000005",
+  "Name": "CB_Looking Glass",
+  "Version": "1.0",
+  "Description": "DT gain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.162331,
+        0.180645,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.37207,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.275391,
+        0.2,
+        0.460746,
+        0.468987
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.502807,
+        0.557024,
+        0.691722,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.632124,
+        0.662052,
+        0.712695,
+        0.65131,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.197892,
+        0.19405,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.397587,
+        0.453525,
+        0.490789,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

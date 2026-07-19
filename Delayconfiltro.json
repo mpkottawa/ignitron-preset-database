@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C85E1F10E9A3F0014D2F2EB",
+  "Name": "Delay con filtro",
+  "Version": "1.0",
+  "Description": "Near to clearness with subtle overdrive and some “Weh” on decay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.236149,
+        0.543434,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.766241,
+        0.297292,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.90755
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.4,
+        0.596579,
+        0.404688,
+        0.6,
+        0.581331
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.700491,
+        0.613695,
+        0.565759,
+        0.430658
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.66,
+        0.4,
+        0.6,
+        0.645215,
+        0.729223,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.571322,
+        0.327738,
+        0.701237,
+        0.236364,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

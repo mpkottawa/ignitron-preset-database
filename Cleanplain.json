@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54343C6FFB8225000E000002",
+  "Name": "Clean plain",
+  "Version": "1.0",
+  "Description": "Plain clean sound for arpeggiated passages",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.719141,
+        0.701544
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.721798,
+        0.881347,
+        0.764063,
+        0.497393,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.61237,
+        0.555797,
+        0.609519,
+        0.819771,
+        0.642061
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.682036,
+        0.362856,
+        0.263195,
+        0.25696
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.571322,
+        0.30209,
+        0.223181,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.504509,
+        0.241794,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

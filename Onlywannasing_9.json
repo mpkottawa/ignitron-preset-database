@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A0CEAD601A29701246BAE47",
+  "Name": "Only wanna sing",
+  "Version": "1.0",
+  "Description": "Ambiente ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.266645,
+        0.135535,
+        0.749267
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.311165,
+        0.258667,
+        0.384167,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.389129,
+        0.29391,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.638303,
+        0.219018,
+        0.715375
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.213295,
+        0.168675,
+        0.484603,
+        0.3
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.114015,
+        1,
+        0.593813
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

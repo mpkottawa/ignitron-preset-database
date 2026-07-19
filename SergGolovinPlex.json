@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "536A922B0FBDB6000F000002",
+  "Name": "SergGolovinPlex",
+  "Version": "1.0",
+  "Description": "Crunch ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.160595,
+        0.161328,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.379177,
+        0.394141,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.604238,
+        0.658829,
+        0.804905,
+        0.391167,
+        0.573219,
+        0.647559
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.07545,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.485933,
+        0.580357,
+        0.5625,
+        0.544643
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.170729,
+        0.198642,
+        0.556688,
+        0.581901,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.3,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

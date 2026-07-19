@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D3B55C0DCE890012000000",
+  "Name": "orange blues",
+  "Version": "1.0",
+  "Description": "blues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.772175,
+        0.480683,
+        0.690314,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.303571,
+        0.348214,
+        0.861606,
+        0.834822,
+        0.5
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.480864,
+        0.614551,
+        0.277213,
+        0.7,
+        0.664864,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.500545,
+        0.637797,
+        0.653274,
+        0.37262,
+        0.504464
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.237311,
+        0.201171,
+        0.305659,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.527433,
+        0.558405,
+        0.256659,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5569ED9D2A01410011000001",
+  "Name": "Acustic",
+  "Version": "1.0",
+  "Description": "LNinfea Acustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.546875,
+        0.401041
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.636664,
+        0.592709,
+        0.627984,
+        0.6,
+        0.526606,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.742188,
+        0.658853,
+        0.5,
+        0.398438,
+        0.395833,
+        0.647136,
+        0.377604
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.385429,
+        0.572401
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.299479,
+        0.200521,
+        0.303215,
+        0.495861
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.350707,
+        0.32683,
+        0.671287,
+        0.583944,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5FCD26418DE47F0016939060",
+  "Name": "Rock sustain",
+  "Version": "1.0",
+  "Description": "Sustain ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.105832,
+        0.151095,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.020619,
+        0.969769,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.040707,
+        0.216859,
+        0.287956,
+        0.297985,
+        0.630273
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.690315,
+        0.609486,
+        0.4999,
+        0.140456,
+        0.641634,
+        0.784558
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.001429,
+        0.516039,
+        0.493896,
+        0.374701,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.524442,
+        0.666016,
+        0.494889,
+        0.3
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.18651,
+        0.387964,
+        0.345495,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "529960ED312B08000E000004",
+  "Name": "Blues-Julian (delay)",
+  "Version": "1.0",
+  "Description": "como el viento vot a ver",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.8247
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.676887,
+        0.5,
+        0.55957,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.683984,
+        0.4,
+        0.712335,
+        0.808398,
+        0.620485,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.839286,
+        0.551339,
+        0.553571,
+        0.52849
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.27803
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.198564,
+        0.111328,
+        0.663052,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.59708,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

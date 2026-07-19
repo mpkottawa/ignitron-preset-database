@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A234734A5A7E000132A2DF1",
+  "Name": "Hold the Line",
+  "Version": "1.0",
+  "Description": "Toto rhythm and lead patch. Use filter e.q. As the boost.  ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.647286,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.772169,
+        0.48,
+        0.390981,
+        0.878646
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.534635,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.500513,
+        0.504038,
+        0.498639,
+        0.484894,
+        0.581343
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.097848,
+        0.201563,
+        0.892969,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.091239,
+        0.628906,
+        0.033525,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

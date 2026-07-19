@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521D5B1A9D00A2000A000002",
+  "Name": "Big D 5150",
+  "Version": "1.0",
+  "Description": "Going for Killswitch Engage tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.131436,
+        0.12535,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.670697,
+        0,
+        0.711066,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.344162,
+        0.099733,
+        0.321827,
+        0.507627
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.72538,
+        0.337438,
+        0.619954,
+        0.622423,
+        0.637113,
+        0.69337,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.528481,
+        0.368749,
+        0.639746,
+        0.425177,
+        0.384225
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.248606,
+        0.266992,
+        0.576124,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.129278,
+        0.480469,
+        0.347317,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C4B7467DC391B00148EFD19",
+  "Name": "Chiqui crunch",
+  "Version": "1.0",
+  "Description": "Strato crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.240625,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.48,
+        0.533537,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.434183,
+        0.81797,
+        0.235963,
+        0.770008,
+        0.914469
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.750298,
+        0.232538,
+        1,
+        0.814583,
+        0.477013,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.302486,
+        0.217718,
+        0.671287,
+        0.600715,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.16064,
+        0.382139,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

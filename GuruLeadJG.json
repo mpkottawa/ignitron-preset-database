@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A0F89723077C0013000000",
+  "Name": "Guru Lead JG",
+  "Version": "1.0",
+  "Description": "Overdrive tone ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.41823,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.93934
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "LeadChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.861111,
+        0.379843,
+        0.6,
+        0.607453,
+        0.342508,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.093321,
+        0.502738,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

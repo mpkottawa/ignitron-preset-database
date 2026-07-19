@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54F340CB4B21D2001A000000",
+  "Name": "Sunday Chillness",
+  "Version": "1.0",
+  "Description": "Just lay back and let the Delay do the rest for you",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.8,
+        0.215414,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.071586,
+        0.145052,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.344538,
+        0.511891,
+        0.494792,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.515474,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.245547,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.062644,
+        0.823572,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

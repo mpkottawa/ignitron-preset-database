@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "659D8D4C47CCE5AE58E44FDA",
+  "Name": "Fuz son 1",
+  "Version": "1.0",
+  "Description": "Fuz son 1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.023796,
+        0.021582,
+        0.174751,
+        0.802653,
+        0.581808
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.832039
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.005107,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.222436,
+        0.320413,
+        0.466981,
+        0.680412
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.372251,
+        0.051555,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.261131,
+        0.630274,
+        0.115274,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

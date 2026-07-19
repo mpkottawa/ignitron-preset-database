@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52530AF31A60150010000000",
+  "Name": "Duff style of tone Amp1 (need two amps!)",
+  "Version": "1.0",
+  "Description": "dual amping! run Jamup XT Pro on one slot in Audiobus, Jamup XT on the other",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.818672,
+        0.363651,
+        0.521953,
+        0.59414,
+        0.655763
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.666328,
+        0.044073
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.798633,
+        0.72207,
+        0.919911,
+        0.626367,
+        0.4,
+        0.613609,
+        0.735272
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.049149,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.595849,
+        0.235913,
+        0.795763,
+        0.226991,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.271729,
+        0.536474,
+        0.75809,
+        0.137167,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.807207,
+        0.238276
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

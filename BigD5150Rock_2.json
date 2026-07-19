@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521D5B919D00A20018000000",
+  "Name": "Big D 5150 Rock",
+  "Version": "1.0",
+  "Description": "all around good tone, versitile",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.431005,
+        0.725667,
+        0.533681,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.61075,
+        0.632295,
+        0.567843,
+        0.740617,
+        0.505444,
+        0.72869,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.527078,
+        0.701339,
+        0.488542,
+        0.679762,
+        0.364203
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.575654,
+        0.144352,
+        0.453879,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.135352,
+        0.345473,
+        0.500061,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.414934,
+        0.628906,
+        0.373228,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

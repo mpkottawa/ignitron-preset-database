@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5890B378E42E330010C4EA80",
+  "Name": "CRYSTAL",
+  "Version": "1.0",
+  "Description": "Sounds good w/ the trem pedal in some circumstances too",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.48608,
+        0.6,
+        0.3043,
+        0.602095,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.667939,
+        0.5,
+        0.5,
+        0.5,
+        0.665394
+      ]
+    },
+    {
+      "Name": "Tremolator",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.685412,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.193104,
+        0.268643,
+        0.822917,
+        0.370689,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.299479,
+        0.301486,
+        0.342268,
+        0.496038,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.34679,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

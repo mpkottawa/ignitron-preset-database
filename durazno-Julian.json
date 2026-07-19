@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52996126312B080009000004",
+  "Name": "durazno-Julian",
+  "Version": "1.0",
+  "Description": "Durazno sangrando",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.833984,
+        0.484457
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.49089,
+        0.66952,
+        0.665235,
+        0.94375
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.891616,
+        0.928571,
+        0.872768,
+        0.359375,
+        0.433033
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.571322,
+        0.200853,
+        0.671287,
+        0.371216,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.451237,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.413199,
+        0.2,
+        0.526172,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

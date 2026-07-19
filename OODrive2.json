@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58A34282772D9A00101F69D8",
+  "Name": "OODrive2",
+  "Version": "1.0",
+  "Description": "High Gain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.30811,
+        0.103747,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.900438,
+        0.601562
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.830785,
+        1,
+        0.509371,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.901977,
+        0.601562
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.500901,
+        0.646765,
+        0.615273,
+        0,
+        0.83003,
+        0.572142,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.612882,
+        0.252273,
+        0.238636,
+        0.585633,
+        0.502516
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.300253,
+        0.118581,
+        0.4994,
+        0.539935,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

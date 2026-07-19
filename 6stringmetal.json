@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A139AD6E82960012000002",
+  "Name": "6 string metal",
+  "Version": "1.0",
+  "Description": "Standard to Drop D",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.657347,
+        0.568296,
+        0.383088,
+        0.611067,
+        0.438013,
+        0.580496,
+        0.747589
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.741862,
+        0.281742
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.015842,
+        0.024843,
+        0
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.805228,
+        0,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.841698,
+        0.785038,
+        0.626751,
+        0.384742,
+        0.519352,
+        0.837263,
+        0.509662,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.595328,
+        0.770902,
+        0.614709,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.077766,
+        0.275971,
+        0.719335,
+        0.559395,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

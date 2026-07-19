@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B0A413DA68750014000002",
+  "Name": "AC",
+  "Version": "1.0",
+  "Description": "Acoustic sound seen on positive grid's Facebook video ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.3375,
+        1,
+        1,
+        0.794885,
+        0.5,
+        1,
+        0.760852
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.685417,
+        0.375,
+        0.708333,
+        0.300103,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.512853,
+        0.127083,
+        0.092927,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.794579,
+        0.6375
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

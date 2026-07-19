@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56D279301928EC0E006A6A22",
+  "Name": "Angus Tone test",
+  "Version": "1.0",
+  "Description": "My tone for Jam",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.645833,
+        0.739663,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.757238,
+        0.74855,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.639799,
+        0.296583,
+        0.676418,
+        0.302546,
+        0.590288,
+        0.594532,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.604326,
+        0.35802,
+        0.265903,
+        0.566158,
+        0.533079
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.153444,
+        0.438771,
+        0.439245,
+        0.568848
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.261693,
+        0.293497,
+        0.400309,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

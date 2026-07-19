@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "62F3939F06039800150E75D2",
+  "Name": "Violin setting",
+  "Version": "1.0",
+  "Description": "Violin",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.699144,
+        0.5,
+        0.5,
+        0.718284,
+        0.675164,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.001,
+        0.7,
+        0.6,
+        0.4,
+        0.6,
+        0.001
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.75,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.831566,
+        0.6,
+        0.5,
+        0.5,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "546518B21E03610016000004",
+  "Name": "DEATH Holton",
+  "Version": "1.0",
+  "Description": "Something I whipped up sort of",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.675912,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.745612,
+        0.834404,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.599237,
+        0.367684,
+        0.586514,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.514278,
+        0.598786,
+        0.676702,
+        0.852868,
+        0.694654,
+        0.84417,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.657337,
+        0.508867,
+        0.479484,
+        0.467838,
+        0.527628,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.612729,
+        0.567198,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

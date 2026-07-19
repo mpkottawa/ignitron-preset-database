@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D08A0D0E10EF0014000002",
+  "Name": "Orange Lead",
+  "Version": "1.0",
+  "Description": "Warm and full lead sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.674831,
+        0.715994,
+        0.249457
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.533984,
+        0.76983,
+        0.4,
+        0.721454,
+        0.865625,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.610297,
+        0.41741,
+        0.636161,
+        0.732143,
+        0.426784
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.638281,
+        0.797897,
+        0.917257
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.349793,
+        0.628567,
+        0.595601,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.352046,
+        0.628906,
+        0.724717,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

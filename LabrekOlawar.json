@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E1413ABEABF20018000000",
+  "Name": "Labrek Ola war",
+  "Version": "1.0",
+  "Description": "ola randall satan",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.443355,
+        0.55678,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.530229,
+        0.379167,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.536378,
+        0.797372,
+        0.708334,
+        0.170743,
+        0.821189,
+        0.6704,
+        0.346388,
+        0.744387
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.528572,
+        0.357143,
+        0.604762,
+        0.780952,
+        0.461905
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.468462,
+        0.216149,
+        0.154447,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.141041,
+        0.5,
+        0.254065,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E0BAF118A4660038000000",
+  "Name": "Pets",
+  "Version": "1.0",
+  "Description": "bass w/passives",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.101797,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.809091,
+        0.357143,
+        0.283333,
+        0.008333,
+        0.931818
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.506276,
+        0.531991
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.7,
+        0.4,
+        0.760457,
+        0.4,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.555078,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.604899,
+        0.299148,
+        0.315018,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

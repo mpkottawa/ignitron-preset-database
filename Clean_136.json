@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B3F0A387F5AE000136C3275",
+  "Name": "Clean",
+  "Version": "1.0",
+  "Description": "Clean Sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.207869,
+        0.095954,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.385194,
+        0.610862,
+        0.321824,
+        0.557839
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.375755,
+        0.716116,
+        0.606725,
+        0.657361,
+        0.798235
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.369491,
+        0.378674,
+        0.568055,
+        0.598573
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.578265,
+        0.585465,
+        0.340243,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.3468,
+        0.227045,
+        0.338066,
+        0.567013
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.411198,
+        0.426823,
+        0.6,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

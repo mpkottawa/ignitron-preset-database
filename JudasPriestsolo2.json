@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A5EFCBE9818C0015000000",
+  "Name": "Judas Priest solo 2",
+  "Version": "1.0",
+  "Description": "judas p",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.432417,
+        0.409374,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.510352,
+        0.973633,
+        0.749321,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.274431,
+        0.6,
+        0.3,
+        0.62285,
+        0.7,
+        0.742203,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.512698,
+        0.077957,
+        0.289353,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.148032,
+        0.125605,
+        0.335475,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.130165,
+        0.119141,
+        0.5,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

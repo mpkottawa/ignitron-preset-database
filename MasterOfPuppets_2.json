@@ -1,0 +1,94 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D8231BA2817FB0016F1B7D1",
+  "Name": "Master Of Puppets",
+  "Version": "1.0",
+  "Description": "Metallica James Hetfield 1986 Tone.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.700785,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.504052,
+        0.496131,
+        0.499753,
+        0.501086,
+        0.497243,
+        0.605643,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.666666,
+        0.338542,
+        0.023438,
+        0.318833,
+        0.043881,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.785587,
+        0.045562,
+        0.757816,
+        0.462161,
+        0.5,
+        0.322792
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.574898
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

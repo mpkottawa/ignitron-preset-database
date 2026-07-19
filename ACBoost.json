@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5470A384EA02310029000004",
+  "Name": "AC Boost",
+  "Version": "1.0",
+  "Description": "AC Boost Standard",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.619765,
+        0.828516
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.359672,
+        0.337078,
+        0.398308,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.620536,
+        0.53125,
+        0.508929,
+        0.776786,
+        0.375
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.387532,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.65,
+        0.45,
+        0.05,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

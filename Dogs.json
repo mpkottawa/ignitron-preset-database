@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "553BD3B23A269D000F000000",
+  "Name": "Dogs",
+  "Version": "1.0",
+  "Description": "Pink Floyd's David Gilmour tone ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.336596,
+        0.5
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.328125,
+        0.218732,
+        0.615625
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.640626
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.606152,
+        0.337337
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.6,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.269704,
+        0.29375,
+        0.78125,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.32307,
+        0.320426,
+        0.41875,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

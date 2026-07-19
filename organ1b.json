@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BB508F799FF40017000002",
+  "Name": "organ 1b",
+  "Version": "1.0",
+  "Description": "trying to get an organ sound. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.641122,
+        0.57739,
+        0.667015,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.785207,
+        0.537988,
+        0.35272,
+        0.580469,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.53125,
+        0.785714,
+        0.410714,
+        0.415179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.347907,
+        0.371917,
+        0.317346,
+        0.7
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.603102,
+        1,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.45642,
+        1,
+        0.749965
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

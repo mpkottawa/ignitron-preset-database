@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5574C4E8FAB48A001B000004",
+  "Name": "Big sur moon",
+  "Version": "1.0",
+  "Description": "Big sur moon",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.683209
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.391016,
+        0.600117,
+        0.099608,
+        0.491682
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.7,
+        0.1,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.383337,
+        0.439935,
+        0.552922,
+        0.669724,
+        0.618425
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.920904,
+        0.492268,
+        0.273807,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

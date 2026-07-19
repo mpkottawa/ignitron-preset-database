@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "63505B7B17B99B001561756E",
+  "Name": "Black album",
+  "Version": "1.0",
+  "Description": "Metallica black album",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.153688,
+        0.49872,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.541667,
+        1,
+        0.509371
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.256965,
+        0.083333,
+        0.7,
+        0.870313
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.624246,
+        0.625273,
+        0.615273,
+        0.042969,
+        0.639503,
+        0.761329,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.477635,
+        0.059432,
+        0.445583,
+        0.705982,
+        0.820284
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.502781,
+        0.03125,
+        0.465654,
+        0.114844,
+        0.890625,
+        0.79375,
+        0.735374
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

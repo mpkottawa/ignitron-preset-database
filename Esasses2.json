@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "65427EAF3F4B4AD6B381D9EF",
+  "Name": "Esas ses 2",
+  "Version": "1.0",
+  "Description": "Teymur Esas ses 2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.005107,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.832039
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.031197,
+        0.299699,
+        0.051962,
+        0.854219,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.010989,
+        0.225013,
+        0.374537,
+        0.508218,
+        0.682483
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.885488,
+        0.5
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.261131,
+        0.630274,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

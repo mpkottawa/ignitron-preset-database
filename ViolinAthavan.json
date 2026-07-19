@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C72BD2B4CD5E4001497D7B9",
+  "Name": "Violin Athavan",
+  "Version": "1.0",
+  "Description": "Preset for clean Electric Violin",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.170314,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.719646,
+        0.003,
+        0.56168,
+        0.6,
+        0.4,
+        0.243746,
+        0.003
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.500411,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.880208,
+        0.853469
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.662073,
+        0.494743,
+        0.36759,
+        0.792729
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.318092,
+        0.47833,
+        0.2875,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.185456,
+        0.512738,
+        0.521505,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

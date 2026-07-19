@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C7C29BF8A604A00147D1C3F",
+  "Name": "Spark Acc Sim",
+  "Version": "1.0",
+  "Description": "2kolot.com",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.337209,
+        0.5,
+        0.587855,
+        0.5,
+        0.585271
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.847359,
+        0.057006
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.60651,
+        0.336198,
+        0.6,
+        0.49974,
+        0.47809,
+        0.002
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.35,
+        0.712982,
+        0.49974
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.4375,
+        0.2,
+        0.434375,
+        0.70625
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.082538,
+        0.232276,
+        0.695398,
+        0.689815,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.505208,
+        0.736151,
+        0.717558
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

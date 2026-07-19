@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B58F90FE86F90014000000",
+  "Name": "Anuar Chaos Rhythm",
+  "Version": "1.0",
+  "Description": "Nuclear Chaos Rhythm PICK THIS!!!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.162946,
+        0.463541,
+        0.879464,
+        0.752239,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.673346,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.758083,
+        0.632617,
+        0.853856,
+        0.300222,
+        0.822458,
+        0.653489,
+        0.316276,
+        0.727157
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.484549,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.350988,
+        0.355131,
+        0,
+        0.497908,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54567EE42E88940013000008",
+  "Name": "Little Wing",
+  "Version": "1.0",
+  "Description": "Jimmy Hendrix",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.038122,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.717955,
+        0.560984,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.489796,
+        0.729592,
+        0.311224,
+        0.247449,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.53453,
+        0.103516,
+        0.262392,
+        0.376058,
+        0.618117,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.255268,
+        0.536717,
+        0.101072,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.290715,
+        0.208333,
+        0.451781,
+        0.391453,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.438776,
+        0.609694,
+        0.39796
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

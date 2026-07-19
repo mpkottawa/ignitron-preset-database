@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53058691DBE7770014000002",
+  "Name": "MAX HORMONE",
+  "Version": "1.0",
+  "Description": "hormone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.728728,
+        0.639997,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.567743,
+        0.718652,
+        0.79789,
+        1
+      ]
+    },
+    {
+      "Name": "LaneyGH50",
+      "IsOn": true,
+      "Parameters": [
+        0.497994,
+        1,
+        0.797917,
+        0.602295,
+        0.603862,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.757143,
+        0.543453,
+        0.710715,
+        0.682738,
+        0.426191
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0.184193,
+        0.551172,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.45218,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

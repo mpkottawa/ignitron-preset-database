@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526B62718EE2C00012000000",
+  "Name": "merrow 5153 rhythm",
+  "Version": "1.0",
+  "Description": "the Keith Merrow amp. with boosters and gates. and all that other fun stuff. not my fav. but it gets the job done",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.819696,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.901159,
+        0.153169,
+        0.607596,
+        0.636946,
+        0.509452,
+        0.614002,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.50493,
+        0.48,
+        0,
+        0.761971
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.274623,
+        0.832747
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

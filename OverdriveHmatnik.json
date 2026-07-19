@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E14F13E7106C0018000008",
+  "Name": "Overdrive Hmatnik",
+  "Version": "1.0",
+  "Description": "Overdrive Hmatnik",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.872815,
+        0.550449,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.437,
+        0.704545
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.21484,
+        0.7,
+        0.694444,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.33358,
+        0.586735,
+        0.880102,
+        0.364796,
+        0.357142
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.048423,
+        0.474569,
+        0.679065,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.394917,
+        0.055983,
+        0.315018,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

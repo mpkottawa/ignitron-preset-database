@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "536B0862D23262000F000000",
+  "Name": "dirty low tone 2",
+  "Version": "1.0",
+  "Description": "Grrr. The Bias AMP was not saved. here's another try...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.851641,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.787924,
+        0.692032,
+        0.819567,
+        0.38304,
+        0.284537,
+        0.180749
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.083099,
+        0.141197,
+        0.34853,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

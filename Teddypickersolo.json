@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "588FDA146601E400106C1D25",
+  "Name": "Teddy picker solo",
+  "Version": "1.0",
+  "Description": "Teddy picker arctic monkeys solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.885738,
+        0.830538,
+        0.513484,
+        0.747676,
+        0.755345,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.770233,
+        0.447916,
+        0.572619,
+        0.446726,
+        0.499918
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.099609,
+        0.253501,
+        0.665914,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.530944,
+        0.478006,
+        0.433566,
+        0.509147
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

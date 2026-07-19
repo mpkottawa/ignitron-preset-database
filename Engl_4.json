@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A4313BE3A5B700013766A2B",
+  "Name": "Engl",
+  "Version": "1.0",
+  "Description": "Engl style amp with some tweaks to make it cleaner, crisper, and more suited to a heavy rhythm tone ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.548453,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.941865,
+        0.151604
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.585893,
+        0.695048,
+        0.843971,
+        0.953982,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.648594,
+        0.838742
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.547379,
+        0.6625,
+        0.364132,
+        0.284031,
+        0.450993,
+        0.642214
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.685069,
+        0.667732,
+        0.74072,
+        0.75093,
+        0.925,
+        0.637771,
+        0.556981
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.552372,
+        0.617657,
+        0.925786,
+        0.753125
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

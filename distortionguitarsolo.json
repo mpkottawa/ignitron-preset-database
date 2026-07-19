@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5283C698BB270B001B000000",
+  "Name": "distortion guitar solo",
+  "Version": "1.0",
+  "Description": "black moon",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.443052,
+        0.542362,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.594492,
+        0.561397,
+        0.845703,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.613839,
+        0.482143,
+        0.582589,
+        0.616071,
+        0.513393
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.002705,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.761133,
+        0.162305,
+        0.721933,
+        0.663675,
+        0.505135,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.349783,
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.133664,
+        0.480776,
+        0.594563,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

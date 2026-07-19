@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531F04FA8AC6DE000B000000",
+  "Name": "Fire Lab",
+  "Version": "1.0",
+  "Description": "Labrek preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.442924,
+        0.24125,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.450586,
+        0.377071,
+        0.586914,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.518203,
+        0.497346,
+        0.651302,
+        0.661112,
+        0.859687,
+        0.097792
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.422852,
+        0.85046,
+        0.511045,
+        0.738079,
+        0.710922,
+        0.673828,
+        0.517578
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.181806,
+        0.322536,
+        0,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.168498,
+        0.475,
+        0.298433,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

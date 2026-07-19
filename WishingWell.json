@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "50FA983CB37B42001B000002",
+  "Name": "Wishing Well",
+  "Version": "1.0",
+  "Description": "Free",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.770397,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.209257,
+        0.638944,
+        0.750116,
+        1
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.019608
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.54177,
+        0.581105,
+        0.497882,
+        0.629167,
+        0.882714,
+        0.770832,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.764831,
+        0.47619,
+        0.657144,
+        0.29256,
+        0.596131
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.141617,
+        0.275923,
+        0.273924,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.409998,
+        0.866084,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

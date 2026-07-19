@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5358078986E8E7000F000002",
+  "Name": "distor rhytm",
+  "Version": "1.0",
+  "Description": "drive rhythm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.052817,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.443351,
+        0.518201,
+        0.989801
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.677068,
+        0.491111,
+        0.502692,
+        0.462155,
+        0.521353,
+        0.532944,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.46677,
+        0.473241,
+        0.456168,
+        0.483524,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.234335,
+        0.116951,
+        0.522768,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.627663,
+        0.628906,
+        0.264895,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

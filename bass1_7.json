@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E847D50C84340019000000",
+  "Name": "bass1",
+  "Version": "1.0",
+  "Description": "synth bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.512248,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.84375,
+        0.803704,
+        0.5
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.7,
+        0.4,
+        0.6,
+        0.4,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.759182,
+        0.605688,
+        0.508575,
+        0.7
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.5,
+        0.5,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.456224,
+        0.283528,
+        0.806547,
+        0.888359,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

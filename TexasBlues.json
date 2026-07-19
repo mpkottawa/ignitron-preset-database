@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C8E835D4CC1200014674254",
+  "Name": "Texas Blues",
+  "Version": "1.0",
+  "Description": "Texas Blues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.567248,
+        0.254158,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.480823,
+        0.760053,
+        0.969929
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.096615,
+        0.182291,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.334636,
+        0.643013,
+        0.540456,
+        0.154974,
+        0.97271,
+        0.888977
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.943299,
+        0.572533,
+        0.676777,
+        0.324236
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.468576,
+        0.617571,
+        0.004044,
+        0.418494,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

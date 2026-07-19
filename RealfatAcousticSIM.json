@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "61D9D9D44C85580017348CB5",
+  "Name": "Real fat Acoustic SIM",
+  "Version": "1.0",
+  "Description": "Clean fat Acoustic ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.218515,
+        0.458284,
+        0.509727,
+        0.678657,
+        0.695305,
+        0.436276,
+        0.48221
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.556246
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.750197,
+        0.369885,
+        0.606055,
+        0.502441,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.23741,
+        0.100741,
+        0.65
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.173381,
+        0.382345,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.103613,
+        0.199573,
+        0,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

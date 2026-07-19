@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "4FF5B6BC4A4F660011000000",
+  "Name": "Acoustic Electric",
+  "Version": "1.0",
+  "Description": "I use a middle pickup on a strat for the tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.217367,
+        0.412874,
+        0.500768
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.987839,
+        0,
+        1,
+        0.859936,
+        0.290056,
+        0.115691,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.473598,
+        0.777648,
+        0.532264
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.192539,
+        0.167802,
+        0.06875,
+        0.321459,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.748466,
+        0.451725
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.473514,
+        0.379596,
+        0.457145,
+        0,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

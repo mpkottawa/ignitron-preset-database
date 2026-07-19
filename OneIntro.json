@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D02F3576C6CE0011000000",
+  "Name": "One Intro",
+  "Version": "1.0",
+  "Description": "U2 - One Intro",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.445423,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.047535,
+        0.784858,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.014085,
+        0.416902,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.476102,
+        0.38839,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.65,
+        0.45,
+        0.05,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.594701,
+        0.710389,
+        0.673377,
+        0.762906,
+        0.700243
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C4FE889733FB000F000002",
+  "Name": "EVH 5150 III Rhythm",
+  "Version": "1.0",
+  "Description": "Rhythm patch based off the 5150 III ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.730638,
+        0.592969,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.558023,
+        0.483565,
+        0.468941,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.798157,
+        0.6,
+        0.925815,
+        0.876004,
+        0.49182,
+        0.963295,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.831064,
+        0.683116,
+        0.855195,
+        0.878815,
+        0.327516
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.182381,
+        0.1011,
+        0.605766,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.381062,
+        0.548975,
+        1,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

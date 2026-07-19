@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E4D41B9867B80018000000",
+  "Name": "Harshdev",
+  "Version": "1.0",
+  "Description": "This preset will sound good for acoustic violin.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.971996,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.752382,
+        0.619048,
+        0.5,
+        0.714286,
+        0.647619
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.499921,
+        0.979079,
+        1,
+        0.970251,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.494444,
+        0.17573,
+        0.591308,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.832806,
+        0.888983,
+        0.81022,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

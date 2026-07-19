@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "548C6A57E8B37C001B000000",
+  "Name": "Siamo ritm",
+  "Version": "1.0",
+  "Description": "Siamo chi siamo ritmica",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.232842,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.877062,
+        0.673878,
+        0.846472,
+        0.3703,
+        0.585936,
+        0.56594
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.056798,
+        0.683214,
+        0.9763,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.244484,
+        0.15594,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.591149,
+        0.58789,
+        0.316713,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

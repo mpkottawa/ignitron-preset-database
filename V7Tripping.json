@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5688264C41D0390E00DFF1E1",
+  "Name": "V7 Tripping",
+  "Version": "1.0",
+  "Description": "Clean & Trippy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.758586
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.489062,
+        0.388409,
+        0,
+        0.44532,
+        0.488542,
+        0.577173,
+        0.719792
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.69084,
+        0.5,
+        0.573791,
+        0.535624,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.483457,
+        0.138021,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.657812,
+        0.636625,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.70939,
+        0.671192,
+        0.544643,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.649457,
+        0.143229
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

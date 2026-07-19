@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A5301E6C633A40013389D87",
+  "Name": "Foo",
+  "Version": "1.0",
+  "Description": "Bills most used ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.322917,
+        0.898927
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.78125,
+        0,
+        0.857859
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.475387,
+        0.84375,
+        0.866394,
+        0.490983,
+        0.963045,
+        0.560754,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.378602,
+        0.16118,
+        0.172365,
+        0.580514,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.176303,
+        0.416667,
+        0.392178,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

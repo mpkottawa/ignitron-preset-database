@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56816041F359CA0E004F3AEC",
+  "Name": "CLEAN ROOM HGT.",
+  "Version": "1.0",
+  "Description": "Set live",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.209272,
+        0.016771,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.135356,
+        0.876041
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.45616,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.808955,
+        0.425196,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.544261,
+        0.5,
+        0.786472,
+        0.5,
+        0.5,
+        0.5,
+        0.679044
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.79541,
+        0.187265,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

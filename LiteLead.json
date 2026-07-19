@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "557C5EE8640DD6001900000F",
+  "Name": "Lite Lead",
+  "Version": "1.0",
+  "Description": "The Bill Show",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.130599,
+        0,
+        0.496094,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.602246,
+        0.532673,
+        0.83994,
+        0.447287,
+        0.754048,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.196708,
+        0.32453,
+        0.6,
+        0.616065,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.582821,
+        0.617371,
+        0.820521,
+        0.72922,
+        0.562176
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

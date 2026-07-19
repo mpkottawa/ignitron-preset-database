@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "581E46B2B5BAAB000F36217E",
+  "Name": "Violin Phase",
+  "Version": "1.0",
+  "Description": "Violin phase",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.170314,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.719646,
+        0.003,
+        0.56168,
+        0.6,
+        0.4,
+        0.243746,
+        0.003
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.234299,
+        0.197509,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.922123,
+        0.577373
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.323589,
+        0.757812,
+        0.2875,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.662073,
+        0.494743,
+        0.36759,
+        0.792729
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.4528,
+        0.512738,
+        0.695984,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

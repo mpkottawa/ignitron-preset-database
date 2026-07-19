@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52208030B50B390011000000",
+  "Name": "lykyl clean",
+  "Version": "1.0",
+  "Description": "lykyl clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.166008,
+        0.30547,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.715234,
+        0.782176
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.796467,
+        0.580117,
+        0.664419,
+        0.54378
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.502381,
+        0.526785,
+        0.696727,
+        0.68125,
+        0.517857
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.239308,
+        0.335648,
+        0.25415,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.36706,
+        0.112109,
+        0.255499,
+        0.546377
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

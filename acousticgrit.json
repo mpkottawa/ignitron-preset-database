@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53AA3C430D4B6E0013000000",
+  "Name": "acoustic grit",
+  "Version": "1.0",
+  "Description": "Acoustic overdrive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.906131,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.296424,
+        0.455172,
+        1,
+        0.787414,
+        1,
+        0.75,
+        0.848167
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.799405,
+        0.714286,
+        0.811905,
+        0.8125,
+        0.433036
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.261138,
+        0.88971
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.912376,
+        0.151114
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.079167,
+        0.279041,
+        0.036054,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

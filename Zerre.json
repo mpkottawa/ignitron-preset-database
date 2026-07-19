@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5401D9C370DB050011000002",
+  "Name": "Zerre",
+  "Version": "1.0",
+  "Description": "Similar to my Silver Moon preset, but with a delay between the choruses and a reverb before everything. This sounds more beautiful the the Silver Moon preset, I think.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.074186,
+        0.981465,
+        0.07017
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.419374,
+        0.285417,
+        0.595969,
+        0.576476
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.276596,
+        0.523855,
+        0.469398,
+        0.353015,
+        0.465918
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.388086,
+        0.185979,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": false,
+      "Parameters": [
+        0.148438,
+        0.2,
+        0.6,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

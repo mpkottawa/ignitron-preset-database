@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52EA2B6A28C4E6000D000000",
+  "Name": "Finsen Rhythm Tight",
+  "Version": "1.0",
+  "Description": "tight riff tone for djent",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.80091,
+        0.838464,
+        0.245236
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.431818,
+        0.631818,
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.540448,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.5401,
+        0.764541,
+        0.067213,
+        1,
+        0.838029,
+        0.872665,
+        0.881091,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.000345,
+        0.397348,
+        0.303987,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

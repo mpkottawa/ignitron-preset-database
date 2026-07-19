@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52EEF8852708670014000000",
+  "Name": "DMAC Special Dark II",
+  "Version": "1.0",
+  "Description": "Hot-Heavy-Haunting",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.60563,
+        0.789064,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.496128,
+        0.629157,
+        0.735572
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.484944,
+        0.809226
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.781615,
+        0.643036,
+        0.610517,
+        0.72032,
+        0.608982
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.865471,
+        0.531249,
+        0.388393,
+        0.665178,
+        0.517856
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.360157,
+        0.363041,
+        0.38879,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.297359,
+        0.868546,
+        0.269379,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

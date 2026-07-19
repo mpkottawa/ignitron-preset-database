@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F2A92E790D20A001638C3EF",
+  "Name": "Prs bright",
+  "Version": "1.0",
+  "Description": "Bright and crunchy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.798969,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.619785,
+        0.833257,
+        0.148572,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.910127,
+        0.648985,
+        0.6615,
+        0.200712,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.147228,
+        0.134614,
+        0.421077,
+        0.732911
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.276535,
+        0.605688,
+        0.311089,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.400403,
+        0.116845,
+        0.705063,
+        0.196243,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.491764,
+        0.586421,
+        0.596235,
+        0.527822,
+        0.551507
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

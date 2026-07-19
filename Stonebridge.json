@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55D41E796719DD0F00E42739",
+  "Name": "Stonebridge",
+  "Version": "1.0",
+  "Description": "Stonebridge magnetic soundhole pick up",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.719141,
+        0.701544
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.57274,
+        0.66324,
+        0.282362,
+        0.522832,
+        0.736358,
+        0.436427,
+        0.343872
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.371093,
+        0.156203,
+        0.236067,
+        0.690104
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.204135,
+        0.174479,
+        0.722068,
+        0.693833,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.156462,
+        0.365104,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.671498,
+        0.739383,
+        0.434636,
+        0.443229,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

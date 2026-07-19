@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58B9DC4E82AED300500E8557",
+  "Name": "pincox dis",
+  "Version": "1.0",
+  "Description": "febry",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.653973,
+        0,
+        0.566581,
+        1,
+        0.409673,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.028125,
+        0.070159,
+        0.860856,
+        0.691744,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.18382,
+        0.079517,
+        0.582666,
+        0.3875
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.353261,
+        0.5,
+        0.73913,
+        0,
+        0.630436
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

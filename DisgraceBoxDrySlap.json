@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52ED05E3F121DC0015000002",
+  "Name": "Disgrace Box Dry Slap",
+  "Version": "1.0",
+  "Description": "Stigma of Disgrace/Myohako Signature Slaptone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.644033,
+        0.212149,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.518786,
+        0.148535,
+        0.658099,
+        0.071831,
+        0.319157,
+        0.542605
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.805986,
+        0.798944,
+        0.590141,
+        0.491518,
+        0.775993
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.409091,
+        0.845454,
+        0.804545,
+        0.5,
+        0.413636
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.565471,
+        0.447483,
+        0.587987,
+        0.728977,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.414864,
+        0.78922,
+        0.572553
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.125,
+        0.444036,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E6AFE35F8CCC0018000006",
+  "Name": "Metallica stock sound",
+  "Version": "1.0",
+  "Description": "James hetfield lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.610502,
+        0.37074,
+        0.529097,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.567562,
+        0.646765,
+        0.615273,
+        0.744854,
+        0.83003,
+        0.572142,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.420918,
+        0.544684,
+        0.441761,
+        0.762929,
+        0.723498
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.573784,
+        0.550077,
+        0.417129,
+        0.611719
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

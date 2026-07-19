@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BCCAE33FCB220011000004",
+  "Name": "Base Metal",
+  "Version": "1.0",
+  "Description": "para wally",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.370934,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.164572,
+        0.686952,
+        0.453559,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.671527,
+        0.544643,
+        0.767857,
+        0.578125,
+        0.633116
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.572903,
+        0.282258,
+        0.781528,
+        0.69541,
+        0.643915,
+        0.616307
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.488431,
+        0.492971,
+        0.461511,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.395955,
+        0.302683,
+        0.74966,
+        0.624241,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

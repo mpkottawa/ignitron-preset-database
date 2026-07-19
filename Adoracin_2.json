@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BB1388DFFA46300125D4669",
+  "Name": "Adoración",
+  "Version": "1.0",
+  "Description": "Grvd",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.663078
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.300245,
+        0.335662,
+        0.150789,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": false,
+      "Parameters": [
+        0.40342,
+        0.7,
+        0.597526,
+        0.395833,
+        0.695833,
+        0.702724,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

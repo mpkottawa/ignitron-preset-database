@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A8A714ACA3F20368000002",
+  "Name": "Alx - Gurus Crunch",
+  "Version": "1.0",
+  "Description": "Gurus Amps cunch channel, ACDC like tone. Preset used on my demo video http://youtu.be/aD-2PT16wzE",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.382985,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "CrunchChannel",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5625,
+        0.500747,
+        0.40039,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.42921,
+        0.608418,
+        0.795919,
+        0.459184,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.875639,
+        0.271621
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.243164,
+        0.157279,
+        0.146484,
+        0.624816,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.259375,
+        0.156836,
+        0.160547,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

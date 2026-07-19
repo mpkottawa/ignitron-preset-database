@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B9A1446E60FE001B000006",
+  "Name": "ENGL Fireball (BIAS)",
+  "Version": "1.0",
+  "Description": "Tight gain sound from a custom Fireball tweaked in BIAS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.291992,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.55369,
+        0,
+        0.077148
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.893802,
+        0.695244,
+        1,
+        0.963939,
+        0.162067,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.558594,
+        1,
+        0.5,
+        0.575195,
+        0.633785,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.472136
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.064022,
+        0.215168,
+        0.691797,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.791116,
+        0.27811,
+        0.683008,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

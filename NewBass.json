@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59CC48DDA5DF9A001103258E",
+  "Name": "New Bass",
+  "Version": "1.0",
+  "Description": "HVY Bass, DI Driver working hard",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.330669,
+        0.499224,
+        0.502329,
+        0.496701,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.603813,
+        0.6,
+        0.6,
+        0.299284,
+        0.300946,
+        0.4
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.304053,
+        0.6,
+        0.4,
+        0.565767,
+        0.30347,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.006232,
+        0.495205,
+        0.207039,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.484766,
+        0.428126,
+        0.056641,
+        0.572166,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.420313,
+        0.211328,
+        0.708049,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

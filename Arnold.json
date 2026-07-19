@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55CF1F4A3DE7B30F00B50989",
+  "Name": "Arnold",
+  "Version": "1.0",
+  "Description": "Shred",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.158814,
+        0.611328,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.448613,
+        0.652576,
+        0.859635,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.688176,
+        0.5,
+        0.815003,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.25,
+        0.6,
+        0.7,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.078086,
+        0.2,
+        0.7,
+        0.781246
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.352181,
+        0.335176,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.189085,
+        0.65094,
+        0.689488,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

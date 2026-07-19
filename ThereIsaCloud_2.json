@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58A0AB95265B110533610770",
+  "Name": "There Is a Cloud",
+  "Version": "1.0",
+  "Description": "There Is a Cloud",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.316175,
+        0,
+        0.753848,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.678281,
+        0.703125
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.55,
+        0.65,
+        0.45,
+        0.05,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.39267,
+        0.483575,
+        0.739693,
+        0.509283,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.287719,
+        0.626953,
+        0.123015,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.569301,
+        0.649945,
+        0.700927,
+        0.950893,
+        0.696381
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

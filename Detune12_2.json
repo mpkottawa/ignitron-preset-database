@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "583BE6FA39D58600104D3320",
+  "Name": "Detune 1/2",
+  "Version": "1.0",
+  "Description": "Detune 1/2 down (beta)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.431345,
+        0.493916,
+        0.65
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.66,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        1,
+        0,
+        0.146018,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.7,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.146875,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

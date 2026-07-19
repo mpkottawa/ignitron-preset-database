@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DD96F9F4A16D000A000001",
+  "Name": "Orange AD200",
+  "Version": "1.0",
+  "Description": "Orange AD200 Bass Amp with OctoBass, MuTron, Bass Muff, etc.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.505859,
+        0.502223,
+        1
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.5,
+        0.5,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.598047,
+        0.6,
+        0.4,
+        0.652734,
+        0.6375
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.173794,
+        0.19405,
+        0.732126,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

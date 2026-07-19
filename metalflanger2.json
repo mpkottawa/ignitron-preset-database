@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51DF16D20305B4000A000000",
+  "Name": "metal flanger 2",
+  "Version": "1.0",
+  "Description": "heavy distortion and 2 choruses to simulate a flanger. Very powerful sweep range with decent filtering.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.734776,
+        0.005042,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.811916,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.751405,
+        0.799148,
+        0.354271,
+        0.195375,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.024235,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.000611,
+        1,
+        0.604194
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.534861,
+        0.452146,
+        0.183397,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.385714,
+        0.571428,
+        0.82381,
+        1,
+        0.314286
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

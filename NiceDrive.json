@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54613AE0DADD630013000006",
+  "Name": "Nice Drive",
+  "Version": "1.0",
+  "Description": "Basic AC30 bass sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.594498,
+        0.451421,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.47032,
+        0.08268,
+        0.676234,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.416172,
+        0.705682,
+        0.556089,
+        0.624528,
+        0.73737,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.611814,
+        0.542857,
+        0.617048
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.092427,
+        0.605688,
+        0.311089,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.609747,
+        0.185738,
+        0.754276,
+        0.701487
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

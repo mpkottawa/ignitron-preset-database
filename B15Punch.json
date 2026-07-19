@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5450E130FD2382000D000000",
+  "Name": "B15 Punch",
+  "Version": "1.0",
+  "Description": "Heavily compressed vintage bass tone. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.66,
+        0.4,
+        0.4,
+        0.300906,
+        0.802454,
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.400942,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.705881,
+        0.5,
+        0.132127
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.556914,
+        0.687593,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.020959,
+        0.410878,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.752673,
+        0.796348
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

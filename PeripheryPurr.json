@@ -1,0 +1,86 @@
+{
+    "PresetNumber": 127,
+    "UUID": "0a5c05b1-c7bf-4596-9c45-4cace24d2ac3",
+    "Name": "Periphery Purr",
+    "Version": "0.7",
+    "Description": "4-Metal",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.4808,
+                0.1571,
+                1
+            ]
+        },
+        {
+            "Name": "BlueComp",
+            "IsOn": true,
+            "Parameters": [
+                0.4863,
+                0.68,
+                0.1238,
+                0.6441
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": true,
+            "Parameters": [
+                0.0442,
+                1,
+                0.9392,
+                0
+            ]
+        },
+        {
+            "Name": "SwitchAxeLead",
+            "IsOn": true,
+            "Parameters": [
+                0.6141,
+                0.5098,
+                0.1366,
+                0.2892,
+                0.6987
+            ]
+        },
+        {
+            "Name": "Phaser",
+            "IsOn": false,
+            "Parameters": [
+                0.3365,
+                0.6096,
+                0,
+                0
+            ]
+        },
+        {
+            "Name": "DelayRe201",
+            "IsOn": false,
+            "Parameters": [
+                0.2654,
+                0.3793,
+                0.2945,
+                0.5995,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": false,
+            "Parameters": [
+                0.3404,
+                0.2393,
+                0.5,
+                0.3785,
+                0.5534,
+                0.4752,
+                0.7
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

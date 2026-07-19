@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5372F774A2E0820016000002",
+  "Name": "Danielo rhythm",
+  "Version": "1.0",
+  "Description": "just a simple rhythm tone ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.827263,
+        0.739437
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.719024,
+        0.509578,
+        0.731634,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.839529,
+        0.111819,
+        0.763122,
+        0.7,
+        0.293751,
+        0.729268,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.538198,
+        0.72021,
+        0.728896,
+        0.554546,
+        0.494074
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.059859,
+        0.177307,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.318757,
+        0.665914,
+        0.456633,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

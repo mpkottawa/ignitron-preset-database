@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "522DEB4150149D003E000000",
+  "Name": "Analog Delay",
+  "Version": "1.0",
+  "Description": "Digital delay with filtering to simulate an analog tone. Also has some slight modulation.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.216102,
+        0.99473,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.501139,
+        0.532243,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.585714,
+        0.771428,
+        0.733334,
+        0.380953,
+        0.419048
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.439513,
+        0.209387,
+        0.084158,
+        0.676624,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.27432,
+        0.180504,
+        0.462693
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.771429,
+        0.695238,
+        0.447619,
+        0.285714
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.150822,
+        0.579506,
+        0.470109,
+        0.071293,
+        0.86577,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530EFCBCCDE618001C000002",
+  "Name": "OMOG -Ping Rhythm",
+  "Version": "1.0",
+  "Description": "Oh Man! Oh God! Rhythm Patch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.53042,
+        0.28987,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.288236,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.661322,
+        0.187154,
+        0.805543,
+        0.243036,
+        0.549003,
+        0.343096,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.535714,
+        0.758929,
+        0.799107,
+        0.6875,
+        0.741072
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0.172003,
+        0.684234,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

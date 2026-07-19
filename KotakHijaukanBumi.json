@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540C35A51A11040015000000",
+  "Name": "Kotak Hijaukan Bumi",
+  "Version": "1.0",
+  "Description": "Romeo Kotak Harmonic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.636719,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.50861,
+        0.418367,
+        0.610332,
+        0.732142,
+        0.280613
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.813442,
+        0.48,
+        0.482422,
+        0.619611
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.251411,
+        0,
+        1,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.209152,
+        0.28422,
+        0.470228,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

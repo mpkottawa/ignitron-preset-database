@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E8F2E132353F0011000000",
+  "Name": "vocal",
+  "Version": "1.0",
+  "Description": "clean + reverb for vocal amp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.68008,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.402046,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.327273,
+        0.643507,
+        0.75,
+        0.904545,
+        0.5
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        1,
+        0.992126,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.370829,
+        0.6,
+        0.2192,
+        0.195371,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

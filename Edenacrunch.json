@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59EFB4AB1B531700D0CD519A",
+  "Name": "Edena crunch",
+  "Version": "1.0",
+  "Description": "My favorite tone! ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.254966,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.785664,
+        1,
+        0.511733
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.897457,
+        0.963264,
+        0.73801,
+        0.7,
+        0.714575,
+        0.815713,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.492525,
+        0.395235,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.18577,
+        0,
+        0.065944,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.653519,
+        0.714362,
+        0.520771,
+        0.68854,
+        0.591453
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

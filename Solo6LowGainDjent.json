@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58C3B0CD67DDA301CE25DCC8",
+  "Name": "Solo6 Low Gain Djent",
+  "Version": "1.0",
+  "Description": "Low Gain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.554714,
+        1,
+        0.670853
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.560043,
+        0.685228,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.218737,
+        0.4
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.514726,
+        0.431984,
+        0.614903,
+        0.661573,
+        0.632108,
+        0.62125,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.391415,
+        0.609038,
+        0.543558,
+        0.59375,
+        0.499904,
+        0.50625,
+        0.114061
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.63,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

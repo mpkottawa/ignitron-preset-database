@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531E253BEFD90E0010000000",
+  "Name": "clean fx",
+  "Version": "1.0",
+  "Description": "clean with fx",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.233325,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.99259,
+        0.822892,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.821428,
+        0.776786,
+        1,
+        0.982143,
+        0.370535
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.380785,
+        0.199219,
+        0.003041,
+        0.931641
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        1,
+        0.309412,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.222458,
+        0.364359,
+        0.028304,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

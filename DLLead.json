@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "537F592C64C1EC001C000000",
+  "Name": "DL Lead",
+  "Version": "1.0",
+  "Description": "Metal Lead with a little bit of delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.097366,
+        0.603951,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.559226,
+        1,
+        0.721726,
+        0.580654,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.601544,
+        0.626235,
+        1,
+        0.7,
+        0.7,
+        0.725094,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.050463,
+        0.046928,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.538095,
+        0.509523,
+        0.733333,
+        0.680953,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

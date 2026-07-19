@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526E72BFA59D8C0017000000",
+  "Name": "Fast Shredding",
+  "Version": "1.0",
+  "Description": "For fast solos.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.698661,
+        0.713835
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.796304,
+        0.677329,
+        0.483508,
+        0.697655,
+        0.739062,
+        0.843337,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.657597,
+        0.330952,
+        0.125,
+        0.727679,
+        0.509225
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.33589,
+        0.134205,
+        0.4927,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.7985,
+        0.334459,
+        0.705797,
+        0.930636,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.264895,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

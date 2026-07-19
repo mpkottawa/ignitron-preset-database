@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5288704EB989C5001B000002",
+  "Name": "Smoke on the water dm giu",
+  "Version": "1.0",
+  "Description": "hr",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.485941,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.518763,
+        0.5023,
+        0.709143,
+        0.291451,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.75,
+        1,
+        0.857143,
+        0.120536,
+        0.361607
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.22189,
+        0.605688,
+        0.328667,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.101562,
+        0.208018,
+        0.345596
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56C1F2090E5A630E00602C2B",
+  "Name": "Torzi trem",
+  "Version": "1.0",
+  "Description": "This is a sexy one!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.633221,
+        0.486331,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.751295,
+        0.681347,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.331159
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.65,
+        0.45,
+        0.190625,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.209375,
+        0.306862,
+        0.459375,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.536607
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.388478,
+        0.695828
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

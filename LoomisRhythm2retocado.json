@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5276D9FB5498F30017000002",
+  "Name": "Loomis Rhythm 2 retocado",
+  "Version": "1.0",
+  "Description": "high gain rhythm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.491211,
+        0.498498,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.536875,
+        0.335607,
+        0.728516,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.83125,
+        0.677083,
+        0.722917,
+        0.2,
+        0.84375,
+        0.779167,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.233333,
+        0,
+        0.528571,
+        0.561904
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.284839,
+        1,
+        1,
+        0.475607,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.173794,
+        0.19405,
+        0.732126,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

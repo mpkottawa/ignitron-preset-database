@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "61B7523775B179001777A17E",
+  "Name": "CCR Green River,",
+  "Version": "1.0",
+  "Description": "CCR Green River Sound whit Fender Stratocaster",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.85645,
+        0.011285,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.944164,
+        0,
+        0.307535
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.921093,
+        0.72356,
+        0.678325,
+        0.045009,
+        0.718919
+      ]
+    },
+    {
+      "Name": "CrunchChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.926206,
+        0.452837,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.223558,
+        0.639584,
+        0.101226,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0,
+        0.143878,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.437302,
+        0.173815,
+        0.210524,
+        0.388692
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

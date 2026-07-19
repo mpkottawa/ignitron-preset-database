@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "561739417D65570F00336B8D",
+  "Name": "Dime sound LeeDogg",
+  "Version": "1.0",
+  "Description": "Loud!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.431255,
+        0.608475,
+        0.568783,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.753813,
+        0.661884,
+        0.662187,
+        1,
+        0.453477,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.806741,
+        0.125855,
+        0.178529,
+        0.444484,
+        0.134555,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.612168,
+        0.5,
+        0.861915
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.117631,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.855857,
+        0.014071,
+        0.189236,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

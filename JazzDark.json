@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54BA382573C71D001D000003",
+  "Name": "Jazz Dark",
+  "Version": "1.0",
+  "Description": "Dark Jazz tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.208512,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.45625,
+        0.490371,
+        0.447263,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.452679,
+        0.185818
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.558198,
+        0.929673,
+        0.673718,
+        0.711434,
+        0.525532
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.641304,
+        0.679348,
+        0.461957,
+        0.51087,
+        0.619565
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.203125,
+        0.216842,
+        0.787026,
+        0.7
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

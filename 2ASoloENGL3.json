@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5290A8B111BE040016000000",
+  "Name": "2A Solo ENGL 3",
+  "Version": "1.0",
+  "Description": "Solo ENGL",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.175847,
+        0.099888,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.636308,
+        0.265102,
+        0.322821,
+        0.285911,
+        0.964076,
+        0.255224
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.578468,
+        0.418751,
+        0.448052,
+        0.513636,
+        0.698132
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.326901,
+        0,
+        0.93903,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.185547,
+        0.663737
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

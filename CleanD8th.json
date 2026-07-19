@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "597196E295A3E3036E521FE5",
+  "Name": "Clean D8th",
+  "Version": "1.0",
+  "Description": "Mdf pedalera",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.031324,
+        0.65
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.338224,
+        0.789795,
+        0.512577,
+        0.737111,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.76943,
+        0.448187,
+        0.61399,
+        0.588083,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.767406,
+        0.70574
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.843066,
+        0.352853
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.449281,
+        0.849424,
+        0.898534,
+        0.485968,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.230653,
+        0.500481,
+        0.645489,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

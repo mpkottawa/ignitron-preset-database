@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52EFDA1581E782000E000002",
+  "Name": "Rockin in the Free World",
+  "Version": "1.0",
+  "Description": "Some Neil for y'all",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.075,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.825739,
+        0.5,
+        0.228501,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.7,
+        0.604167,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.201271,
+        0.285337,
+        0.198255,
+        0.297672,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.184637,
+        0,
+        0.311089,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

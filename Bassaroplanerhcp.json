@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5708E3D63AFF5D0E00248970",
+  "Name": "Bass aéroplane rhcp",
+  "Version": "1.0",
+  "Description": "Lipi bass aeroplane",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.628696,
+        0.555725
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.997396,
+        0.490112,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.364796,
+        0.736834,
+        0.630102,
+        0,
+        0.625
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.175243,
+        0.488216,
+        0.941235,
+        0.410716,
+        0.458795,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.828056,
+        0.828597,
+        0.156295,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.084847,
+        0.122327,
+        0.671345,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.007623,
+        0.6,
+        0.6,
+        0.3,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5054027E2A8CDA001C000002",
+  "Name": "Luivan Orange",
+  "Version": "1.0",
+  "Description": "great for trash metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.258627,
+        0.326978,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.381223,
+        0.690325,
+        0.373047,
+        1
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.789477,
+        0.292724,
+        0.620127
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.914062,
+        0.711719,
+        0.441614,
+        0.214844,
+        0.873711,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.617151,
+        0.411069,
+        0.706328,
+        0.79146,
+        0.632651,
+        0.630481,
+        0.553178
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.063822,
+        0.113099,
+        0.563757,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.201656,
+        0.572265,
+        0.12427,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

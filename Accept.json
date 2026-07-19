@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C32A4D8ABD720014000005",
+  "Name": "Accept",
+  "Version": "1.0",
+  "Description": "This to me sounds like Balls to the wall tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.213307,
+        0.4
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.917704,
+        0,
+        0.518705
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.267857,
+        0.497769,
+        0,
+        0.486607
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.760417,
+        0.99777,
+        0.557881,
+        0.757068,
+        0.613014,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.954695,
+        0.929875,
+        0.823569,
+        0.257735,
+        0.269849,
+        0.707521,
+        0.379968
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.177083,
+        0.159758,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.168034,
+        0.087891,
+        0.789453,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

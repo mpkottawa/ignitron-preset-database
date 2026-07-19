@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "541ABAA78262BF0016000000",
+  "Name": "Slash",
+  "Version": "1.0",
+  "Description": "Hard Rock Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.121094,
+        0.099609,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.883873,
+        0.582816
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.587133,
+        0.496748,
+        0.501171,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.90822,
+        0.532224
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.898438,
+        0.821314,
+        0.600608,
+        0.600381,
+        0.797576,
+        0.619623,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.11977,
+        0.400271,
+        0.494531,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.239251,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

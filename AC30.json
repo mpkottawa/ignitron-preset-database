@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59F10ECBEF4672006F920CA6",
+  "Name": "AC 30",
+  "Version": "1.0",
+  "Description": "AC30 with echo and delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.038935,
+        0.090184,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.480707,
+        0.443079,
+        0.114732,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.465021,
+        0.160013,
+        0.479278
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.520076,
+        0.612166,
+        0.610445,
+        0.372096,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.580039,
+        0.650127,
+        0.577169,
+        0.551611,
+        0.8168
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.752222,
+        0.306032,
+        0.432668,
+        0.042484,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

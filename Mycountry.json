@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5425C726DB599E0011000000",
+  "Name": "My country",
+  "Version": "1.0",
+  "Description": "Nice clean country sound best with single coils ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.005359,
+        0.016771,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.471821,
+        0.48,
+        0.483665,
+        0.490782
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.698483,
+        0.772705,
+        0.363582,
+        0.395567,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.00167,
+        0.464695,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.461651,
+        0.462515,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

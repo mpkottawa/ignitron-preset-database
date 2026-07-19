@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51BCFFF31722E500BD000002",
+  "Name": "Wolfborne Clean",
+  "Version": "1.0",
+  "Description": "Lanning Kann Clean ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.258885,
+        0.817409,
+        0
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.689844,
+        0.6,
+        0.63,
+        0.65,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.510547,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.629791,
+        0.549107,
+        0.504464,
+        0.508929,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.174041,
+        0.058243,
+        0.160931,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.219131,
+        0.349269,
+        0.186495,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

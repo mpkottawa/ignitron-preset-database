@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E0C78A49103070016D89679",
+  "Name": "DB Clen crunch",
+  "Version": "1.0",
+  "Description": "Louna crunch clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.495257,
+        0.491528,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.171875,
+        0.640471,
+        0.454854,
+        0.662109,
+        0.279297,
+        0.615435,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.354883,
+        0.552734,
+        0.611976
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.79172,
+        0.79875,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.101507,
+        0.096484,
+        0.504687,
+        0.553315
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.251451,
+        0.244206,
+        0.582622,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C76E7FDC8F60015000004",
+  "Name": "CJ Hendrix Lab",
+  "Version": "1.0",
+  "Description": "Hendrix-sound on a Marshall 900 - tweak it!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.935547,
+        0.082031,
+        0.676234,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.7,
+        0.65
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.851685,
+        0.74883
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.291283,
+        0.444248,
+        0.514539,
+        0.385026,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

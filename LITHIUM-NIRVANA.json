@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "b344811d-aeca-401d-99af-2940087ed0ea",
+  "Name": "LITHIUM - NIRVANA",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.0953,
+        0.2423,
+        0.0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.5151,
+        0.863,
+        0.4916,
+        0.6023
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.7041,
+        0.6082,
+        1.0
+      ]
+    },
+    {
+      "Name": "FlatAcoustic",
+      "IsOn": true,
+      "Parameters": [
+        1.0,
+        0.925,
+        1.0,
+        0.6438,
+        0.4148
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": false,
+      "Parameters": [
+        0.19,
+        0.0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.4056,
+        0.3426,
+        0.1742,
+        0.3,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": false,
+      "Parameters": [
+        0.0429,
+        0.0417,
+        0.2895,
+        0.3883,
+        0.5821,
+        0.7287,
+        0.2,
+        0.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

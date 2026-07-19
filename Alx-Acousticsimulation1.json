@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539D8C5F5B77370013000000",
+  "Name": "Alx - Acoustic simulation #1",
+  "Version": "1.0",
+  "Description": "Preset used on my demonstration video http://youtu.be/kklZrD-qxJE",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.728383,
+        0.691406
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.426659,
+        0.570153,
+        0.604593,
+        0.336735,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.506956,
+        0.636328,
+        0.131363,
+        0.448633,
+        0.5151,
+        0.004
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.875639,
+        0.271621
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": false,
+      "Parameters": [
+        0.925781
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.201172,
+        0.100638,
+        0.146484,
+        0.624816,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.176367,
+        0.155859,
+        0.160547,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

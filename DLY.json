@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "582B41B6ADAB2800109011F1",
+  "Name": "DLY",
+  "Version": "1.0",
+  "Description": "DLY",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.526304,
+        0.403191,
+        0.799541,
+        0.966301,
+        0.997462
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.883214,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.623615,
+        0.39489,
+        0.441272,
+        0.82428,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.269923,
+        0.321106,
+        0.7,
+        0.633318
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.240789,
+        0.173746,
+        0.430729,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.004053,
+        0.160875,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

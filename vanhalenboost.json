@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D50090484FD360016083A86",
+  "Name": "van halen boost",
+  "Version": "1.0",
+  "Description": "Van Halen sound solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.478122,
+        0.052178,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.399366,
+        0.622013,
+        0.668344
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.706312,
+        0.720273,
+        0.164535,
+        0.59183,
+        0.718617,
+        0.426405,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.639949,
+        0.5,
+        0.5,
+        0.5,
+        0.568702
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.173845,
+        0.175025
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.321997,
+        0.214346,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.157847,
+        0.630518,
+        0.455482,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

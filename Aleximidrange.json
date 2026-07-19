@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53DA535202299E0015000002",
+  "Name": "Alexi mid range",
+  "Version": "1.0",
+  "Description": "Cob sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.647095,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.735384,
+        0.235424
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.22291,
+        0.678508,
+        0.699235,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.622496,
+        0.537091,
+        0.850882,
+        0.422807,
+        0.688917,
+        0.669123,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.183638,
+        0.636254,
+        0.551563,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

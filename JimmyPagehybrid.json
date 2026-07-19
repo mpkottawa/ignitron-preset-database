@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51DF59BC3026F10016000000",
+  "Name": "Jimmy Page hybrid",
+  "Version": "1.0",
+  "Description": "hybrid page tone with delay for the \"TSRTS version of Dazed and Confused\" and added Phase for Nobody's Fault",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.629764,
+        0.261589,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.259732,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.799599,
+        0.464352,
+        0.585229,
+        0.78098,
+        0.601541
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.511829,
+        0.118359,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.79254,
+        0.18152,
+        0.493633,
+        0.616992,
+        0.444294,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.216961,
+        0.698908,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

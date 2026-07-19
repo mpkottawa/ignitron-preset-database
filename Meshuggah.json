@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "542F49FA61149D000E000002",
+  "Name": "Meshuggah",
+  "Version": "1.0",
+  "Description": "Thall",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.008417,
+        0.4
+      ]
+    },
+    {
+      "Name": "LeadChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.704015,
+        0.6,
+        0.863103,
+        0.7,
+        1,
+        1,
+        0.64
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.433673
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.320725,
+        0.485473,
+        0.381378,
+        0.615609
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.723322,
+        0.636941,
+        0.612695,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

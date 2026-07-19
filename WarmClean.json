@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B66767514789A00133B688A",
+  "Name": "Warm Clean",
+  "Version": "1.0",
+  "Description": "Plini kinda sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1606,
+        0.250946,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.218254,
+        0,
+        0.804609
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.927598,
+        0.340432,
+        0.758425,
+        0.502258,
+        0.592161,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.726709,
+        0.094544,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.598779,
+        0.607451,
+        0.69842,
+        0.523212,
+        0.719442,
+        0.468181,
+        0.500258
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.453949,
+        0.533167,
+        0.19525,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.370989,
+        0.278765,
+        0.309697,
+        0.637082,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

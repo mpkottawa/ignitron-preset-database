@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A198D8923244C048C323B2D",
+  "Name": "Metal rhythm",
+  "Version": "1.0",
+  "Description": "ENGLっぽいやつ。",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.998698,
+        0.738281
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.453124,
+        0
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.778134,
+        0.490625,
+        0.5281,
+        0.467459,
+        0.459944,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.688915,
+        0.441031,
+        0.367923,
+        0.425228,
+        0.496093,
+        0.627183,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.4375,
+        0.329496,
+        0.5,
+        0.5,
+        0.56875,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.227605,
+        0.284183,
+        0.864971,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.159326,
+        0.5,
+        0.35665,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

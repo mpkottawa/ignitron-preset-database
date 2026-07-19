@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "60C0F0F699747A0016E8981C",
+  "Name": "Lucid dream",
+  "Version": "1.0",
+  "Description": "Fontaines D.C. Lucid dream lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.805221,
+        0.841727,
+        1,
+        0.453268
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.580296,
+        0.879583,
+        0.45,
+        0.615886,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.455156,
+        0.810552,
+        0.574082
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.694792,
+        0.656384,
+        0.321343,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

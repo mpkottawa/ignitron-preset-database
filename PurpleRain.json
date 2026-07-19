@@ -1,0 +1,82 @@
+{
+    "PresetNumber": 127,
+    "UUID": "b97036a6-1f07-4d56-8e1b-432b585c017d",
+    "Name": " Purple Rain",
+    "Version": "0.7",
+    "Description": "",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.5666,
+                0.5455
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                0.2044,
+                0.2013
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": true,
+            "Parameters": [
+                0.7649,
+                0,
+                0
+            ]
+        },
+        {
+            "Name": "Twin",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                0.8125,
+                0.6843,
+                0.816,
+                0.5846
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": true,
+            "Parameters": [
+                0.42,
+                0.2872,
+                0.9247,
+                0.8762
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": true,
+            "Parameters": [
+                0.0921,
+                0.2466,
+                0.7363,
+                0.6,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.4066,
+                0.1805,
+                0.5786,
+                0.4079,
+                0.6249,
+                0.3571,
+                0.5
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

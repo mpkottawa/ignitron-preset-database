@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "586336D267DEF4001055D7C1",
+  "Name": "Basic",
+  "Version": "1.0",
+  "Description": "clean amp with chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.49375,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.641558,
+        0.63,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.499175,
+        0.320324,
+        0.622815,
+        0.540179,
+        0.575892
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.845357,
+        0.414342
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.533828,
+        0.499052,
+        0.294512,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.346875,
+        0.340625,
+        0.358443,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

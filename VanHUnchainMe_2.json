@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57F8B6F4F205FE000F8C579A",
+  "Name": "Van H Unchain Me",
+  "Version": "1.0",
+  "Description": "Unchain W/flanger good timing",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.282573,
+        0.44814,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.361485,
+        0.9125,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.535675,
+        1,
+        0.3,
+        0.61875,
+        0.201428,
+        0.94375,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.375012,
+        0.768596,
+        1,
+        0.622456
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.0375,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.143387,
+        0.090911,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.135043,
+        0.6,
+        0.3,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

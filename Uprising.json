@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "541EACE96C0D6B0010000000",
+  "Name": "Uprising",
+  "Version": "1.0",
+  "Description": "Bass preset for muse uprising. Use as effect pedals live.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.472401,
+        0.470982,
+        0.5
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.508818,
+        0.386241,
+        0.666787,
+        0
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": true,
+      "Parameters": [
+        0.4914,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.648732
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.844069,
+        0.608197,
+        0.063433,
+        0,
+        0.611607
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

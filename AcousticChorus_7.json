@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E3D067D41952E00AB6DFB36",
+  "Name": "Acoustic Chorus",
+  "Version": "1.0",
+  "Description": "Ei check out",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.559407,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.644734,
+        0.2,
+        0.675925,
+        0.862168
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.739583,
+        1
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.597538,
+        0.63744,
+        0.766687,
+        0.856771,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.851011,
+        0.80829,
+        0.844303,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.69524,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.124067,
+        0.626953,
+        0.159671,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

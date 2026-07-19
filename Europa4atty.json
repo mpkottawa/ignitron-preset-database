@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56E45D4A2247D40E00D6BB85",
+  "Name": "Europa 4 atty",
+  "Version": "1.0",
+  "Description": "Atty",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.337608,
+        0.565116
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.640624,
+        0.333588,
+        0.397325,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": false,
+      "Parameters": [
+        0.676859,
+        1,
+        0.484395,
+        0.073692,
+        0.255738,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.643495,
+        0.818133,
+        0.749043,
+        0.6642,
+        0.798787
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.059896,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.205729,
+        0.1878,
+        0.495096,
+        0.84101,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.630468,
+        0.841222,
+        0.857877,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

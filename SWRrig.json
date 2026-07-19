@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "563924916BEF1A0E00140DCC",
+  "Name": "SWR rig",
+  "Version": "1.0",
+  "Description": "SWR",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.831184,
+        0.623651,
+        0.606789,
+        0.489583,
+        0.498698,
+        0.665829,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.532688,
+        0.250849,
+        0.7
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.334307,
+        0.326653,
+        0.676234,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.7,
+        0.635196,
+        1,
+        0.677376,
+        0.201783,
+        0.326534
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.603562,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

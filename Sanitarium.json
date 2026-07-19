@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "571E4D63BC187E0E00C73640",
+  "Name": "Sanitarium",
+  "Version": "1.0",
+  "Description": "Metallica \"Welcome Home (Sanitarium)\" clean tone ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.250152,
+        0.460912,
+        0.488563,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.647286,
+        0.717891,
+        0.338446,
+        0.845096,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.64652,
+        0.63125,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.649964,
+        0.287545,
+        0.192773,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

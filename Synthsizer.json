@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D785F2E1BF2620016A0F6B5",
+  "Name": "Synthsizer",
+  "Version": "1.0",
+  "Description": "MarkS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.118241,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.336231,
+        0.5
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.56,
+        0.5,
+        0.91714,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.553849,
+        0.284375,
+        0.365578,
+        0.234375,
+        0.7
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.355732,
+        0.934375,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": true,
+      "Parameters": [
+        0.853869,
+        0.45625,
+        0.156876,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.303986,
+        0.48125,
+        0.223205,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

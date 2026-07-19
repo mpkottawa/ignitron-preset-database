@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55A7A593226C7E0F000E66BB",
+  "Name": "Dist delay",
+  "Version": "1.0",
+  "Description": "Dist delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.743874,
+        1,
+        1,
+        0.695312,
+        0.620067,
+        0.705884,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.164844,
+        0.189774,
+        0.350319
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.277552,
+        0.306379,
+        0.542738,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.604167,
+        0.579167,
+        0.508122,
+        0.31901,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

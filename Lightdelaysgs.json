@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5897F41C377186044150E8FB",
+  "Name": "Light delaysgs",
+  "Version": "1.0",
+  "Description": "Country gospel ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.016849,
+        0.53559,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.453919,
+        0.359579
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.636667,
+        0.549259,
+        0.687067,
+        0.804568,
+        0.688776
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.194927,
+        0.605688,
+        0.282443,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.308879,
+        0.217579,
+        0.12859,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.220125,
+        0.072602,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.618305,
+        0.360419,
+        0.78936,
+        0.591627,
+        0.327239
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

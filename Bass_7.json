@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55A1C83AD89C580F00CB2E17",
+  "Name": "Bass",
+  "Version": "1.0",
+  "Description": "Richie Anthony fake bass ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.611328,
+        0.763905,
+        0.5,
+        0.5,
+        0.5,
+        0.765293,
+        0.825278
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.646326,
+        0.2,
+        0.840831,
+        1
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.522647,
+        0.710339,
+        0.917969
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.770525,
+        1,
+        0.258399,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.189247,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

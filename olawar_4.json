@@ -1,0 +1,84 @@
+{
+  "BPM": 120.0,
+  "Checksum": "33",
+  "Description": "ola war",
+  "Icon": "icon.png",
+  "Name": "o la war",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "Noisegate",
+      "Parameters": [
+        0.2383,
+        0.4637,
+        0.5
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "LA2AComp",
+      "Parameters": [
+        0,
+        0.6944,
+        0.159
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "RectifierOla",
+      "Parameters": [
+        0.4724,
+        0.6766,
+        0.3927,
+        0.3703,
+        0.6792,
+        0.84,
+        0.3538,
+        0.7147
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "GraphicalEQ7",
+      "Parameters": [
+        0.4125,
+        0.4662,
+        0.6558,
+        0.4217,
+        0
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Phaser",
+      "Parameters": [
+        0.2012,
+        0.1548,
+        1,
+        0.5
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "NoisegateKeith",
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "FreeVerb",
+      "Parameters": [
+        0.1592,
+        0.4805,
+        0.2022,
+        0.7
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "54369713A0DFD90015000000",
+  "Version": "0.7"
+}

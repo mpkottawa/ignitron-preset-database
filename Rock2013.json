@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51ACE2D841DB71001C000003",
+  "Name": "Rock 2013",
+  "Version": "1.0",
+  "Description": "Erdzan Aliov",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.120576,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.493218,
+        0.5
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.474961,
+        0.465234,
+        0.4,
+        1,
+        0.490039,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.498447,
+        0.6,
+        0.25,
+        0.379485,
+        1,
+        0.101639
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.250544,
+        0.510998,
+        0.524554,
+        0.776421,
+        0.51956
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.203689,
+        0.282351,
+        0,
+        0.75,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

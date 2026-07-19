@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "586A18E6439D5000C4A61FA0",
+  "Name": "Fat Spacey Clean",
+  "Version": "1.0",
+  "Description": "Modern reverb soaked and chorussed clean sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.325172,
+        0.328037,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.10179,
+        0.617188,
+        0.947971,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.456072,
+        0.834102,
+        0.599158,
+        0.724444,
+        0.586928
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.734119,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.178025,
+        0.895327,
+        0.917604,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.591331,
+        0.667488,
+        0.930575,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

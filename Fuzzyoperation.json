@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53C13636425F7D0014000000",
+  "Name": "Fuzzy operation",
+  "Version": "1.0",
+  "Description": "Old school solo fuzz tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.504364,
+        0,
+        0.614938
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.468646,
+        0.247859,
+        0.769039
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.430275,
+        0.65,
+        0.45,
+        0.133008,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.499441,
+        1,
+        0.318357,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.345969,
+        0.112305,
+        0.702756,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.454655,
+        0.553375,
+        0.684346,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

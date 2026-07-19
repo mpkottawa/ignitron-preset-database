@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "67754D24245ACBDB89C3322C",
+  "Name": "Jazz",
+  "Version": "1.0",
+  "Description": "Jazz",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.356195
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.75
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.623149,
+        0.645573,
+        0.847416,
+        0.268225,
+        0.824055,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.830729,
+        0.071615
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.569991,
+        0.790397,
+        0.664949,
+        0.31701,
+        0.587689
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.249512,
+        0.321166,
+        0.193984,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.249509,
+        0.506872,
+        0.360271,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

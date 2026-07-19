@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5489198A85EEAD0020000000",
+  "Name": "Pretenders 2",
+  "Version": "1.0",
+  "Description": "Pretenders 2 tone. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.554209,
+        0.276583,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.779271
+      ]
+    },
+    {
+      "Name": "LaneyGH50",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.7,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.750495,
+        0.763619
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.490986,
+        0.6,
+        0.320326,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.269665,
+        0.338032,
+        0.34,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.2875,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

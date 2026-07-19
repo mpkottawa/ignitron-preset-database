@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "528328ECBB270B0010000000",
+  "Name": "testament rythem",
+  "Version": "1.0",
+  "Description": "testament",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.770397,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.209257,
+        0.638944,
+        0.750116,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.172494,
+        0.107794,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.638197,
+        0.809354,
+        0.944332,
+        0.533857,
+        0.369835,
+        0.724555,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.731497,
+        0.523809,
+        0.790477,
+        0.430655,
+        0.381101
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.141617,
+        0.275923,
+        0.273924,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.193678,
+        0.866084,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

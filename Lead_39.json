@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A7B876EF06B4C00137276D6",
+  "Name": "Lead",
+  "Version": "1.0",
+  "Description": "Treadplate Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.193616,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.566599,
+        0.6,
+        0.808384,
+        0.613521,
+        0.408003,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.310538,
+        0.332435,
+        0.664648,
+        0.911841,
+        0.433107,
+        0.591187,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.834662,
+        0.823933,
+        0.785195,
+        0.450241
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.248736,
+        0.373067,
+        0.547445,
+        0.826347,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.199219,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.322651,
+        0.543555,
+        0.45309,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

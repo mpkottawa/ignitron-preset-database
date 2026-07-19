@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5FA47B78CECC1A00165DD5B4",
+  "Name": "Rammstein",
+  "Version": "1.0",
+  "Description": "Rammstein",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.561357,
+        0.098524,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.378828,
+        0.240054
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.708956,
+        0.887167,
+        0.165794,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.589203,
+        0.606548,
+        0.749548,
+        0.543259,
+        0.599344
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.16465,
+        0.26363,
+        0.225179,
+        0.25,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.258866,
+        0.387793,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CA059DF44E680015000002",
+  "Name": "Morbid Angel",
+  "Version": "1.0",
+  "Description": "Heretic tone, kind of...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LIVE.ISPDecimator",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "LIVE.CompRack",
+      "IsOn": true,
+      "Parameters": [
+        0.002,
+        0.63,
+        0.28,
+        0.55,
+        0.5,
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "LIVE.OverdrivePro",
+      "IsOn": true,
+      "Parameters": [
+        0.619219,
+        0.510937,
+        0.49625,
+        0.58375,
+        1
+      ]
+    },
+    {
+      "Name": "LIVE.Delay",
+      "IsOn": true,
+      "Parameters": [
+        0.021719,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.530971,
+        0.318829,
+        0.393555,
+        0.687425,
+        0.61,
+        0.648806
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.338829,
+        0.233555,
+        0.687425,
+        0.69,
+        0.628806
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

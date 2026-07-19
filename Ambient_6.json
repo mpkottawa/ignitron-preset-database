@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "588ED587971439024FABF0EB",
+  "Name": "Ambient",
+  "Version": "1.0",
+  "Description": "Preset i use for ambient swells. Play a chord or note and use a volume pedal or your knob to swell it in!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.325172,
+        0.328037,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.633875,
+        0.474746,
+        1,
+        0.206945
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.625843,
+        0.4,
+        0.606802,
+        0.383819
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.858134,
+        0.669154,
+        0.475447,
+        0.673611,
+        0.368613
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.70357,
+        0.6,
+        0.275485,
+        0.621248,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.890625,
+        0.479908,
+        0.675876,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

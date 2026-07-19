@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "579431947703430E00B42692",
+  "Name": "Solo Distorsión",
+  "Version": "1.0",
+  "Description": "123",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.676249,
+        0.494191
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.412591,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.555004,
+        0.554785,
+        0.404397,
+        0.366922,
+        0.411337,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.482297,
+        0.338578,
+        0.695784,
+        0.677718,
+        0.670483
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.283904,
+        0.134896,
+        1,
+        0.625619
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.552823,
+        0.3679,
+        0.314961,
+        0.620903,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.28125,
+        0.826515,
+        0.820198,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

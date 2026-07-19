@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53416332A3E2490012000000",
+  "Name": "Marshall Lead 2",
+  "Version": "1.0",
+  "Description": "lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.018165,
+        0.026413,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.427377,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.314517,
+        0.548814,
+        0.662998,
+        0.460259,
+        0.682404,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.745455,
+        0.690908,
+        0.581818,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.321034,
+        0.383018,
+        0.537453,
+        0.498393,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.35683,
+        0.5904,
+        0.40421,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

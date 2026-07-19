@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5432D699680D140014000000",
+  "Name": "OHEM RYTHM",
+  "Version": "1.0",
+  "Description": "Rythm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.64403,
+        0.561924,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.199477,
+        0.380995,
+        0.468113,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.667708,
+        0.440703,
+        0.255485,
+        0.265067,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.529948,
+        0.537055,
+        0.5,
+        0.604746,
+        0.364517,
+        0.5,
+        0.592448
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.589859,
+        0.620686,
+        0.790252,
+        0.739703,
+        0.550243
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.650525,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

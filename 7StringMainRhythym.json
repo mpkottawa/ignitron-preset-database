@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5320D4804254520011000000",
+  "Name": "7StringMainRhythym",
+  "Version": "1.0",
+  "Description": "Heavy Purr",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.71824,
+        0.842517
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.290536,
+        0.651932,
+        0.812828,
+        0.614375,
+        0.555664,
+        0.523479,
+        0.710031
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.77409,
+        0.594719,
+        0.283561,
+        0.6944,
+        0.66648,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.618182,
+        0.377272,
+        0.545454,
+        0.681818,
+        0.586364
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

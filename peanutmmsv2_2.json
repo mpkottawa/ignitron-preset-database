@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E330EB65D6230009000000",
+  "Name": "peanut m&ms v2",
+  "Version": "1.0",
+  "Description": "it's awesome, period",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.651221,
+        0.313017,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.517834,
+        0.962351,
+        0.86312,
+        0.113989,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.105326,
+        0.730371,
+        0.6,
+        1,
+        0.223001
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.35
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.584392,
+        0.492533,
+        0.648377,
+        0.864692,
+        0.54797
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

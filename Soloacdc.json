@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "579F04D07A2B020E00E225A7",
+  "Name": "Solo acdc",
+  "Version": "1.0",
+  "Description": "Solo acdc",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.858861,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.993286,
+        0.552864,
+        0.60417,
+        0.309896,
+        0.861545,
+        0.697499,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.284412,
+        0.390625,
+        0.295822,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.451565,
+        0.504713,
+        0.499819,
+        0.49957,
+        0.537627
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.672953,
+        0.029297,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.325261,
+        0.489276,
+        0.451563,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.290119,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

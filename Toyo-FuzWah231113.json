@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52904D6996BE580014000002",
+  "Name": "Toyo - Fuz&Wah/231113",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.077192,
+        0.049694,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.854599,
+        0.65492
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.850415,
+        0.858374,
+        0.693827,
+        0.074921,
+        0.840138,
+        0.467185,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.536259,
+        0.561904,
+        0.389882,
+        0.515477,
+        0.600446
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.329848,
+        0.260304,
+        0.104985
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.280662,
+        0.514408,
+        0.345681,
+        0.366492,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.2917,
+        0.588319,
+        0.27617,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

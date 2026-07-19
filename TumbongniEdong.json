@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52EF0FEF270867001A000000",
+  "Name": "Tumbong ni Edong",
+  "Version": "1.0",
+  "Description": "ENGL rhythm.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.299805,
+        0.304688,
+        0.35
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.696555
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.298506,
+        0.548146,
+        0.798986
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.703108,
+        0.601953,
+        0.299235,
+        0.700586,
+        0.794208,
+        0.5992,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.50625,
+        0.20332,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.152409,
+        0.205913,
+        0.332873,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.151643,
+        0.597987,
+        0.202351,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

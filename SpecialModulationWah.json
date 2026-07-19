@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531AB042A806500014000000",
+  "Name": "Special Modulation Wah",
+  "Version": "1.0",
+  "Description": "Clean phase+auto Wah+octave",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.260098,
+        0.518444,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.605469,
+        0.906086
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.453182,
+        0.71875,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.810547,
+        0.144851,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.352329,
+        0.673828,
+        0.619141,
+        0.591797,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.680078,
+        0.617045,
+        0.965879,
+        0.363972,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.323032,
+        0.572266,
+        0.658455,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

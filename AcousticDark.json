@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "541B16E8ABE2D70014000002",
+  "Name": "Acoustic Dark",
+  "Version": "1.0",
+  "Description": "Obscure and deep. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.28263,
+        0.169979,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.421202,
+        0.250998,
+        0.384953,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.625984,
+        0.770573,
+        0.592978,
+        0.705722,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.640451,
+        0.569875,
+        0.775353,
+        0.637214,
+        0.627911
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.286385,
+        0.2,
+        0.289786,
+        0.584595
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.307691,
+        0.563857,
+        0.337953,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

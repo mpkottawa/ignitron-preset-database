@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F143599840B2000E000002",
+  "Name": "Meshuggah Tone",
+  "Version": "1.0",
+  "Description": "Meshuggah like sound, best for 8 string F#",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.771654,
+        0.786364,
+        0.536564
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.492533,
+        0.390265,
+        0.892578,
+        0.658745,
+        0.509721,
+        0.84708
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.812946,
+        0.372768,
+        0.535714
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.147436,
+        0.888552,
+        0.433379,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.321461,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.8,
+        0.800976,
+        0,
+        0.205384,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

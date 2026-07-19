@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "536DF001EDD8850014000000",
+  "Name": "SiG test",
+  "Version": "1.0",
+  "Description": "test desu!!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.723503
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.222727,
+        0.5,
+        0.75,
+        0.518182,
+        0.572727
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.15088,
+        1,
+        0.848398
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.796997,
+        0.214925,
+        0.4
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.208072,
+        0.799695,
+        0.7,
+        0.7,
+        0.880021,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.2529,
+        0.3774,
+        0.738037,
+        0.811746,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.5,
+        0.5,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

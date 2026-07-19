@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53C9BA05E62F180015000004",
+  "Name": "I Saw Her Standing There",
+  "Version": "1.0",
+  "Description": "Noriaki",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.1375,
+        0.297292,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.294317,
+        0.817063
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.236072,
+        0.133635,
+        0.473248,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.922765,
+        0.5675,
+        0.6,
+        0.458398,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.319048,
+        0.5,
+        0.671429,
+        0.309524
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.067031,
+        0.062383,
+        0.150308,
+        0.34,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

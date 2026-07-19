@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "533DD777174FE40012000002",
+  "Name": "BB Chung King BJ",
+  "Version": "1.0",
+  "Description": "J",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.799352,
+        0.506428,
+        0.502197,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.670927,
+        0.812111,
+        0.6,
+        0.825286,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.53824,
+        0.544643,
+        0.507631,
+        0.816964,
+        0.557222
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.35477,
+        0.362404,
+        0.623744,
+        0.631608,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.382736,
+        0.5,
+        0.022373,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

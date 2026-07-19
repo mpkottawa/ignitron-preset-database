@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A2D8F823FC78000A000002",
+  "Name": "Black, no sugar",
+  "Version": "1.0",
+  "Description": "Hit the Red Comp for sweetness",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.706249,
+        0.610299,
+        0.95547,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.363153,
+        0.594623
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.371188,
+        0.6,
+        0.546913,
+        0.649219,
+        0.394825,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.523312,
+        0.537946,
+        0.604911,
+        0.330358,
+        0.417411
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.194946,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.334789,
+        0.268998,
+        0.658871,
+        0.585041,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.224411,
+        0.677426,
+        0.142093,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

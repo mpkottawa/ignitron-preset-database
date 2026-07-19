@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A7F3A391B20B001A000002",
+  "Name": "Freak Phaser korn",
+  "Version": "1.0",
+  "Description": "effect behind guitars",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.73425,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.614665,
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.311295,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.502809,
+        0.409745,
+        0.650578,
+        0.229131,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.102271,
+        0.68552,
+        0.000183,
+        0.137727
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.379865,
+        0.351265,
+        0.511877,
+        0.12518,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        1,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5788E9769271DB0E0072CAAA",
+  "Name": "Nice Acustic",
+  "Version": "1.0",
+  "Description": "Steel",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.146247,
+        0.273639,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.879092,
+        0.425006,
+        0.477484,
+        0.686544,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.566815,
+        0.605527,
+        0.733688,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.122386,
+        0.096047,
+        0.676398,
+        0.835315
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.089182,
+        0.119641,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.103734,
+        0.655548,
+        0.147294,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

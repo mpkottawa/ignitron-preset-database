@@ -1,0 +1,71 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58DFAF22F940F80010B00619",
+  "Name": "Matte Kudasai",
+  "Version": "1.0",
+  "Description": "Matte Kudasai by King Crimson( Slide Guitar)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.811523,
+        0.704834
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.229025,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.362723,
+        0.687167,
+        0.763534,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.523649,
+        0.354617,
+        0.31155,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.259321,
+        0.857084,
+        0.383031,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.85408,
+        0.201531,
+        0.699069,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

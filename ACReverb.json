@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "600284952C5AA30016DF2E9D",
+  "Name": "AC Reverb",
+  "Version": "1.0",
+  "Description": "Acoustic Tone Enhancer",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.513998
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        1,
+        0.002409,
+        0.621773,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.604202,
+        0.702761,
+        0.760114,
+        0.491717,
+        0.748456,
+        0.229949,
+        0.704129
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.691851,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.243725,
+        0.2,
+        0.609913,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.514063,
+        0.096649,
+        0,
+        0.613178,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

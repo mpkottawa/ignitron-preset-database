@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "574426447F28340E0093CA3E",
+  "Name": "RR CTreadplate",
+  "Version": "1.0",
+  "Description": "Get on board!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.222656,
+        0.817673,
+        0
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.566309,
+        0.167745,
+        0.172153,
+        0.663053,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.703459,
+        0.530391,
+        0.813438,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.139261,
+        0.485982,
+        0.86312,
+        0.047583,
+        0.832812,
+        0.918668,
+        1
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.647029,
+        0.811606,
+        0.80459
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.43847,
+        0.184896,
+        0.279336,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

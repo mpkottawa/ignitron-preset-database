@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "65A326CC22F76AEC3F10624D",
+  "Name": "Bluesharp Acoustic multihead RVB",
+  "Version": "1.0",
+  "Description": "Bluesharp with sE HB52",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.297304,
+        0.503866,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.413324,
+        0.48,
+        0.288003,
+        0.6
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.587086,
+        0.4,
+        0.619531,
+        0.404768,
+        0.755693,
+        0.005
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.544462,
+        0.637771,
+        0.322071,
+        0.415015,
+        0.729598,
+        0.464812,
+        0.404993
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.298958,
+        0.29375,
+        0.504427
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.066195,
+        0.318069,
+        0.080078,
+        0.34,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.040039,
+        0.131445,
+        0.137663,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

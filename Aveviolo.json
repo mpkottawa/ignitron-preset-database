@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AD6D5C9508F600013860F0D",
+  "Name": "Ave violão",
+  "Version": "1.0",
+  "Description": "Enveloped for Ave Violão song",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.471571,
+        0.378768,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.235369,
+        0.774809,
+        0.848601,
+        0.889313,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.611742
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.56,
+        0.6,
+        0.4,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.508854,
+        0.6,
+        0.399479,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.498177,
+        0.797917,
+        0.392969,
+        0.833608,
+        0.549742,
+        0.775903,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.390052,
+        0.306646,
+        0.680729,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

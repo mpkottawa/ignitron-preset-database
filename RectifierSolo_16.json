@@ -1,0 +1,83 @@
+{
+  "BPM": 120.0,
+  "Checksum": "33",
+  "Description": "A",
+  "Icon": "icon.png",
+  "Name": "Rectifier Solo",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "Noisegate",
+      "Parameters": [
+        0.5455,
+        0.5695,
+        0.5
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Compressor",
+      "Parameters": [
+        0.3788,
+        0.3543
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Rectifier",
+      "Parameters": [
+        0.4034,
+        0.7,
+        0.5975,
+        0.3958,
+        0.6958,
+        0.7027,
+        1
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "GraphicalEQ7",
+      "Parameters": [
+        0.722,
+        0.4286,
+        0.4643,
+        0.5402,
+        0.4866
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "DelayMono",
+      "Parameters": [
+        0.2042,
+        0,
+        0.5512,
+        0.7,
+        1
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Tremolo",
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "FreeVerb",
+      "Parameters": [
+        0.2223,
+        0.627,
+        0.1597,
+        0.4
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "5F2096176BD1DA0016A03FC4",
+  "Version": "0.7"
+}

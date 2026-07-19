@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AF03BBBEC21380013D1F2C9",
+  "Name": "Turning Tide",
+  "Version": "1.0",
+  "Description": "Mobility",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.496936,
+        0.506908,
+        0.434311,
+        0.685246,
+        0.557398
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.728916,
+        0.537565,
+        0.637691,
+        0.288504,
+        0.69121,
+        0.526758,
+        0.535537,
+        0.727157
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.609115,
+        0.735172,
+        0.182292,
+        0.486235
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.073135,
+        0.478906,
+        0.370416,
+        0.4,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

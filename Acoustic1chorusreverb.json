@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "573B89BBAA21440E00555499",
+  "Name": "Acoustic 1 chorus reverb",
+  "Version": "1.0",
+  "Description": "Acoustic preamp with chorus and reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.234375,
+        0.638071,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.187854,
+        0.13125,
+        0.296506,
+        0.489676
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.511429,
+        0.543254,
+        0.583278,
+        0.424057,
+        0.540625,
+        0.6253,
+        0.750418
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.589838,
+        0.458144,
+        0.596875,
+        0.516237,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.615625
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.269336,
+        0.173298,
+        0.068423,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.01875,
+        0.519875,
+        0.192867,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

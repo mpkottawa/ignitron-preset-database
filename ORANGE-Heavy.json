@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CAA3FBBC3CDEF00142EEBBB",
+  "Name": "ORANGE - Heavy",
+  "Version": "1.0",
+  "Description": "TPC - ORANGE - Heavy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.137617,
+        1,
+        1,
+        0.604313
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.714094,
+        0.582027,
+        0.62207
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.727864,
+        0.658789,
+        0.6,
+        0.88125,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.320025,
+        0.324854,
+        0.491432,
+        0.821869,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.767857,
+        0,
+        0,
+        0.930804,
+        0.885447
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.758929,
+        0,
+        0,
+        0.941964,
+        0.600285
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

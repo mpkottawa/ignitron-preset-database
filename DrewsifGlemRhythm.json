@@ -1,0 +1,73 @@
+{
+  "PresetNumber": 127,
+  "UUID": "547A9A206742FC0019000002",
+  "Name": "Drewsif Glem Rhythm",
+  "Version": "1.0",
+  "Description": "Hey hey! Here's the Rhythm guitar tone I used in the Dark Horse cover video, based (loosely) on the German Fireball. Using the Metal Signature effects pack for the fantastic noise gate, and the Protone Screamer!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.354641,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.933594,
+        0.735596,
+        0.700001
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.405491,
+        0.578762,
+        0.866765,
+        0.556039,
+        0.796153,
+        0.664065,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.408255,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.581445,
+        0.659077,
+        0.076076,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.300592,
+        1,
+        1,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

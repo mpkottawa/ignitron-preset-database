@@ -1,0 +1,70 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530BB36CEDAC81000D000002",
+  "Name": "Acoustic Guitar FSM",
+  "Version": "1.0",
+  "Description": "preset for Acoustic Guitar (no amp)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.841271
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.605902,
+        0.377231,
+        0.540179,
+        0.497768,
+        0.758928
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.278956,
+        0.293627,
+        0.671287,
+        0.50129,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.549083,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.355101,
+        0.679584,
+        1,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

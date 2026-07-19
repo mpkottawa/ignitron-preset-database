@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5239FB6F6E596D000F000000",
+  "Name": "MQ66 Crunch- 1A",
+  "Version": "1.0",
+  "Description": "Crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.024684,
+        0.014185,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.325687
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.528406,
+        0.612731,
+        0.403124,
+        0.496702,
+        0.495194,
+        0.611263,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.514069,
+        0.660389,
+        0.658008,
+        0.374676,
+        0.553571
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.083254,
+        0.2,
+        0.7,
+        0.583049
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.025799,
+        0.480792,
+        0.235932,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.067304,
+        0,
+        0.166296,
+        0.943892,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

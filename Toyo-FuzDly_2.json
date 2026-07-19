@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FF5D5EC88E2A0017000000",
+  "Name": "Toyo - Fuz&Dly",
+  "Version": "1.0",
+  "Description": "guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.077844,
+        0.047741,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.854599,
+        0.502974
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.850415,
+        0.858374,
+        0.693827,
+        0.074921,
+        0.840138,
+        0.467185,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.536259,
+        0.561904,
+        0.389882,
+        0.515477,
+        0.515625
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.505927,
+        0.362215,
+        0.65963,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.255459,
+        0.674989,
+        0.312054,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

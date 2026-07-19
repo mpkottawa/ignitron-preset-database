@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A89EA3E821AF00AE000000",
+  "Name": "Uber Metal Rythm",
+  "Version": "1.0",
+  "Description": "Blow everyone away with this face melting über tight  metal monster!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.175781,
+        0.549028,
+        0.32065,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.576953,
+        0.6,
+        0.6,
+        0.4,
+        0.847461,
+        0.680463
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.512644,
+        0.916848,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.681122,
+        0.339286,
+        0.846939,
+        0.382016,
+        0.372449
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.071566,
+        0.281641,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.018945,
+        0.344056,
+        0.198592
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.127018,
+        0.757812,
+        0.093534,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

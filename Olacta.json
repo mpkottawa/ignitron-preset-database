@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "554553551F48FB000F000000",
+  "Name": "Olacta",
+  "Version": "1.0",
+  "Description": "Pared down bulb lead with octave. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.842773,
+        0.872446
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.357143,
+        0.497023,
+        0.700893,
+        0.573958,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.492871,
+        0.911458,
+        0.65
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.51277,
+        0.869792,
+        0.519221,
+        0.489074,
+        0.504687,
+        0.6472,
+        0.224609,
+        0.727865
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.498136,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.386255,
+        0.131842,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.825852,
+        0.15643,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

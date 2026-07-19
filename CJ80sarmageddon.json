@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C7E4EFDC8F6001C000002",
+  "Name": "CJ 80s armageddon",
+  "Version": "1.0",
+  "Description": "Sound of the 80s",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.661939,
+        0.114219,
+        0.65
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.635738,
+        0.614942,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.172413,
+        0.506911,
+        0.484766,
+        0
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.253976,
+        0.526595,
+        1,
+        0.333648,
+        0.839894,
+        0.718093
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.64762,
+        0.52551,
+        0.676191,
+        0.481633,
+        0.513181
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.493436,
+        0.421102,
+        0.27874,
+        0.370824,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FAD83D343814000D000000",
+  "Name": "Robben Ford",
+  "Version": "1.0",
+  "Description": "dirty Robben style",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.172917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.360119,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.538095,
+        0.714286,
+        0.871428,
+        0.628571,
+        0.5
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.631214,
+        0.487153,
+        0.535634,
+        0.62725,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.22178,
+        0.228785,
+        0.239842,
+        0.049099,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.240581,
+        0.358662,
+        0.123578,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

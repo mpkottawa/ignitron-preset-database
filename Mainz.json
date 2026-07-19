@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "538CFC29864C23001B000000",
+  "Name": "Mainz",
+  "Version": "1.0",
+  "Description": "mAin",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.423408,
+        0.899668,
+        0.414068,
+        0.803409,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.005443,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.302018,
+        0.537316,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.643359,
+        0.569691,
+        0.802231,
+        0.799614,
+        0.7,
+        0.601412,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.653978,
+        0.613041,
+        0.709146,
+        0.608522,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.460901,
+        0.333902,
+        0.634702,
+        0.4,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

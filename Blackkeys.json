@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "556490BB4BC5CC0017000006",
+  "Name": "Black keys",
+  "Version": "1.0",
+  "Description": "Dan Auerbach, \"Ten Cent Pistol\" tone best with bridge humbucker",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.220252,
+        0.023153,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.359604,
+        1,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.285913,
+        0.194494,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.603627
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.237133,
+        0.318873,
+        1,
+        0.225945,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

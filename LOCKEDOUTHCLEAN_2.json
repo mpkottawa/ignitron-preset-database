@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "520EC11DE998EC000F000000",
+  "Name": "LOCKED OUT H CLEAN",
+  "Version": "1.0",
+  "Description": "ricarteaga",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.511855,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.901694,
+        0.486367
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.051704,
+        0.064885,
+        0.638554,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.110382,
+        0.981997,
+        0.293941,
+        0.3
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.266435,
+        0.170231,
+        0.502161,
+        0.483079
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.555804,
+        0.622768,
+        0.5,
+        0.332589,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

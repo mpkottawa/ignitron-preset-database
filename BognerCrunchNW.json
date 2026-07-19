@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521A08C331F5200012000004",
+  "Name": "Bogner Crunch NW",
+  "Version": "1.0",
+  "Description": "Roll back the volume on the guitar for an almost clean sound, or add the Booster for some extra dirt. Great rock or blues sound.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.813214
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.817383,
+        0.897266,
+        0.824588,
+        0.6,
+        0.93457,
+        0.573047,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.473759,
+        0.389177,
+        0.722512,
+        0.368182,
+        0.527516
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0.311856,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.470726,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.26273,
+        0.830873,
+        0.760417,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

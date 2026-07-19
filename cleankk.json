@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F6594F9F0590001C000000",
+  "Name": "clean kk",
+  "Version": "1.0",
+  "Description": "clean kk",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.707135,
+        0.761208,
+        0.4
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.203344,
+        0.6,
+        0.4,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.48712,
+        0.303772,
+        0.643512,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.512882,
+        0.337662,
+        0.662013,
+        0.490179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204294,
+        0.323243,
+        0.301691,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.393229,
+        0.5,
+        0.479167,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

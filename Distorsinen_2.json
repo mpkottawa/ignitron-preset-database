@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A15DE9F32A4D000136A13C3",
+  "Name": "Distorsión en",
+  "Version": "1.0",
+  "Description": "Dedicado ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.842773,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.756696,
+        0.506696,
+        0.247768,
+        0.658482
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.624438,
+        0.276875,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.726356,
+        0.151663,
+        1
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.383315,
+        0.685251,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.34859,
+        0.558201,
+        0.901665,
+        0.756373,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

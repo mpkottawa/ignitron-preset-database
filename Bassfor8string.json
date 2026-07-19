@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "555A6966DADF9F001A000002",
+  "Name": "Bass for 8 string",
+  "Version": "1.0",
+  "Description": "Bass tone for 8 string guitar.  E tuned sounds massive. Tweak to you liking.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.116667,
+        0.154167,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.937769,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.463262,
+        0.53014,
+        0.480612,
+        0.46817
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.403114,
+        0.08639,
+        0.500647,
+        0.663073,
+        0.488605,
+        0.502026,
+        0.786484
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.099609,
+        0.253501,
+        0.665914,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.242671,
+        0.628906,
+        0.33392,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

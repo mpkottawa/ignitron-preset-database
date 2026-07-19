@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "529CBDAC96EB72000E000000",
+  "Name": "zk801",
+  "Version": "1.0",
+  "Description": "JCM800",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.604993,
+        0.646851,
+        0.496629,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.54287,
+        0.331175,
+        0.952465,
+        0.564034,
+        0.772184,
+        0.69997,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.270721,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.11623,
+        0.146184,
+        0.398193,
+        0.575684,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.250868,
+        0.325864,
+        0.558379,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

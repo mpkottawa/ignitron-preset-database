@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "538C29AA80FB360009000002",
+  "Name": "Give clean",
+  "Version": "1.0",
+  "Description": "clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.456393,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.990234,
+        0.217059,
+        0.376277,
+        0.419018,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.716338,
+        0.355364,
+        0.691213
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.54141,
+        0.703974,
+        0.543652
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.650781,
+        0.72287,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.528987,
+        0.710251,
+        0.773924,
+        0.44864
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.541224,
+        0.055485,
+        0.910304,
+        0.432579,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

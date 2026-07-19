@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53CB79E22E5ECE001B000000",
+  "Name": "Emperor tone",
+  "Version": "1.0",
+  "Description": "Black Metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.438114,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        0.495944,
+        1,
+        0.350607
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.805469,
+        0.6,
+        1,
+        0.2,
+        0.832593,
+        0.542108,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.522727,
+        0.420995,
+        0.470239,
+        0.639666,
+        0.709334
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.132422,
+        0.626953,
+        0.062015,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

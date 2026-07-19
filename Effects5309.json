@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "560429094E1A660F00020226",
+  "Name": "Effects 5309",
+  "Version": "1.0",
+  "Description": "Backup test",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.808984
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.704958,
+        0.540544,
+        0.132812,
+        0.12754
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.802946,
+        0.723056,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.005001,
+        0.5
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.66,
+        0.084241,
+        0.861235,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.769916,
+        0.339718,
+        0.619906,
+        0.6,
+        0.433333,
+        0.455,
+        0.37829
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

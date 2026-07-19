@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58315558293BD10010E39C2D",
+  "Name": "flange chorus",
+  "Version": "1.0",
+  "Description": "Good",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.280931,
+        0.781086,
+        0.683284,
+        0.436411,
+        0.677615
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.773512,
+        0.6,
+        0.4,
+        0.6,
+        0.7,
+        0.451563
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.286233,
+        0.014323,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.365234,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

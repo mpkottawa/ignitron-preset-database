@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5432DC0C5C5AED000E000002",
+  "Name": "Beer Tutbras",
+  "Version": "1.0",
+  "Description": "Gnarly",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.723809,
+        0.729204,
+        0.315793,
+        0.689407,
+        0.115431,
+        0.73455,
+        0.5
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.600652,
+        0.601557,
+        0.397377,
+        0.30068,
+        0.703597,
+        0.497796
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.600118,
+        0.798024
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.497798,
+        0.504167,
+        0.695094,
+        0.604167,
+        0.400459
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

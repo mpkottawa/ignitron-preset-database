@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C7A475E72D6B001B000004",
+  "Name": "AC Lead",
+  "Version": "1.0",
+  "Description": "This preset was made for be brave's leads. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.95944,
+        0.39007
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.464237,
+        0.514483,
+        0.380301,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.533333,
+        0.590477,
+        0.409523,
+        0,
+        0.519048
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.27395,
+        0.331283,
+        0.465294,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.192381,
+        0.238131,
+        0.176595,
+        0.4
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.76319,
+        0.550559,
+        1,
+        0.641204,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

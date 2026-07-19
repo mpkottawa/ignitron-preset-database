@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "549C5A3916B1180013000008",
+  "Name": "Southern Djentleman",
+  "Version": "1.0",
+  "Description": "Prog metal/djent rhythm tone similar to bulb rhythm but meaner sounding ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.226755,
+        0.627264,
+        0.92588,
+        0.718465,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.451563,
+        0.487397,
+        0.85468,
+        0.323851,
+        0.876728,
+        0.451331,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.280096,
+        0.253501,
+        0.665914,
+        0.346537,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.358627,
+        0.5125,
+        0.5,
+        0.346875,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

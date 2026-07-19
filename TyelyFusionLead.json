@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B95F79A8DA10200135C733F",
+  "Name": "Tyely Fusion Lead",
+  "Version": "1.0",
+  "Description": "I hope you enjoy it",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.523878,
+        0.666535,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.000783,
+        0.47359,
+        0.616524
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.770464,
+        0.5,
+        0.739468
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.455718,
+        0.436433,
+        0.524551,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.506378,
+        0.102941,
+        0.457718,
+        0.75423,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.096061,
+        0.500819,
+        0.051884,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

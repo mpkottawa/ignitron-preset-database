@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D69DE903726C000E000000",
+  "Name": "TMT;rect;test001",
+  "Version": "1.0",
+  "Description": "rectifier test",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.597321,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.381682,
+        0.699071,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.503223,
+        0.544643,
+        0.489118,
+        0.526015,
+        0.486607
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.866254,
+        0.618028,
+        0.596815,
+        0.665269,
+        0.622305,
+        0.830461
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.23986,
+        0.28344,
+        0.418701,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

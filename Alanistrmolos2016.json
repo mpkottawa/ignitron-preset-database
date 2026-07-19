@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5708E4723AFF5D0E00248974",
+  "Name": "Alanis trémolos 2016",
+  "Version": "1.0",
+  "Description": "Lipi Alanis trémolos 1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.265107,
+        0.321055,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.376191,
+        0.47619,
+        0.657143,
+        0.409524,
+        0.954082
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.996093,
+        0.847656
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.6,
+        0.833013
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.048177,
+        0.6,
+        0.648096,
+        1,
+        0.998698,
+        0.618006,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.631518,
+        1,
+        0.764928
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.731466,
+        0.439544,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

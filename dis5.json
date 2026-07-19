@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52AC9EC630BECF000B000000",
+  "Name": "dis 5",
+  "Version": "1.0",
+  "Description": "Rock tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.512882,
+        0.887662,
+        0.862013,
+        0.594724,
+        0.486607
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.773374,
+        0.816692,
+        0.640906,
+        0.573719,
+        0.539407,
+        0.776648,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.477113,
+        0.677452,
+        0.6939,
+        0.673539,
+        0.470999,
+        0.501761,
+        0.489437
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.165803,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.123703,
+        0.485893,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.323337,
+        0,
+        0.182745,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

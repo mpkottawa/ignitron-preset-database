@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B68FA9BEFEB1001C000004",
+  "Name": "KoRn early '10s",
+  "Version": "1.0",
+  "Description": "2010 era",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.692603,
+        0.239399,
+        0.520824,
+        0.538565,
+        0.605747,
+        0.378587,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.529818,
+        0.482144,
+        0.308035,
+        0.120536,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.309059,
+        0.59631,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.449365,
+        0.3343,
+        0.134339,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.561657,
+        0.605587,
+        0.222846
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": false,
+      "Parameters": [
+        0.216688,
+        0.552571,
+        0.6,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

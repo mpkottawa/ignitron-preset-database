@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58BFD649EFDC250010CC722F",
+  "Name": "Dual rectif",
+  "Version": "1.0",
+  "Description": "Mesa boogie ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.228567,
+        0.21825,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.471135,
+        0.335022,
+        0.772219,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.882557,
+        0.714778,
+        0.71202,
+        0.556765,
+        0.588246,
+        0.724669,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.723169,
+        0.509722,
+        0.486607
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0,
+        0.096354
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.585896,
+        0.390933,
+        0.053734,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.233091,
+        0.161953,
+        0.131617,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

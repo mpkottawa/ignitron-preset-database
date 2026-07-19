@@ -1,0 +1,92 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D9CC17E50D0C0014000000",
+  "Name": "Consume Obey Die Lead",
+  "Version": "1.0",
+  "Description": "Hi Gain Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.436018,
+        0.289514,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.842773,
+        0.829834
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.547619,
+        0.61116,
+        0.879464,
+        0.741369,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.728916,
+        0.632617,
+        1,
+        0.341889,
+        0.69121,
+        0.714128,
+        0.224609,
+        0.727157
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.339749,
+        0.439342,
+        0.572539,
+        0.913969,
+        1,
+        0.436584
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.868749,
+        0.989583,
+        1,
+        0.900331,
+        1,
+        0.795628,
+        0.5
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5836AEBB347EFD00100325B3",
+  "Name": "Rook djent",
+  "Version": "1.0",
+  "Description": "Low Metal Djent Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.450084,
+        0.365372,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.693186
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.392969,
+        0.795556,
+        0.436291
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.772917,
+        0.67096,
+        0.667084,
+        0.428603,
+        0.762491,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.710597,
+        0.537453,
+        0.775949,
+        0.579028,
+        0.694643,
+        0.472365,
+        0.5272
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.256808,
+        0.5,
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.178067,
+        0.479852,
+        0.189236,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

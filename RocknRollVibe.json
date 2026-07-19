@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55202D9AFF54190017000017",
+  "Name": "Rock'n'Roll Vibe",
+  "Version": "1.0",
+  "Description": "Reminds me to Chuck Berry",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.457385,
+        0.486852,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.921429,
+        0.557734,
+        0.448701,
+        0.700226
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.302974,
+        0.803693,
+        0.696272,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.064022,
+        0.215168,
+        0.691797,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.030868,
+        0.990582,
+        0.005015,
+        0.4
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.741792,
+        0.7,
+        0.4,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

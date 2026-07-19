@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5492009A6D1054000E000008",
+  "Name": "Get Away",
+  "Version": "1.0",
+  "Description": "Get Away - Amp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.658475,
+        0.643175,
+        0.5,
+        0.428571,
+        0.538415
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.105267,
+        0.579492,
+        0.737305
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.430427,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.033535,
+        1,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.319489,
+        0.307312,
+        0.538064,
+        0.34,
+        1
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.459266,
+        0.369066,
+        0.736719,
+        0.4,
+        0.500262
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

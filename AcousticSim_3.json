@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56B95A78451C820E009A04D4",
+  "Name": "Acoustic Sim",
+  "Version": "1.0",
+  "Description": "Sounds good with strat. Just make sure to use neck pup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.134138,
+        0.171413,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.304688,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.932292,
+        0.808594,
+        0.505208,
+        0.550045,
+        0.803385
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.373438,
+        0.532678,
+        0.6,
+        0.573958,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.286804,
+        0,
+        0.396106,
+        0.8
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.312705,
+        0.061198,
+        0.525781,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.292968,
+        0.5,
+        0.390625,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E1F8FF543EFB90016D32333",
+  "Name": "DOUBLE DELAY 400+800",
+  "Version": "1.0",
+  "Description": "Just for fun",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.579167,
+        0.85
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.4,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.070181,
+        0.211174,
+        0.65
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.356148,
+        0.250126,
+        0.66586,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.883854,
+        0.492708,
+        0.602752,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.247396,
+        0.333333,
+        0.359298,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

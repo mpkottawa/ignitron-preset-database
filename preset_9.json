@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BC49CEB3CC45000122A6CED",
+  "Name": "光辉岁月—箱琴模拟",
+  "Version": "1.0",
+  "Description": "光辉岁月",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.280513,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.412488,
+        0.514519,
+        0.644102
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.127555,
+        0.75679,
+        0.672159,
+        0.516326,
+        0.635579,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.10698,
+        0.190199,
+        0.70497,
+        0.799833,
+        0.58871,
+        0.603036,
+        0.403561
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.138726,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.435667,
+        0.310016,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.167964,
+        0.632053,
+        0.144381,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

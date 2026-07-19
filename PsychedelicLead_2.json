@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5276F3B75498F30011000000",
+  "Name": "Psychedelic Lead",
+  "Version": "1.0",
+  "Description": "Hard Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.148004,
+        0.495519,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609091,
+        0.257143,
+        0.695454,
+        0.195455,
+        0.604545
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.52797,
+        0.457076
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": false,
+      "Parameters": [
+        0.328933,
+        0.775629,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.657481,
+        0.378642,
+        0.684156,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.746442,
+        0.530152,
+        0.307036,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.108686,
+        0.334775,
+        0.447592,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

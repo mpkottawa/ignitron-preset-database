@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53BE76785F94F5001C000000",
+  "Name": "Orange - 2",
+  "Version": "1.0",
+  "Description": "Medium gain orange DL",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.860916,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.495999,
+        0.264051
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.442327
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.820312,
+        0.730582,
+        0.584507,
+        0.744864,
+        0.345367,
+        0.943524,
+        0.74432
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.530986,
+        0.431335,
+        0.832393,
+        0.492959,
+        1
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.639086
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.289567,
+        0,
+        0.5,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

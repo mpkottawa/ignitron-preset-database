@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C8089259EA6D000E000000",
+  "Name": "Testament with 69 Reverb",
+  "Version": "1.0",
+  "Description": "Originally used the room reverb, it appears that effect is buggin out.  The 69 + The metal Zone sounds Testament good to me. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.714117,
+        0.734701,
+        0
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.815142,
+        0.611772,
+        0.193938,
+        0.379381,
+        0.596264,
+        0.735401
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.7,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.50759,
+        0.422887,
+        0.420423,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.285714,
+        0.661905,
+        0.333333,
+        0.680952,
+        0.47619
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

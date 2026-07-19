@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531CC1CB4F6D54000A000000",
+  "Name": "metalhead",
+  "Version": "1.0",
+  "Description": "chubby metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.334194,
+        0.5,
+        0.502564,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.767416,
+        0.651016,
+        0.393555,
+        0.585425,
+        0.532741,
+        0.562393
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.259276,
+        0.320658,
+        0.779298,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.171418,
+        0.77617,
+        0.438484,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

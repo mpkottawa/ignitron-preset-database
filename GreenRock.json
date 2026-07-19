@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C45BDAC9F94A7001477FE85",
+  "Name": "Green Rock",
+  "Version": "1.0",
+  "Description": "Green Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.702005,
+        0.200117,
+        0.672026
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.662007,
+        0.712109,
+        0.680093,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.502055,
+        0.314338,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.797866,
+        0.941236,
+        0.540609,
+        0.413706,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.327449,
+        0.10115,
+        0.753027,
+        0.625106,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.604899,
+        0.226231,
+        0.315018,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

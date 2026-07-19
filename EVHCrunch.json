@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FDC0035D544B000E000000",
+  "Name": "EVH Crunch",
+  "Version": "1.0",
+  "Description": "a good EVH crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.332422,
+        0.439453,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.417119,
+        0.757058,
+        0.38812,
+        0.606604,
+        0.738281,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.491071,
+        0.602679,
+        0.598214,
+        0.477679,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.189453,
+        0.389752,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.62409,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

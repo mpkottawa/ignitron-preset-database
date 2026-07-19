@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5246DFC64A704C000D000000",
+  "Name": "drive solo",
+  "Version": "1.0",
+  "Description": "JCM 800 lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.606753,
+        0.626953,
+        0.601562,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.53091,
+        0.306675,
+        0.925227,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.519701,
+        0.351298,
+        0.673377,
+        0.458361,
+        0.54375
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.384023,
+        0.483659,
+        0.439685,
+        0.57666,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.095223,
+        0.480469,
+        0.347317,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

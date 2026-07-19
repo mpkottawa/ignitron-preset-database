@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DC9E02473CB1100168A7367",
+  "Name": "Lead",
+  "Version": "1.0",
+  "Description": "Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.483716,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.779608,
+        0.647864,
+        0.549504
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.543257,
+        1,
+        0.704835,
+        0.704835,
+        0.896946
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.24126,
+        0.650414,
+        0.484721,
+        0.3
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.795493,
+        0.798017,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.629829,
+        0.29626,
+        0.187051,
+        0.506434,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

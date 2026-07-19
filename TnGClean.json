@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57EA5B3BCF96770F00A8B195",
+  "Name": "TnG Clean",
+  "Version": "1.0",
+  "Description": "Tng clean preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.731392
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.754528,
+        0.5,
+        0.782676,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.525273,
+        0.791735,
+        0
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.508047,
+        0.273167,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.370536,
+        0.53497,
+        0.820696,
+        0.529634,
+        0.678531
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.147228,
+        0.43789,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.474207,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

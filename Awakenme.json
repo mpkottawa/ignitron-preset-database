@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D652F8C29A2B000F000000",
+  "Name": "Awaken me",
+  "Version": "1.0",
+  "Description": "Similar to jesus culture lead tone for awaken me",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.577918,
+        0.026412
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.920833,
+        0.761026,
+        0.134809
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.198092,
+        0.87441,
+        0.760417,
+        1,
+        0.512235
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.252382,
+        0.326111,
+        0.280765,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.357143,
+        0.660714,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.619035,
+        0.4,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

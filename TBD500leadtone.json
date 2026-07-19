@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E8B9E8EDE001500164DD729",
+  "Name": "TBD500 lead tone",
+  "Version": "1.0",
+  "Description": "Aluminum",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.824406,
+        0.428443,
+        0.597333,
+        0.888564,
+        0.785922
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.800661,
+        0.357357,
+        0.677333,
+        0.557294,
+        0.709208
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.703563,
+        0.853755,
+        0.857819,
+        0.621997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.571322,
+        0.265866,
+        0.525405,
+        0.816437,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.38359,
+        0.408141,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

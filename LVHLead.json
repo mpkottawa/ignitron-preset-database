@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F159AE0E3A1F0015000000",
+  "Name": "LVH Lead",
+  "Version": "1.0",
+  "Description": "L for Leo. cool metal lead with Merrow's 5150 and MXR Boost. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.870298
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.529688,
+        0.3,
+        0.680469,
+        0.7,
+        0.593125,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.291315,
+        0.17502,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.353669,
+        0.60491,
+        0.397322,
+        0.470983,
+        0.776786
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0,
+        0.492578,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.493995,
+        0.518234,
+        0.150882,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

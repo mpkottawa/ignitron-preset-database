@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "529616F0D228970014000002",
+  "Name": "eg Bona Lead 1",
+  "Version": "1.0",
+  "Description": "Joe Bonamassa Leadtone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.600347,
+        0.607981,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.314508,
+        0.540368,
+        0.591009,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.360731,
+        0.282367,
+        0.618662,
+        0.703491
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.701815,
+        0.535714,
+        0.526786,
+        0.65625,
+        0.404463
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.378224,
+        0.371484,
+        0.209717,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.352134,
+        0.61036,
+        0.798381,
+        0.4
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.641763,
+        0.38044,
+        0.6,
+        0.279925,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

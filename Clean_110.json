@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B8E71B8942C090013EBA5FF",
+  "Name": "光辉岁月—Clean",
+  "Version": "1.0",
+  "Description": "光辉岁月",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.280513,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.412488,
+        0.514519,
+        0.644102
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.594639,
+        0.580876,
+        0.585859,
+        0.323488
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.419104,
+        0.804482,
+        0.709664,
+        0.531683,
+        0.523989
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.435667,
+        0.310016,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.299595,
+        0.632053,
+        0.144381,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

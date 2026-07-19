@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C3F0D89733FB0009000000",
+  "Name": "Metal - Lead",
+  "Version": "1.0",
+  "Description": "Heavy Metal Lead patch with boosted mid-range. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.848575,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.749461
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.726962,
+        0.353255,
+        0.774445,
+        0.147136,
+        0.7,
+        0.719617,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.349895,
+        0.811904,
+        0.727057,
+        0.580357,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.114567,
+        0.227477,
+        0.24465,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.193282,
+        0.902255,
+        0.719103,
+        0.647531,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.704809,
+        0.556038,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

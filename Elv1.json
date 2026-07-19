@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "582C40402BD656001074AF19",
+  "Name": "Elv1",
+  "Version": "1.0",
+  "Description": "Jazz elv",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.75,
+        0.677378,
+        0.700376,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.352107,
+        0.6,
+        0.595442,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.566533,
+        0.593519,
+        0.599001,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.21138,
+        0.17058,
+        0,
+        0.620897,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.156496,
+        0.757812,
+        0.28526,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

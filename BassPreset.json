@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "529B71A5281510000E000000",
+  "Name": "Bass Preset",
+  "Version": "1.0",
+  "Description": "Preset I used for bass on my EP/Album",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.482616,
+        0.577465,
+        0.557214
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.652817,
+        0.709155,
+        0.063503,
+        0.802113,
+        0.773251,
+        0.850818,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.538414,
+        0.502461,
+        0.554438,
+        0.364907,
+        0.57719
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.527273,
+        0.413636,
+        0.5,
+        0.686364,
+        0.440909
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.667253,
+        0.81867,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.22926,
+        0.628906,
+        0.373228,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

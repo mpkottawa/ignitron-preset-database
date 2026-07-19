@@ -1,0 +1,81 @@
+{
+    "PresetNumber": 127,
+    "UUID": "543b4fc6-bef1-442a-b915-6e9dd14edc52",
+    "Name": "and justice for all bass tone",
+    "Version": "0.7",
+    "Description": "Description for Bass Preset 1",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": false,
+            "Parameters": [
+                0.4193,
+                0.2266
+            ]
+        },
+        {
+            "Name": "BassComp",
+            "IsOn": false,
+            "Parameters": [
+                0.3727,
+                0.5303
+            ]
+        },
+        {
+            "Name": "SABdriver",
+            "IsOn": false,
+            "Parameters": [
+                0.5353,
+                1,
+                0.7244,
+                1
+            ]
+        },
+        {
+            "Name": "W600",
+            "IsOn": true,
+            "Parameters": [
+                0.0221,
+                0,
+                0,
+                0,
+                0.0011
+            ]
+        },
+        {
+            "Name": "UniVibe",
+            "IsOn": false,
+            "Parameters": [
+                0.5,
+                1,
+                0.7
+            ]
+        },
+        {
+            "Name": "VintageDelay",
+            "IsOn": false,
+            "Parameters": [
+                0.3594,
+                0.4009,
+                0.3503,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": false,
+            "Parameters": [
+                0.2533,
+                0.4625,
+                0.2344,
+                0.1377,
+                0.2938,
+                0.638,
+                0.1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CEAA9165F78470014D154FA",
+  "Name": "The wall solo - SCA",
+  "Version": "1.0",
+  "Description": "Neck pickup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.099088,
+        0.26093,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.895678,
+        0.697413
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.541846,
+        0.506497,
+        0.489512
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.63,
+        0.6,
+        0.820312,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.501312,
+        0.754125,
+        0.744537,
+        0.580573,
+        0.419049
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.392302,
+        0.506082,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.222393,
+        0.350679,
+        0.6,
+        0.425554,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

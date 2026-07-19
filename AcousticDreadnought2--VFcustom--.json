@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5480E65B4FCC8B000E000002",
+  "Name": "Acoustic Dreadnought 2 --VFcustom--",
+  "Version": "1.0",
+  "Description": "Acoustics DN2 VF custom",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "MiniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.6,
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.249154,
+        0.234411,
+        0.6,
+        0.39375,
+        0.7,
+        0.001
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.29251,
+        0.319682,
+        0.569723,
+        0.72618,
+        0.5,
+        0.5,
+        0.632726
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.199219,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

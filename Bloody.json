@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "575C05E158875F0E00125103",
+  "Name": "Bloody",
+  "Version": "1.0",
+  "Description": "Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.467974,
+        0.985677,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.85202,
+        0.739867
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.174479,
+        0.744615,
+        0.578639
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.739769,
+        0.570312,
+        0.585938,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.519271,
+        0.4,
+        0.7,
+        0.489062,
+        0.466927,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.114583,
+        0.378906,
+        0.165286,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

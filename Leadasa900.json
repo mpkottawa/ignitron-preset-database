@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D1D81C2856F50014000000",
+  "Name": "Leadasa 900",
+  "Version": "1.0",
+  "Description": "Epic lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.819773,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.346083,
+        0.6,
+        0.686881,
+        0.344542,
+        0.7,
+        0.899414
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.29101,
+        0,
+        0.867115,
+        0.6
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.695514
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

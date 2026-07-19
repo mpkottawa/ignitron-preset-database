@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5877F2C3E9BEDF01C83140BD",
+  "Name": "gensan clean",
+  "Version": "1.0",
+  "Description": "gensan clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.337041,
+        0.988351,
+        0.45,
+        0.742969,
+        0.81875,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.435611,
+        0.520962,
+        0.364235,
+        0.678727,
+        0.554348
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.154167,
+        0.120833,
+        0.6,
+        0.408712,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.042708,
+        0.740625,
+        0.47156,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.091697,
+        0.19375,
+        0.503125,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

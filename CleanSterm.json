@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AA79B581CF1E700130A5827",
+  "Name": "Clean Sterm",
+  "Version": "1.0",
+  "Description": "Clean Stern",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.74338,
+        0.588978,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.452359,
+        1,
+        0.962897
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.84375,
+        0.078125,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.086471,
+        0.009115,
+        0.704938,
+        0.394262,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.736153,
+        1,
+        0.808952,
+        0,
+        0.30102
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.396947,
+        1,
+        1,
+        0.021629,
+        0.318878
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.079672,
+        0.998233,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

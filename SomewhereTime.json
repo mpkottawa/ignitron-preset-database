@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "559A7C56EAF5EB3B00858D3E",
+  "Name": "SomewhereTime",
+  "Version": "1.0",
+  "Description": "It works to play songs from Seventh Son of a Seventh Son and Somewhere in Time from Iron Maiden. Turn Delay off when necessary.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.153125,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.696875,
+        0.684375,
+        0.708529,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.696976,
+        0.584375,
+        0.71429,
+        0.339233,
+        0.733612,
+        0.544454,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.397767,
+        0.603565,
+        0,
+        0.146875
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.303125,
+        0.053125,
+        0.803125,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

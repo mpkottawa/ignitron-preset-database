@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55B70E684B22BD0F00D270E4",
+  "Name": "SKr3",
+  "Version": "1.0",
+  "Description": "Tight & Hot",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.829226,
+        0.829577
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.990634,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        1,
+        0.046013,
+        0.95733,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.210967,
+        0.535145,
+        1,
+        0.671754,
+        0.900729
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

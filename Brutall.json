@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5307F9CCCC52E6000F000000",
+  "Name": "Brutall",
+  "Version": "1.0",
+  "Description": "Modern Distortion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.3
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.847383,
+        0.349104,
+        0.309954,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.894665,
+        0.59739,
+        0.874662,
+        0.564685,
+        0.389616,
+        0.315607
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.612598,
+        0.698661,
+        0.792411,
+        0.575892,
+        0.323661
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.080838,
+        0.124133,
+        0.025375,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.609822,
+        0.049374,
+        0.34887,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

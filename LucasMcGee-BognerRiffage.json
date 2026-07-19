@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52424DF80400F20009000004",
+  "Name": "Lucas McGee-Bogner Riffage",
+  "Version": "1.0",
+  "Description": "Boutique Bogner for metal riffage. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.158525,
+        0.009254,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.487279,
+        0.627293,
+        0.472844,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.7,
+        0.3,
+        0.6,
+        0.5,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.764697,
+        0.481224,
+        0.672719,
+        0.650649,
+        0.625556,
+        0.242415,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.125221,
+        0.6,
+        0.6,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.160706,
+        0.701878,
+        0.157711,
+        0.163229,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.855857,
+        0.014071,
+        0.189236,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

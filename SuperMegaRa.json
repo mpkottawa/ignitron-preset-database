@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51DF96BF59D41C001C000000",
+  "Name": "Super Mega Ra",
+  "Version": "1.0",
+  "Description": "A sound reminiscent of Ra's latest song \"Super Mega Dubstep\", or at least as close as I could get it to that sound.  You may have to adjust your gain settings and treble/presence knobs to your taste.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.077148,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.571429,
+        0.464286,
+        0.587054,
+        0.53125,
+        0.645089
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.678845,
+        0.6,
+        0.50957,
+        0.672287,
+        0.518555,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.475446,
+        0.5,
+        0.5,
+        0.366071,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.227279,
+        0.6,
+        0.211863,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.045154,
+        0.750755,
+        0.110602,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

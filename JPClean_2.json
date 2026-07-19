@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "570BACD7913B7D0E002552B5",
+  "Name": "JP Clean",
+  "Version": "1.0",
+  "Description": "John Petrucci",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.193623,
+        0.305686,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.6012,
+        0.65625
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.4,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.783482,
+        0.475446,
+        0.59375,
+        0.670401,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.75,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.044095,
+        0.508789,
+        0.04515,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

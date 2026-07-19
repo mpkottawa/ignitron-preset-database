@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57FB3AE872582E000F3ACA0B",
+  "Name": "Bass Metalcore",
+  "Version": "1.0",
+  "Description": "Bass sound for Metalcore ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.716773,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.495107,
+        0.156264,
+        0.271455,
+        0.757913,
+        0.588332,
+        0.604514,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.50142,
+        0.645391,
+        0.636546,
+        0.822141
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.586451,
+        1,
+        0.737548,
+        0.453503,
+        0.8375,
+        0.668791
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.772251,
+        1,
+        0.480137,
+        0.874341,
+        0.549413,
+        0.145613,
+        0.587731
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.292961,
+        0.7125,
+        0.35,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

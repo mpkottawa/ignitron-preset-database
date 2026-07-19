@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5293E1D9C7D5620017000000",
+  "Name": "High Gain",
+  "Version": "1.0",
+  "Description": "Marshall",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.152113,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.602378,
+        0.678508,
+        0.330599,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.395156,
+        0.702014,
+        0.703516,
+        0.69961,
+        0.800488,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.865471,
+        0.638392,
+        0.410714,
+        0.65625,
+        0.575892
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.058536,
+        0.249595,
+        0.665914,
+        0.627433,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.060582,
+        0.5,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

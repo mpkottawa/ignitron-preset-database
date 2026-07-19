@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530938109BEC330009000004",
+  "Name": "sweet low",
+  "Version": "1.0",
+  "Description": "low and sweet sound for the 4 strings",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.413653,
+        0.633333,
+        0.65
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.575332,
+        0.360673,
+        0.558699,
+        0.261664,
+        0.655393
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512449,
+        0.666666,
+        0.464286,
+        0.578275,
+        0.553274
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.142297,
+        0.4,
+        0.757162
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.936716,
+        0.238733,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.371534,
+        0.066672,
+        0.854722,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

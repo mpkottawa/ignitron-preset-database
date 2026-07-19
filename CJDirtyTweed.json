@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C6A1152A865000A000002",
+  "Name": "CJ Dirty Tweed",
+  "Version": "1.0",
+  "Description": "Dirty blues on a Tweed Bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.642463,
+        0.376818,
+        0.343138,
+        0.361719
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.663621,
+        0.512109,
+        0.494531
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.039825,
+        0.590724,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.799703,
+        0.6721,
+        0.797132,
+        0.720144,
+        0.785555
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.070821,
+        0.670758
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A7575926420D0011000004",
+  "Name": "Surf '66",
+  "Version": "1.0",
+  "Description": "Classic mid 60s surf tone. Clean with reverb. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.539111,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.790433,
+        0.948944,
+        0.624065,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.192539,
+        0.167802,
+        0.06875,
+        0.321459,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.935417,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.195453,
+        0.272726,
+        0.528574,
+        0.314287,
+        0.690475
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

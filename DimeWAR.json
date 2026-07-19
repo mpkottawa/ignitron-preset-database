@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5426C8A6B3BED20013000001",
+  "Name": "Dime  WAR",
+  "Version": "1.0",
+  "Description": "Dimebag Mouth for War",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.415179,
+        0.444467,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.850922,
+        1,
+        0.509371,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.712787,
+        0.528861,
+        0.709023,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.565263,
+        0,
+        0.550201,
+        0.646177,
+        0.548434
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.509292,
+        0,
+        0.554196,
+        0.004167,
+        1,
+        0.877083,
+        0.495948
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.370204,
+        0.128181,
+        0.019532,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

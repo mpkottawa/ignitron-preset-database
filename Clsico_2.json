@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "595D0DE98C3CEF0010FC36A1",
+  "Name": "Clásico",
+  "Version": "1.0",
+  "Description": "Huascar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.772567,
+        0.526397,
+        0.538147,
+        0.483696,
+        0.543479
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.51875,
+        0.414375,
+        0.3625,
+        0.396782
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.659375,
+        0.150099,
+        0.09375,
+        0.796875
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.187387,
+        0.155151,
+        0.550511,
+        0.448245
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.103125,
+        0.6,
+        0.448644,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.236982,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5366FFC5D11673001A000000",
+  "Name": "All around Metal Tone",
+  "Version": "1.0",
+  "Description": "Cliff Chadwick",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.664949,
+        0.77128,
+        0.541921,
+        0.364195,
+        0.238419,
+        0.530632
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.632394,
+        0.725499,
+        0.572423,
+        0.475963,
+        0.679985,
+        0.451074
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.511905,
+        0.41645,
+        0.439611,
+        0.615584,
+        0.523593
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.220164,
+        0.626953,
+        0.159671,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

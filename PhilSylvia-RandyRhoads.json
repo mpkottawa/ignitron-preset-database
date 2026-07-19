@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52112EB2C050CD001B000002",
+  "Name": "Phil Sylvia - Randy Rhoads",
+  "Version": "1.0",
+  "Description": "Randy Rhoads Blizzard of Ozz overdrive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.435162,
+        0.789831,
+        0.333836,
+        0.2,
+        0.7,
+        0.681927,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.533334,
+        0.742857,
+        0.880953,
+        0.757143,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.189833,
+        0.105113,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.118737,
+        0.375375,
+        0.6,
+        0.385302,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.477223,
+        0.6,
+        0.3,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.235949,
+        0.6,
+        0.509116,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

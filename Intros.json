@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5242EA16503ADA0011000000",
+  "Name": "Intro's",
+  "Version": "1.0",
+  "Description": "Distorsión",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.149093,
+        0.637895,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.320004,
+        0.297311,
+        0.157341,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.519048,
+        0.238095,
+        0.4,
+        0.166667,
+        0.5
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.502322,
+        0.222736,
+        0.474242,
+        0.264325,
+        0.831739,
+        0.827886,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.221885,
+        0.26638,
+        0.365312,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.22524,
+        0.283013,
+        0.041667,
+        0.506814,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

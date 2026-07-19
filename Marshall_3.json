@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56C1A7DD66CB6B0E00F497BE",
+  "Name": "Marshall",
+  "Version": "1.0",
+  "Description": "Mrs",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.12793,
+        0.302384,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.191944,
+        0.01875,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.700603,
+        0.521706,
+        0.852193,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.692963,
+        0.091664
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.070425,
+        0.634405,
+        0.551562,
+        0.7,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.208398,
+        0.349561,
+        0.436914,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.083403,
+        0.531216,
+        0.192661,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

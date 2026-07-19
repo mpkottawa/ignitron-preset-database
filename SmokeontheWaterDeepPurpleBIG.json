@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "615B2DAF29686F0017BE03DD",
+  "Name": "Smoke on the Water Deep Purple BIG",
+  "Version": "1.0",
+  "Description": "Big SMOKE ON THE WATER",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.007453,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.382377,
+        0.906096
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.904393,
+        0.638554,
+        0.420705,
+        0.225649,
+        0.44192
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.186402,
+        0,
+        0.311089,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.072,
+        0.751562,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

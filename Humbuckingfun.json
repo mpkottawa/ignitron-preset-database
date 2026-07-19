@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E30A6C3F36C8100164DBF04",
+  "Name": "Humbucking fun",
+  "Version": "1.0",
+  "Description": "Great plexi sound for humbuckers",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.725656,
+        0.770757
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.285525,
+        0.161066,
+        0.447876,
+        0.617081
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.424918,
+        0.571875,
+        0.702865
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.691453,
+        0.392969,
+        0.664062,
+        0.737903,
+        0.886719,
+        0.722646
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.248958,
+        0.644271,
+        0.697692,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.129436,
+        0.035156,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A4369291B9B4000D000002",
+  "Name": "FSM \\m/ Lead",
+  "Version": "1.0",
+  "Description": "Metal Lead guitar preset from the song \"Fate Of Souls\" ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.023438,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.525781,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.647725,
+        0.6,
+        0.3,
+        0.7,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.495873,
+        0.346429,
+        0.551066,
+        0.499549,
+        0.525
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.404266,
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.365293,
+        0.277423,
+        0.34831,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

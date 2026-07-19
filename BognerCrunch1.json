@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5306771673790B000A000000",
+  "Name": "Bogner Crunch 1",
+  "Version": "1.0",
+  "Description": "Crunchy Bogner",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.724885,
+        0.56819,
+        0.513793,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.676562,
+        0.824588,
+        0.6,
+        0.704019,
+        0.573047,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.473759,
+        0.389177,
+        0.722512,
+        0.368182,
+        0.527516
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0.311856,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.470726,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.26273,
+        0.830873,
+        0.760417,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

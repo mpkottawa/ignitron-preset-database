@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5370B3124BACDC000A000000",
+  "Name": "PChord",
+  "Version": "1.0",
+  "Description": "Simple distortion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.421077,
+        0.949525,
+        0.824219,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.563325,
+        0.562735,
+        0.811693,
+        0.40689,
+        0.917773,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.611607,
+        0.529017,
+        0.796875,
+        0.790179,
+        0.263392
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.305842,
+        0.665914,
+        0.643174,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.351413,
+        0.628906,
+        0.746247,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

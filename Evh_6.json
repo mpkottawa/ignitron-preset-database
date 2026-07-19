@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55578BF8E3AC5B0016000005",
+  "Name": "Evh",
+  "Version": "1.0",
+  "Description": "EVH Brown sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.103125,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.206307,
+        0.296875,
+        0.313267,
+        0.541757
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.800368,
+        0.675,
+        0.61875,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.89375,
+        0.728436,
+        0.807568,
+        0.775,
+        0.953187
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.472283,
+        0.64375,
+        0.165625,
+        0.494783,
+        0.559358,
+        0.562264,
+        0.484375
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.671875,
+        0.6,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.273366,
+        0.297907,
+        0.420098,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

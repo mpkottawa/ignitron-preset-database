@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5309390824CDCC0015000002",
+  "Name": "who needs a guitar",
+  "Version": "1.0",
+  "Description": "get rid of the guitarist. . . my bass is enough",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.82631,
+        0.272902,
+        0.601172,
+        1
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.763535,
+        0.320051,
+        0.583817,
+        0.25,
+        0.968951,
+        0.935798
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.338572,
+        0.20863,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.413653,
+        0.633333,
+        0.65
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.608333,
+        0.7,
+        0.241317,
+        0.222053,
+        0.724886,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

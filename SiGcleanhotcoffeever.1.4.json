@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52FB10E93E7BBA0010000000",
+  "Name": "SiG clean hot coffee ver.1.4",
+  "Version": "1.0",
+  "Description": "good morning!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.254607,
+        0.492526,
+        0.4
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.251373,
+        0.598315
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.848397,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.797535
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.345803,
+        0.768353,
+        0.35778,
+        0.654099,
+        0.497145,
+        0.883803,
+        1
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.77199,
+        0.6,
+        0.5,
+        0.690933,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

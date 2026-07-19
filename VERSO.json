@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5271E5BB6F56180016000002",
+  "Name": "VERSO",
+  "Version": "1.0",
+  "Description": "CLEAN",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.693359,
+        0.665886,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.539062,
+        0.421875
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.327648,
+        0.65,
+        0.45,
+        0.05,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.75,
+        0.428571,
+        0.464286,
+        0.59375,
+        0.46875
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.877124,
+        0.648098,
+        0.629784
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.739496,
+        0.621695,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

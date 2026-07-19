@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BFA07D6EB263000130CB260",
+  "Name": "Disto",
+  "Version": "1.0",
+  "Description": "GreAt distortion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.028787,
+        0.128042,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.90947,
+        0.750709
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.723424,
+        0.309873,
+        0.276222
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.776471,
+        0.343052,
+        0.249057
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.69185,
+        0.788191,
+        0.592111,
+        0.514815,
+        0.680733,
+        0.863813,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.612882,
+        0.576083,
+        0.499973,
+        0.497415,
+        0.526598
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.252771,
+        0.267567,
+        0.731033,
+        0.498151
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

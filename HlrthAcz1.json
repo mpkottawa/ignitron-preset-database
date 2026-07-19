@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AEED0DAC45C410013019449",
+  "Name": "Hlrth Ac z1",
+  "Version": "1.0",
+  "Description": "Clean sound of Helroth used during live gigs",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.518853,
+        0.505986,
+        0.35
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.781027,
+        0.145996,
+        0.037679,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.279777,
+        0.6
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.191322,
+        0.128716,
+        0.092982,
+        0.422011,
+        0.005
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0,
+        1,
+        0.535823,
+        0.257986
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.355905,
+        0.573597,
+        0.355553,
+        0.4
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

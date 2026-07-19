@@ -1,0 +1,83 @@
+{
+    "PresetNumber": 127,
+    "UUID": "198699a0-f86c-4a03-a8b1-37d46ba07a19",
+    "Name": "Polyphia NLND",
+    "Version": "0.7",
+    "Description": "1-Clean",
+    "Icon": "icon.png",
+    "BPM": 132,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.055,
+                0.1153,
+                1
+            ]
+        },
+        {
+            "Name": "BlueComp",
+            "IsOn": true,
+            "Parameters": [
+                0.6092,
+                0.6234,
+                0.1863,
+                0.7289
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": true,
+            "Parameters": [
+                0.77
+            ]
+        },
+        {
+            "Name": "AC Boost",
+            "IsOn": true,
+            "Parameters": [
+                0.1446,
+                0.3517,
+                0.4008,
+                0.4568,
+                0.5492
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": false,
+            "Parameters": [
+                0.3771,
+                0.5678,
+                0.2161,
+                0.25
+            ]
+        },
+        {
+            "Name": "DelayRe201",
+            "IsOn": false,
+            "Parameters": [
+                0.2292,
+                0.3674,
+                0.1815,
+                0.5998,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.3593,
+                0.5067,
+                0.4179,
+                0.3008,
+                0.6023,
+                0.5941,
+                0
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

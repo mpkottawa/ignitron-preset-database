@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52239043CFB9E2001A000004",
+  "Name": "Big D Rock Bogner",
+  "Version": "1.0",
+  "Description": "NIce Smooth Crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.598633,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.7,
+        0.654768,
+        0.396875,
+        0.621094,
+        0.695185,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.337662,
+        0.662013,
+        0.354018,
+        0.41741
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.186815,
+        0.029437,
+        0.133577,
+        0.760908
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.046792,
+        0.136048,
+        0.362859,
+        0.4,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

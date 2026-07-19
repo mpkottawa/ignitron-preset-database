@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53468913802DB6001B000000",
+  "Name": "Joe Perry",
+  "Version": "1.0",
+  "Description": "The Marshall tone of Joe Perry from Aerosmith ! Walk this way !",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.073109,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.412007
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.834769,
+        0.6,
+        0.746432,
+        1,
+        0.741667,
+        0.929781,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.502232,
+        0.767857,
+        0.464286,
+        0.5,
+        0.540179
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.284075,
+        0.485508,
+        0.187607,
+        0.616042
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.078922,
+        0.27851,
+        0,
+        0.095191,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

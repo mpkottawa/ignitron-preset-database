@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56FC48ACAF0DA90E003C0C98",
+  "Name": "Orion",
+  "Version": "1.0",
+  "Description": "Prueba bank 1c",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.708363,
+        0.495387,
+        0.497491,
+        1
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.784128,
+        0.6,
+        0.4,
+        0.4,
+        0.674479,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.643493,
+        0.67418,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.659287,
+        0.134467,
+        0.493442,
+        0.341938
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.116807,
+        0.503841,
+        0.827639,
+        0.377786,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.69797,
+        0.327411,
+        0.337563,
+        0.27665,
+        0.540609
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.656091,
+        0.506895,
+        0.210508,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F16EFFBC6D40500160FF572",
+  "Name": "Renewed",
+  "Version": "1.0",
+  "Description": "Worship sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.293933,
+        0.202259,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.481565,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.575719,
+        0.6,
+        0.70338,
+        0.815625,
+        0.825,
+        0.576539
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.719895,
+        0.5,
+        0.573298,
+        0.625655,
+        0.522129
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.180859,
+        0.100583,
+        0.261408,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.252548,
+        0.164979,
+        0.268443,
+        0.64077
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.473174,
+        0.628906,
+        0.33392,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "579BA85EB438910E00F171AF",
+  "Name": "Clean lol jr",
+  "Version": "1.0",
+  "Description": "Danimal Cannon clean ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.93442,
+        0.428107
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.276324,
+        0.933334,
+        0.433546
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.379582,
+        0.770962,
+        0.587705,
+        0.208954,
+        0.28552
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.139583,
+        0.26371,
+        0.833334,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.236023,
+        0.312847,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

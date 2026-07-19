@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "549949EC7AC2B80016000007",
+  "Name": "Stanger",
+  "Version": "1.0",
+  "Description": "Based on st with low gain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.509882,
+        1,
+        0.494774
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.433877,
+        0.545431,
+        0.514334,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.740753,
+        0.085417,
+        0.845476,
+        0.846947,
+        0.958957,
+        0.949091,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.619565,
+        0,
+        0.625,
+        0.728261,
+        0.407608
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

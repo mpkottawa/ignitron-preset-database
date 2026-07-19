@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D0A065B72823001C000000",
+  "Name": "Searles Clean",
+  "Version": "1.0",
+  "Description": "General clean tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.892216,
+        0.020508,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.566611,
+        0.655543,
+        0.67883,
+        0.695201
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.465235,
+        0.470621,
+        0.722113,
+        0.485985,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.508929,
+        0.600446,
+        0.59375,
+        0.5,
+        0.589285
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.231391,
+        0.756427,
+        0.206167,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.162729,
+        0.242936,
+        0.873047,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

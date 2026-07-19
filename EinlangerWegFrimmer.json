@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "50FA99FD87BEDF000A000002",
+  "Name": "Ein langer Weg, Für immer",
+  "Version": "1.0",
+  "Description": "Onkelz",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        0.355422,
+        0.6,
+        0.55593,
+        0.55169,
+        0.488964,
+        0.927734
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.510462,
+        0.658115,
+        0.621737,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.770233,
+        0.447916,
+        0.572619,
+        0.446726,
+        0.399918
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.466814,
+        0.38341,
+        0.383953,
+        0.481231
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.099609,
+        0.253501,
+        0.665914,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.41842,
+        0.326452,
+        0.297136,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

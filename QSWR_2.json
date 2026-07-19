@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "524665D18F44350013000000",
+  "Name": "Q SWR",
+  "Version": "1.0",
+  "Description": "Heavy & Bright",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.234088,
+        0.697066,
+        0.598433,
+        0.613366,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.217919,
+        0.707523,
+        0.341513,
+        0.059638,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.56,
+        0.884018,
+        0.804422,
+        0,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

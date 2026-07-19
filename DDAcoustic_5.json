@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "600B44043FC8B700168BE8D9",
+  "Name": "DD Acoustic",
+  "Version": "1.0",
+  "Description": "victor85853",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.187574,
+        0.43637,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.599467,
+        0.181331
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.453012,
+        0.5,
+        0.453844,
+        0.485827,
+        0.577388,
+        0.5,
+        0.498008
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.003,
+        0.437688,
+        0.298224,
+        1,
+        1,
+        0.003
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.68102,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

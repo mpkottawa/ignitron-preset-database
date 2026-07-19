@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "520DA25B4ECA420009000000",
+  "Name": "lead2",
+  "Version": "1.0",
+  "Description": "lead2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.756698,
+        0.655371,
+        0.786479
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.56167,
+        0.439152,
+        0.689143,
+        0.859824
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.821681,
+        0.51379,
+        0.725291,
+        0.733775,
+        0.507294,
+        0.881793,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.264102,
+        0.493187,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.238754,
+        0.197397,
+        0.004203,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.072607,
+        0.202546,
+        0.064269,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

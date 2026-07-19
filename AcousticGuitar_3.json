@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6159818BB1A4E300174B7FF9",
+  "Name": "Acoustic Guitar",
+  "Version": "1.0",
+  "Description": "Acoustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.028125,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.73738,
+        0.880776
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.174121,
+        0.990625,
+        0.176579,
+        1,
+        0.004
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.520519,
+        0,
+        0,
+        0.506208,
+        0.688482
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.479421,
+        0.723409,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.618036,
+        0.5,
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.827503,
+        0.289642,
+        0.293319,
+        0.89765
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

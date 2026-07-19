@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "522D01BFCD718D0017000004",
+  "Name": "fretless flip top",
+  "Version": "1.0",
+  "Description": "flip top w chorus and reverb for my stingray fretless",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.594423,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.390391,
+        1,
+        0.303014,
+        0.753289,
+        0.221624,
+        0.257607
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0.377344
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.136719,
+        0.2,
+        0.373739,
+        0.623171
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.658008,
+        0.295769,
+        0.672802,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.048828,
+        0.859108,
+        0.080078,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.303834,
+        0.200644,
+        0.665914,
+        0.485115,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "544657CE10B2AB000E000020",
+  "Name": "solo kk long",
+  "Version": "1.0",
+  "Description": "solo kk long",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.822593
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.492076,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.265314,
+        0,
+        0.7,
+        0.852435,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.255351,
+        0.254687,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.643739,
+        0,
+        0.458694,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.096544,
+        0.6,
+        0.100769,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

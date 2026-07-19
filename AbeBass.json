@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58EEFF5FBF45EB00467EB46E",
+  "Name": "Abe Bass",
+  "Version": "1.0",
+  "Description": "For recordings with Ibanez SG535",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.664476,
+        0.741877,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.146085,
+        0.5
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": false,
+      "Parameters": [
+        0.314586,
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0,
+        1,
+        1,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.214041,
+        0.2,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.126371,
+        0.179957,
+        0,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

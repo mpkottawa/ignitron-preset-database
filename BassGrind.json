@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "65F4E0D7093DCDB06EB19F53",
+  "Name": "Bass Grind",
+  "Version": "1.0",
+  "Description": "gk800 sansamp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        1,
+        0.140743,
+        0.988046,
+        0.644421,
+        0.672097
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.932617,
+        0.105521,
+        0.35
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.244068,
+        0.703138,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.021386,
+        0.567208,
+        0.474175
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.73075,
+        0.117263,
+        0.266817,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.032318,
+        0.605688,
+        0.072808,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

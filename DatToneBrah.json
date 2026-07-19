@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DEC9801FB5E60011000002",
+  "Name": "Dat Tone Brah",
+  "Version": "1.0",
+  "Description": "High mid patch based around a basswood guitar. Djent the night away. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.522727,
+        1,
+        1,
+        0.462906,
+        0.363636
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.808062,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.17663,
+        0.182535,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.390582
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.84507,
+        0.927351,
+        0.644986,
+        1,
+        0.716468,
+        0.676797,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.618182,
+        0.563636,
+        0.677273,
+        0.4,
+        0.413636
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

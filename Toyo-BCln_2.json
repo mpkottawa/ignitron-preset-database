@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FF5D9F09F4940010000002",
+  "Name": "Toyo - B/Cln",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.794221,
+        0.59156,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.849938,
+        0.875363,
+        0.338523,
+        0.551328,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.651785,
+        0.658482,
+        0.558035
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.858872,
+        0.463554,
+        0.710572
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.31097,
+        0.480018,
+        0.583926,
+        0.536424
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.486782,
+        0.402928,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.636811,
+        0.653841,
+        0.277878,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

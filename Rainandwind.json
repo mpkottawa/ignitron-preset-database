@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54F2CFD20A58770018000006",
+  "Name": "Rain and wind",
+  "Version": "1.0",
+  "Description": "Hard and melodic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.491746,
+        0.482886,
+        0.482997
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.431987,
+        0.56065,
+        0.142281,
+        0.679166,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.854688
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.622796,
+        1,
+        0.656818
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.893401,
+        0.456853,
+        0.51269,
+        0.451777,
+        0.390863
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.813706,
+        0.6,
+        0.507297,
+        0.0992,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

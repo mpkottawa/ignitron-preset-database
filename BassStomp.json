@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BCA435D45C860016000004",
+  "Name": "Bass Stomp",
+  "Version": "1.0",
+  "Description": "It talks!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.943016,
+        0.046875,
+        0.787979
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.939152,
+        0.344488,
+        1
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.33,
+        0.4,
+        0.6,
+        0.811599,
+        0.729788,
+        0.6
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.849651,
+        0.496991
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.799219,
+        0.5,
+        0.632255,
+        0.6,
+        0.6,
+        0.57,
+        0.505078
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.255643,
+        0.816406
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.041893,
+        0.301882,
+        0.174853,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

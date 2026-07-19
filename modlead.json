@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5ABCE51546E9530013CF7C33",
+  "Name": "modlead",
+  "Version": "1.0",
+  "Description": "rockbatu",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.084375,
+        0.5,
+        0.158714
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.508248,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.65134,
+        0.650073
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.814111,
+        0.727062,
+        0.775503,
+        0.367454,
+        0.516711,
+        0.731204,
+        0.592924,
+        0.50089
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.591252,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.531427,
+        0.51301,
+        0.618412,
+        0.496875,
+        0.584395,
+        0.743717,
+        0.763743
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.49375,
+        0.283111,
+        0.520014,
+        0.517223,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

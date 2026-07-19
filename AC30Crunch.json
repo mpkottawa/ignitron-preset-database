@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DD7751B9A6E0000C000005",
+  "Name": "AC30 Crunch",
+  "Version": "1.0",
+  "Description": "AC30 with Tube Screamer, Echoplex, and Spring Reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.45819,
+        0.459374,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.457051,
+        0.5,
+        0.144531,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.396799,
+        0.348672
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.802939,
+        0.728577,
+        0.604297,
+        0.131589,
+        0.503146,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.44092,
+        0.391237,
+        0.505518,
+        0.604805,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.503095,
+        0.509375,
+        0.473467,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.01368,
+        0.289256,
+        0.386443
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55AFF41654E35F0F0047F0E7",
+  "Name": "Omi Ritmica Peavey",
+  "Version": "1.0",
+  "Description": "Oh yeah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.167318,
+        0.170158,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.205077,
+        0.5,
+        0.497432,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.819649,
+        0.801725,
+        0.650415,
+        0.65489,
+        0.395758,
+        0.647019,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.652414,
+        0.650754,
+        0.650309,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.65403,
+        0.502464,
+        0.665884,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.461769,
+        0.413265,
+        0.566327,
+        0.433036,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.484766,
+        0.428126,
+        0.056641,
+        0.572166,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

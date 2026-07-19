@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51CD0D78A0378E0018000000",
+  "Name": "Orange Machine",
+  "Version": "1.0",
+  "Description": "Smooth, saturated tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.490438,
+        0.489975
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.734375,
+        1,
+        1,
+        0.524554,
+        0.401786
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.228953,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.023422,
+        0.316721,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.520396,
+        0.794769
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.114015,
+        0.695725,
+        0.422429,
+        0.4
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.576382,
+        0.510173,
+        0.80219,
+        0.817773,
+        0.369834
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

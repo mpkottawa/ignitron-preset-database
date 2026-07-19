@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5426C9FE0A8353000F00000A",
+  "Name": "Rancid",
+  "Version": "1.0",
+  "Description": "Rancid Ruby Soho",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.431272,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.479582
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.725352,
+        0.544014,
+        1
+      ]
+    },
+    {
+      "Name": "LaneyGH50",
+      "IsOn": true,
+      "Parameters": [
+        0.7025,
+        0.324609,
+        0.546484,
+        0.664844,
+        0.780078,
+        0.519953,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.340155,
+        0.346753,
+        0.464286,
+        0.47979,
+        0.577053
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

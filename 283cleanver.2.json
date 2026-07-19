@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A440AE8C31F0000A000004",
+  "Name": "283 clean ver.2",
+  "Version": "1.0",
+  "Description": "お好みでトレモロも",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.777082,
+        0.766666,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.561904,
+        0.566667,
+        0.431884
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.502084,
+        0.604168,
+        0.451585,
+        0.604998,
+        0.747917,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.29375,
+        0.245586,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.198607,
+        0.249752,
+        0.503377,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.251635,
+        0.5,
+        0.301344,
+        0.3
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.447917,
+        0.647917,
+        0.495833
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

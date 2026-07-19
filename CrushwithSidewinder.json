@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D611597EE0B0B001687BA33",
+  "Name": "Crush with Sidewinder",
+  "Version": "1.0",
+  "Description": "R.E.M. style",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.318602,
+        0.227614,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.710815,
+        0.656359,
+        0.74543
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.673028,
+        0.694344,
+        0.633061,
+        1,
+        0.9635,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.544792,
+        0.549107,
+        0.605209,
+        0.537117,
+        0.723214
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.223115,
+        1,
+        0.614119
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.81234,
+        0.231469,
+        0.138359,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

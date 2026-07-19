@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55063B364B8A50001A000000",
+  "Name": "Overdrive delay",
+  "Version": "1.0",
+  "Description": "Riff suaves",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.426814,
+        0.5,
+        0.562005,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.562058,
+        0.770573,
+        0.522806,
+        0.742004,
+        0.547945
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.327811,
+        0.219281,
+        0.671287,
+        0.737133,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.733732,
+        0.420119,
+        0.280863,
+        0.126363
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

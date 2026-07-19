@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "575C3D35F4CAD30E00410F75",
+  "Name": "Tom Sawyer DPR",
+  "Version": "1.0",
+  "Description": "Ruth tom Sawyer ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.842773,
+        0.829834
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.310146,
+        0.785109,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.162946,
+        0.24536,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.432761,
+        0.78838,
+        0.471831,
+        0.69331,
+        0.578521,
+        0.325059,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.736364,
+        0.677273,
+        0.727273,
+        0.909091,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

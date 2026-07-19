@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FD7F732DECCA0011000000",
+  "Name": "Hard Prueba",
+  "Version": "1.0",
+  "Description": "prueba",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.308126,
+        0.144172,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.368185,
+        0.312197,
+        0.522082,
+        0.090454,
+        0.649852,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.504762,
+        0.647618,
+        0.561905,
+        0.552381,
+        0.804762
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.06875,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.247916,
+        0.566667,
+        0.369803,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

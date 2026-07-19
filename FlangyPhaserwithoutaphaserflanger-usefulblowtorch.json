@@ -1,0 +1,82 @@
+{
+  "BPM": 120.0,
+  "Checksum": "33",
+  "Description": "Gritty blowtorch with flangy/phaser overtones without a flanger or phaser. Optional auto wah for more “more”.",
+  "Icon": "icon.png",
+  "Name": "Flangy Phaser (without a phaser/flanger) - useful blowtorch",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "Bassman",
+      "Parameters": [
+        1,
+        0.4729,
+        0.8,
+        0.3729,
+        0.4514,
+        0.7
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "NoisegateKeith",
+      "Parameters": [
+        0.4117,
+        0.4423,
+        0.35
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "ProCoRat",
+      "Parameters": [
+        0.4258,
+        0.7948,
+        0.5503
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "BlueComp",
+      "Parameters": [
+        0.6609,
+        0.7684,
+        0.3585,
+        0.8849
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "ChorusOla",
+      "Parameters": [
+        0,
+        0.8884,
+        1,
+        0
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "AutoWah01",
+      "Parameters": [
+        0.4421,
+        0.7478,
+        0.7886,
+        0.711
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "VintageDelay",
+      "Parameters": [
+        0.3065,
+        0.2254,
+        0.3604,
+        1
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "5BA40C0233C96400128058E9",
+  "Version": "0.7"
+}

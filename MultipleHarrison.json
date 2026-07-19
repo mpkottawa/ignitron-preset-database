@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "546AB40F9A35970013000000",
+  "Name": "Multiple Harrison",
+  "Version": "1.0",
+  "Description": "Pure Harrison",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.044439,
+        0.207552,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.806915,
+        0.513281,
+        0.764063,
+        0.55,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.692421,
+        0.501304,
+        0.57892,
+        0.661868,
+        0.616844
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.412107,
+        0.091512,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.440807,
+        0.241248,
+        0.144061,
+        0.288558,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

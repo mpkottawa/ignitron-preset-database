@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5389DBD02DE82E0019000002",
+  "Name": "Mesa",
+  "Version": "1.0",
+  "Description": "Crunchy ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.842773,
+        0.829834
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.345937,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.097919,
+        0.6,
+        0.254915,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.683036,
+        0.933036,
+        0,
+        0.700893
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.347716,
+        0.298175,
+        0.601352,
+        0.296959,
+        0.400304,
+        0.453515,
+        1
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.551172
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.249663,
+        0.204819,
+        0.548828,
+        0.147481,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

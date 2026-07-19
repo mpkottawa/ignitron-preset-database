@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55328063A5364B0010000003",
+  "Name": "Periphery one tone",
+  "Version": "1.0",
+  "Description": "My attempt to replicate the ola war amp but more fullness in the lower mid range. Similar to the first periphery album",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.63125
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.634968,
+        0.354017,
+        0.58522,
+        0.366716,
+        0.586368,
+        0.713161
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.499526,
+        0.236979,
+        0.4
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.414373,
+        0.491799,
+        0.599759,
+        0.584259,
+        0.671544,
+        0.432688,
+        0.673217
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.181347,
+        0.48881,
+        0.629828,
+        0.194461,
+        0.536269
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.253001,
+        0.417731,
+        0.390625,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

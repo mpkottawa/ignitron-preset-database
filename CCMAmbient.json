@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "601F49C60A0EBF0016491727",
+  "Name": "CCM Ambient",
+  "Version": "1.0",
+  "Description": "Ccm ambient 2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.836175,
+        0.725823
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.116667,
+        0.154167,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.355841,
+        0.332699,
+        0.337301,
+        0.25,
+        0
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": true,
+      "Parameters": [
+        0.465084,
+        0.536087,
+        0.914635,
+        0.92274,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.333597,
+        0.636363,
+        0.697249,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.791135,
+        0.376592,
+        0.667256,
+        0.3
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.317081,
+        0.6,
+        0.675231
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

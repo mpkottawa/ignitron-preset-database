@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D332C7B480F20013000000",
+  "Name": "Rat Trap",
+  "Version": "1.0",
+  "Description": "Rat pedal into plexi",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.490935,
+        0.493442,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.811358,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.767812,
+        0.642109,
+        0.282275,
+        0.578617
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.756667,
+        0.214583,
+        0.4,
+        0.716958,
+        0.7,
+        0.869585
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.337662,
+        0.662013,
+        0.490179,
+        0.602678
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.36543,
+        0,
+        0.488147,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204294,
+        0.259441,
+        0.322917,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

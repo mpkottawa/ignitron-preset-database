@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540A69FD2EC1B70016000002",
+  "Name": "Mesa Metal",
+  "Version": "1.0",
+  "Description": "Mesa Metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5125,
+        0.296604
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.540838,
+        0.627346,
+        0.805168,
+        0.684055,
+        0.704292,
+        0.925554,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.950424,
+        0.960057,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.555176,
+        0.515528,
+        0.652278,
+        0.537422,
+        0.581522
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.30722,
+        0.476696,
+        0.407442,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.20625,
+        0.228533,
+        0.18003,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

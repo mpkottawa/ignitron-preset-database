@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5967641AEF4C4E0010CBC6A4",
+  "Name": "Wash the wall",
+  "Version": "1.0",
+  "Description": "Para la Washburn ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.04375,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.923079,
+        1,
+        0.963738
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.477583,
+        0.297889,
+        0.812202,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.417098,
+        0.898963,
+        0.393167,
+        0.681989,
+        0.733841
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.723758,
+        0.200089
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.172619,
+        0.194921,
+        0.714308,
+        0.556896,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.123774,
+        0.357249,
+        0.33392,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

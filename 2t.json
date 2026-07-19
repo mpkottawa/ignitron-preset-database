@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BBFB98A772C0C00129F7165",
+  "Name": "2t",
+  "Version": "1.0",
+  "Description": "Good",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.535122,
+        0.605042,
+        0.848369,
+        0.997212,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.538143,
+        0.484269
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.818582,
+        0.222641,
+        0.400144,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.425,
+        0.425163,
+        0.45625,
+        0.7
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.4,
+        0.8,
+        0.6,
+        0.6,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

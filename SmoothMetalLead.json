@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "520C5D24887841000E000000",
+  "Name": "Smooth Metal Lead",
+  "Version": "1.0",
+  "Description": "Works best using neck pickup.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.752083
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.718501,
+        0.638326,
+        0.494536,
+        0.276209,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.603678,
+        0.07588,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.661905,
+        0.361905,
+        0.233334,
+        0.647619,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.346414,
+        0.163512,
+        0.325385,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.294469,
+        0.736354,
+        0.645633,
+        0.454027,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

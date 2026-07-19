@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53991AC4D22CF50013000000",
+  "Name": "Acousticy",
+  "Version": "1.0",
+  "Description": "A lil acousticy...designed w/a Seymour Duncan neck humbucker...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.62207,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.700893,
+        0.685268,
+        0.795211,
+        0.584821
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.825635,
+        0.4,
+        0.843164,
+        0.79043,
+        0.420529,
+        0.003
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.101562,
+        0.468867,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.492927,
+        0.195719
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.8946,
+        0.192755,
+        0.184961,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

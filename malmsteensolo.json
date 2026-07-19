@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A5EF41E9818C0017000000",
+  "Name": "malmsteen solo",
+  "Version": "1.0",
+  "Description": "malmsteen",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.66674,
+        0.669849,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.281396,
+        0.457031,
+        0.605469,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.564232,
+        0.660547,
+        0.406743,
+        0.6,
+        0.688281,
+        0.534635,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.621515,
+        0.293446,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.374082,
+        0.210843,
+        0.502047,
+        0.466065
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.695767,
+        0,
+        0.284148,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.195417,
+        0.536417,
+        0.252394,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

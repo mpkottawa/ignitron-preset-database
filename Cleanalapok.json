@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CBABBC1E80D860014A9DFFF",
+  "Name": "Clean alapok",
+  "Version": "1.0",
+  "Description": "Clean - Gibson setup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.268468,
+        0.262196,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.801795,
+        0.65286,
+        0.728299,
+        0.559173,
+        0.726698
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.506864
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.610374,
+        0.372595,
+        0.6,
+        0.342374,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.362193,
+        0.16569,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.29855,
+        0.386602,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.566934
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D652996A38C9000D000000",
+  "Name": "Oceans",
+  "Version": "1.0",
+  "Description": "Close to the hillsong lead tone for oceans",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.429325,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.277169,
+        0.831151
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.332518,
+        0.657253,
+        0.642435,
+        0.419378,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.245783,
+        0.580952,
+        0.65,
+        0.287798,
+        0.724702
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.543328,
+        0.959435,
+        0.562087,
+        0.237346,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.251611,
+        0.211292,
+        0.014737,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

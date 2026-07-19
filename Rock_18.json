@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B205F6ADF1EB0009000002",
+  "Name": "Rock!!!",
+  "Version": "1.0",
+  "Description": "Van halen, classic rock, modern, everything!!!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.73577,
+        0.44444,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.731783,
+        0.529174,
+        0.573452,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.00493,
+        0.665141,
+        0.832942
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.089129,
+        0.568359,
+        0.346686,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.287001,
+        0.333326,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.289795,
+        0.58428,
+        0.718074,
+        0.837635,
+        0.499918
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

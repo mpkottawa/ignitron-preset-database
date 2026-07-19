@@ -1,0 +1,80 @@
+{
+  "BPM": 120.0,
+  "Checksum": "CA",
+  "Description": "shimmering 80's clean tone",
+  "Icon": "icon.png",
+  "Name": "Endless Summer Nyts",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "bias.noisegate",
+      "Parameters": [
+        0.3374,
+        0.4975
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Compressor",
+      "Parameters": [
+        0.4475,
+        0.5011
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Booster",
+      "Parameters": [
+        0.767
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Twin",
+      "Parameters": [
+        0.7731,
+        0.5133,
+        0.7641,
+        0.55,
+        0.58
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "ChorusAnalog",
+      "Parameters": [
+        0.5,
+        0.5,
+        0.1684,
+        0.5
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "DelayRe201",
+      "Parameters": [
+        0.2975,
+        0.3268,
+        0.6713,
+        0.8436,
+        0.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "bias.reverb",
+      "Parameters": [
+        0.3357,
+        0.6438,
+        0.5208,
+        0.2813,
+        0.4695,
+        0.4555,
+        0.6
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "39c526fa-cf24-485a-a12f-838453864607",
+  "Version": "0.7"
+}

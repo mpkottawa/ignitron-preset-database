@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "50C973A36FA91A0015000000",
+  "Name": "GK RB800",
+  "Version": "1.0",
+  "Description": "4C GM",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.522012,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.60625,
+        0,
+        0.317413,
+        0.452123,
+        0.510064,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.522727,
+        0.509091,
+        0.495454,
+        0.354545,
+        0.539096
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.058593,
+        0.157798,
+        0,
+        0.697989,
+        1
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": false,
+      "Parameters": [
+        0.328106,
+        0.524146,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.231314,
+        0,
+        0,
+        0.255778,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

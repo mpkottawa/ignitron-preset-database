@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5801E5C4DDD72F000F5B0BC9",
+  "Name": "Unchained",
+  "Version": "1.0",
+  "Description": "VH Unchain ts",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.496652,
+        0.485526,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.557778,
+        0.609375,
+        0.630771,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0.737511,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.005406,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.44374,
+        0.375356,
+        0.403654,
+        0.189098,
+        0.339955,
+        0.350053,
+        0.632128
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.023061,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.05801,
+        0.156772,
+        0.067111,
+        0.428731,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

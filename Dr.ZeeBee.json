@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52EDA53F6148290019000002",
+  "Name": "Dr. ZeeBee",
+  "Version": "1.0",
+  "Description": "Route 66 cranked w/boost",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.496484,
+        0.942731
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.56407,
+        0.484903,
+        0.530859,
+        0.692938,
+        0.523702
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.275202,
+        0.107435,
+        0.6,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.186543,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

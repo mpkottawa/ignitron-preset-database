@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54D70D61C9002C000F000000",
+  "Name": "The Police image",
+  "Version": "1.0",
+  "Description": "Every Breath You Take",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.252247,
+        0.301282,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.339074,
+        0.622185
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.260315,
+        0.139915,
+        0.633288,
+        0.594331,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.509598,
+        0.169362,
+        0.538281,
+        0.8
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.4,
+        0.462401,
+        0.566547,
+        0.754476,
+        0.841095
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.225732,
+        0.235668,
+        0.303995,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.280341,
+        0.497354,
+        0.763172,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

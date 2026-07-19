@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57E801A43A640E0F008EE8BB",
+  "Name": "Dn Metall",
+  "Version": "1.0",
+  "Description": "Low metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.179451,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.459375,
+        0.426642,
+        0.4,
+        0.53125
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.653125,
+        1,
+        0.379578,
+        0.6,
+        0.671875,
+        0.581684
+      ]
+    },
+    {
+      "Name": "LaneyGH50",
+      "IsOn": true,
+      "Parameters": [
+        0.698265,
+        0.885311,
+        0.33205,
+        0.38403,
+        0.771875,
+        0.793757,
+        1
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.514495,
+        0.425,
+        0.79375
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.25,
+        0.140625,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

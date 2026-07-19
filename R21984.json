@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BCAA3E303C36700124510C0",
+  "Name": "R2 1984",
+  "Version": "1.0",
+  "Description": "Van Halen Brown Mesa Boogie",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.011887,
+        0.949757,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.381371,
+        0.484815
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.326706,
+        0.48539,
+        0.552923,
+        0.526543,
+        0.577596
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.212836,
+        0.335944,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.637537,
+        0.782186,
+        0.427578,
+        0.701137,
+        0.802475,
+        0.823694,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.108667,
+        0.119214,
+        0.632049,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.206394,
+        0.801667,
+        0.331077,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

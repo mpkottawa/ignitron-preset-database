@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E76167D33236600166D858C",
+  "Name": "Crunch",
+  "Version": "1.0",
+  "Description": "Guitarra les Paul crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.450002,
+        0.693432,
+        0.455862,
+        0.917389
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.535444,
+        0.485672,
+        0.821408,
+        0.833716,
+        0.852587
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.431056,
+        0.146875,
+        0.7875,
+        0.8
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.459375,
+        0.891494,
+        0.6625,
+        0.14263,
+        0.748014,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.163209,
+        0.177415,
+        0.671287,
+        0.502209,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.035879,
+        0.283592,
+        0.530164,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

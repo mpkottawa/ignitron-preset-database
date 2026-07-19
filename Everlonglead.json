@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5431DF1495577C0014000000",
+  "Name": "Everlong lead",
+  "Version": "1.0",
+  "Description": "Abisal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.694617,
+        0.495876,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.806065,
+        0.679163
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.599868,
+        0.650666,
+        0.732104
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.750202,
+        0.515598,
+        0.4,
+        0.349958,
+        0.564962,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.485366,
+        0.553571,
+        0.626867,
+        0.732711,
+        0.620536
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.063725,
+        0.167215,
+        0.185417,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.074152,
+        0.310417,
+        0.152687,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

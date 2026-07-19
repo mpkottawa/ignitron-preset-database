@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A33E7EED31960010000000",
+  "Name": "Rebel",
+  "Version": "1.0",
+  "Description": "My take on a Egnator Rebel. Great clear studio tone that sits well in a mix. This is more for the \"mastered\" tone oppose to a raw sounding tone. Great for Rock Metal Djent. The attack eq is key. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.396383,
+        0.702241,
+        0.558311,
+        0.85625,
+        0.326594
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.733696,
+        1,
+        0.679348,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.679167,
+        0.7,
+        0.856461,
+        0.6,
+        0.583333,
+        0.7625,
+        0
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.63125,
+        0.246983,
+        0.914449
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.36222,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

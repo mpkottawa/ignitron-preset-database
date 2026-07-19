@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BC102E19783050012D23154",
+  "Name": "Gojira",
+  "Version": "1.0",
+  "Description": "Gojira tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.875718,
+        0.226406,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.505209,
+        0.75
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.641164,
+        0.681715,
+        0.351877,
+        0.643826,
+        0.719267,
+        0.787931,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.057062,
+        0.664062,
+        0.287981,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.571247,
+        0.57888,
+        0.395674,
+        0.55598,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.256376,
+        0.676269
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.123385,
+        0.521757,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

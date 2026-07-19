@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59EBBCA454FFD00197A170A1",
+  "Name": "Police - Do do do Da da da Solo - SCA",
+  "Version": "1.0",
+  "Description": "The Police standard",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.398592,
+        0.510594,
+        0.67363
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.396231,
+        0.705682,
+        0.540471,
+        0,
+        0.997808,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.46703,
+        0.723736,
+        0.63726,
+        0.47618,
+        0.44402
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.111979,
+        0.546049,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.243605,
+        1,
+        1,
+        0.048428,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

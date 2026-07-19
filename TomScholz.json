@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "550EAA776C04AB0014000002",
+  "Name": "Tom Scholz",
+  "Version": "1.0",
+  "Description": "Tom Scholz 'Smokin' tone.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.007584,
+        0.005365,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.491611,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.578318,
+        0.637855,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.490393,
+        0.525616,
+        0.301301,
+        0.594541,
+        0.844953,
+        0.779075
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.197172,
+        0.026692,
+        0.088532,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.156762,
+        0.17741,
+        0.010078,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.059999,
+        0.070111,
+        0.716379,
+        0.372596,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5318229BF6BA8F000A000000",
+  "Name": "Toyo - DLY 060314",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.029167,
+        0.027083,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.593583,
+        0.603708
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.841008
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.621387,
+        0.658829,
+        0.225066,
+        0.585425,
+        0.520638,
+        0.845697
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.468261,
+        0.159852,
+        0.168809,
+        0.71716,
+        0.627443,
+        0.500036,
+        0.558784
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.290363,
+        0.391232,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.197748,
+        0.503624,
+        0.278562,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

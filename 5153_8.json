@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5715E866380CE92D009AF3DD",
+  "Name": "5153 метал",
+  "Version": "1.0",
+  "Description": "Angry and gainy tone.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.315625,
+        0.096875,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.180633,
+        0.6
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.7,
+        0.942077,
+        0.94389,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.466445,
+        0.347305,
+        0.394388,
+        0.631183,
+        0.680664,
+        0.7242,
+        0.506392
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.564487,
+        0.810508,
+        0.851645,
+        0.654852
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.397611,
+        0.488563,
+        0.224427,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.34679,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

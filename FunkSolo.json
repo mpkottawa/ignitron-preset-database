@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5910E0B9F9B2B300103A1E1B",
+  "Name": "Funk Solo",
+  "Version": "1.0",
+  "Description": "Funky tasty solo sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.386698,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.411199,
+        0.580808,
+        0.366897,
+        0.590931,
+        0.684464,
+        1
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.43,
+        0.4,
+        0.4,
+        0.427904,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.1625,
+        0.208333,
+        0.6,
+        0.611975,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.397916,
+        0.443153,
+        0.3,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

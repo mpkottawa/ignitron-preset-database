@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5577FE8C75C2D50016000001",
+  "Name": "Aurora",
+  "Version": "1.0",
+  "Description": "Cristeros",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.29087,
+        0.294976,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.015748
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.617926,
+        0.262556,
+        0.77442,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.340845,
+        0.692715,
+        0.515493,
+        0.527465,
+        0.547881,
+        0.469075,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.659525,
+        0.66039,
+        0.567101,
+        0.424676,
+        0.463636
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.292548,
+        0.400955,
+        0.352298,
+        0.738804,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.329255,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5435A0F40AD8590014000003",
+  "Name": "'78 Jazz BASIC",
+  "Version": "1.0",
+  "Description": "Clean with FX",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.208512,
+        0.5
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.806366,
+        0.365762,
+        0.334813,
+        0.59375,
+        0.809725,
+        0.397102
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.566887,
+        0.706581,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.45625,
+        0.490371,
+        0.447263,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.146875,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

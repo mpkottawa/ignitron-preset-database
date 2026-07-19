@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "587D6451BF725F0010A9BAB9",
+  "Name": "Matt Djent",
+  "Version": "1.0",
+  "Description": "Matt's Metal Djenty Rythm Distortion for live play.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.871094,
+        0.83724
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.754308,
+        0.748458,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.521973,
+        0.442207,
+        0.630195,
+        0.500989,
+        0.566152
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.738281,
+        0.666749,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.6,
+        0.3,
+        0.7,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.02474,
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.108073,
+        0.152344,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AC66F3C46768E0013771677",
+  "Name": "Clean",
+  "Version": "1.0",
+  "Description": "Clean Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.455261,
+        0.398444,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.309869,
+        0.34772,
+        0.430494,
+        0.530214
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.441667,
+        0.559001,
+        0.425693
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.665652,
+        0.723214,
+        0.577169,
+        0.651467,
+        0.646683
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.574055,
+        0.326384,
+        0.313538
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.613299,
+        0.151107,
+        0.257228,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.446964,
+        0.476825,
+        0.245364,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

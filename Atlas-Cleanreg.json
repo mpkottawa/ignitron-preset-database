@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "550DAA7D2A93F20019000000",
+  "Name": "Atlas -Clean reg",
+  "Version": "1.0",
+  "Description": "Clean tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.885674,
+        0.367703,
+        0.370833
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.937815,
+        0.514062,
+        0.585677,
+        0.887687,
+        0.796383,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.168757,
+        0.189769,
+        0.091289,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.507335,
+        0.144831,
+        0.170846,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.49551,
+        0.670301,
+        0.599146,
+        0.445791,
+        0.486607
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.631349,
+        0.35
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

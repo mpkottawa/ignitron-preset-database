@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C5211828C82A001A000004",
+  "Name": "Faraway Delay",
+  "Version": "1.0",
+  "Description": "clean with a bit of delay, univibe, and reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": true,
+      "Parameters": [
+        0.084378,
+        0.6,
+        0.802083,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.954167,
+        0.908872
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.261864,
+        0.287991,
+        0.6,
+        0.556412,
+        0.403356
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.287841,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.73864,
+        0.521429,
+        0.296726,
+        0.075893,
+        0.486607
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FE90BD3D00AC0012000000",
+  "Name": "pfmanconi-rithm-005",
+  "Version": "1.0",
+  "Description": "ritmico distorto",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.43382,
+        0.6,
+        0.920624,
+        0.2,
+        0.7,
+        0.64375,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.619294,
+        0.546875,
+        0.542411,
+        0.689733,
+        0.634226
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0.252634,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.247171,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

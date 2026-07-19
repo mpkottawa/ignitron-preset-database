@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "549ACC0DD6608A000E000006",
+  "Name": "Return To Rome Bass Tone - Orange",
+  "Version": "1.0",
+  "Description": "Orange Bass with overtones",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.609761,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.800509,
+        0.617563
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.169922,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.415349,
+        0.684245,
+        0.347917,
+        0.892844,
+        0.7
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.144153,
+        1,
+        0.9002,
+        0.778923,
+        0.598926,
+        0.924479
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.251042,
+        0.211328,
+        0.708049,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

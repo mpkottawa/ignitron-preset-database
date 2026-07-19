@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "519A55ECCBCA270011000001",
+  "Name": "Clean Trem",
+  "Version": "1.0",
+  "Description": "Nice, bassy clean guitar sound with a hint of tremolo, great for singlecoil rhythm work, add the overdrive for some dirt",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.734517,
+        0.6,
+        0.359683
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.642969,
+        0.612718
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.4,
+        0.664047,
+        0.6,
+        0.6,
+        0.373208
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.760065,
+        0.836283,
+        0.629464
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.700443,
+        0.700586
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

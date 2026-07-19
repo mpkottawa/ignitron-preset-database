@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AC5032ADB4D89001309FEC3",
+  "Name": "Oktav yamaha",
+  "Version": "1.0",
+  "Description": "Violin strings octave ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.531469,
+        0.497499,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": false,
+      "Parameters": [
+        0.40342,
+        0.7,
+        0.597526,
+        0.395833,
+        0.695833,
+        0.702724,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.556705,
+        0.597858,
+        0.499583,
+        0.882045,
+        0.581312,
+        0.570863,
+        0.58
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.055451,
+        1,
+        0.390892
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.153865,
+        0.166759,
+        0.151369,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.663648,
+        0.626953,
+        0.477501,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

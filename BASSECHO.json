@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A30E9D5754390010000004",
+  "Name": "BASS ECHO",
+  "Version": "1.0",
+  "Description": "Som de guitarra com contrabaixo.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.8,
+        0.6,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.485916,
+        1,
+        0.513673
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.513862,
+        0.5,
+        0.489303,
+        0.178244,
+        0.5,
+        0.375811,
+        0.547012
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.35132,
+        0.368285,
+        0.356209,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

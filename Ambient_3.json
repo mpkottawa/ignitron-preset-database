@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "557C511B4AA58E0019000002",
+  "Name": "Ambient",
+  "Version": "1.0",
+  "Description": "My ambient tone. Works great on atmospheric chords and otherworldly melodies =D",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.293591,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.236922,
+        0.346875,
+        0.278321,
+        0.487853,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.624353,
+        0.568052,
+        0.489638,
+        0.349741,
+        0.695876
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.45625,
+        0.52375,
+        0.718115,
+        0.603125,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.125,
+        0.600591,
+        0.535391,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.61875,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.275,
+        0.2,
+        0.223505,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5594CE4C5CF5610F004330AB",
+  "Name": "Deryl's lead",
+  "Version": "1.0",
+  "Description": "Deryl's lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.315898,
+        0.393016,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.806598,
+        0.649326
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.4125,
+        0.373162,
+        0.652374,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.857128,
+        0.700671,
+        0.706348,
+        0.688853,
+        0.839134,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.419863,
+        0.21417,
+        0.750698,
+        0.931147
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.468105,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.098742
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

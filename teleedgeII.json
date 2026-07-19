@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527E52C0B715800019000000",
+  "Name": "tele edge II",
+  "Version": "1.0",
+  "Description": "A telecaster edgy JCM preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.66,
+        0.4,
+        0.4,
+        0.781608,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.374045,
+        0.364578,
+        1,
+        0.374533,
+        0.7,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.070894,
+        0.427716,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

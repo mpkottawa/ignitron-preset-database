@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B5CCC60A8602001B000000",
+  "Name": "Engl 7",
+  "Version": "1.0",
+  "Description": "Made for heavy riffing. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.496501,
+        0.716382,
+        0.497871
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.475151,
+        0.80886,
+        1,
+        0.64988,
+        0,
+        0.5,
+        0.72851
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.471127,
+        0.482042,
+        0.514857,
+        0.526761,
+        1,
+        0.503436
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.854545,
+        0.845455,
+        0.654545,
+        0.768182,
+        0.404545
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

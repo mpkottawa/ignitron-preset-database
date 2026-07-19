@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54097B4B2EC1B7000F000000",
+  "Name": "Sleazy Marshall",
+  "Version": "1.0",
+  "Description": "Classic \"sleazy\" hard rock sound! (Alá Mötley, GNR, Aerosmith, Skid row)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.23197,
+        0.498498,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.692457,
+        1,
+        0.833101
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.53335,
+        0.873443,
+        0.7,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.328571,
+        0.662013,
+        0.72842,
+        0.486607
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.171734,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.194118,
+        0.074389,
+        0.7,
+        0.632244
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.173794,
+        0.19405,
+        0,
+        0.3,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

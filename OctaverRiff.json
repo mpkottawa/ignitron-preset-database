@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B6319AD827B47001391CCE3",
+  "Name": "Octaver Riff",
+  "Version": "1.0",
+  "Description": "Heavy Nuno-like sound for huge riffs",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.617154,
+        0.328547,
+        0.5
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.230945,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.377863,
+        0.60626,
+        1,
+        0.598354,
+        0.820611
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.7,
+        0.1,
+        0.6
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.315854,
+        0.338408,
+        0.296815,
+        0.5,
+        0.477738,
+        0.336285
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.297959,
+        0.408278,
+        0.488763,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.193678,
+        0.866084,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

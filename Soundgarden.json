@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "95ec22cd-ee84-49cc-b8d1-710299cf6c04",
+  "Name": "Soundgarden",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0.0,
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.6685
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.4454,
+        0.7715,
+        0.6407,
+        0.8179,
+        1.0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5358,
+        1.0,
+        0.7458,
+        0.5678
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.7067,
+        0.6442,
+        0.5644,
+        0.65,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": true,
+      "Parameters": [
+        0.3593,
+        0.5067,
+        0.4179,
+        0.3008,
+        0.6023,
+        0.5941,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

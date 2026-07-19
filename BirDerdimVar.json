@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539B1493BED393000F000000",
+  "Name": "Bir Derdim Var",
+  "Version": "1.0",
+  "Description": "Clean with very dominant delay. Especially made to play the song in the title.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.199332,
+        0.772714
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.53659,
+        0.770573,
+        0.311387,
+        0.272789,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.217485,
+        0.623121,
+        0.350344,
+        0.509421,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.105797,
+        0.185998,
+        0.770108,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.395442,
+        0.428571,
+        0.775464,
+        0.520977,
+        0.486607
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.199219,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,92 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526EC27DA59D8C0012000000",
+  "Name": "Novallo Jamup tone Riggs patch.",
+  "Version": "1.0",
+  "Description": "Modern tone with that high gain but full body approach. Great for that pissed off modern metal sound and most importantly, clean.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.68286,
+        1,
+        0.63348,
+        0.820423,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.073944
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.921118,
+        0.614305,
+        0.617667,
+        0.614984,
+        0.7,
+        0.707833,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.18662,
+        0.630666,
+        0.717211,
+        1,
+        0.5,
+        0.584412
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.293468,
+        1,
+        0.263251,
+        0.799843,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.324364,
+        0.697266,
+        0.345039,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

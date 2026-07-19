@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5293C583C7D5620019000000",
+  "Name": "Generic AC30",
+  "Version": "1.0",
+  "Description": "No effects or processing...just straight AC30",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.18586,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.391002,
+        0.729434
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.301067,
+        0.726833,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.651995,
+        0.807919,
+        0.45,
+        0.700435,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.506697,
+        0.515625,
+        0.401785,
+        0.283482,
+        0.482386
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.14894,
+        0.187978,
+        0.393867,
+        0.094027,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.270934,
+        0.480469,
+        0.347317,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

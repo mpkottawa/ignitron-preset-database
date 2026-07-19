@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56E58DBD9E3B330E0028892A",
+  "Name": "Normal delay",
+  "Version": "1.0",
+  "Description": "Normal delay lk",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.92186,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": false,
+      "Parameters": [
+        0.146912,
+        0.7559,
+        0.5
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.626186,
+        0.586719,
+        0.424414,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.350828,
+        0.410156,
+        0.5,
+        0.505859,
+        0.509766,
+        0.560038,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.329507,
+        0.165039,
+        0.781077,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.5,
+        0.520868,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

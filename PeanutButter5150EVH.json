@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5340CE1E00B555001B000000",
+  "Name": "Peanut Butter 5150 EVH",
+  "Version": "1.0",
+  "Description": "Soldano, EVH, Freidman and Mesa inspired",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.37019,
+        0.414707,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.284839,
+        1,
+        1,
+        0.475607,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.381696,
+        0.473822,
+        0.572727,
+        0.572403,
+        0.680803
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.609196,
+        0.136805,
+        0.205809
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.386484,
+        0.324151,
+        0.427533,
+        0.87186,
+        0.936516,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.173794,
+        0.19405,
+        0.799682,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.735758,
+        0.618587,
+        0.001592,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

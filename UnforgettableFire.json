@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59CD36310CC71B0011A22A5A",
+  "Name": "Unforgettable Fire",
+  "Version": "1.0",
+  "Description": "U2 unfire",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.139139,
+        0.65,
+        0.45,
+        0.05,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.580983,
+        0.083333,
+        0.244639,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.888602,
+        1,
+        0.22794,
+        0.961275
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.779188
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.010417,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

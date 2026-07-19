@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BEDC57342EF5F001349902D",
+  "Name": "Клин",
+  "Version": "1.0",
+  "Description": "Vladimir egorov gazmanovcleen steinberger",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": false,
+      "Parameters": [
+        0.835516
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.674479,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.614239,
+        1,
+        0,
+        1,
+        0.566796,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.6,
+        0.481771,
+        0.651575,
+        0.276778,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.942284,
+        0.611675,
+        0.895762,
+        0.150509,
+        0.510153
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.145242,
+        0.183479,
+        0.418045,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

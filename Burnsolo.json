@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54D5FA0A238FFF001A000003",
+  "Name": "Burn solo",
+  "Version": "1.0",
+  "Description": "Mark2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.504222,
+        0.498394,
+        0.460954,
+        0.186524,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.683036,
+        1,
+        0.857143,
+        0,
+        0.454063
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.22692,
+        0.708906,
+        0.177322,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.101562,
+        0.208018,
+        0.345596
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "557FD7FDBE2BFA0F00533B3B",
+  "Name": "Dry low Solo 5",
+  "Version": "1.0",
+  "Description": "Dry solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.022262,
+        0.01923,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.529587,
+        0.534351,
+        0.470738,
+        0.372449,
+        0.884834
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.57092,
+        0.573806
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.596233,
+        0.48773,
+        0.778256,
+        0.751677
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.293971,
+        0.537741,
+        1,
+        1,
+        0.161304,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.103337,
+        0.247404,
+        0.105552
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.186589,
+        0.070518,
+        0.56975,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

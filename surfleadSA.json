@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B7778E167BE50010000000",
+  "Name": "surf lead SA",
+  "Version": "1.0",
+  "Description": "Let's go surfing, lead - Marc C.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.246161,
+        0.498509,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.144707,
+        0.947946,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.580549,
+        0.632404,
+        0.359866,
+        0.3
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.678125,
+        0.63,
+        0.6,
+        0.432031,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.645888,
+        0.528571,
+        0.426191,
+        0.515584,
+        0.424108
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.54875,
+        0.276814,
+        0.795703,
+        0.573232
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.521094,
+        0.730986,
+        0.654631
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

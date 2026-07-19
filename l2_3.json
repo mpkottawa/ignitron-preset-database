@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5233D49CC2C326000D000000",
+  "Name": "l2",
+  "Version": "1.0",
+  "Description": "l2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.889211,
+        0.138517,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.783365,
+        0.835938
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.6,
+        0.3,
+        0.7,
+        0.6,
+        0.565297,
+        0.986111
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.349895,
+        0.811904,
+        0.727057,
+        0.580357,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0.311856,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.193282,
+        0.902255,
+        0.719103,
+        0.647531,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.704809,
+        0.556038,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

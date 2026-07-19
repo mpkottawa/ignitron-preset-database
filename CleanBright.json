@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5320C774D135A20016000000",
+  "Name": "Clean Bright",
+  "Version": "1.0",
+  "Description": "Clean Bright with ola peace amp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.373242,
+        0.571417,
+        0.699633
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.216225,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.461698,
+        0.613672,
+        0.287649,
+        0.594814,
+        0.799578,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.82366,
+        0.276041,
+        0.383928,
+        0.156548,
+        0.299107
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": false,
+      "Parameters": [
+        0.100048,
+        0.586719,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.169477,
+        0.220927,
+        0.849573,
+        0.534761,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.712831,
+        0.640063,
+        0.230557,
+        0.379606,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

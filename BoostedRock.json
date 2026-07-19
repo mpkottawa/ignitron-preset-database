@@ -1,0 +1,76 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D3271E0CBF71000D000002",
+  "Name": "Boosted Rock",
+  "Version": "1.0",
+  "Description": "Boosted rock rhythm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.602932
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.497165,
+        0.531642,
+        0.492557,
+        0.485144
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.60491,
+        0.729911,
+        0.611607,
+        0.448661,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "542FD36BF7C467000D000000",
+  "Name": "Van Halen Crisby (Take me Back)",
+  "Version": "1.0",
+  "Description": "Low Distortion for verse",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.325172,
+        0.328037,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.503353,
+        0.501798,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.54699,
+        0.660712,
+        0.501035,
+        0.617645,
+        0.847739,
+        0.504297,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.062956,
+        0.7,
+        0.836106
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.544944,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.15482,
+        0.5,
+        0.761354,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

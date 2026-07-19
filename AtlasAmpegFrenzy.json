@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C64703105F810014000002",
+  "Name": "Atlas Ampeg Frenzy",
+  "Version": "1.0",
+  "Description": "clean ampeg tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.662967,
+        0.52306,
+        0.5
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": false,
+      "Parameters": [
+        0.375,
+        0.188287,
+        0.483431
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.657031,
+        0.504297,
+        0.629297,
+        1
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.56,
+        0.754231,
+        0.226671,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.757498,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.186391,
+        0.313091,
+        0.652105,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.52122,
+        0.193109,
+        0.647447,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

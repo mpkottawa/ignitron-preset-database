@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D73E2320EC890019000002",
+  "Name": "Ivan Heavy Mesa",
+  "Version": "1.0",
+  "Description": "Mesa, Scooped",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.47831,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.494222,
+        0.284936
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.46461,
+        0.095703,
+        0.460789,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.586766,
+        1,
+        0.215842,
+        0.706985,
+        0.76069,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.668601,
+        0.489137,
+        0.441072,
+        0.5625,
+        0.419048
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.705357,
+        0.535714,
+        0.276786,
+        0.649554,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

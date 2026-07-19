@@ -1,0 +1,81 @@
+{
+    "PresetNumber": 127,
+    "UUID": "dcea658d-07bc-4c19-8600-86b55bff437f",
+    "Name": " Acoustic Ethereal",
+    "Version": "0.7",
+    "Description": "",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": false,
+            "Parameters": [
+                0.2182,
+                0.0649,
+                0
+            ]
+        },
+        {
+            "Name": "LA2AComp",
+            "IsOn": true,
+            "Parameters": [
+                0,
+                0.7126,
+                0.7248
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": false,
+            "Parameters": [
+                0.767
+            ]
+        },
+        {
+            "Name": "ADClean",
+            "IsOn": true,
+            "Parameters": [
+                0.7428,
+                0.5704,
+                0.3746,
+                0.3412,
+                1
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": true,
+            "Parameters": [
+                0.7613,
+                0.2797,
+                0.7458,
+                0.5678
+            ]
+        },
+        {
+            "Name": "VintageDelay",
+            "IsOn": true,
+            "Parameters": [
+                0.664,
+                0.1889,
+                0.345,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.8,
+                0.1179,
+                0.6429,
+                0.6643,
+                0.2857,
+                0.2357,
+                0.8
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

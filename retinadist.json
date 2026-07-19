@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5626548AF150E00E007C4C34",
+  "Name": "retina dist",
+  "Version": "1.0",
+  "Description": "Retina dist",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.427748,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.815981,
+        0.196516,
+        0.63765,
+        0.270931,
+        0.853253,
+        0.491933,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.451565,
+        0.499637,
+        0.504895,
+        0.504646,
+        0.501913
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.567271,
+        0.027343,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.325261,
+        0.495287,
+        0.453516,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.487163,
+        0.272601,
+        0.513993,
+        0.5,
+        0.5,
+        0.496199,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

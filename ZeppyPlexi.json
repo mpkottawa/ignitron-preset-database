@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52EF880881E782000F000000",
+  "Name": "Zeppy Plexi",
+  "Version": "1.0",
+  "Description": "The boost adds a nice \"Lemon Song\" flavor",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.234934,
+        0.154237,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.804464
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.639521,
+        0.867622,
+        0.393555,
+        0.65434,
+        0.821245,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.580972,
+        0.452542,
+        0.619399,
+        0.516234,
+        0.506871
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.315814,
+        0.300801,
+        0.665914,
+        0.308748,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.241656,
+        0.284125,
+        0.742324,
+        0.8
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.345703,
+        0.6,
+        0.5,
+        0.273405,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

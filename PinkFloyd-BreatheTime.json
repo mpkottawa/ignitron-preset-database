@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51ABF2CCE406210014000002",
+  "Name": "Pink Floyd-Breathe/Time",
+  "Version": "1.0",
+  "Description": "basically can be used for either song.  add over drive for \"time\" to get the dirty sound...best if used with bridge pickup except for Time solo.  use neck pickup for that.  ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.819336,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.300022,
+        0.442596,
+        0.81543
+      ]
+    },
+    {
+      "Name": "Hiwatt103",
+      "IsOn": true,
+      "Parameters": [
+        0.516555,
+        0.788476,
+        0.46757,
+        0.699009,
+        1,
+        0.703167,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.289667,
+        0,
+        0.427638,
+        0.645089,
+        0.469277
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.125402,
+        0.133984,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.529176,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

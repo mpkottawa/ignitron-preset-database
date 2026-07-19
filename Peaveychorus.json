@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B3431B77586E7001349D3D6",
+  "Name": "Peavey chorus",
+  "Version": "1.0",
+  "Description": "Chiqui",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.504281,
+        0.722971,
+        0.481053,
+        0.871562,
+        0.875318
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.434183,
+        0.700623,
+        0.442595,
+        0.760932,
+        0.768426
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.28125,
+        0.176069,
+        0.917776,
+        0.861198
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.302486,
+        0.264593,
+        0.671287,
+        0.541042,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.448545,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.865081,
+        0.595638,
+        0.127415,
+        0.430859,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

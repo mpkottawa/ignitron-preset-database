@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BE5F7DB18001D0013B11964",
+  "Name": "Dist a7x",
+  "Version": "1.0",
+  "Description": "Effect sound close to Bat Country from A7x",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.722396,
+        0.628646,
+        0.440776,
+        0.351562,
+        0.738895,
+        0.81287
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.7,
+        0.4,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.626042,
+        0.801024,
+        0.628646,
+        0.586449,
+        0.620833,
+        0.616295
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.529072,
+        0.36683,
+        0.429688,
+        0.577102,
+        0.666001,
+        0.614773
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

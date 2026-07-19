@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "598835720934FD0154BB8EA6",
+  "Name": "Super lead 80",
+  "Version": "1.0",
+  "Description": "Nice warm lead sound combined with studio compressors. Made popular in 80's",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6875,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.015784,
+        0.6,
+        0.795857,
+        0.625,
+        0.514192,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.85625,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.526321,
+        0.689441,
+        0.298913,
+        0.201087,
+        0.578998
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.571322,
+        0.172495,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.40625
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

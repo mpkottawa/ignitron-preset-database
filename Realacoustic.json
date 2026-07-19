@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A91CC225521D02C2000006",
+  "Name": "Real acoustic",
+  "Version": "1.0",
+  "Description": "Sounds like a real acoustic using a 7 string guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.946795,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.594511,
+        0.715461,
+        0.906717
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.908333,
+        0.964583,
+        0.966667,
+        0.60625,
+        0.391499,
+        0.005
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.652381,
+        0.552381,
+        0.64762,
+        0.533333,
+        0.42381
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.794855,
+        0.551259,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.750866,
+        0.986799,
+        1,
+        0.5,
+        0.693346,
+        0.987745
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.320833,
+        0,
+        0.349204
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

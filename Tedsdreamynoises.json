@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F6DE87C29245001A000006",
+  "Name": "Ted's dreamy noises",
+  "Version": "1.0",
+  "Description": "flange delay stomp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.819336,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.680168,
+        0.252954,
+        0.621256
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.335118,
+        0.756946,
+        0.94511,
+        0.488202,
+        0.84683,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.718239,
+        0.578977,
+        0.769156,
+        0.35625,
+        0.574188
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.529176,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.69488,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.255096,
+        0.146071,
+        0.540778,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

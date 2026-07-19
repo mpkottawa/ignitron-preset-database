@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DAB8E73721FE800167A431B",
+  "Name": "Crancked Vox",
+  "Version": "1.0",
+  "Description": "Vox Amp craked and screaming for rhythm and lead tones",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.22166,
+        0.384364,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.824246
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.55625,
+        0.74394
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.826033,
+        0.527689,
+        0.422175,
+        0.170888,
+        0.837884,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.149965,
+        0.173945,
+        0.671287,
+        0.592855,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.295814,
+        0.5,
+        0.312332,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

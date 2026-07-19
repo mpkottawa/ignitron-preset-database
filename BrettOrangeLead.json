@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5445D8F010B2AB0014000007",
+  "Name": "Brett Orange Lead",
+  "Version": "1.0",
+  "Description": "Sustain dry",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.427447,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.563929
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.705863,
+        0.735097
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.9843,
+        0.7,
+        1,
+        0.6,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.701815,
+        0.633928,
+        0.620536,
+        0.65625,
+        0.404463
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.352046,
+        0.628906,
+        0.724717,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

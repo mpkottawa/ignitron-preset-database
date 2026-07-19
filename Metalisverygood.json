@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57CD4A3446D1820F0081477E",
+  "Name": "Metal is very good.",
+  "Version": "1.0",
+  "Description": "Leads for days",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.686215,
+        0.512957
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.813063,
+        0.464618,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.64902,
+        0.725,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.406485,
+        0.544848,
+        0.51875,
+        0.7,
+        0.7,
+        0.64625,
+        1
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.4125,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.09375,
+        0.26076,
+        0.350696,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

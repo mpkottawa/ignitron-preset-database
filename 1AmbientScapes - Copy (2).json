@@ -1,0 +1,83 @@
+{
+    "PresetNumber": 127,
+    "UUID": "e8351f19-ad4c-47b5-b671-aec60aeb709c",
+    "Name": "1-Ambient Scapes",
+    "Version": "0.7",
+    "Description": "",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": false,
+            "Parameters": [
+                0.1201,
+                0.9155,
+                0
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                0.308,
+                0.2991
+            ]
+        },
+        {
+            "Name": "Overdrive",
+            "IsOn": false,
+            "Parameters": [
+                0.59,
+                0.7,
+                0.53
+            ]
+        },
+        {
+            "Name": "OverDrivenLuxVerb",
+            "IsOn": true,
+            "Parameters": [
+                0.2927,
+                0.6675,
+                0.4916,
+                0.3829,
+                0.8264
+            ]
+        },
+        {
+            "Name": "Tremolator",
+            "IsOn": true,
+            "Parameters": [
+                0.1607,
+                0.1598,
+                0
+            ]
+        },
+        {
+            "Name": "DelayRe201",
+            "IsOn": true,
+            "Parameters": [
+                0.3273,
+                0.5975,
+                0.7797,
+                0.4486,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.9497,
+                0.3826,
+                1,
+                0.6321,
+                0.6739,
+                0.6186,
+                0.5,
+                1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

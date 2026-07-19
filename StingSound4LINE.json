@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "61E4DCE90EB2A4001732400C",
+  "Name": "Sting Sound 4 LINE",
+  "Version": "1.0",
+  "Description": "Sting Bass Sound Line Emulation",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.372691,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.768509,
+        0.887296
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.316067,
+        0.095511,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.592359,
+        0.6,
+        0.6,
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": false,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.4,
+        0.4,
+        0.6,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.177326,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

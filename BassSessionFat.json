@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DCB8BF3BBEECF0016CBB4AA",
+  "Name": "Bass Session Fat",
+  "Version": "1.0",
+  "Description": "A Fat Bass to use with Headphones",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.33,
+        0.4,
+        0.4,
+        0.789824,
+        0.836066,
+        0.6
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.4,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

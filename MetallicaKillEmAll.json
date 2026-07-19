@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59D97D9E8AFDB5006F96413B",
+  "Name": "Metallica: Kill Em All",
+  "Version": "1.0",
+  "Description": "For corresponding bias amp. Not intended for use with stock amp.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.507625,
+        0.99375,
+        0.561241
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.657846,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.7,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.229948,
+        0,
+        0.347739,
+        0.498985,
+        0.219723
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.562284,
+        0.176471,
+        0.340378,
+        0.253956,
+        0.707613
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.308783,
+        0.238493,
+        0.562385,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.182315,
+        0,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

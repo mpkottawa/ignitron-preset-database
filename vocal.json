@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52911A1911BE040018000000",
+  "Name": "vocal",
+  "Version": "1.0",
+  "Description": "vocal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.388572,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.608203,
+        0.6,
+        0.348047
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.604899,
+        0.299148,
+        0.315018,
+        0
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.768485,
+        0.480781,
+        0.501991,
+        0.523828,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.894805,
+        0.276786,
+        0.477679,
+        0.59375,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.630046,
+        0.065092,
+        0.085517,
+        0.480257
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.059522,
+        0.133965,
+        0.665914,
+        0.651657,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

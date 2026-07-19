@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56E8F2F79168820E00A9039F",
+  "Name": "Tweed light drive",
+  "Version": "1.0",
+  "Description": "Light drive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.362957,
+        0.106556,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.203194,
+        0.609387,
+        1
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.638314,
+        0.5,
+        0.230124
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.409895,
+        0.732292,
+        0.515963,
+        0.626204,
+        0.372826
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.757483,
+        0.692531,
+        0.493963,
+        0.527551,
+        0.684035
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.612884,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.112282,
+        0.497354,
+        0.071003,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

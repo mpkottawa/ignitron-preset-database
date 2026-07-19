@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D2E57D009E61001B000002",
+  "Name": "Main Tone",
+  "Version": "1.0",
+  "Description": "Abbotts",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.914383,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.701592,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.987445,
+        1,
+        0.734902
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.019837,
+        0.4
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.577468,
+        0.572875,
+        0.694922,
+        1,
+        0.904297,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.686932,
+        0.710309,
+        0.535714,
+        0.66948,
+        0.589286
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

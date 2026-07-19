@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D98127733C45000C000000",
+  "Name": "Subby Orange",
+  "Version": "1.0",
+  "Description": "BDDI and HPF in front of the AD200 with compression on the back end. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.65
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.469256,
+        0.577083,
+        0.514267,
+        0.168159,
+        0.623142
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.033824,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.785714,
+        0.57619,
+        0.452381,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.664584,
+        0.6,
+        0.4,
+        0.696198,
+        0.7
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.831092,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.392043,
+        0.777084,
+        0.392518,
+        0.173716,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,79 @@
+{
+  "UUID": "0E033F4A-11E2-48D3-ACAB-BBE0FCBE1E4E",
+  "Name": "In bloom Nirvana",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5053,
+        0.6476
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.7078,
+        0.84
+      ]
+    },
+    {
+      "Name": "ADClean",
+      "IsOn": true,
+      "Parameters": [
+        0.9333,
+        0.3645,
+        0.3539,
+        0.3412,
+        1.0
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        1.0,
+        0.7
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.6522,
+        0.424,
+        0.4364,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": true,
+      "Parameters": [
+        0.0885,
+        0.4084,
+        0.2895,
+        0.3883,
+        0.5821,
+        0.65,
+        0.2
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

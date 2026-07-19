@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "560E9597772B6A0F00736F75",
+  "Name": "Stevie Ray Vaughan",
+  "Version": "1.0",
+  "Description": "Pride and Joy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.85765,
+        0.908696,
+        0.60069,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.293643,
+        0.30241,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.30454,
+        0.701784,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.446507,
+        0.701414,
+        0.200057
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.329894,
+        1,
+        0.157628,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

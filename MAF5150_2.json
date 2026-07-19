@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54CBF90CE45B880017000000",
+  "Name": "MAF5150",
+  "Version": "1.0",
+  "Description": "Good metal tone. Played through my Dean in drop A. Metal as fuck! I'll let you all be the judges of that, though.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.591536,
+        0.457914,
+        0.155503,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.755653,
+        0.18462,
+        0
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.24647,
+        0.47334,
+        0.347142,
+        0.6913,
+        0.338921,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.255652,
+        0.270497,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.193605,
+        0.256943,
+        0.23722,
+        0.215612,
+        0.294742,
+        0.475098,
+        0.750932
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.563215,
+        0.397391,
+        0.221041,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.51228,
+        0.400264,
+        0.487045,
+        0.316733,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

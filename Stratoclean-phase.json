@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5EF8A9EEA179F60016BF0A69",
+  "Name": "Strato clean - phase",
+  "Version": "1.0",
+  "Description": "Swing",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.339202,
+        0.4182
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.753093
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.608817,
+        0.382647,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.404154,
+        0.93765,
+        0.702306
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.520942,
+        0.839062,
+        0.582436,
+        0.516346,
+        0.394768
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.198057,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.386393,
+        0.223417,
+        0.321367,
+        0.452729,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

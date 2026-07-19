@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "a9adc893-067b-43a0-94f3-5bdd4a89c6d6",
+  "Name": "VERY APE - NIRVANA",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2191,
+        0.2478,
+        1.0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.8579,
+        0.2874,
+        0.4898,
+        0.1169
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.6279,
+        0.4386,
+        1.0
+      ]
+    },
+    {
+      "Name": "FlatAcoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.65,
+        0.8445,
+        0.6688,
+        0.9615,
+        0.4704
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        1.0,
+        0.7
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.2782,
+        0.3566,
+        0.2119,
+        0.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": true,
+      "Parameters": [
+        0.7228,
+        0.3714,
+        0.5964,
+        0.3607,
+        0.6429,
+        0.3393,
+        0.4,
+        1.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "544E17E0982DF80012000000",
+  "Name": "8-String AAL",
+  "Version": "1.0",
+  "Description": "Dan AAL Drive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.577949,
+        0.602359
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.254464,
+        0.517112,
+        0.816964,
+        0.652083,
+        0.919643
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.530573,
+        0.514453,
+        0.490618,
+        0.374306,
+        0.649358,
+        0.315924,
+        0.458021,
+        0.233524
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.386161,
+        0.212054,
+        0.404018,
+        0.622768,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.051533,
+        0.27361,
+        0.09375,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

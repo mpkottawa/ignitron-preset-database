@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "534832E6DB26B70018000000",
+  "Name": "Death marcha",
+  "Version": "1.0",
+  "Description": "Rectifier Madness.  This has all the low end growl all you metal heads love.  Punchy lows with a scooped mid.  Haunting harmonics with this wall of thunder.  Bare bones...screamer, and EQ...doesn't need much else.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.256399,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.498322,
+        0.236967,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.075841,
+        0.456523,
+        0.86312,
+        0.047583,
+        0.832812,
+        0.849774,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.517428,
+        0.38539,
+        0.797931,
+        0.576745,
+        0.54797
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.064022,
+        0.215168,
+        0.691797,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

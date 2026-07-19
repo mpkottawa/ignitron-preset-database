@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C5D76B800982000E000002",
+  "Name": "TF KOMP",
+  "Version": "1.0",
+  "Description": "rhythm 8 string",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.685021,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.55957,
+        0.50918
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.520171,
+        0.457814,
+        0.183704,
+        0.429917,
+        0.219785,
+        0.681164
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.659762,
+        0.431641,
+        0.370146,
+        0.734375,
+        0.587891,
+        0.277436
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.088633,
+        0.2,
+        0.7,
+        0.746919
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.079634,
+        0.315122,
+        0.534175,
+        0.416485,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.069225,
+        0.188192,
+        0.177448,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

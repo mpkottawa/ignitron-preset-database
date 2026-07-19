@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C77998FE27C60009000001",
+  "Name": "church fast song dotted 8th",
+  "Version": "1.0",
+  "Description": "Pure clean & sweet AC 30 Top Boost",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.8369,
+        0.573211,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.533631,
+        0.808035,
+        0.607442,
+        0.542857,
+        0.578125
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.755859,
+        0.568181,
+        0.736419,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.318819,
+        0.336657,
+        0.396849,
+        0.135146,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.18483,
+        0.718051,
+        0.659537,
+        0.489886,
+        0
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.5,
+        0.5,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.207123,
+        0.683069,
+        0.107422,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

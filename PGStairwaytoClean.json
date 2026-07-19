@@ -1,0 +1,85 @@
+{
+    "PresetNumber": 127,
+    "UUID": "e2743cd8-9e80-468d-9bf2-e07f12fc0318",
+    "Name": "PG Stairway to Clean",
+    "Version": "0.7",
+    "Description": "",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": false,
+            "Parameters": [
+                0.2112,
+                0.571,
+                0
+            ]
+        },
+        {
+            "Name": "BlueComp",
+            "IsOn": true,
+            "Parameters": [
+                0.4376,
+                0.5253,
+                0.3918,
+                0.8502
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": false,
+            "Parameters": [
+                0.7031,
+                0.2781,
+                0.6898
+            ]
+        },
+        {
+            "Name": "ADClean",
+            "IsOn": true,
+            "Parameters": [
+                0.6271,
+                0.4961,
+                0.3828,
+                0.2295,
+                1
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": true,
+            "Parameters": [
+                0.52,
+                0.4022,
+                0.7809,
+                0.7406
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": true,
+            "Parameters": [
+                0.2468,
+                0,
+                0.3077,
+                0.4,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.1683,
+                0.3929,
+                0.4611,
+                0.4837,
+                0.3102,
+                0.4664,
+                0.3
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A4125AD2A135D00D097D83E",
+  "Name": "Sweet Lead",
+  "Version": "1.0",
+  "Description": "Sweet heavy lead Y&T AA H6",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1468,
+        0.073045,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.419977,
+        0.265112,
+        0.944769
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.360538,
+        0.07691,
+        0.70226,
+        0.372786
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.798329,
+        0.6,
+        0.7311,
+        0.742657,
+        0.791008,
+        0.733826,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.517428,
+        0.48539,
+        0.552923,
+        0.526543,
+        0.707061
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.102361,
+        0.129333,
+        0.523123,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.224623,
+        0.801667,
+        0.247413,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

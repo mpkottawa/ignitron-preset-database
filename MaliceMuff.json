@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "580330C22A7C33000F3AFC11",
+  "Name": "Malice Muff",
+  "Version": "1.0",
+  "Description": "Fuzzy muff for sludge metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.597656,
+        0.582031,
+        0.36665
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.70026,
+        0.7,
+        0.732916,
+        0.386818,
+        0.55715,
+        0.689844,
+        0.4,
+        0.021939
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.492244,
+        0.3412,
+        0.4831,
+        0.397004,
+        0.586695
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.31875,
+        0.440969
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.523177,
+        0.6,
+        0.836587,
+        0.620374,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

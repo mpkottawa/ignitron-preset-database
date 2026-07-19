@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "520E7EF0E998EC0017000000",
+  "Name": "Marshall Plexi",
+  "Version": "1.0",
+  "Description": "2a",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.205078,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.79402,
+        0.244531,
+        0.458984,
+        0.401543,
+        0.67178,
+        0.837009
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.549678,
+        0.3,
+        0.480974,
+        0.688851,
+        0.491649,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.55233,
+        0.879464,
+        0.84375,
+        0.254465,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.364021,
+        0.293844,
+        0.280232,
+        0.751162,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.132155,
+        0.757812,
+        0.2875,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

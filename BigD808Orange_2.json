@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "522388FA0863E60010000004",
+  "Name": "Big D 808 Orange",
+  "Version": "1.0",
+  "Description": "rock orange amp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.099377,
+        0.2,
+        0.7,
+        0.482543
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.558753,
+        0.735579,
+        0.372459,
+        0.466708,
+        0.781775,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.533484,
+        0.462053,
+        0.533483,
+        0.403273,
+        0.473362
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.336357,
+        0.508203,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.148327,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

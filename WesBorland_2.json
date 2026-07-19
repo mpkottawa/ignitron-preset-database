@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "61CFE4A6220CE300174D0A5F",
+  "Name": "Wes Borland",
+  "Version": "1.0",
+  "Description": "Test sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.675815,
+        0.372047,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.34518,
+        0.38373,
+        0.568554,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.791352,
+        0.65,
+        0.631356,
+        0.05,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.367857,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.503444,
+        1,
+        0,
+        0.494935,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.633165,
+        0.717425,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

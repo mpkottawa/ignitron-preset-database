@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DB9B047301F000016018F77",
+  "Name": "Clean",
+  "Version": "1.0",
+  "Description": "Ktulkx Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.979924,
+        0.97451
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.7625,
+        0.4,
+        0.6,
+        0.851232,
+        0.7,
+        0.005
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.684851,
+        0,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.703696,
+        0.293568,
+        0.908296,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527AD8F07E8B42000D000000",
+  "Name": ">:# bane face",
+  "Version": "1.0",
+  "Description": "gvd jam preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.325987,
+        1,
+        0.809602,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.904127,
+        0.72835,
+        0.5
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.25,
+        0.6,
+        0.7,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.80657,
+        0.743362,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.006298,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

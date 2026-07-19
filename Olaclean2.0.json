@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CC24DBFB7E7790014E3A0D5",
+  "Name": "Ola clean 2.0",
+  "Version": "1.0",
+  "Description": "Ola clean 2.0",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.001842,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.438672,
+        0.735621,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.597726,
+        0.541237,
+        0.591731,
+        0.775194,
+        0.683587
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.17732,
+        0.012605,
+        0.320739,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "546AB41D048495003F000004",
+  "Name": "Acoustic George",
+  "Version": "1.0",
+  "Description": "Acoustic Harrison",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.378442
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.607813,
+        0.258364,
+        0.182587,
+        0.546536,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.596094,
+        0.4,
+        0.6,
+        0.384204,
+        0.797656,
+        0.005
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.719468,
+        0.478479,
+        0.629437,
+        0.806122,
+        0.442359
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.116117,
+        1,
+        1,
+        1,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

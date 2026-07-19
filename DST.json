@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DA3DD4427F7E0013000000",
+  "Name": "DST",
+  "Version": "1.0",
+  "Description": "aaa",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.387477,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.46875,
+        0.489581
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.4875,
+        0.6,
+        0.445833
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.230038,
+        0.829166,
+        0.864577,
+        0.352083,
+        0.178115,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.766667,
+        0.419048,
+        0.742857,
+        0.738095,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.0875,
+        0.175,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

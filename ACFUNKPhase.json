@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55BBF76225EF8C0F001DF4E1",
+  "Name": "AC FUNK Phase",
+  "Version": "1.0",
+  "Description": "Passed AC Normal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.811752,
+        0.65,
+        0.45,
+        0.274363,
+        0.645385,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.417612,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.844165
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.519701,
+        0.351298,
+        0.673377,
+        0.458361,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.248606,
+        0.221094,
+        0.477491,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.340762,
+        0.480469,
+        0.347317,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

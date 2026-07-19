@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "544D56D9C33307000E00001B",
+  "Name": "Signos",
+  "Version": "1.0",
+  "Description": "Signos delay de soda etéreo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.746232,
+        0.493536,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.430952,
+        0.471938,
+        0.535375,
+        0.545408,
+        0.471939
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.656302,
+        0.65,
+        0.29986,
+        0.521242,
+        0.662761,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.347554,
+        0.194927,
+        0.778076,
+        0.60456
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.423627,
+        0.671544,
+        0.401112,
+        0.268781,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

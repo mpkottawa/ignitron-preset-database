@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5257B43B24D3B2001C000002",
+  "Name": "Lead in space",
+  "Version": "1.0",
+  "Description": "Shred",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.709171,
+        0.689648,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.660095,
+        0.633752,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.708333,
+        0.721274,
+        0.72123,
+        0.733333,
+        0.742363,
+        0.739583,
+        0.73125
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6125,
+        0.620833,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.398232,
+        0.7375,
+        0.475188,
+        0.479965,
+        0.747581,
+        0.747917,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        0.000179
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

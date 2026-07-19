@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A7F39A639BAF0011000002",
+  "Name": "ADIDAS Intro korn",
+  "Version": "1.0",
+  "Description": "A.D.I.D.A.S Intro",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.719613,
+        0.64653,
+        0.728317,
+        0.510964,
+        0.504054,
+        0.564776,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.436067,
+        0.321429,
+        0.488691,
+        0.495536,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.309059,
+        0.59631,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.09595,
+        0.2,
+        0.598437,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.346521,
+        0.949837,
+        0.739409,
+        0.320028,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

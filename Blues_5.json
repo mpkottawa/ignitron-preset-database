@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C8D52B1AD9B5400141FE548",
+  "Name": "Blues",
+  "Version": "1.0",
+  "Description": "3",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.005134,
+        0.002146,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.306434,
+        0.751764,
+        0.759194,
+        0.865562
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.598215,
+        0.714292,
+        0.500624,
+        0.0447,
+        0.823721,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.077605,
+        0.095052,
+        0.6,
+        0.047734,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.139505,
+        0.6,
+        0.333702,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

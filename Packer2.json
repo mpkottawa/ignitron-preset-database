@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "62E6601D300EC40015B1FD24",
+  "Name": "Packer2",
+  "Version": "1.0",
+  "Description": "fit for metal soloing",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.48838,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.483092,
+        0.557675,
+        0.583876,
+        0.536362,
+        0.740625,
+        0.89974
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.84076,
+        0.678125,
+        0.622251,
+        0.543003,
+        0.688437,
+        0.886719,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.556192,
+        0.39097,
+        0.369477,
+        0.236147,
+        0.526923
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.09375,
+        0.047054,
+        0.841856,
+        0.905825,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.165286,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

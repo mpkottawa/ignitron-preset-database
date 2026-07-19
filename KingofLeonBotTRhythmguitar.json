@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5151078B14C11F0016000002",
+  "Name": "King of Leon BotT Rhythm guitar",
+  "Version": "1.0",
+  "Description": "Works pretty well for some of the rhythm guitar for the Because of the Times album. songs like Knocked Up, My Party, Black Thumbnail, and maybe a couple others. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.642667,
+        0.355633,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.674632,
+        0.739041,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.109334,
+        0.826216,
+        0.717859,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.442857,
+        0.67619,
+        0.657143,
+        0.785714,
+        0.914287
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.075201,
+        0.681828,
+        0.334629,
+        0.586034
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.207491,
+        0.32636,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.789583,
+        0.589583,
+        0.722917,
+        0.3,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

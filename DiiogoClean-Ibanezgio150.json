@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5900FF9C428B120305CB739A",
+  "Name": "Diiogo Clean - Ibanez gio 150",
+  "Version": "1.0",
+  "Description": "Clean Tone For Ibanez gio 150",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.665029,
+        0.426292
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.513281,
+        0.764063,
+        0.55,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.498321,
+        0.464194,
+        0.473237,
+        0.49324,
+        0.744186
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148649,
+        0.207552,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.508167,
+        0.194457,
+        0.294661,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

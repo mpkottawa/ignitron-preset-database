@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5415C0F975E67E000D000004",
+  "Name": "iPod Marc 6a recovery",
+  "Version": "1.0",
+  "Description": "M cl to cr",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.459375,
+        0.701544
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.322265,
+        0.717264,
+        0.769922,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.476437,
+        0.428571,
+        0.537013,
+        0.590179,
+        0.632057
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.074454,
+        0.074475,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.072241,
+        0.5,
+        0.068395,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

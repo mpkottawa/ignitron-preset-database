@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "533CC37B8142820019000000",
+  "Name": "VAI - FTLOG JamUp",
+  "Version": "1.0",
+  "Description": "Steve Vai - For the Love of God",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.485352,
+        0.801758
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.396473,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.3
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.600949,
+        1,
+        1,
+        0.643156,
+        0.344397,
+        0.58947
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.309748,
+        0.196289,
+        0.329002,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.379883,
+        0.994141,
+        0.639852,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

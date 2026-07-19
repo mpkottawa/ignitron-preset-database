@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6961D5DC47A9349182C40CB7",
+  "Name": "忘了你忘了我solo",
+  "Version": "1.0",
+  "Description": "萌芽音乐工作室",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.204427,
+        0.296345,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.799876,
+        0.302152,
+        0.34976,
+        0.603331,
+        0.605314,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.482506,
+        0.702276
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.296569,
+        0.304687,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.499219,
+        0.801,
+        0.792969,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.297657,
+        0.302865,
+        0.203396,
+        0.295478
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

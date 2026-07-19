@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5638FFCEF26F610E0041D977",
+  "Name": "Loomis lead",
+  "Version": "1.0",
+  "Description": "High gain lead with reverb Loomis ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.475286,
+        0.528271,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.82906,
+        1,
+        0.869663
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.456901,
+        1,
+        0.964173,
+        0.586879,
+        0.864386,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.462926,
+        0.179252,
+        0.118878,
+        0.733184,
+        0.520356
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.06179,
+        0.531829,
+        0.35
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.161046,
+        0.229055,
+        0.312047,
+        0.11587,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.357683,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

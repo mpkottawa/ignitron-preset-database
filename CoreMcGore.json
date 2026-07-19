@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "547B951984B67C001C000000",
+  "Name": "Core McGore",
+  "Version": "1.0",
+  "Description": "Tight progressive metalcore tone. Eq'd for Drop A#",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.473351,
+        0.478639,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.661103
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.706522,
+        0.353261,
+        0.336957,
+        0.734569
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.465516,
+        0.461821,
+        0
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.524739,
+        0.412609,
+        0.614095,
+        0.251887,
+        0.789521,
+        0.728672,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.069104,
+        0.619565,
+        0.478261,
+        0.375,
+        0.532609
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.096393,
+        0.058288,
+        0.001533,
+        0.648021,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

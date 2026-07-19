@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "563EA59A4B11AA0E00E4E6F7",
+  "Name": "Will Lead",
+  "Version": "1.0",
+  "Description": "A remix on Bulb's lead with a more lenient, but still controllable noise gate, and a bit more upper gain. Works great for rhythm as well. Created on/ for a 2006 strat.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.50824,
+        0.839244
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.268547,
+        1,
+        0.35
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.590561,
+        0.669006,
+        0.8581,
+        0.665497,
+        0.941326
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.139607,
+        0.184735,
+        0.570177
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.683984,
+        0.786914,
+        0.647201,
+        0.168164,
+        0.842469,
+        0.783821,
+        0.348242,
+        0.504654
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

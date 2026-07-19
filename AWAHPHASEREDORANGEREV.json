@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54EC8FF9659AC00011000000",
+  "Name": "AWAH PHASE RED ORANGE REV",
+  "Version": "1.0",
+  "Description": "Ritmo Funk ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.886153,
+        0.4,
+        0.621131,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.287343
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.447251,
+        0.080273,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.323497,
+        0.929729,
+        0.396487,
+        0.092738,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.460812,
+        0.671875,
+        0.606777,
+        0.757265,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.463437,
+        0.834175,
+        0.395408,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

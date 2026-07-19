@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E9AE753F26D9C001607CE12",
+  "Name": "Chiky dist",
+  "Version": "1.0",
+  "Description": "Strato dist 1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.008809,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.548063,
+        0.567203
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.434183,
+        0.603684,
+        0.534432,
+        0.365428,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.976366,
+        0.175228,
+        0.823113,
+        0.885083,
+        0.250048,
+        0.480036,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.302486,
+        0.217718,
+        0.671287,
+        0.556126,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.16064,
+        0.382139,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

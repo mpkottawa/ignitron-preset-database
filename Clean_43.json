@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "580295852A7C33000F3AFBA4",
+  "Name": "Clean",
+  "Version": "1.0",
+  "Description": "Darren1 clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.278254,
+        0.249276,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.449303,
+        0.5,
+        0.87411
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.316507,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.659251,
+        0.71724,
+        0.458321,
+        0.076216,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.748792,
+        0.767261,
+        0.42021,
+        0.575643,
+        0.518913
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.060501,
+        0.167307,
+        0.273419,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.319546,
+        0.628906,
+        0.33392,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

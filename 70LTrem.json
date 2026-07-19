@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6030931E356810001620DCB0",
+  "Name": "70L Trem",
+  "Version": "1.0",
+  "Description": "iwod",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.478878,
+        0.295912,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.50748,
+        1,
+        0.603894,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.791111,
+        0.004663,
+        0.917019,
+        0.102932,
+        0.517969,
+        0.693861,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.302971,
+        0.482142,
+        0.5,
+        0.196429,
+        0.575892
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.081808,
+        0.79593,
+        0.027955,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

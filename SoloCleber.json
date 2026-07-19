@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "555BAD76E404B60014000001",
+  "Name": "Solo Cleber",
+  "Version": "1.0",
+  "Description": "cleber solo distortion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.607206,
+        0.5,
+        0.904634,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.454808,
+        0.848617,
+        0.6,
+        0.144175,
+        0.288357,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.529121,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.264651,
+        0.126516,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.655442,
+        0.435714,
+        0.385715,
+        0.634694,
+        0.435364
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.156732,
+        0.03716,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

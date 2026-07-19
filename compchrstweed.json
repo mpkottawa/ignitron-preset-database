@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5391A2C01261AA001B000000",
+  "Name": "comp chrs tweed",
+  "Version": "1.0",
+  "Description": "sdm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.373727,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.625957,
+        0.317745
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.922169,
+        0.283062,
+        0.805549,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.752301,
+        0.616818,
+        0.217015,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.496357,
+        0.169643,
+        0.566965,
+        0.714286,
+        0.290179
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5585B3DBF918630F005BF49B",
+  "Name": "Prince 2",
+  "Version": "1.0",
+  "Description": "GNFB",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.287161,
+        0.062008,
+        0.676234,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.505772,
+        0.8,
+        0.779071,
+        0.6,
+        0.374365
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.446012,
+        0.32453,
+        0.6,
+        0.704968,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.639527,
+        0.525922,
+        0.582043,
+        0.524675,
+        0.78713
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

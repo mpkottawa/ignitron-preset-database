@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BA25BA78C9AC0001231303F",
+  "Name": "Acoustic water",
+  "Version": "1.0",
+  "Description": "Acoustic picking & lead with octave undertone ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.187574,
+        0.43637,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.34473
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.453012,
+        0.5,
+        0.453844,
+        0.485827,
+        0.577388,
+        0.5,
+        0.498008
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.32495,
+        0.004,
+        1,
+        0.332276,
+        0.4,
+        0.6,
+        0.004
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.002456,
+        1,
+        0.264789
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.611396,
+        0.339208,
+        0.702426
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.280827,
+        0.111335,
+        0.620776,
+        0.66652,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

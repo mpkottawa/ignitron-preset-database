@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A68B1ECA7D0E0018000005",
+  "Name": "Mesa Flavored ☕️",
+  "Version": "1.0",
+  "Description": "Tasty triple rectifier lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.767281,
+        0.497177,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.56411,
+        0.259221,
+        0.982134,
+        0.696852,
+        0.110976,
+        0.848005,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.498758,
+        0.620535,
+        0.620536,
+        0.502233,
+        0.462054
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.046689,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.147263,
+        0.504837,
+        0.217288,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.312546,
+        0.091361,
+        0.367879,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.31653
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

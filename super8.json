@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5391A2281261AA001C000000",
+  "Name": "super 8",
+  "Version": "1.0",
+  "Description": "sdm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.509304,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.676053,
+        0.195098,
+        0.361009,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.66122,
+        0.691995
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.206669,
+        0.018768,
+        0.664062,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.725761,
+        0.359499,
+        0.209393,
+        0.434023,
+        0.32098
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.439072,
+        0.25894,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.085642,
+        0.566963,
+        0.495535,
+        0.553572,
+        0.505761
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

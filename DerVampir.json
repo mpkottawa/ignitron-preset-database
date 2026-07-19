@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54C3C03DBE65AD0019000000",
+  "Name": "Der Vampir",
+  "Version": "1.0",
+  "Description": "For Der Vampir",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.927461,
+        0.753886,
+        0.608808,
+        0.401554,
+        0.458549
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.433249,
+        0.731324,
+        0.370991,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.447469,
+        0.847062,
+        0
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.4,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": false,
+      "Parameters": [
+        0.321021,
+        0.129498,
+        0.462289
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

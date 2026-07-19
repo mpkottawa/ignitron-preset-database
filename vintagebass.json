@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54483FD14D0861001600003D",
+  "Name": "vintage bass",
+  "Version": "1.0",
+  "Description": "a peg",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.432417,
+        0.409374,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        1,
+        0,
+        0.7,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.499246,
+        0.499026,
+        0.498377,
+        0.49927,
+        0.714447
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.5,
+        0.5,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.112115,
+        0.215168,
+        0.691797,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.203683,
+        0.4,
+        0.333289,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

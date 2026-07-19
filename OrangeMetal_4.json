@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5313F0F9270865001C000009",
+  "Name": "Orange Metal",
+  "Version": "1.0",
+  "Description": "EMG 707s",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.224422,
+        0.504048,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.596108,
+        0.750755,
+        0.904728,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.788778,
+        0.727414,
+        0.044633,
+        0.428266,
+        0.909881,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.551338,
+        0.459823,
+        0.151786,
+        0.821428,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.635328,
+        0.593056,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.463281,
+        0.269331,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

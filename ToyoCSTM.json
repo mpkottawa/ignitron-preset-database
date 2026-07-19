@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530675CE4F0EFA000B000000",
+  "Name": "Toyo CSTM",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.029167,
+        0.027083,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.695532,
+        0.254167,
+        0.797241
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.609574
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.660971,
+        0.658829,
+        0.327149,
+        0.585425,
+        0.596551,
+        0.408806
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.554246,
+        0.526402,
+        0.168809,
+        0.221326,
+        0.627443,
+        0.38621,
+        0.540033
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.197748,
+        0.503624,
+        0.278562,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

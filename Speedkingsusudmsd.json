@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52886EB51505110015000000",
+  "Name": "Speedking su su dm sd",
+  "Version": "1.0",
+  "Description": "Dynamic blues tone driven by screamer",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.676234,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.777332,
+        0.513489,
+        0.5023,
+        0.480145,
+        0.25989,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.683036,
+        1,
+        0.857143,
+        0.120536,
+        0.334821
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.337444,
+        0.791469,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.101562,
+        0.208018,
+        0.345596
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

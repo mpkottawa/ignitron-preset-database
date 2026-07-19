@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "515ED364FB8A59001C000000",
+  "Name": "Milkysmooth Lead",
+  "Version": "1.0",
+  "Description": "Smooth lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.38079,
+        0.616506,
+        1
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": false,
+      "Parameters": [
+        0.94732,
+        0.5887,
+        0.6,
+        0.509389,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.340909
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.18151,
+        0.340575,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.18588,
+        0.47471,
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.667593,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

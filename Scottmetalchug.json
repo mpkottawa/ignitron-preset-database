@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B3B68CE32B06001C000002",
+  "Name": "Scott metal/chug",
+  "Version": "1.0",
+  "Description": "Just like it says, fun for tight fast chugs. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.247164,
+        0.309861,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.479194,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        1,
+        0.3,
+        0.7,
+        0.537302,
+        0.237678,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.207927
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.620536,
+        0.540178,
+        0.216519,
+        0.848214,
+        0.770089
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.645668,
+        0.152464,
+        0.331253,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51EAEFE6805E1D0014000000",
+  "Name": "phaserclean",
+  "Version": "1.0",
+  "Description": "phrases clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.262459,
+        0.155998,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.451131,
+        0.737956,
+        0.63769,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.684354,
+        0.337891,
+        0.457617,
+        0.448391,
+        0.620912,
+        0.475101
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.841518,
+        0.763393,
+        0.649554,
+        0.598214
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.127995,
+        0.386851,
+        0.084375,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A9B1A47A451FD0013AB6C27",
+  "Name": "country rock",
+  "Version": "1.0",
+  "Description": "Southern Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.357486,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.73738,
+        0.880776
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.851678,
+        0.581199,
+        0.380029,
+        0.393275,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.317501,
+        0.246761,
+        0.222112,
+        0.483
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.103841,
+        0.575586,
+        0.641862,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.337563,
+        0.497354,
+        0.45147,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

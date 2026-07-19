@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531838547E3DC4000E000002",
+  "Name": "Maximum of Disgrace",
+  "Version": "1.0",
+  "Description": "sod maximum ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.119151,
+        0.382205,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.188215,
+        0.815997
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.4,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.638393,
+        0,
+        0,
+        1,
+        0.303571
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.053597,
+        0.089124,
+        0.671345,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.007623,
+        0.6,
+        0.6,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.56,
+        0.518742,
+        0.278278,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

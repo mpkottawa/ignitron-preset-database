@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6b720a92-b3b5-45ea-a12b-7ec5f9e424ec",
+  "Name": "Tomorrow Silverchair",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.4504,
+        0.3099,
+        1.0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.7137,
+        0.6059
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.51,
+        0.5,
+        0.75
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.0463,
+        0.5804,
+        0.5033,
+        0.4529,
+        0.5061
+      ]
+    },
+    {
+      "Name": "GuitarEQ6",
+      "IsOn": true,
+      "Parameters": [
+        0.4655,
+        0.7712,
+        0.6693,
+        0.7288,
+        0.779,
+        0.8636,
+        0.6693
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.1266,
+        0.5082,
+        0.6,
+        0.6,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": false,
+      "Parameters": [
+        0.536,
+        0.5067,
+        0.4179,
+        0.4204,
+        0.6023,
+        0.5941,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

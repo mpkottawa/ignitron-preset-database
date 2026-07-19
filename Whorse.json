@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "548D2C2BE8B37C001F00000B",
+  "Name": "Whorse",
+  "Version": "1.0",
+  "Description": "8====D ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.25341,
+        0.97526,
+        0.834048,
+        0.2,
+        0.7,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.954066,
+        0.977162
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.003906,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.513322,
+        0.27081,
+        1,
+        0.633588,
+        0.044748
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.673848,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.365234,
+        0.4
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.375199,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

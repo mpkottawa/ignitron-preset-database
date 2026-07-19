@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F4F96DC6288AC00427347A0",
+  "Name": "Thrash",
+  "Version": "1.0",
+  "Description": "Great thrash metal tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.141176,
+        0.498337,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.16015,
+        0.830287,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.990625,
+        0.642519,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.177256,
+        0.826139,
+        0
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.884892,
+        1,
+        0.380996,
+        0.465259,
+        0.330663,
+        0.769042,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.750386,
+        0.184833,
+        0.647914,
+        0.6004,
+        0.596354,
+        0.547219,
+        0.646599
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0,
+        0.096407,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

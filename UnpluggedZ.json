@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B59591C665C70019000002",
+  "Name": "UnpluggedZ",
+  "Version": "1.0",
+  "Description": "Metallica unplugged",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.456287,
+        0.8041,
+        0.5
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.4,
+        0.4,
+        0.6,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.59375,
+        0.690835,
+        0.542969,
+        0.479253,
+        0.3125,
+        0.594727,
+        0.502571
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.010307,
+        0.157206,
+        0.161712,
+        0.3
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": true,
+      "Parameters": [
+        0.933593,
+        0.050781,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.982459,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

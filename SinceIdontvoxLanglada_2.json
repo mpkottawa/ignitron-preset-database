@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53C6FEB006C2780017000000",
+  "Name": "Since I dont vox (Langlada)",
+  "Version": "1.0",
+  "Description": "A set to record with condenser mics as the 50's",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.39281,
+        0.748044,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.352539,
+        0.389464
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.645703,
+        0.65,
+        0.45,
+        0.49964,
+        0.79082,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.496172,
+        0.424158,
+        0.164839,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.461806,
+        0.55863,
+        0.645408,
+        0.773597,
+        0.440348
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.508927,
+        0.507267,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.097656,
+        0.253501,
+        0.665914,
+        0.905611,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

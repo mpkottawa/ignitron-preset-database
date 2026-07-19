@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526B60647BA7AE0017000000",
+  "Name": "clean pitch ambient",
+  "Version": "1.0",
+  "Description": "my attempt at that tesseract clean pitch shifted ambient tone. not sure if it's any good. as close as I could get ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.126761,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.719718,
+        0.6,
+        0.6,
+        0.63,
+        0.500879,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.507881,
+        0.486192,
+        0.65
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.497888,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.699279,
+        0.463415,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.414696,
+        0.330539,
+        0.829226,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

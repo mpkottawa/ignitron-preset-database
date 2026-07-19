@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58460CD29F5E0F0010E7A429",
+  "Name": "The Handler",
+  "Version": "1.0",
+  "Description": "The Handler by Muse",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.163796,
+        0
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.714789,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Hiwatt103",
+      "IsOn": true,
+      "Parameters": [
+        0.238139,
+        0.6,
+        0.413028,
+        0.4,
+        0.7,
+        0.619578,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.308282,
+        0.007042,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.377394,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

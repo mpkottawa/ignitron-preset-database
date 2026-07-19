@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56D2590BBB21A50E00398557",
+  "Name": "ymt metal lead",
+  "Version": "1.0",
+  "Description": "simple solo tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.267238,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.583801,
+        0.551113,
+        0.451619,
+        0.728328,
+        0.497897,
+        0.589591
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.612073,
+        0.832269,
+        0.318281,
+        0.79405,
+        0.625127,
+        0.588172
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.607143,
+        0.361323,
+        0.486005,
+        0.605598,
+        0.524872
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.184394,
+        1,
+        0.054688
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.200091,
+        0.152449,
+        0.032243,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

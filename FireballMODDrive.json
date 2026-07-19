@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56A70EBB77682B0E002CD175",
+  "Name": "Fireball MOD Drive",
+  "Version": "1.0",
+  "Description": "A nice deep drive but can still get a mean pinch harmonic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.702596,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.978335
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.484411,
+        0.80447
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.299868,
+        0.451309,
+        0.628889,
+        0.562308,
+        0.084323,
+        0.554945,
+        0.8125
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.920052,
+        0.748638,
+        0.210107,
+        0.624847,
+        0.886817,
+        0.6
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.9,
+        0.291328,
+        0,
+        0.487094,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.023438,
+        0.471087,
+        0.54136,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

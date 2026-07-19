@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5395BDE5FFDE760009000002",
+  "Name": "Joe's metal rhythm",
+  "Version": "1.0",
+  "Description": "tight low end but thick goodness for full sounding chords",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.253872,
+        0.08125,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.504861,
+        0.498992,
+        0.502789,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.504762,
+        0.538095,
+        0.67619,
+        0.309524,
+        0.676191
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.595833,
+        0.487613,
+        0.758238,
+        1,
+        0.494538,
+        0.485337,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.102083,
+        0.626953,
+        0.095833,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A4128B716D88D001375A0A9",
+  "Name": "Van halen",
+  "Version": "1.0",
+  "Description": "Jump H6",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.011887,
+        0.949757,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.381371,
+        0.484815
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.212836,
+        1,
+        0.842169
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.765141,
+        0.782186,
+        0.652578,
+        0.776137,
+        0.802475,
+        0.823694,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.517428,
+        0.48539,
+        0.552923,
+        0.526543,
+        0.577596
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.108667,
+        0.119214,
+        0.632049,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.206394,
+        0.801667,
+        0.331077,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

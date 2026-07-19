@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A31DA31AD7FB900133F2AE6",
+  "Name": "5150 Fx",
+  "Version": "1.0",
+  "Description": "Close to my 5150 as I could get",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.123779,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.679642,
+        0.641653,
+        0.079,
+        0.692441,
+        0.653053,
+        0.713293,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.133333,
+        0,
+        0.971289
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.067274,
+        0.906688,
+        0.008333,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.536259,
+        0.588312,
+        0.545239,
+        0.664206,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.09832,
+        0.813587,
+        0.545527,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

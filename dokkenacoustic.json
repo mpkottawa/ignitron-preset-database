@@ -1,0 +1,81 @@
+{
+    "PresetNumber": 127,
+    "UUID": "8c756fde-d7cd-42d4-ba21-b86357dc8453",
+    "Name": "dokken acoustic",
+    "Version": "0.7",
+    "Description": "dokken",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": false,
+            "Parameters": [
+                0.2182,
+                0.0649
+            ]
+        },
+        {
+            "Name": "LA2AComp",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                0.7965,
+                0.1587
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": false,
+            "Parameters": [
+                0.767
+            ]
+        },
+        {
+            "Name": "Acoustic",
+            "IsOn": true,
+            "Parameters": [
+                0.6398,
+                1,
+                0.4757,
+                0.1532,
+                0.9137
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": true,
+            "Parameters": [
+                0.3574,
+                0.2845,
+                0.2704,
+                0.4587
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.3818,
+                0.3983,
+                0.7363,
+                0.6,
+                0
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.3357,
+                0.6438,
+                0.5208,
+                0.2813,
+                0.4695,
+                0.4555,
+                0.6
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "523D96479EE4BD000A000000",
+  "Name": "eg bonamassa1",
+  "Version": "1.0",
+  "Description": "bonamassa blues rock sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.014013,
+        0.35
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.39418,
+        0.617972
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.37793,
+        0.568206,
+        0.600586,
+        0.682617,
+        0.5,
+        0.720703,
+        0.402344
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.512831,
+        0.33458,
+        0.0625,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.59194,
+        0.722287,
+        0.590467,
+        0.722052,
+        0.701226,
+        0.875727,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.357143,
+        0.660714,
+        0.486607,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.438781,
+        0.664062,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

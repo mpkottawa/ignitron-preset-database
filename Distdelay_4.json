@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "579F030D7A2B020E00E225A5",
+  "Name": "Dist+delay",
+  "Version": "1.0",
+  "Description": "Dist +delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.748891,
+        0.6,
+        0.325094,
+        0.2,
+        0.7,
+        0.628102,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.875,
+        0.317378,
+        0.498335,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.249122,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.493211,
+        0.794922,
+        0.786806,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.154183,
+        0.183362,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.851835,
+        0.5,
+        0.813369,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.549928,
+        0.42857,
+        0.495535,
+        0.553572,
+        0.282547
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52487FB938A73D000D000004",
+  "Name": "Face melting metal.",
+  "Version": "1.0",
+  "Description": "High gain metal. Did I mention it's metal?",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.71703,
+        0.68573,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.458088,
+        0.857394,
+        0.859155,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.666269,
+        0.821111,
+        0.95359,
+        0.878522,
+        0.538856,
+        0.508003,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.359091,
+        0.186364,
+        0.581818,
+        0.504545,
+        0.75
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.626266,
+        0.489437
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.758803,
+        0.677939,
+        0.4
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.940141,
+        1,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

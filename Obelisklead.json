@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54311B05E97A0A0010000000",
+  "Name": "Obelisklead",
+  "Version": "1.0",
+  "Description": "Steinhard",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.315755,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.456245,
+        0.372302
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.770681,
+        0.564018,
+        0.728222,
+        0.880644,
+        0.7,
+        0.737444,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.503248,
+        0.36849,
+        0.394093,
+        0.499155,
+        0.53125,
+        0.502302,
+        0.55683
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.485708,
+        0.629524,
+        0.819024,
+        0.854823
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.325355,
+        0.181368,
+        0.737105,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.523948,
+        0.629448,
+        0.48246,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

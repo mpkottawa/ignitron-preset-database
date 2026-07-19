@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C854AD2931FC0012000004",
+  "Name": "Vintage B15",
+  "Version": "1.0",
+  "Description": "Vintage",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.872313,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.378899,
+        0.484729,
+        1,
+        0.884835,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.119905,
+        0.529374,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.616071,
+        0.223214,
+        0.513393,
+        0.522321,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.587109,
+        0.074219
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.509252,
+        0.881085,
+        0.800781,
+        0.755972,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.209152,
+        0.158243,
+        0.470228,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

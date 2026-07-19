@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "534720D31C4C53001C000001",
+  "Name": "Floods outro",
+  "Version": "1.0",
+  "Description": "Outro tone in \"Floods\" by Pantera",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.980174,
+        0.810253,
+        0.897736,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.356123,
+        0.669849,
+        0.5
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.774139,
+        0.113622,
+        0.096513,
+        0.63169
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.337277,
+        0.542052,
+        0.760675,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.463636,
+        0.272727,
+        0.4,
+        0.704545,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.431051,
+        0.536417,
+        0.252394,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

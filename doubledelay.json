@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5233DD6562D2CC0017000000",
+  "Name": "double delay",
+  "Version": "1.0",
+  "Description": "two delays and chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.886485,
+        0.353538,
+        0.060639,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.568363,
+        0.121339,
+        0.798859,
+        0.371788,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.72799,
+        0.516704,
+        0.7,
+        0,
+        0.688315,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.633251,
+        0.750739,
+        0.525962,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.156803,
+        0.705916,
+        0.363121,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.517857,
+        0.504465,
+        0.834821,
+        0.772322,
+        0.549108
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.291016,
+        0.2,
+        0.7,
+        0.934766
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531145161B8D12001D000000",
+  "Name": "el metal",
+  "Version": "1.0",
+  "Description": "basics",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.204582,
+        0.302032,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.293432,
+        0.5,
+        0.7478,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.467546,
+        0.274411,
+        0.671287,
+        0.638714,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.438101,
+        0.271851,
+        0.477739,
+        0.739869
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.845541,
+        0.658829,
+        0.235125,
+        0.712378,
+        0.72894,
+        0.571892
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.596973,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.601055
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

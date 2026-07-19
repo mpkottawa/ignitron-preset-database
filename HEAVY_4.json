@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "548FE7FF7439730013000000",
+  "Name": "HEAVY",
+  "Version": "1.0",
+  "Description": "Djent",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.581623,
+        0.35
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.517969,
+        0.636978,
+        0.722656,
+        0.710292,
+        0.678869,
+        0.747009,
+        0.375078,
+        0.753906
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.603917,
+        0.5,
+        0.5,
+        0.628889,
+        0.364696,
+        0.566746,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.728152,
+        0.077185,
+        0.050153,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.06874,
+        0.588975,
+        0.130667,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

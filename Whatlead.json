@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "536ED68001D59A001C000002",
+  "Name": "What lead",
+  "Version": "1.0",
+  "Description": "What lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1875,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.515515,
+        0.6,
+        0.176329
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.868819,
+        0.65,
+        0.45,
+        0.05,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.330053,
+        0.106595,
+        0.665914,
+        0.496201,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.692785,
+        0.566963,
+        0.495535,
+        0.553572,
+        0.282547
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AB439413EF4220013FAF27F",
+  "Name": "Derek Leka djent 3b",
+  "Version": "1.0",
+  "Description": "Basic djent sound, low gain allowing aggressive string buzz and bang",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.839964,
+        0.476211,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.882998,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.664289,
+        0.790006,
+        0.389097
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.527885,
+        0.593305,
+        0,
+        0.519943,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.591766,
+        0,
+        0.071163,
+        0.5637
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.535533,
+        0.088832,
+        0.479695,
+        0.44481,
+        0.606598
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.345831,
+        0.34631,
+        0.383854,
+        0.447941,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

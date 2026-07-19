@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "613C22B97B20B100178621A5",
+  "Name": "Strangle Hold Boost",
+  "Version": "1.0",
+  "Description": "disto+délay+EQ Boost - Classic Ted Nugent Sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.279629,
+        0.451326,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.50022,
+        0.572656,
+        0.6
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.00388,
+        0.668278,
+        0.675456
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.269277,
+        0.279688,
+        0.304993,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.734091,
+        0.691965,
+        0.857142,
+        0.714285,
+        0.589286
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.614601,
+        0.614453,
+        0.603906,
+        0.597315,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

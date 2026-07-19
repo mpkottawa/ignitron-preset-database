@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D86F001E47D1F001687057F",
+  "Name": "BDRY RAW",
+  "Version": "1.0",
+  "Description": "RENDRA OKTA",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.283742,
+        0.067708,
+        0
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.664955,
+        0.727731,
+        0.584375
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.629947,
+        0.53993,
+        0.817165,
+        0.550011,
+        0.578906,
+        0.763802,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.490885,
+        0.379114,
+        0.226598,
+        0.459636,
+        0.741948,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.738074,
+        0.132813
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.117631,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.855857,
+        0.014071,
+        0.189236,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

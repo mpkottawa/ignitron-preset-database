@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5484792DB784290020000008",
+  "Name": "Satriani - Fred Brum Mash",
+  "Version": "1.0",
+  "Description": "Exceptional Tone with Heavy Bottom",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.490647,
+        0.791845,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.480546,
+        0.690997,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.489998,
+        0.8
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.350752,
+        0.492827,
+        0.625598,
+        0.639146,
+        0.707323
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.306184,
+        0.197424,
+        0.8646,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.856542,
+        0.763392,
+        0.540179,
+        0.486607,
+        0.517856
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

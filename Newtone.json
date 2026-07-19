@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "680335C9FFBD1D3CCA720853",
+  "Name": "New tone",
+  "Version": "1.0",
+  "Description": "Old distortion tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.888988,
+        0.805286
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.221382,
+        0.5,
+        0.868557,
+        0.346691,
+        1,
+        0.5,
+        0.506054
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.314325,
+        0.5,
+        0.5,
+        0.491364,
+        0.617698
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.501392,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.22926,
+        0.628906,
+        0.373228,
+        0.4
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": false,
+      "Parameters": [
+        0.370151,
+        0.147377,
+        0.732142,
+        0.501678,
+        0.451031,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

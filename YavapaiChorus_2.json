@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5346C7CE57900D000E000000",
+  "Name": "Yavapai Chorus",
+  "Version": "1.0",
+  "Description": "chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.001691,
+        0.956918,
+        0.854425
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.048026,
+        0.936724
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.713399,
+        0.315281,
+        0.537091,
+        0.95388
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.42844,
+        0.429297,
+        0.47578,
+        0.721589,
+        0.509017,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.410316,
+        0.068749,
+        0.088867,
+        0.513883,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.038086,
+        0.390625,
+        0.27442,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.639214,
+        0.790177,
+        0.171874,
+        0.399554,
+        0.507993
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52FE1CB2315916000C000004",
+  "Name": "Ola Chorus",
+  "Version": "1.0",
+  "Description": "Ola Chorus Nts",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.791528,
+        0.847916,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.193992,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.839982,
+        0.8875,
+        0.589773,
+        0.548136,
+        0.629273,
+        0.689583,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.547619,
+        0.590476,
+        0.528571,
+        0.714286,
+        0.67619
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.518529,
+        0.4582,
+        0.6,
+        0.437363,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.617471,
+        0.711447,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.577573,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CC4EB76449D20012000001",
+  "Name": "Drive solo",
+  "Version": "1.0",
+  "Description": "by Armman De Hero",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.147044,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.495282,
+        0.156338,
+        0.157273,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.728521,
+        0.432651,
+        0.755281,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.617606,
+        0.589828,
+        0.238537,
+        0.513381,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.427817,
+        0.528697,
+        0.145695,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.492785,
+        0.816963,
+        0.668262,
+        0.530845,
+        0.450729
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

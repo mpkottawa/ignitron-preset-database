@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "601924736B8D6D0016B5060B",
+  "Name": "Dream Delay",
+  "Version": "1.0",
+  "Description": "Clean British AC 30 tone with slight chorus and delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.686399,
+        0.772555,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.644797,
+        1,
+        0.906304,
+        0.615184
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.772314,
+        0.731014,
+        0.645918,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.527747,
+        0.245773,
+        0.331398,
+        0.470257
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.487261,
+        0.254594,
+        0.755288,
+        0.259524,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.611781,
+        0.424789,
+        0.341857,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

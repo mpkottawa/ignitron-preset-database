@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52ED062A6148290014000000",
+  "Name": "Slompy of Disgrace",
+  "Version": "1.0",
+  "Description": "Stigma of Disgrace Running Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.459884,
+        0.383772,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.364277,
+        0.17381,
+        0.316149,
+        0.674614,
+        0.552618,
+        0.565098
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.416901,
+        0.543662,
+        0.4,
+        0.596479,
+        0.311052
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.7947,
+        0.324025,
+        0.437013,
+        0.481088,
+        0.604788
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.508819,
+        0.275654,
+        0.629895,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F79C1A9DC9150013000000",
+  "Name": "Clean_1",
+  "Version": "1.0",
+  "Description": "Clean tube Bass ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.433249,
+        0.592319,
+        0.912563,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": false,
+      "Parameters": [
+        0.425796,
+        0.7,
+        0.4,
+        0.6,
+        0.261128,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.895239,
+        0.454545,
+        0.576191,
+        0.542857,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.106641,
+        0.605688,
+        0.311089,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.341112,
+        0.209311,
+        0.470178,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

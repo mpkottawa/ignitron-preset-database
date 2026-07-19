@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5363233E6B86CB0017000000",
+  "Name": "98 Clean Yord",
+  "Version": "1.0",
+  "Description": "Dreamy clean tone 98bpm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.952495,
+        0.843707
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.409018,
+        0.400643
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.793244,
+        0.63,
+        0.813593,
+        0.660547,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.572268,
+        0.582283,
+        0.371875,
+        0.565672,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.084159,
+        0.393463,
+        0.759523,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.399771,
+        0.31604,
+        0.465699,
+        0.3
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.119619,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

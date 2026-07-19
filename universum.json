@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D3B5870DCE890011000000",
+  "Name": "universum",
+  "Version": "1.0",
+  "Description": "clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.019798,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.58442,
+        0.811442,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.534472,
+        0
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.595382,
+        0.590394,
+        0.162259,
+        0.698808,
+        0.432449,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.678223,
+        0.374999,
+        0.669643,
+        0.200893,
+        0.395833
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.590821,
+        0.431988,
+        0.303171,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.789029,
+        0.848656,
+        1,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

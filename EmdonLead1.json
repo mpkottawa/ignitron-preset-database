@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526284D67C26260011000000",
+  "Name": "Emdon Lead 1",
+  "Version": "1.0",
+  "Description": "lead for metal shred \\m/",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.017421,
+        0.458753,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.601731,
+        1,
+        0.501684
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.290602,
+        0.815196,
+        0.523311,
+        0.709804,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.257629,
+        0.65625,
+        0.747403,
+        0.698864,
+        0.636363
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.348789,
+        0.588786,
+        0.23687,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.428957,
+        0.217914,
+        0.63125,
+        0.628515,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

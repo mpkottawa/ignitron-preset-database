@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527E52D95C60D4000F000000",
+  "Name": "tele rock II",
+  "Version": "1.0",
+  "Description": "A telecaster crunch JCM preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.342857,
+        0.733333,
+        0.480952,
+        0.3,
+        0.82381
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.280932,
+        0.396779,
+        1,
+        0.256535,
+        0.7,
+        0.724824,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.114193,
+        0.380885,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

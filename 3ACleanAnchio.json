@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56387DE76BEF1A0E00140D6A",
+  "Name": "3A Clean Anch'io",
+  "Version": "1.0",
+  "Description": "Anch'io Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.326562,
+        0.48,
+        0.842094,
+        0.581847
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.7,
+        0.1,
+        0.6
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.607422,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.611607,
+        0.616072,
+        0.5,
+        0.5,
+        0.408708
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.710292,
+        0.487681,
+        0.395797,
+        0.444515,
+        0.900071,
+        0.31022,
+        0.545803
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.235637,
+        0.701334
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

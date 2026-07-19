@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5631DFAE9726D80E007A83CF",
+  "Name": "Grizzly Fang",
+  "Version": "1.0",
+  "Description": "Hardcore",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.812542,
+        0.837614
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.214598,
+        0.001254,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.361031,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.568976,
+        0.654316,
+        0.677391,
+        0.81111,
+        0.717963,
+        0.644088,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.673028,
+        0.433842,
+        0.756997,
+        0.517812,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.516792,
+        0.284903,
+        0.497531,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.577707,
+        0.420395,
+        0.649727,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

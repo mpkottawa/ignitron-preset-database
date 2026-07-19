@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5828AD8C2BC5620010CA518F",
+  "Name": "Violin Concerto",
+  "Version": "1.0",
+  "Description": "Concerto style Violin",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.394639,
+        0.274,
+        0.65
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.819873,
+        0.76005
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.215721,
+        0.002,
+        1,
+        0.041772,
+        0.371771,
+        0.873036,
+        0.002
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.242188,
+        0.382435,
+        0.320109,
+        0.518363,
+        0.503969,
+        0.400452,
+        0.191502
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2983,
+        0.222504,
+        0.623667,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        0.811846,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.310583,
+        0.166528,
+        0.786254,
+        0.482015,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

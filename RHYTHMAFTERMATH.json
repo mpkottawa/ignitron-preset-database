@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52FE6EFFB152610009000000",
+  "Name": "RHYTHM AFTERMATH",
+  "Version": "1.0",
+  "Description": "Devinish patch for aftermaths by Bare Knuckle ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.143424
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.7875,
+        0.1875
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.720833,
+        0.704166,
+        0.2625,
+        0.641667,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.335,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.504832,
+        0.320771,
+        0.505355,
+        0.373116,
+        0.519834,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.147266,
+        0.439453,
+        0.114003,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

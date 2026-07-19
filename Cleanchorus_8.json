@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "577B96C008E9B30E002FC3FF",
+  "Name": "Clean chorus",
+  "Version": "1.0",
+  "Description": "Warm neck pos humbucker",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.330793,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.976292,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.493788,
+        0.309887,
+        0.722205,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.308413,
+        0.841245,
+        0.557031,
+        0.682872,
+        0.864945,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.146875,
+        0.682023,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.646875,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222814,
+        0.63123,
+        0.612204,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

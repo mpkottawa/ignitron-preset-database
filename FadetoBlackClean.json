@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "572C87955166F50E00716FE9",
+  "Name": "Fade to Black Clean",
+  "Version": "1.0",
+  "Description": "Fade To Black Solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.219917,
+        0.083588,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.075,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.050956,
+        0.414303,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0,
+        0.927101,
+        0.798672,
+        0.921875
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.293153,
+        0,
+        0.386015,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.392238,
+        0.474697,
+        0.348471,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

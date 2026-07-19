@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53043CF83AFD81000E000000",
+  "Name": "be",
+  "Version": "1.0",
+  "Description": "angel de Amor & te llevare al cielo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.840986,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.545783,
+        0.690476,
+        0.821429,
+        0.602084,
+        0.62381
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.783686,
+        0.326659,
+        0.692964,
+        0.755248,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.317037,
+        0.062778,
+        0.383771,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.181006,
+        0.073044,
+        0.398957,
+        0.995833
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.060417,
+        0.484788,
+        0.229922,
+        0.440713,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

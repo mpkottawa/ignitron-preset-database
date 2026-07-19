@@ -1,0 +1,80 @@
+{
+    "PresetNumber": 127,
+    "UUID": "7e45c878-9837-4aab-919f-41e26f61ea33",
+    "Name": "Acoustic Fishman ",
+    "Version": "0.7",
+    "Description": "Acoustic Guitar patch.",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.4841,
+                0.7661
+            ]
+        },
+        {
+            "Name": "LA2AComp",
+            "IsOn": true,
+            "Parameters": [
+                0,
+                0.6953,
+                0.5912
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": false,
+            "Parameters": [
+                0.767
+            ]
+        },
+        {
+            "Name": "AcousticAmpV2",
+            "IsOn": true,
+            "Parameters": [
+                0.4056,
+                0.4071,
+                0.4537,
+                0.6074,
+                0.8495
+            ]
+        },
+        {
+            "Name": "Tremolo",
+            "IsOn": false,
+            "Parameters": [
+                0.4541,
+                0.6999,
+                0.5962
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.3818,
+                0.3983,
+                0.7363,
+                0.6,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.5706,
+                0.2329,
+                0.3535,
+                0.3704,
+                0.404,
+                0.361,
+                0.4
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

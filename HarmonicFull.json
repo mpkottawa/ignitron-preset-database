@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540C518AD6BB03000E000002",
+  "Name": "Harmonic Full",
+  "Version": "1.0",
+  "Description": "Romeo Harmonic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.474532,
+        0.711291,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.555376,
+        0.360107,
+        0.402514
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.616762,
+        0.6,
+        0.397694,
+        0.753837,
+        0.613074,
+        0.532341,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.53125,
+        0.508929,
+        0.522321,
+        0.553571,
+        0.473214
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.275005,
+        0.395345,
+        0.462206,
+        0.409993,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.6,
+        0.705469
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.22926,
+        0.628906,
+        0.373228,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

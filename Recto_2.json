@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539723397111570014000001",
+  "Name": "Recto",
+  "Version": "1.0",
+  "Description": "Lico",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.60281
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.426869,
+        0.372561,
+        0.879145,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.660631,
+        0.647126,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.638712,
+        0.610652,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.651152,
+        0.625666,
+        0.679286,
+        0.492165,
+        0.975352,
+        0.52599,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.372886,
+        0.377242,
+        1,
+        0.478351,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

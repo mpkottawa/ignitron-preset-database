@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5267B2F759C7A70019000002",
+  "Name": "Tube Lube",
+  "Version": "1.0",
+  "Description": "Based on Real Tube Clean (by Jose Martinez), set up for my DeArmond",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.604166,
+        0.354167,
+        0.31117,
+        0.454763,
+        1,
+        0.725337,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.538325,
+        0.110938,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.4375,
+        0.370833,
+        0.1875,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.016667,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

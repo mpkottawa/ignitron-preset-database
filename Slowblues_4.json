@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C8D83ED4CC1200014674032",
+  "Name": "Slow blues",
+  "Version": "1.0",
+  "Description": "Slow blues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.841902,
+        0.866824,
+        0.509258
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.134375,
+        0.221354,
+        0.655922,
+        0
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.080278,
+        0.643013,
+        0.826915,
+        0.6,
+        0.97271,
+        0.80955
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.943299,
+        0.572533,
+        0.676777,
+        0.324236
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.567248,
+        0.254158,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.583041,
+        0.15328,
+        0.671287,
+        0.234206,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

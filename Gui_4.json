@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A10DE2996A8C00011798F13",
+  "Name": "Gui",
+  "Version": "1.0",
+  "Description": "Chung ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.365965,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.269783,
+        0.216316,
+        0.620804
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.25497,
+        0.130881,
+        0.402963,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.383959,
+        0.296344,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.774993
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.332045,
+        0.187425,
+        1,
+        0.3
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.884827,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

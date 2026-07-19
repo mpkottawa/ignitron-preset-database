@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53361313A54B630015000002",
+  "Name": "Lieutenant Dang",
+  "Version": "1.0",
+  "Description": "A tight and aggressive metal tone. Set up for my EBMM Luke w/ SD Blackout ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.358809,
+        1,
+        0.994718,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.937709
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.68739,
+        0.372822,
+        0.606046,
+        0.476309,
+        0.318415,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.668181,
+        0.659091,
+        0.6,
+        0.631818,
+        0.495454
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.202465,
+        0.117254,
+        0.309409,
+        0.590914
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

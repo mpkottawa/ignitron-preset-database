@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E820BBA6621060016EC7BFC",
+  "Name": "U2 - Until the End of the World",
+  "Version": "1.0",
+  "Description": "I swap out the OD for a Black Op pedal on the solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.740615,
+        0.48,
+        0.303646,
+        0.804451
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.469557,
+        1,
+        0.925174
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.125172,
+        0.540648,
+        0.205514,
+        0.8
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.626084,
+        0.719738,
+        0.588747,
+        0.004933,
+        0.959378,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.558737,
+        0.303983,
+        0.733304,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.391131,
+        0.492782,
+        0.532668,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "524CF91E5BC3C90018000000",
+  "Name": "Wolfstarking Main",
+  "Version": "1.0",
+  "Description": "main preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.732164,
+        0.407614,
+        0.687404,
+        0.580258
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.495032,
+        0.7,
+        0.611205,
+        0.363477,
+        0.494461,
+        0.614553,
+        0.774588,
+        0.150821
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.566364,
+        0.694196,
+        0.59375,
+        0.707589,
+        0.598213
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.332438,
+        0.108107,
+        0.325238
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.267173,
+        0.485582,
+        0.468325,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.297359,
+        0.533376,
+        0.230716,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

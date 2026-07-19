@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52FA9E563E7BBA001B000002",
+  "Name": "Bogner Lea",
+  "Version": "1.0",
+  "Description": "sharp pick attack",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.630899,
+        0.591318,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.761687,
+        0.755947,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.893751,
+        0.896267,
+        0.52685,
+        0.390993,
+        0.931948,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.206157,
+        0.49691,
+        0.683334,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.433333,
+        0.5,
+        0.380952,
+        0.67619,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.158333,
+        0.6,
+        0.748249,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

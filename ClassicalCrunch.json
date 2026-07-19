@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51DDD7785F29F60013000002",
+  "Name": "Classical Crunch",
+  "Version": "1.0",
+  "Description": "An ambient overdrive that's light and very dynamic. Great for classical playing styles, and it livens up the tone a bit. Created with an Epiphone Les Paul Special II, both pickups, volume 10, tone 6-7.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.148806,
+        0.825466,
+        0.701045,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.294492,
+        0.78122,
+        0.299282,
+        0.323718,
+        0.853703,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.838749,
+        0.676948,
+        0.375975,
+        0.748837,
+        0.3931
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.84568,
+        0.972032,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.643868,
+        0.181224,
+        0.074745,
+        0.512431,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.340762,
+        0.480469,
+        0.249867,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

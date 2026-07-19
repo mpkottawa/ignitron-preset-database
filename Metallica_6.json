@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C81E319B7F2FE0014112C0E",
+  "Name": "Metallica 老炮金属",
+  "Version": "1.0",
+  "Description": "老炮",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.507697,
+        0.572266,
+        0.566796
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.682792,
+        0.673192,
+        0.704638,
+        0.315284,
+        0.614786,
+        0.700113,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.526357,
+        0.51039,
+        0.675162,
+        0.645943,
+        0.663735
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.821794,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.683881,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

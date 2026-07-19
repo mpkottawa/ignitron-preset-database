@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56E771928A23430E0074ACC1",
+  "Name": "800 Lead",
+  "Version": "1.0",
+  "Description": "Marshall ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.926488,
+        0.703475,
+        0.84208,
+        0.939322
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.43551,
+        0.6,
+        0.987077,
+        1,
+        0.521854,
+        0.738021
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.527922,
+        0.621997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.00374,
+        0.788182,
+        0.362643,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

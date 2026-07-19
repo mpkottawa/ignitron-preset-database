@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58EA1A3C519EE701B48420B9",
+  "Name": "ATx",
+  "Version": "1.0",
+  "Description": "Ardy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.581911
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.825182,
+        0.854504,
+        0.482546,
+        0.501434,
+        0.52658,
+        0.686875,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.524757,
+        0.885459,
+        0.95149,
+        0.940508
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.215043,
+        0.11325,
+        0.117281,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.165487,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.134293,
+        0.157168,
+        0.348639,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BE1ACF51F49DB0012747C70",
+  "Name": "5153 KS 12s 0.0",
+  "Version": "1.0",
+  "Description": "Frank K5153 0.0",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.496131,
+        0.397156,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.653752,
+        0.642471
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.54375,
+        0.38125,
+        0.6375,
+        0.650506,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.351692,
+        0.109466,
+        0.088216,
+        0.343824,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.88125,
+        0.262432
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.240112,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

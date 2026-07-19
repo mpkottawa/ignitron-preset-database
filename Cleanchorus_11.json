@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "583D7B9D0F34E60010C56CA6",
+  "Name": "Clean chorus",
+  "Version": "1.0",
+  "Description": "Clean chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.31125,
+        0.13902,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.886804
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.675579,
+        0.428748,
+        0.282553,
+        0.708137
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.857241,
+        0.572708,
+        0.534659,
+        0.550473,
+        0.462731,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.836181,
+        0.681122,
+        0.63803,
+        0.542092,
+        0.929846
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.327226,
+        0.281002,
+        0.797037,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.38759,
+        0.814213,
+        0.234302,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

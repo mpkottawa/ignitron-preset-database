@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52ABA25E7E5A01001A000000",
+  "Name": "Orange Clean",
+  "Version": "1.0",
+  "Description": "Rockerverb 50: clean channel",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.709375,
+        0.553711,
+        0.574219,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.819336,
+        0.837983,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.828979,
+        0.921251,
+        0.156562,
+        0.644679,
+        0.210669,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.203528,
+        0.263602,
+        0.4178,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.340943,
+        0.207779,
+        0.320968,
+        0.672235
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.072876,
+        0.90216,
+        0.6
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": false,
+      "Parameters": [
+        0.300869,
+        0.248266,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

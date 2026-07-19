@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53C330B646A189000F000002",
+  "Name": "djent ver",
+  "Version": "1.0",
+  "Description": "MetL aliñe",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.317753,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.994718,
+        0.897392,
+        0.6,
+        0.221194,
+        0.778169,
+        0.461141,
+        0.759155,
+        0.76015
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.225352,
+        0.244718,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.680412,
+        0.664948,
+        0.680412,
+        0.726804,
+        0.376289
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.328032,
+        0.132042,
+        0.407458,
+        0.34,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

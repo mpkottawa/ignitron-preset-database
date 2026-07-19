@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F4722A8CE7B70013000000",
+  "Name": "SiG 5150 djent lead",
+  "Version": "1.0",
+  "Description": "djent! bulbish!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.458441,
+        0.155464,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.250372,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.799706,
+        0.808473
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.418182,
+        0.5,
+        0.931818,
+        0.736363,
+        0.895455
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.598591,
+        0.84331,
+        0.601013,
+        0.497558,
+        0.764783,
+        0.595656,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0.197436,
+        0.531806,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.323797,
+        0.401533,
+        0.374777,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

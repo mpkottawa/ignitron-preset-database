@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530A5A4ECA2B15000C000000",
+  "Name": "Sweet Child",
+  "Version": "1.0",
+  "Description": "sweet child o' mine guitar effect",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.896599,
+        0.532052,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.103516,
+        0.265637,
+        0.393751,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.244503,
+        0.24152,
+        0.858711,
+        0.486799
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.340485,
+        0.324267,
+        0.74082,
+        0.482302,
+        0.973855,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.16956,
+        0.2,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.529176,
+        0.541016,
+        0.270418,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

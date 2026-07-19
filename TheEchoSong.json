@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C81B45E72D6B0015000004",
+  "Name": "The Echo Song",
+  "Version": "1.0",
+  "Description": "Son clair avec delay, dans l'esprit du morceau du même nom de Paul Gilbert",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.51884,
+        0.793457
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.477971,
+        0.44732,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.4,
+        0.780785,
+        0.660547,
+        0.689844,
+        0.874362
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.596973,
+        0.428571,
+        0.527922,
+        0.621997,
+        0.696429
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.124332,
+        1,
+        1,
+        0.451418,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

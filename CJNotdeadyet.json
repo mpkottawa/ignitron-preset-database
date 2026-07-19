@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FB24C0371C800011D2E12C",
+  "Name": "CJ Not dead yet",
+  "Version": "1.0",
+  "Description": "Rock/Hardrock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.411957,
+        0.48,
+        0.521055,
+        0.471094
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.682104,
+        0.748047,
+        0.388582,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.297361,
+        0.686925,
+        0.311103,
+        0.4
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.809612,
+        0.65,
+        0.378989,
+        0.402777,
+        0.828799,
+        0
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.494457
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.403776,
+        0.398207,
+        0.6,
+        0.348369,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

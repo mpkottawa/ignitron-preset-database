@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52FF445BED982B0012000002",
+  "Name": "Harmonyze",
+  "Version": "1.0",
+  "Description": "Fat & Whammy for progressive rock lead.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.49207,
+        0.494218,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.322942,
+        0.654122
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.529837,
+        0.706068,
+        0.117625
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.375,
+        0.521577,
+        0.408482,
+        0.580654,
+        0.60491
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.482366,
+        0.681257,
+        0.73782,
+        0.460475,
+        0.814186,
+        0
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.355131,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.382062,
+        0.465839,
+        0.14251,
+        0.405282,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

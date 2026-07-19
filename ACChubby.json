@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A4FCAD46CADC000B000002",
+  "Name": "AC Chubby",
+  "Version": "1.0",
+  "Description": "Fat Crunchy Vox Goodness",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.372875,
+        0.59707
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.631033,
+        0.489767,
+        0.490541,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.814429,
+        0.990047,
+        0.619939,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.459524,
+        0.652381,
+        0.580953,
+        0.683766,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.131587,
+        0.605688,
+        0.47353,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.669009,
+        0.6,
+        0.11612,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E339CE2DF9360010000000",
+  "Name": "MusickGrind a",
+  "Version": "1.0",
+  "Description": "Grind core or any brutal metal tone. I use this to jam with Napalm Death - The Infiltraitor",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.04424,
+        0.04052,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.991674,
+        0.874501,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.387794,
+        0.821399,
+        0.711482,
+        0.194342,
+        0.842318,
+        0.692105,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.655009,
+        0.169642,
+        0.674107,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.1828,
+        0.180111,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

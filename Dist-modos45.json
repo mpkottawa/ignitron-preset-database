@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "596FC7B9147A2D0167BBCD14",
+  "Name": "Dist-modos45",
+  "Version": "1.0",
+  "Description": "Huascar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.13587,
+        0.254658,
+        0.255539,
+        0.493944,
+        0.711957
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.349576,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.261201,
+        0.741124,
+        0.359885,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.267046,
+        0.743516,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.637067,
+        0.41875,
+        0.528125,
+        0.05,
+        0.740625,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.608126,
+        0.584686,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

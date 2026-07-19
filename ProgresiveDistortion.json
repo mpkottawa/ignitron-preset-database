@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "593A8F9555F5270026D15395",
+  "Name": "Progresive Distortion",
+  "Version": "1.0",
+  "Description": "Distorsión progresiva con el Delay opcional. La utilizó a través de un Bugera 333XL y una pantalla Marshall con 4 Celestion. Muy agresiva.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.358679,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.791232,
+        0.5,
+        0.965209
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.017311,
+        0.140625,
+        0.35
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.495532,
+        0.384155,
+        0.403354,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.810751,
+        0.883621,
+        0.586903,
+        0.816226,
+        0.70688
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.245703,
+        0.37842,
+        0.377824,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.5,
+        0.273844,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "66835EC48CBA49AAF648A9A2",
+  "Name": "Bass1e",
+  "Version": "1.0",
+  "Description": "Nice drive sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.457693,
+        1
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.560063,
+        0.695812,
+        0.114432,
+        0.471134,
+        0.701639,
+        0.488725
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.498219,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.424636,
+        0.139719,
+        0.146018,
+        0.4
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

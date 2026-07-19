@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A82DC825521D0012000002",
+  "Name": "R&B",
+  "Version": "1.0",
+  "Description": "Gumni",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.275159,
+        0.871402,
+        0.645775
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.426408,
+        0.864437,
+        0.908301,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.458174,
+        0.336975,
+        0.57776,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.453195,
+        0.429001,
+        0.425418,
+        0.450352,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.688028
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.940923,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.625352,
+        0.236268,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

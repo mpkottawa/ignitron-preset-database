@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "567A08269A34C00E00D40116",
+  "Name": "Tread & Butter",
+  "Version": "1.0",
+  "Description": "So buttery.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.325729,
+        0.332928,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.079427,
+        0.602438,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.09949,
+        0.165816,
+        0.655671,
+        0.592875,
+        0.923664
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.596354,
+        0.419259,
+        0.516803
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.551562,
+        0.496292,
+        0.329048,
+        0.067708,
+        0.880243,
+        0.734375,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.04857,
+        0.033517,
+        0.347081,
+        0.957031
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.305344,
+        0.186224,
+        0.348269,
+        0.516539,
+        0.624682
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

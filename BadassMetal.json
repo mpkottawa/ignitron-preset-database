@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B1841DFF7C97100133CEB8A",
+  "Name": "BadassMetal",
+  "Version": "1.0",
+  "Description": "The name says everything",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.133101,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.596875,
+        1,
+        0.501334
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.49375,
+        0.63125,
+        0.398338,
+        0.6,
+        0.623901,
+        0.57125,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.602428,
+        0.608984,
+        0.686656,
+        0.581416,
+        0.558772
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.357455,
+        0.486277,
+        0.398796,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.33577,
+        0.626953,
+        0.365234,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

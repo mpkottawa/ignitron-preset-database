@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "552F7E203887110011000000",
+  "Name": "the edge clean delay",
+  "Version": "1.0",
+  "Description": "ac30 top  boost with delay reverb and chorus. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.442571,
+        0.612664,
+        0.459478,
+        0.000907,
+        0.723156,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.56407,
+        0.654546,
+        0.662555,
+        0.697402,
+        0.577273
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.475356,
+        0.316769,
+        0.658594,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.338287,
+        0.150185,
+        0.308688,
+        0.466065
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.35591,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

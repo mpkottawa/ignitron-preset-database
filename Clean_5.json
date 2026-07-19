@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B0ADBFFE5222C00137AD041",
+  "Name": "Clean",
+  "Version": "1.0",
+  "Description": "Clean rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.169271,
+        0.872514
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.489323,
+        0.406983,
+        0.542965
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.220356,
+        0.2,
+        0.438281,
+        0.621257
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.779791,
+        0.555781,
+        0.6,
+        0.51276,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.543856,
+        0.410759,
+        0.515177,
+        0.540179,
+        0.573342
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.098768,
+        0.166275,
+        0.257046,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.092293,
+        0.405335,
+        0.06448,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

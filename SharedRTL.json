@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58AAC54AE3EA9C001042FC8C",
+  "Name": "Shared RTL",
+  "Version": "1.0",
+  "Description": "RTL Version 2.0 (Refer to Version 1 description)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.237148,
+        0.647825,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.000216,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.7,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.212231,
+        0.003749,
+        0.008141,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.719723,
+        0.602076,
+        0.363465,
+        0.881279,
+        0.313149
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.865517,
+        0.343992,
+        0.603806,
+        0.676471,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

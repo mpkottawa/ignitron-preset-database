@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54DBA50869071F0017000011",
+  "Name": "Engl ball",
+  "Version": "1.0",
+  "Description": "Modern tone, tightened and clear",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.505482,
+        0.626584,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.359429,
+        0.009292,
+        0.62128
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.742532,
+        0.320743,
+        0.366711,
+        0.653709,
+        0.57761,
+        0.643399
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.600749,
+        0.365439,
+        0.210697,
+        0.541972,
+        0.510219
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.121219,
+        0.514747,
+        0.038798,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.251307,
+        0.303575,
+        0.00354,
+        0.348968,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.033561,
+        0.076824,
+        0.146333,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

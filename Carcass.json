@@ -1,0 +1,108 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526092812CBB61017F000000",
+  "Name": "Carcass",
+  "Version": "1.0",
+  "Description": "wake up and smell the carcass tone circa 1995",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LIVE.ISPDecimator",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "LIVE.CompRack",
+      "IsOn": true,
+      "Parameters": [
+        0.002,
+        0.63,
+        0.28,
+        0.55,
+        0.5,
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.590971,
+        0.318829,
+        0.393555,
+        0.687425,
+        0.61,
+        0.648806
+      ]
+    },
+    {
+      "Name": "LIVE.Delay",
+      "IsOn": true,
+      "Parameters": [
+        0.021719,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.31,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.58,
+        0.338829,
+        0.233555,
+        0.687425,
+        0.69,
+        0.628806
+      ]
+    },
+    {
+      "Name": "LIVE.EQ10",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.51,
+        0.49,
+        0.46,
+        0.42,
+        0.41,
+        0.47,
+        0.51,
+        0.67,
+        0.5,
+        0.5,
+        0.29,
+        0.48
+      ]
+    },
+    {
+      "Name": "LIVE.EQ6",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.42,
+        0.44,
+        0.47,
+        0.57,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

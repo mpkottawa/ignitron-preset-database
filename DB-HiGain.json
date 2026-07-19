@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D7AC1F92BC4E0016000000",
+  "Name": "DB - Hi Gain",
+  "Version": "1.0",
+  "Description": "Marshall",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.616211,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.337053,
+        0.502231,
+        0.504465,
+        0.25,
+        0.529017
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.458332
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.645552,
+        0.497844,
+        0.646626,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.688396,
+        0.597998,
+        0.728005,
+        0.848636,
+        0.721094,
+        0.81579,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.354467,
+        0.253501,
+        0.665914,
+        0.246714,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.157863,
+        0.541992,
+        0.16431,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

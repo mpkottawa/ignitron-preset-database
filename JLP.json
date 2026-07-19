@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "582B4179ADAB2800109011EF",
+  "Name": "JLP",
+  "Version": "1.0",
+  "Description": "JLP ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.371424,
+        0.2,
+        0.442644,
+        0.484998
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.875812,
+        0.866671,
+        0.110866,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.016938,
+        0.396924,
+        0.64467,
+        0.86426,
+        0.885786
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.835946,
+        0.459777,
+        0.415339,
+        0.181789,
+        0.534668,
+        0.976562,
+        0.992188
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.417004,
+        0.067582,
+        0.239935,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.916667,
+        0.725386
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.663975,
+        0.188906,
+        0.344989,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

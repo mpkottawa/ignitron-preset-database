@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D2D03FD66253D0016277B94",
+  "Name": "Acoustic Amalfitano",
+  "Version": "1.0",
+  "Description": "Acoustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.428853,
+        0.464781,
+        0.65
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.118937,
+        0.336521,
+        0.495416,
+        0.648673,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.133083,
+        0.775655,
+        0.505729,
+        0.498393,
+        0,
+        0.004
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.249486,
+        0.158944,
+        0.593889,
+        0.275726,
+        0.517589,
+        0.072145,
+        0.283701
+      ]
+    },
+    {
+      "Name": "MiniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.6,
+        0.6,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

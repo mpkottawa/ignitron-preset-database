@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54554F7DBBB8490012000004",
+  "Name": "GUIPA CLEAN LEAD",
+  "Version": "1.0",
+  "Description": "Clean/lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.049479,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.881766,
+        0.415365,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.537013,
+        0.590179,
+        0.298511
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.398438,
+        0.108073,
+        0.648266,
+        0.466667
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.118065,
+        0.17998,
+        0.137999,
+        0.646472,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.177368,
+        0.545386,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59D7F7C44011690011BEF440",
+  "Name": "BTV Editing",
+  "Version": "1.0",
+  "Description": "Behind The Veil Bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.494281,
+        0.791614,
+        0.862083,
+        0.971264,
+        0.496811
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.178245,
+        0.801052,
+        0.954926,
+        0.725,
+        0.553125,
+        0.57,
+        0.97373
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.120231,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.630195,
+        0.272593,
+        0.727218,
+        0.444905,
+        0.837888,
+        0.827663
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.87056,
+        0.637588
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

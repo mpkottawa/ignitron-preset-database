@@ -1,0 +1,80 @@
+{
+  "BPM": 120.0,
+  "Checksum": "CA",
+  "Description": "",
+  "Icon": "icon.png",
+  "Name": "Something in the Way",
+  "Pedals": [
+    {
+      "IsOn": false,
+      "Name": "bias.noisegate",
+      "Parameters": [
+        0.2125,
+        0.3718,
+        1.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Compressor",
+      "Parameters": [
+        0.6589,
+        0.6282
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Booster",
+      "Parameters": [
+        0.767
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Acoustic",
+      "Parameters": [
+        0.4492,
+        0.5701,
+        0.4844,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Cloner",
+      "Parameters": [
+        0.0753,
+        1.0
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "DelayMono",
+      "Parameters": [
+        0.3818,
+        0.3983,
+        0.7363,
+        0.6,
+        1.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "bias.reverb",
+      "Parameters": [
+        0.4526,
+        0.6438,
+        0.5208,
+        0.6034,
+        1.0,
+        0.6026,
+        0.6,
+        0.0
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "ffa6fcbd-2478-4952-a2a4-4201555dfbe6",
+  "Version": "0.7"
+}

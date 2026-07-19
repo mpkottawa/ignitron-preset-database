@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C70CCFD23110000E000005",
+  "Name": "Fatto",
+  "Version": "1.0",
+  "Description": "Noise Gate-Eq-TS-Fireball-Eq",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.495257,
+        0.491528,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.171875,
+        0.640471,
+        0.454854,
+        0.662109,
+        0.279297,
+        0.615435,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.354883,
+        0.552734,
+        0.611976,
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.410328,
+        0,
+        0.514063,
+        0.483984,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        1,
+        1,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.101507,
+        0.096484,
+        0.504687,
+        0.553315
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.251451,
+        0.244206,
+        0.582622,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "536AD398286A1D0012000000",
+  "Name": "Fat Modern rock Crunch - Orange - Glb3",
+  "Version": "1.0",
+  "Description": "Modern rock Crunch for modern players who loves steroid vintage sound. Play w/ telecaster ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.335322,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.711268
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.690909,
+        0.337662,
+        0.662013,
+        0.594724,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.749624,
+        0.444181,
+        0.350468,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.7,
+        0.4,
+        0.562869,
+        0.614049,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.124078,
+        0.729674,
+        0.32174,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.740398,
+        0.130982,
+        0.301103,
+        0.096831,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

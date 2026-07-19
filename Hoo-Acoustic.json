@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539873D8E44C20000F000002",
+  "Name": "Hoo - Acoustic",
+  "Version": "1.0",
+  "Description": "Acoustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.410002,
+        0.857775,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.623239,
+        0.427817,
+        0.454225,
+        0.463028,
+        0.574481,
+        0.417154,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.737731,
+        0.373633,
+        0.649226,
+        0.830303,
+        0.812032,
+        0.001
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.459618,
+        0.714847,
+        0.619354
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.053045,
+        0.11556,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.799697,
+        0.733792,
+        0.328454,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.212412,
+        0.263625,
+        0.792254,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51A34DCEA012C50017000002",
+  "Name": "Normal 2013",
+  "Version": "1.0",
+  "Description": "Erdzan Aliov",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.820353,
+        0.999023,
+        0.72129,
+        0.823853,
+        0.690879,
+        0.48931,
+        0.572045
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.363327,
+        0.674106,
+        0.375,
+        0.747768,
+        0.575364
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.223906,
+        0.344556,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.56,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.275736,
+        0.339214
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

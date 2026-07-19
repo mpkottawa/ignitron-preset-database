@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F6FE4C28A910001E000000",
+  "Name": "wasa say clean delay",
+  "Version": "1.0",
+  "Description": "compressor and delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.965933,
+        0.677412
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.25957,
+        0.58532,
+        0.586422
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": false,
+      "Parameters": [
+        0.25789,
+        0.56537,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.440898,
+        0.441803,
+        0.569012,
+        0.449088,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.246206,
+        0.255092,
+        0.474591,
+        0.505497,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.455915,
+        0.506869,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.505455,
+        0.524554,
+        0.591518,
+        0.540179,
+        0.622768
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A412A4116D88D001375A0B5",
+  "Name": "Kreuners",
+  "Version": "1.0",
+  "Description": "Kreuners rock H6",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.195692,
+        0.087989,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.271521,
+        0.113406,
+        0.56155,
+        0.782667
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.608914,
+        0.671464,
+        0.632792
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.661705,
+        0.8,
+        0.795975,
+        0.622127,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.550454,
+        0.545238,
+        0.633929,
+        0.584822,
+        0.602975
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.212386,
+        0.15837,
+        0.571613,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.534509,
+        0.299119,
+        0.462703,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

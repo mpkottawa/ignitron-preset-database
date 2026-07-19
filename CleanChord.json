@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D34947587895F0016FF59A8",
+  "Name": "Clean Chord",
+  "Version": "1.0",
+  "Description": "Cl",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.450312,
+        0.446902,
+        0.476302,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.533829,
+        0.428571,
+        0.464286,
+        0.364921,
+        0.518041
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.230395,
+        0.238163,
+        0.23171,
+        0.593189,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.658739,
+        0.20406,
+        0.654756,
+        0.835156
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.242855,
+        0.626953,
+        0.359384,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

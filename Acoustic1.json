@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54FC8D6BB8AA910019000000",
+  "Name": "Acoustic 1",
+  "Version": "1.0",
+  "Description": "Dialed in using Air Norton neck pickup on ibanez rg655. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.632527
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.383446,
+        0.082886,
+        0.302137,
+        0.8
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.192718,
+        0.885346,
+        0.752168,
+        0.602487,
+        0.005
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.274236,
+        0.306476,
+        0.63591,
+        0.657537,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.289599,
+        0.681068,
+        0.328125,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

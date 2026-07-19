@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A87341E821AF0051000000",
+  "Name": "Thick Metal Marshall",
+  "Version": "1.0",
+  "Description": "Thick and loud Marshall with sweet lead tone!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.249713,
+        0.467527,
+        0.099947,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.939453,
+        0.172676,
+        0.4,
+        0.7,
+        0.667773,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.512644,
+        0.916848,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.681122,
+        0.339286,
+        0.846939,
+        0.16773,
+        0.372449
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.071566,
+        0.281641,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.018945,
+        0.344056,
+        0.198592
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.093534,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

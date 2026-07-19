@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5681B88F8CC5530E001EB8B8",
+  "Name": "Solo Holdsw",
+  "Version": "1.0",
+  "Description": "Solo A.Holdsworth",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.264648,
+        0.038824,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.818359,
+        0.82027,
+        0.165039,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.110743,
+        0.834765,
+        0.372958,
+        0.489701,
+        0.779543,
+        0.558307,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.677261,
+        0.783482,
+        0.84375,
+        0.924108,
+        0.42232
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.646704,
+        0,
+        0.120091,
+        0.416488
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.128587,
+        0.108305,
+        0.225611,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.303529,
+        0.478292,
+        0.492516,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52AE30BBF2E81E0013000002",
+  "Name": "Lanne 50 ( lynch sound )",
+  "Version": "1.0",
+  "Description": "solo and rythym",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.26003,
+        0.379152,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.802794,
+        0.490736,
+        0.503348,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512927,
+        0.367396,
+        0.67684,
+        0.530479,
+        0.528408
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.452242,
+        0.32344,
+        0.429182,
+        0.802464
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "LaneyGH50",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.594347,
+        0.7,
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.165739,
+        0.22236,
+        0.720968,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

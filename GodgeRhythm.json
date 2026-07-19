@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "546265BE31D58B000E00000A",
+  "Name": "Godge Rhythm",
+  "Version": "1.0",
+  "Description": "High gain rhythm patch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.383245
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.05625,
+        0.96875,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.28665,
+        1,
+        0.35
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.426848,
+        0.560778,
+        0.354187,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.626769,
+        0.345852,
+        0.612294,
+        0.496874,
+        0.951736,
+        0.371875,
+        0.751273
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.384818,
+        0.583317,
+        0.520019,
+        0.448454,
+        0.622166
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.337481,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

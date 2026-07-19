@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52AC72080A839C0013000001",
+  "Name": "U2 - Streets",
+  "Version": "1.0",
+  "Description": "Where the streets have no name",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.442757,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.268224,
+        0.612664,
+        0.459478,
+        0.000907,
+        0.924697,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.56407,
+        0.654546,
+        0.662555,
+        0.697402,
+        0.577273
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.544062,
+        0.564112,
+        0.386292,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.338287,
+        0.150185,
+        0.308688,
+        0.466065
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.35591,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

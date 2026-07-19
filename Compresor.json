@@ -1,0 +1,75 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59336478A6A9120010CC8E3A",
+  "Name": "Compresor",
+  "Version": "1.0",
+  "Description": "Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.3206,
+        0.603451,
+        0.56556,
+        1
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.841081
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.502899,
+        0.501623,
+        0,
+        0.19401,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.322656,
+        0.458508,
+        0.641873,
+        0.751302
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.650053
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.721866,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.154073,
+        0,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

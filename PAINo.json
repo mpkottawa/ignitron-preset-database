@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5341DEE0A3E2490015000000",
+  "Name": "PAINo",
+  "Version": "1.0",
+  "Description": "For crispain's SDGR 406",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.000231,
+        0.986943,
+        0.785123
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.567382,
+        1
+      ]
+    },
+    {
+      "Name": "SuperBassman",
+      "IsOn": true,
+      "Parameters": [
+        0.392996,
+        0.394716,
+        1,
+        0.851751,
+        1,
+        0.777218,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.82381,
+        0.749999,
+        0.625,
+        0.748214,
+        0.508929
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.475977,
+        0.674715,
+        0.686946,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.278776,
+        0.258754,
+        0.408725,
+        0.984353,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

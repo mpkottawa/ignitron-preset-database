@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56FAEED61EE84F0E00CB072E",
+  "Name": "Metal 5150",
+  "Version": "1.0",
+  "Description": "Metal 5150 K",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.196399,
+        0.31875,
+        0.6
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.70625,
+        0.5375,
+        0.61875,
+        0.7,
+        0.699329,
+        0.765,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.066016,
+        0.626953,
+        0.034671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

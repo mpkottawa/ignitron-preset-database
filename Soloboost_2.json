@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52163225D5FAC8000D000002",
+  "Name": "Solo boost",
+  "Version": "1.0",
+  "Description": "bd tones v2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.940137,
+        0.264313,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.56,
+        0.6,
+        0.4,
+        0.409333,
+        0.883313,
+        0.4
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.48896,
+        0.832195,
+        0.4,
+        0.7,
+        0.489583,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.203019,
+        0.269128,
+        0.6,
+        0.537916,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.625608
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

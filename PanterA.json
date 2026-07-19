@@ -1,0 +1,87 @@
+{
+    "PresetNumber": 127,
+    "UUID": "29c091f8-0e3d-4ece-9061-9faa6b3414dd",
+    "Name": "PanterA",
+    "Version": "0.7",
+    "Description": "",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.5894,
+                0.9713,
+                1
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                0.5841,
+                0.3572
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": true,
+            "Parameters": [
+                0.3467,
+                0.7024,
+                1,
+                0
+            ]
+        },
+        {
+            "Name": "SwitchAxeLead",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                1,
+                0.3632,
+                0.6,
+                0.6558
+            ]
+        },
+        {
+            "Name": "GuitarEQ6",
+            "IsOn": true,
+            "Parameters": [
+                0.5,
+                0.5157,
+                0.5282,
+                0.7953,
+                0.3034,
+                0.5,
+                0.5
+            ]
+        },
+        {
+            "Name": "VintageDelay",
+            "IsOn": true,
+            "Parameters": [
+                0.1488,
+                0.3491,
+                0,
+                0
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": false,
+            "Parameters": [
+                0.2804,
+                0.2393,
+                0.5,
+                0.4964,
+                0,
+                0.6394,
+                0.7,
+                1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

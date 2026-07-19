@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55F4685583234C0F0066FE3C",
+  "Name": "DIST",
+  "Version": "1.0",
+  "Description": "Dist ale",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.395204,
+        0.538802,
+        1,
+        0.727091,
+        0.816177,
+        0.227714,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.164844,
+        0.189774,
+        0.350319
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.259323,
+        0.22565,
+        0.566224,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.714844,
+        0.579167,
+        0.601573,
+        0.539062,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

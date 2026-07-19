@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "523C620CAC646A0013000000",
+  "Name": "Jimmy Page RAH",
+  "Version": "1.0",
+  "Description": "Played with Humbuckers, mess with guitar volume controls to get where you want...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.369892,
+        0.165773,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.163039
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.110263,
+        0.087456,
+        0.189146,
+        0
+      ]
+    },
+    {
+      "Name": "Hiwatt103",
+      "IsOn": true,
+      "Parameters": [
+        0.876953,
+        0.54489,
+        0.740061,
+        0.347317,
+        0.698047,
+        0.541164,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.450504,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.397257,
+        0.693182,
+        0.586607,
+        0.539408,
+        0.395345
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.512176,
+        0.369639,
+        0.816806,
+        0.753581,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

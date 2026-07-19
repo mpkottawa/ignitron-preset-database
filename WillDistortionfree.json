@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D4C76D954E71B001650D602",
+  "Name": "Will Distortion free",
+  "Version": "1.0",
+  "Description": "The sky was The limit Jack Tham.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.233762,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.13422,
+        0.42062
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.807223,
+        0.773704,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.780532,
+        0.65,
+        0.708847,
+        0.05,
+        0.482199,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.555174,
+        0.420918,
+        0.354592,
+        0.548619,
+        0.390313
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.951978,
+        0.6,
+        0,
+        0.044559,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

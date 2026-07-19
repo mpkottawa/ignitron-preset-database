@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A3E2913C51C0E01B02C113B",
+  "Name": "Delayed",
+  "Version": "1.0",
+  "Description": "Delayed",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.6875,
+        0.13125,
+        0.44375,
+        0.784375
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.867051,
+        0.428571,
+        0.568831,
+        0.924329,
+        0.895952
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.390625,
+        0.853065,
+        0.759117,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.337172,
+        0.434968,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.390625,
+        0.291023,
+        0.558067,
+        0.654216,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.51875,
+        0.48,
+        0.39375,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

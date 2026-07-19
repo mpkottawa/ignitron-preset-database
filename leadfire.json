@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526B60258EE2C00009000000",
+  "Name": "lead fire",
+  "Version": "1.0",
+  "Description": "fireball lead. simple. awesome. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.975352,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.791641,
+        0.518388,
+        0.479879
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0,
+        0.661954,
+        0.500352,
+        0.49525,
+        0.69331
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.397535,
+        0.601642,
+        0,
+        0.867958
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.388654,
+        0.352331,
+        0.755736,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.394567,
+        0.679693,
+        0.6387,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

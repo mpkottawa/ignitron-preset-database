@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52011ABE271F190016000000",
+  "Name": "el mio para power",
+  "Version": "1.0",
+  "Description": "metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.507962
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": false,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.4,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.626639,
+        0.4,
+        0.6,
+        0.572225,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.3,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.295455,
+        0.672727,
+        0.827273,
+        0.872727,
+        0.677273
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.678032,
+        0.198331,
+        0.776417,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

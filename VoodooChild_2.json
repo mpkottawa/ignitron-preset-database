@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55152A3F961FEC0016000004",
+  "Name": "Voodoo Child",
+  "Version": "1.0",
+  "Description": "Jimmy Hendrix Wah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.85699
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.265386,
+        0.229192,
+        0.196045,
+        0.276958,
+        0.35181,
+        0.346489
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.678023,
+        0.614583,
+        0.705729,
+        0.666666,
+        0.557292,
+        0.629209,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.221716,
+        0.265379,
+        0.449609,
+        0.282477,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.569645,
+        0.626042,
+        0.572471,
+        0.5,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

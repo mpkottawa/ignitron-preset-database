@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C535E728C82A000D000002",
+  "Name": "800 Lead v2",
+  "Version": "1.0",
+  "Description": "heavy lead with slight delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.70586,
+        0.73398,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.793652,
+        0.792673,
+        0.3,
+        0.6,
+        0.747597,
+        0.992075,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.787346,
+        0.491071,
+        0.549107,
+        0.810268,
+        0.437499
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.378059,
+        0.424863,
+        0.665914,
+        0.563437,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.078823,
+        0.63614,
+        0.588986,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

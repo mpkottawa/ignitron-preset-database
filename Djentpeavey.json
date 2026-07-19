@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55DAEB813C33330F00FD0E7D",
+  "Name": "Djent peavey",
+  "Version": "1.0",
+  "Description": "Dient tone, percussive ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.322225,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.497015
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.70699,
+        0.691383,
+        0.25,
+        0.49781,
+        0.59375,
+        0.6
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.596907,
+        0.433721,
+        0.367811,
+        0.519083,
+        0.61722,
+        0.794075,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.429546,
+        0.525,
+        0.770454,
+        0.621997,
+        0.525
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.340625,
+        0.246609,
+        0.674131
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.320622,
+        0.211286,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

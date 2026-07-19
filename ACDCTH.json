@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57156849970B430E00DA5B38",
+  "Name": "ACDC TH",
+  "Version": "1.0",
+  "Description": "ACDC Hwy to Hell",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.482502,
+        0.591452,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.514961,
+        0.354343
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.863912,
+        0.81638,
+        0.819714,
+        0.484576,
+        0.814722,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.637117
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.442653,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.688802,
+        0.430827,
+        0.81464,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59BC5E159D09A3015CFFD389",
+  "Name": "Number One",
+  "Version": "1.0",
+  "Description": "Green box stack with gainy AC 30",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.106507,
+        0.135485,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.452447,
+        0.761155,
+        0.399732
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.198863,
+        0.5296,
+        0.692112,
+        0.525082,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.738987,
+        0.626314,
+        0.341363,
+        0.221322,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.406056,
+        0.10323,
+        0.779251,
+        0.14882,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.092968,
+        0.597394,
+        0.035809,
+        0.3
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.361459,
+        0.288542,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

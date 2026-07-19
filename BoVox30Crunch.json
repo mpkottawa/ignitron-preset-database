@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DCE14C13C84C000A000000",
+  "Name": "Bo Vox 30 Crunch",
+  "Version": "1.0",
+  "Description": "Bos Crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.719141,
+        0.701544
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148649,
+        0.207552,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.885198,
+        0.513281,
+        0.764063,
+        0.55,
+        0.547945
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.449652,
+        0.428571,
+        0.537013,
+        0.590179,
+        0.280654
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.168359,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.15854,
+        0.32683,
+        0.671287,
+        0.365971,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

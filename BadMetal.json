@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BD4671D0F6F530012F0FD1F",
+  "Name": "Bad Metal",
+  "Version": "1.0",
+  "Description": "NinjaBomb Style #1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.112793,
+        0.515301,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.514173,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.237327,
+        1,
+        1,
+        0.148438,
+        1,
+        0.71138,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.387731,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.692992,
+        1,
+        0.4,
+        0.900078
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.255179,
+        0.854631,
+        0.859977,
+        0.486607
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.669491,
+        0,
+        0.566378,
+        0.567278,
+        0.5,
+        0.49736,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5301605532BFE8001C000000",
+  "Name": "Whales' Empire",
+  "Version": "1.0",
+  "Description": "got chugs?",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.143424
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.291667,
+        0.738502,
+        0.829167
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.783083,
+        0.554158,
+        0.466666,
+        0.729167,
+        0.618231,
+        0.508334,
+        0.495833
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.335,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.663165,
+        0.295771,
+        0.801188,
+        0.523116,
+        0.453167,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.221411,
+        1,
+        1,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

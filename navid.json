@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5262E02E825143000F000000",
+  "Name": "navid",
+  "Version": "1.0",
+  "Description": "high gain rhytm and solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.87207,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.780771,
+        0.124367,
+        0.618436
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.208008,
+        0.755448,
+        0.823047,
+        0.513771,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.493304,
+        0.5,
+        0.513393,
+        0.339285,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.408628,
+        0.159493,
+        0.180064,
+        0.233668,
+        0.686782,
+        0.81982,
+        0.441402
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.547426,
+        0.143858,
+        0.286194,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.209152,
+        0.28422,
+        0.470228,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

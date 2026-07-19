@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54151210D3923F001500000D",
+  "Name": "Test",
+  "Version": "1.0",
+  "Description": "Full, glassy, delayed vibes",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.719141,
+        0.701544
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.082147,
+        0.207552,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.573465,
+        0.513281,
+        1,
+        0.671479,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.639499,
+        0.428571,
+        0.217425,
+        0.894303,
+        0.280654
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.168359,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.571322,
+        0.907326,
+        1,
+        0.589028,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

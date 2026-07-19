@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C5FAD100CA7750014B6CD4D",
+  "Name": "Ride The Lightning updated",
+  "Version": "1.0",
+  "Description": "Use a passive bridge humbucker pIckup with 9 to 10 ounces.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.892943,
+        0,
+        0.495165
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.771729,
+        0,
+        0.440521
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.678007,
+        0.350981,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.800073,
+        1,
+        0.096262,
+        0.696355,
+        0.660937,
+        0.864347
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.234846,
+        0.799742,
+        0.312386,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.379579,
+        0.463584,
+        1,
+        0.4,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

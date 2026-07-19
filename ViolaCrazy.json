@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59218DE694A27A027C73A7E8",
+  "Name": "Viola Crazy",
+  "Version": "1.0",
+  "Description": "Viola Crazy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.742177,
+        0.763596,
+        0.591419,
+        0.420408,
+        0.728426
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.378665,
+        0.618349,
+        0.530611,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.485937,
+        0.6375,
+        0.48376,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.413542,
+        0.401041,
+        0.391667,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.508612,
+        0.467188,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.377334,
+        0.46746,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

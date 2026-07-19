@@ -1,0 +1,79 @@
+{
+    "PresetNumber": 127,
+    "UUID": "7ccbffdb-b204-4328-9e9d-3d6d83e39bc7",
+    "Name": "Deep Ocean",
+    "Version": "0.7",
+    "Description": "Ambient",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.1125,
+                0.0649
+            ]
+        },
+        {
+            "Name": "LA2AComp",
+            "IsOn": false,
+            "Parameters": [
+                0,
+                0.7126,
+                0.7248
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": false,
+            "Parameters": [
+                0.767
+            ]
+        },
+        {
+            "Name": "94MatchDCV2",
+            "IsOn": true,
+            "Parameters": [
+                0.6184,
+                0.7554,
+                0.4156,
+                0.3077,
+                0.8138
+            ]
+        },
+        {
+            "Name": "Phaser",
+            "IsOn": true,
+            "Parameters": [
+                0.2554,
+                0.1639
+            ]
+        },
+        {
+            "Name": "DelayRe201",
+            "IsOn": true,
+            "Parameters": [
+                0.6574,
+                0.6691,
+                0.3563,
+                0.75,
+                0
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.2857,
+                0.4084,
+                0.2895,
+                0.3883,
+                0.5821,
+                0.65,
+                0.2
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

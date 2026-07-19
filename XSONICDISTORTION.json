@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C989AACD5A2590014EDC538",
+  "Name": "XSONIC DISTORTION",
+  "Version": "1.0",
+  "Description": "Hard rock tone,Marshall like.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.002696,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.615625,
+        0.398234,
+        0.53112
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.794142,
+        0.353996,
+        0.463289
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.604144,
+        0.411541,
+        0.61875,
+        0.715354,
+        0.535385,
+        0.864967,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.473822,
+        0.562827,
+        0.536649,
+        0.489529,
+        0.421466
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.252505,
+        0.27753,
+        0.668787,
+        0.571342,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

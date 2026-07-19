@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521DE4EE9D00A20015000000",
+  "Name": "Medieval Coura",
+  "Version": "1.0",
+  "Description": "For Rythm Guitars",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.22831,
+        0.201901,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.831406,
+        0.817892,
+        0.862471,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.380691,
+        0.656184,
+        0.36502,
+        0.600396,
+        0.779225,
+        0.712324,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.84507,
+        0.431338,
+        0.639085,
+        0.5,
+        0.395027,
+        0.609154,
+        0.482394
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.872067
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.125221,
+        0.6,
+        0.6,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.117631,
+        0.5,
+        0.5,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

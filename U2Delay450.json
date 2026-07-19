@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5314BFE9B62595000E000000",
+  "Name": "U2 Delay 450",
+  "Version": "1.0",
+  "Description": "delay 450",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.351629,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.160865,
+        0.808334,
+        0.499435
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.181605,
+        0.512448,
+        0.510417,
+        0.596973,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.519333,
+        0.803599,
+        0.661305,
+        0.343455,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.570378,
+        0.544009,
+        0.837807,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.506874,
+        0,
+        0.48125,
+        0.3
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.161159,
+        1,
+        0.482104,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

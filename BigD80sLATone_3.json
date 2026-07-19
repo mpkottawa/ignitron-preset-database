@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C8B9D97BE5740009000000",
+  "Name": "Big D 80's LA Tone",
+  "Version": "1.0",
+  "Description": "Poison, Slaughter, Dokken",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.371733,
+        0.534562,
+        0.714767,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.57333,
+        0.503812,
+        0.260944,
+        0.653652,
+        0.874333,
+        0.825043,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.477182,
+        0.557143,
+        0.530953,
+        0.683036,
+        0.591518
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.030789,
+        0.058333,
+        0.054999,
+        0.492819
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.067193,
+        0.109951,
+        0.316567,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.030409,
+        0.493503,
+        0.501964,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C71445F5355EA001490D07F",
+  "Name": "Good breathy flute",
+  "Version": "1.0",
+  "Description": "Sax1.1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.301757,
+        0.251821,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.706294,
+        0.428571,
+        0.537013,
+        0.549792,
+        0.510619
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.557152,
+        1,
+        0.419162,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.150155,
+        0.676394,
+        0.2125,
+        0.4
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.43239,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.216667,
+        0.065074,
+        0.508729,
+        0.430945,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.168359,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

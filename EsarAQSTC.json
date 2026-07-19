@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54F3BCBDBA8AB1001A000005",
+  "Name": "Esar AQSTC",
+  "Version": "1.0",
+  "Description": "Eshark AQSTC",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.611431,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.384997,
+        0.884153,
+        0.196109,
+        0.171867
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.469088,
+        0.345853,
+        0.689346,
+        0.255827,
+        0.753758,
+        0.003
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.282965,
+        0.379321,
+        0.123867,
+        0.457291,
+        0.342882,
+        0.711784,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.494272,
+        0.618628,
+        0.228818
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.284016,
+        0.299148,
+        0.165018,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

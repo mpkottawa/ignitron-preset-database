@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DA3FB2427F7E0017000000",
+  "Name": "CLN CHRS DLY",
+  "Version": "1.0",
+  "Description": "tue",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.09082,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.284113,
+        0.947217,
+        0.593158
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.440075,
+        0.464632,
+        0.6,
+        0.435938,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.541407,
+        0.6,
+        0.358955,
+        0.762775,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.223148
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.09777,
+        0.437702,
+        0.821251,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

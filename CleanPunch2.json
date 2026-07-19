@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D50D210A85FB0015000000",
+  "Name": "Clean Punch 2",
+  "Version": "1.0",
+  "Description": "Clean Punch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.668722
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.772854,
+        0.78125,
+        0.441947,
+        0.696254,
+        0.7
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.760017,
+        0.629658,
+        0.55065,
+        0.540179,
+        0.575892
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.099609,
+        0.253501,
+        0.665914,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.45625,
+        0.476987,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

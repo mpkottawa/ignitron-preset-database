@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "535F18AFDBE2F0000F000004",
+  "Name": "Meza Boogie",
+  "Version": "1.0",
+  "Description": "q",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.580586,
+        0.586666,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.674304,
+        0.689462,
+        0.888681
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.817353,
+        0.543935,
+        0.387066,
+        0.658522,
+        0.730281,
+        0.745153,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.44077,
+        0.591385,
+        0.394473,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.477272,
+        0.109091,
+        0.059091,
+        0.677273,
+        0.495455
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.515081,
+        0.349934,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

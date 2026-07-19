@@ -1,0 +1,85 @@
+{
+    "PresetNumber": 127,
+    "UUID": "e76746e5-868e-4f29-99d0-a93247b23da0",
+    "Name": "Megadeth Symphony ",
+    "Version": "0.7",
+    "Description": "",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.2966,
+                0.2697,
+                1
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": false,
+            "Parameters": [
+                0.8335,
+                0.297
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": true,
+            "Parameters": [
+                0,
+                1,
+                1,
+                0
+            ]
+        },
+        {
+            "Name": "Rectifier",
+            "IsOn": true,
+            "Parameters": [
+                0.7468,
+                0.8487,
+                0.4045,
+                0.7316,
+                0.8131
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": false,
+            "Parameters": [
+                0.7613,
+                0.2797,
+                0.7458,
+                0.5678
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.3818,
+                0.3983,
+                0.7363,
+                0.6,
+                0
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.2465,
+                0.6328,
+                0.3996,
+                0.5537,
+                0.7644,
+                0.7397,
+                0.2,
+                1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

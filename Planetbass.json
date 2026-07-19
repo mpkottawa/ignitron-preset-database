@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54A35B123DDB5E0016000009",
+  "Name": "Planet bass",
+  "Version": "1.0",
+  "Description": "Bass with fuzz and flanger... For fun",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.923341,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.161178,
+        0.933594,
+        0
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.372245,
+        0.5,
+        0.729033,
+        0.6,
+        1,
+        0.75,
+        0.108433
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.852864,
+        0.072038,
+        0.694839
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.994324,
+        0.008537,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

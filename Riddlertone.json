@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "567DB862A894F40E00B20FD3",
+  "Name": "Riddler tone",
+  "Version": "1.0",
+  "Description": "Not too djent not too mud",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.350885,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.64375,
+        0.571875,
+        0.59894,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.4625,
+        0.778125,
+        0.591633,
+        0.763556,
+        0.590625,
+        0.777503,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.420313,
+        0.211328,
+        0.708049,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.484766,
+        0.428126,
+        0.056641,
+        0.572166,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.716792,
+        0.686303,
+        0.780348,
+        0.514406,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.378828,
+        0.50864
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

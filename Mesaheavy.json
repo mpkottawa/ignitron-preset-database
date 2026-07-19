@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526B614E8A3485001B000000",
+  "Name": "Mesa heavy",
+  "Version": "1.0",
+  "Description": "straight up. heavy. that is all ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.975352,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.83722,
+        0.5,
+        0.614436,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.986274,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.527221,
+        0.586657,
+        0.420775,
+        0.671926,
+        0.517848,
+        0.8195,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.330634,
+        0.642916,
+        0,
+        0.71831
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.336268,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.27935,
+        0.362731,
+        0.720042,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

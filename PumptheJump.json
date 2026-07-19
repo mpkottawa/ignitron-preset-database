@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55265A56C5F8620019000004",
+  "Name": "Pump the Jump",
+  "Version": "1.0",
+  "Description": "Pump the Jump Octave",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.4,
+        0.4,
+        0.6,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.941994,
+        0.569233,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.88151,
+        0.566667
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": true,
+      "Parameters": [
+        0.290814,
+        1,
+        0.6,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.485627,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.71849,
+        0.701562,
+        0,
+        0.563394,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

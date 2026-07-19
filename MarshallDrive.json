@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5581512AB681AB0F001EB05B",
+  "Name": "Marshall Drive",
+  "Version": "1.0",
+  "Description": "P.W.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.089618,
+        0.073118,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.714584,
+        0.635961,
+        0.6,
+        0.838411,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.452253,
+        0.532897,
+        0.5279,
+        0.545554,
+        0.563137
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.134489,
+        0.194284,
+        0.527085,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.231324,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.11823,
+        0.46571,
+        0.2875,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

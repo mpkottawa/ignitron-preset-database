@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "556239D34A0DB30011000008",
+  "Name": "InBlauK Acoustic",
+  "Version": "1.0",
+  "Description": "Sound for piezo el. acoustic guitar. hard strumming, riffs and solos. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.309892,
+        0.510085,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.72477,
+        0.751215
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.523726,
+        0.182823,
+        0.374222,
+        0.518821,
+        0.484991,
+        0.622288,
+        0.65
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.505437,
+        0.003,
+        0.697479,
+        0.490625,
+        0.49315,
+        0.496457,
+        0.003
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.298011,
+        0.170926,
+        0.350848
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.290625,
+        0.165625,
+        0.288771,
+        0.245613,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.479123,
+        0.657243
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

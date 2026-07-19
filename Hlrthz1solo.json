@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AEED0FFF16C430013A9F9F0",
+  "Name": "Hlrth z1 solo",
+  "Version": "1.0",
+  "Description": "solo sound of helroth used during live gigs",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.766684,
+        0.696427,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.535982,
+        0.423978
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.583637,
+        0.7,
+        0.4,
+        0.6,
+        0.795722,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.827165,
+        0.582283,
+        0.658209,
+        0.6375,
+        0.534375,
+        0.499367,
+        0.44375
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.125221,
+        0.38125,
+        0.219102,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.117631,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.855857,
+        0.014071,
+        0.189236,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

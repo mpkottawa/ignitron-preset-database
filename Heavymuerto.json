@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5577FDB0C080850055000002",
+  "Name": "Heavy muerto 💀",
+  "Version": "1.0",
+  "Description": "Controlado",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        1,
+        0,
+        0.015748,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.102966,
+        0.696269
+      ]
+    },
+    {
+      "Name": "LaneyGH50",
+      "IsOn": true,
+      "Parameters": [
+        0.50176,
+        0.401543,
+        0.442254,
+        0.302817,
+        1,
+        0.50317,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.259292,
+        0.063049,
+        0.30087,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.500748,
+        0.20176,
+        0.195843,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.191901,
+        0.180397,
+        0.211268,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

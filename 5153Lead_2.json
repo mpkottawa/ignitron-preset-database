@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "590209D0CFE11A028317478A",
+  "Name": "5153 Lead",
+  "Version": "1.0",
+  "Description": "Krimson lead 1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.602019,
+        0.051424,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.01875,
+        0.595228,
+        0.6
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.304844,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.802788,
+        0.600196,
+        0.701568,
+        0.617907,
+        0.499554,
+        0.701896,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.798641,
+        0,
+        0.247346,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.321326,
+        0.348352,
+        0.347459,
+        0.642149,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.390795,
+        0.8,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

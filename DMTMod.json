@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D86AB41879F20016000002",
+  "Name": "DMT Mod",
+  "Version": "1.0",
+  "Description": "Clean w/EQ, delay, and modulation.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.12024,
+        0.827967,
+        0.5
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.411153,
+        0.68125,
+        0.250235,
+        0.938333,
+        0.65,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.695238,
+        0.571428,
+        0.471428,
+        0.776191,
+        0.742857
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.593729,
+        0.360875,
+        0.182913,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.120178,
+        0.660647,
+        0.342642,
+        0
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.112593,
+        0.197917,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

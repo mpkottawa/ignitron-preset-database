@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DB471B458A06800163403BB",
+  "Name": "Rhythm Tone EV",
+  "Version": "1.0",
+  "Description": "Middle gain saturation with tasty sustain. For rhythm or lead as well ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1445,
+        0.271171,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.208493,
+        0.817312,
+        1
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.671875,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.645028,
+        0.120733,
+        1,
+        1,
+        0.671875,
+        0.477962
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.361286,
+        0.64559,
+        0.242469,
+        0.840078
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.607553,
+        0.215385,
+        0.208581,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.563927,
+        0.594802,
+        0.562741,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54344004FB82250012000002",
+  "Name": "Lead 4",
+  "Version": "1.0",
+  "Description": "Less gainy lead ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.326352,
+        0.6175,
+        1,
+        0.679167
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.605833,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.632612,
+        0.37306,
+        0.683333,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.915905,
+        0.7,
+        0.383333,
+        0.525781,
+        0.5,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.463543,
+        0.726486,
+        0.75244,
+        0.419727,
+        0.586097
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.420313,
+        0.241601,
+        0.995411,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.615911,
+        0.330544,
+        0.52539,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "543BC07899B0630015000008",
+  "Name": "JCM 800 + OverDrive",
+  "Version": "1.0",
+  "Description": "sonido cálido para una guitarra rock ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.179483,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.463597,
+        0.357597,
+        0.5
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.427376,
+        0.781697,
+        0.527455,
+        0.248485,
+        0.7,
+        0.847383,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.630435,
+        0.461957,
+        0.472826,
+        0.576087,
+        0.383346
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.036791,
+        0.222897,
+        0.8875,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "532EF0261FEFBF0018000000",
+  "Name": "Delay Shifter",
+  "Version": "1.0",
+  "Description": "Pitchy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.596571,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.806032,
+        0,
+        0.375,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.219141,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Deluxe57",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.662128,
+        0.76902,
+        0.636395
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.347728,
+        0.3,
+        0.325,
+        0.5,
+        0.737523
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

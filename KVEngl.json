@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "566DDACBA149280E005A3FCD",
+  "Name": "KV Engl",
+  "Version": "1.0",
+  "Description": "Seymour Duncan JB - Drop tuning - Metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.109375,
+        0.136098,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.232801,
+        0.278047,
+        0.484223,
+        0.856291
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.492411,
+        0.730397,
+        0.645144
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.617289,
+        0.599159,
+        0.776251,
+        0.63125,
+        0.707624,
+        0.706662
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.638198,
+        0.59021,
+        0.68598,
+        0.613683,
+        0.720331,
+        0.739815,
+        0.646036
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.272627,
+        0.320719,
+        0.757434
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.143744,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

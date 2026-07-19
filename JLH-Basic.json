@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5292C7C520057B0011000002",
+  "Name": "JLH - Basic",
+  "Version": "1.0",
+  "Description": "Chug-friendly metal tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.383333,
+        0.5,
+        0.65
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.25113,
+        0.196857
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.348416,
+        0.88693,
+        0.802083,
+        0.705788,
+        0.568751,
+        0.571915,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.58125,
+        0.671578,
+        0.66694,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.498405,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.217886,
+        0.253501,
+        0.665914,
+        0.6784,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.22926,
+        0.628906,
+        0.373228,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53BA5FE8AF52790011000000",
+  "Name": "Harry DrZ Country",
+  "Version": "1.0",
+  "Description": "Telecaster with DiMarzio Chopper Bridge Pickup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.203975,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.197486,
+        0.817063
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.23273,
+        0.737324,
+        0.779656,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolator",
+      "IsOn": false,
+      "Parameters": [
+        0.306072,
+        0.670224,
+        1
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.906503,
+        0.6,
+        0.355634
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.130282,
+        0.175421,
+        0.671287,
+        0.357258,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.236149,
+        0.324219,
+        0.652344,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

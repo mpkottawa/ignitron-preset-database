@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E140684445510015000002",
+  "Name": "Clean river dragon",
+  "Version": "1.0",
+  "Description": "clean like in riverdragon intro (nevermore)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.442924,
+        0.24125,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.14254,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.304167,
+        0.484811,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.773908,
+        0.498458,
+        0.575015,
+        0.854166,
+        0.878222,
+        0.656682,
+        0.633334
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.41145,
+        0.429735,
+        0.281789,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.53137,
+        0.475,
+        0.475191,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59F37145645F310141293332",
+  "Name": "Periphery Home Made",
+  "Version": "1.0",
+  "Description": "Djent and Purr with little gain but lots of drive and high end. Great note clarity for those big chords that Mark Holcomb is known for and plenty of sustain for leads. Try it out!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.704078,
+        0.631714,
+        0.511171
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.15625,
+        0.737916,
+        1,
+        0.380225,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.427527,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.742268,
+        0.580311,
+        0.803109,
+        0.71134,
+        0.472304
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.518393,
+        0.50784
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.183843,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.122056,
+        0.234114,
+        0.158822,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

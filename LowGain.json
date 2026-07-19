@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B6039D22634710013E3CD01",
+  "Name": "Low Gain",
+  "Version": "1.0",
+  "Description": "All-around Jazz-Bluesy smooth driven sound.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.362886
+      ]
+    },
+    {
+      "Name": "Deluxe57",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.65,
+        0.817708,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.537518,
+        0.577487,
+        0.900763,
+        0.638712,
+        0.410941
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.500955,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.120403,
+        0.110147,
+        0.570998,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        1,
+        0.5,
+        0.247672,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.303986,
+        0.55293
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

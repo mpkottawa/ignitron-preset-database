@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D1565E9EB4BB00039C828A4",
+  "Name": "Sobrang Lungkot",
+  "Version": "1.0",
+  "Description": "Kamikazee",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.664904,
+        0.5,
+        0.720741
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.337662,
+        0.662013,
+        0.594724,
+        0.461097
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.507049,
+        0.160546,
+        0.360966,
+        0.391953,
+        0.373854,
+        0.308297
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.6,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": false,
+      "Parameters": [
+        0.190938,
+        0.273316,
+        0.144074,
+        0.002669,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.329865,
+        0.365234,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

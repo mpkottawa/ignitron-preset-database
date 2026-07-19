@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54D17089B5C099001C000000",
+  "Name": "MerrowLoomis",
+  "Version": "1.0",
+  "Description": "Merrow amp with Loomis stomp and EQ.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.201599,
+        0.584825,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.190136,
+        0.584712
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.163802,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.513022,
+        0.6,
+        0.3,
+        0.7,
+        0.784195,
+        0.373529,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.747396,
+        0.483794,
+        0.328124,
+        0.583333,
+        0.58724,
+        0.164845,
+        0.539062
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.207102,
+        0.108843,
+        0.320748,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.093384,
+        0.166989,
+        0.311089,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CDF4499702CF0009000000",
+  "Name": "Searles 5153 Mud",
+  "Version": "1.0",
+  "Description": "Tried to emulate my Triple Rectifier setup. This actually sounds even better ;)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.797489,
+        0.020508,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.564864,
+        0.570443,
+        0.64242,
+        0.792941
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.625553,
+        0.842886,
+        0.468493
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.654219,
+        1,
+        0.549068,
+        0.84938,
+        0.64973,
+        0.958984,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.569196,
+        0.705357,
+        0.636161,
+        0.401787,
+        0.4375
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.10932,
+        0.676758,
+        0.206167,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.162729,
+        0.218522,
+        0.033446,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

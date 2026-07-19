@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53522BE3EA28370011000004",
+  "Name": "Fireballs à la Kunnel",
+  "Version": "1.0",
+  "Description": "Well ballanced Sound for Hard Rock and Metal. You can use it for Lead Guitar and solos. Sound done with a LesPaul, and AKG Headphones, and Alesis IODOK II. Just try it and give a feedback ;)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.677701,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.739973,
+        0.184262,
+        0.515434,
+        0.179128,
+        0.329774,
+        0.993164
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.507687,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.27896,
+        0.108184,
+        0.261291,
+        0.622737,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.352185,
+        0.159671,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

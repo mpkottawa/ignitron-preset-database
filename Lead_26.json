@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "612112BD97DEAB00179533A2",
+  "Name": "Lead",
+  "Version": "1.0",
+  "Description": "Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.61171,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.704473,
+        0.837832
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.397114,
+        0.386811,
+        0.712986,
+        0.222068,
+        0.617607,
+        0.889338,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.19525,
+        0.186605,
+        0.749658,
+        0.615295,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.278646,
+        0.6,
+        0.419792,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.485194,
+        0.2,
+        0.272114,
+        0.666528
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

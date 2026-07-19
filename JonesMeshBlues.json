@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57FD5C8C130221000FC404F8",
+  "Name": "JonesMesh Blues",
+  "Version": "1.0",
+  "Description": "Blues solo tone with little gain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.425788,
+        0.497376,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.622135,
+        0.450052,
+        0.475521,
+        0.871101
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.853353,
+        0.524669,
+        0.786388
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.590657,
+        0.6,
+        0.656814
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.227764,
+        0.063802,
+        0,
+        0.722106,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.143289,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.679831
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

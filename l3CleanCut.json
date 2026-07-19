@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "563C55E288A44E0E00B422A5",
+  "Name": "l3 Clean Cut",
+  "Version": "1.0",
+  "Description": "Nice clean with a little bit chorus feel and just right amount of reverb and delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.214783,
+        0.236727
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.366694,
+        0.631886,
+        0.575097,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.768277,
+        0.683525,
+        0.444653,
+        0.780701,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.654207,
+        0.274163,
+        0.403864,
+        0.716249
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.704154,
+        0.540773,
+        0.438775,
+        0.778061,
+        0.501572
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.264174,
+        0.130254,
+        0.623847,
+        0.244514,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.297359,
+        0.570963,
+        0.264895,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

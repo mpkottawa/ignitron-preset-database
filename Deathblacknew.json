@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FAE9A6ABAE590011DC137B",
+  "Name": "Death black new",
+  "Version": "1.0",
+  "Description": "Death hell",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.372319,
+        0.250103,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.621657,
+        0.5,
+        0.640882,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.532785,
+        0.627344,
+        0.847646,
+        0.282031,
+        0.872572,
+        0.53624,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.480902,
+        0.375,
+        0.678572,
+        0.486608,
+        0.756828
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.459195,
+        0.095547,
+        0.269725,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.634766,
+        0.537308,
+        0.43048,
+        0.4
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "520DB3B64ECA420019000002",
+  "Name": "Cisco Metal 2",
+  "Version": "1.0",
+  "Description": "Heavy Metal Rhythm patch.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.1177,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.389136,
+        0.206895,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.327191,
+        0.338359,
+        0.408425
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.618079,
+        0.773534,
+        0.505078,
+        0.7,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.473759,
+        0.389177,
+        0.722512,
+        0.368182,
+        0.527516
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0.311856,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.704809,
+        0.23848,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

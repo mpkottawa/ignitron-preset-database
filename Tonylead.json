@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "591253966AAED002245D900D",
+  "Name": "Tony lead",
+  "Version": "1.0",
+  "Description": "Lead tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.459938,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.743363,
+        0.697749,
+        0.698681,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.237341,
+        0.774076,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.722461,
+        0.628631,
+        0.637348,
+        1,
+        0.653338,
+        0.533243,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.602501,
+        0.605035,
+        0.455877,
+        0.315737,
+        0.502516
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.572664,
+        0.676471,
+        0.479239,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.177087,
+        0.329263,
+        0.220758,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

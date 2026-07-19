@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BB4782A05C2E0014000001",
+  "Name": "funk drive",
+  "Version": "1.0",
+  "Description": "funky wah wah comp drive lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.527602
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.300445,
+        0.419077,
+        0.776184,
+        0.662457,
+        0
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.337635,
+        0.6,
+        0.809281,
+        0.7,
+        0.643371,
+        0.711318,
+        0
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.098553,
+        0.178976,
+        0.236969,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.638393,
+        0.738839,
+        0.53125,
+        0.805803,
+        0.546346
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4251,
+        0.690336,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C95BAAB2CAAB0010000000",
+  "Name": "Casey Jones' 80s Screamer",
+  "Version": "1.0",
+  "Description": "Solid, Thick and Orange!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.949859,
+        0.741877,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.935547,
+        0.768113
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.848633,
+        0.007577,
+        0.416158
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.790576,
+        0.678249,
+        1,
+        0.931036,
+        0.880314,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.083008,
+        0,
+        0.587122,
+        0.8
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.057617
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.251546,
+        0.191406,
+        0.797379,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

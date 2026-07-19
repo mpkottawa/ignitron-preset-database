@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C7F59FDC8F6000E000000",
+  "Name": "CJ Country Spring",
+  "Version": "1.0",
+  "Description": "Country Tweed Bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.826874
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.897014
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.689735,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.680416,
+        0.63506,
+        0.744985,
+        0.72001,
+        0.518217
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.07027,
+        0.900761
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.489074,
+        0.3643,
+        0.15004,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.361354,
+        0.572075,
+        0.584766,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

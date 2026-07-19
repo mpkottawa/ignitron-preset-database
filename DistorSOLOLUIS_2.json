@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BE037CB245EA001C000000",
+  "Name": "Distor SOLO LUIS",
+  "Version": "1.0",
+  "Description": "joe satriani style",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.5391,
+        0.470191,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.662819,
+        0.221844,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.661905,
+        0.51645,
+        0.533334,
+        0.52013,
+        0.495536
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.589906,
+        0.457081,
+        0.591584,
+        0.503611,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.724635,
+        0.113413,
+        0.71699,
+        0.551479,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.335749,
+        0.626953,
+        0.400614,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

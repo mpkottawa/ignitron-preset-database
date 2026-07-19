@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5233CD7562D2CC001C000000",
+  "Name": "Marshall Plexi Mellow",
+  "Version": "1.0",
+  "Description": "Play Mellow Tone on Marshall Plexi ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.001,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.480411,
+        0.48147,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        1,
+        0.030109,
+        0.372807,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.005335,
+        0.413326,
+        0.350559,
+        0.594922
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.611016,
+        0.462256,
+        0.441315,
+        0.718831,
+        0.618425
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.28167,
+        0.6,
+        0.620395,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

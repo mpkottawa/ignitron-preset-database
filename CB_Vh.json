@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BAFBAA7843E30018000000",
+  "Name": "CB_Vh",
+  "Version": "1.0",
+  "Description": "Vh ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.162331,
+        0.180645,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.507992,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.275391,
+        0.2,
+        0.460746,
+        0.468987
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.724487,
+        0.557024,
+        0.691722,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.73375,
+        0.6,
+        0.495703,
+        0.6,
+        0.799609,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.605762,
+        0.190034,
+        0.152344,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.294555,
+        0.453525,
+        0.490789,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57FF1FE4F95DA8000F982EAD",
+  "Name": "Ampli Shine",
+  "Version": "1.0",
+  "Description": "David Gilmour,s legendary solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "SuperBassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.6,
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.475071,
+        0.887643,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.252,
+        0.0875,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.691458,
+        0.643201,
+        0.862445,
+        0.314433
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.109375,
+        0.605688,
+        0.311089,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.618769,
+        0.203681,
+        0.71653,
+        0.510462,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.81875,
+        0.530881
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

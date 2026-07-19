@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54562311AFE3DF000E00000F",
+  "Name": "My Iron Lung",
+  "Version": "1.0",
+  "Description": "Radiohead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.002818,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        0.482813,
+        0.985955,
+        0.5
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.603156,
+        0.6,
+        0.499821,
+        0.59875,
+        0.779184,
+        0.66872,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.493304,
+        0.5,
+        0.513393,
+        0.339285,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.361443,
+        0.485173,
+        0.577159,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.221914,
+        0.189284,
+        0.275444,
+        0.833333
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

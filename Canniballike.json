@@ -1,0 +1,91 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58F11E80232AF2016820DC18",
+  "Name": "Cannibal like",
+  "Version": "1.0",
+  "Description": "Very dark, death low mid distor",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.360105,
+        1,
+        0.35
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.683661,
+        0.711423,
+        0.006525,
+        0.881076,
+        1,
+        0.420628,
+        0.243767
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.755779,
+        1,
+        0.594711,
+        0.173869,
+        0.613037,
+        0.776265
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.597291,
+        0.123228,
+        0.63943,
+        0.793035,
+        0.499362
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.64094,
+        0.089156,
+        0.324199,
+        0.33494,
+        0.921323,
+        0.803279,
+        0.76538
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

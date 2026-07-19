@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5FB8A76956859B00162EF7B1",
+  "Name": "Old school Metallica",
+  "Version": "1.0",
+  "Description": "Metallica tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.17248,
+        0.496037,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.407689,
+        0.48,
+        0.577447,
+        0.622806
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.324927,
+        0.498953,
+        0.732983
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.847986,
+        0.35838,
+        0.412833,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.657724,
+        0.509565,
+        0.430585,
+        0.44992,
+        0.477273,
+        0.599685,
+        0.77128
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

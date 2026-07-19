@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B95D0BF428EC000D000000",
+  "Name": "SiG Autumn lead",
+  "Version": "1.0",
+  "Description": "Worm tone for Leads!!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.799706,
+        0.808473
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.277273,
+        0.5,
+        0.931818,
+        0.581818,
+        0.836364
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.30101,
+        0.433432,
+        1,
+        0.685305,
+        0.775346,
+        0.404051,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.347155,
+        0.330205,
+        0.200615,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.368912,
+        0.428214,
+        0.625253,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

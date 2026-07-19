@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C293CF8ABD720016000002",
+  "Name": "Silver Moon",
+  "Version": "1.0",
+  "Description": "Four choruses going into a rich reverb for a sound like flowing water. Filtered then fed into an AC-30 amp to crystalize the tone and remove some of the harshness.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.199725,
+        1,
+        0.454518
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.145709,
+        1,
+        0.386651
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.980883,
+        0.040469,
+        1,
+        0.455037
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        0.436557
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.536841,
+        0,
+        0.965636,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.433333,
+        0.642857,
+        0.433333,
+        0.747619,
+        0.3
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.871996,
+        0.843879,
+        0.216871,
+        0.535259,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

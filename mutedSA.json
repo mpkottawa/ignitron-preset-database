@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B756CD167BE50016000004",
+  "Name": "muted SA",
+  "Version": "1.0",
+  "Description": "muted in/out for plugging in",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.459375,
+        0.701544
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.215119,
+        0.237827,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0,
+        0,
+        0.547945
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.476437,
+        0.428571,
+        0.537013,
+        0.590179,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.168359,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.351551,
+        0.141619,
+        0.802146,
+        0.818367,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

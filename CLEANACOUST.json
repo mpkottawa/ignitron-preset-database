@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A30E74575439000C000000",
+  "Name": "CLEAN ACOUST",
+  "Version": "1.0",
+  "Description": "Som de violão com eco para guitarra acústica.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.489888
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.832768,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.624765,
+        0.004,
+        1,
+        0.488898,
+        0.486369,
+        0.466744,
+        0.004
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.265895,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.659965
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.122143,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

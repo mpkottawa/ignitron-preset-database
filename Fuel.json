@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5426C8FBDB599E0015000009",
+  "Name": "Fuel",
+  "Version": "1.0",
+  "Description": "Metallica Fuel",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.655078,
+        0.744531,
+        0.713281,
+        0.129688,
+        0.750781,
+        0.685938,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.438776,
+        0.408164,
+        0.80102,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.632492,
+        0.6,
+        0.6,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.186286,
+        0.5,
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.513543,
+        0.511283,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

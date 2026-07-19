@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "652002E8B1AF18D86D4F4854",
+  "Name": "Di.Mo LEAD",
+  "Version": "1.0",
+  "Description": "Sharp lead tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.298821,
+        0.585242,
+        0.618014
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.679969,
+        0.92259,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.621458,
+        0.652798,
+        0.577688,
+        0.594303,
+        0.548462
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.371363,
+        0.265759,
+        0.671287,
+        0.756254,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.499197,
+        0.757812,
+        0.635025,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

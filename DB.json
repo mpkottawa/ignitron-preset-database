@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A4C6F341ECD0000E000004",
+  "Name": "DB",
+  "Version": "1.0",
+  "Description": "Nice & dirty with a phaser and delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.476507,
+        0.496094,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        0.286754,
+        0.490625,
+        0.25,
+        0.817513,
+        0.492578,
+        0.44082
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": false,
+      "Parameters": [
+        0.699826,
+        0.655018,
+        0.54688,
+        0.487695,
+        0.59668,
+        0.610095,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.008852,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.579116,
+        0.290476,
+        0.67381,
+        0.540179,
+        0.536607
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.039433,
+        0.6,
+        0.120611,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.233398,
+        0.387392,
+        0.600586,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

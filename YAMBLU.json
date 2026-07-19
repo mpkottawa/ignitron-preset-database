@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DE3C171FB5E60013000000",
+  "Name": "YAM BLU",
+  "Version": "1.0",
+  "Description": "blues ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.882778,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.825517,
+        0.074578,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.743304,
+        0.544643,
+        0.336416,
+        0.78157,
+        0.602679
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.187429,
+        0.156275,
+        0.298191,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.620773,
+        0.476562,
+        0.276368,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52502E4B3B8F6D000F000002",
+  "Name": "mainKill",
+  "Version": "1.0",
+  "Description": "metal as fuck",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.44627,
+        0.570028,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.700059,
+        0.292054,
+        0.655424,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.805192,
+        0.945015,
+        0.225573,
+        0.470439,
+        0.746618,
+        0.673613
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.72316,
+        0.542207,
+        0.626191,
+        0.574675,
+        0.486364
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.156079,
+        0.4,
+        0.258365,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

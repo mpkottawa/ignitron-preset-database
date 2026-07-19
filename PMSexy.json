@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "546587766EBDD70012000002",
+  "Name": "PM Sexy",
+  "Version": "1.0",
+  "Description": "PLAYMESS band - BW Guitar preset for,sexy clean / crunchy / smooth synthy sound with explode switch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.127635,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.843945,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "SexyChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.808391,
+        1,
+        0.606429,
+        0.820915,
+        0.644531,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.645557,
+        0.043836,
+        0.607422,
+        0.764193,
+        0.500774,
+        0.566302
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.603102,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

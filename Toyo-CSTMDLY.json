@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "532CC890FED8B9001B000001",
+  "Name": "Toyo-CSTM DLY",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.098389,
+        0.100316,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.80054,
+        0.830247
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.807748,
+        0.795823
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.736964,
+        0.384024,
+        0.123574,
+        0.83294,
+        0.752888,
+        0.826239
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.555664,
+        0.24888,
+        0.466611,
+        0.526393,
+        0.466797,
+        0.387695,
+        0.595845
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.100154,
+        0.151618,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.266361,
+        0.435199,
+        0.574892,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

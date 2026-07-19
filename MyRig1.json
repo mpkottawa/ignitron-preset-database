@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D7A50C7D4217000A000000",
+  "Name": "My Rig 1",
+  "Version": "1.0",
+  "Description": "Bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.51265,
+        0.776312
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.660262,
+        0.705742
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.56,
+        0.904798,
+        0.303107,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.66,
+        0.4,
+        0.6,
+        0.662481,
+        0.664418,
+        0.4
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.502147,
+        0.665869,
+        0.663423,
+        0.502066,
+        0
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.609048,
+        0.758954,
+        0.6,
+        0.747334,
+        0.643399,
+        0.8272,
+        0.507463
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.262932,
+        0.755395,
+        0.5,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A25486864D601014D3C4312",
+  "Name": "Blackface Clean",
+  "Version": "1.0",
+  "Description": "Fender clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.828862,
+        0.655508,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.282825,
+        0.626706
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.922435,
+        0.679364,
+        0.065189,
+        0.66901,
+        0.750519
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.425495,
+        0.643828,
+        0.741155
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.230766,
+        0.210257,
+        0.210404,
+        0.120435,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.001302,
+        0.169833,
+        0.249498,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.500599,
+        0.499818,
+        0.499909,
+        0.575894,
+        0.405126
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

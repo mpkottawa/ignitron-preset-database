@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54BA38DC5478920010000007",
+  "Name": "Ampeg SVT Drive",
+  "Version": "1.0",
+  "Description": "Ampeg",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.425547,
+        0.85
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.624128,
+        0.273292,
+        0.30859,
+        0.221113,
+        0.615295,
+        0.279189
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        1,
+        1,
+        0.516796,
+        0.593381,
+        0.540714,
+        0.470425
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.53719,
+        0.493788,
+        0.456521,
+        0.621997,
+        0.426824
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

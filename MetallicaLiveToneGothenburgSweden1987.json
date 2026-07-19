@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59D987CF8AFDB5006F96414F",
+  "Name": "Metallica (Live Tone) Gothenburg Sweden 1987",
+  "Version": "1.0",
+  "Description": "For corresponding bias amp. Not intended for use with stock amp.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.11875,
+        0.2125,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.263893,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.7,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.544828,
+        0.378058,
+        0.723852,
+        0.641916,
+        0.44052
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.305894,
+        0.239972,
+        0,
+        0.347703,
+        0.83391
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.545673,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

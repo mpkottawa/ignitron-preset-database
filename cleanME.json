@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54281922D079920016000003",
+  "Name": "cleanME",
+  "Version": "1.0",
+  "Description": "my clean tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.553571,
+        0.745536,
+        0.620536,
+        0.732143,
+        0.455357
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.658148,
+        0.659297,
+        0.471094,
+        0.987339,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.845703
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.457031,
+        0.373047,
+        0.359375,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.216286,
+        0.5,
+        0.563281,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.432344,
+        0.6,
+        0.302619,
+        0.396758,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

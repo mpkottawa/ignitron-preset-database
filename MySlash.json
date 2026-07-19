@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "529087F711BE04000C000002",
+  "Name": "My Slash",
+  "Version": "1.0",
+  "Description": "Very similar tone, enjoy :)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.157271
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.401788,
+        0.70052
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.773386,
+        0.493627,
+        0.252195,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.758812,
+        1.5e-05,
+        0.674392,
+        0.399015,
+        1,
+        0.571115,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.311259,
+        0.495535,
+        0.418547,
+        0.463515,
+        0.587053
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.27028,
+        0.192448,
+        0.671287,
+        0.818367,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

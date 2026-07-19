@@ -1,0 +1,81 @@
+{
+    "PresetNumber": 127,
+    "UUID": "e516148d-afcc-4faa-a2b3-fdfae3ddf1e0",
+    "Name": " 03 Dark Star",
+    "Version": "0.7",
+    "Description": "VN Dist ",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": false,
+            "Parameters": [
+                0.2182,
+                0.0649,
+                0
+            ]
+        },
+        {
+            "Name": "LA2AComp",
+            "IsOn": true,
+            "Parameters": [
+                0,
+                0.7126,
+                0.7248
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": false,
+            "Parameters": [
+                0.767
+            ]
+        },
+        {
+            "Name": "ADClean",
+            "IsOn": true,
+            "Parameters": [
+                0.7428,
+                0.5704,
+                0.3746,
+                0.3412,
+                1
+            ]
+        },
+        {
+            "Name": "Flanger",
+            "IsOn": true,
+            "Parameters": [
+                0.4839,
+                0.4942,
+                0.6852
+            ]
+        },
+        {
+            "Name": "VintageDelay",
+            "IsOn": true,
+            "Parameters": [
+                0.664,
+                0.1889,
+                0.345,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.2857,
+                0.4084,
+                0.2895,
+                0.3883,
+                0.5821,
+                0.65,
+                0.2,
+                1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

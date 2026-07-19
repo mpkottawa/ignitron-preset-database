@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D52161E6AAC5001C000002",
+  "Name": "Toyo - w/z Phz",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.794221,
+        0.59156,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.779874,
+        0.788597,
+        0.65752,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.648789,
+        0.3397,
+        0.394946,
+        0.942933,
+        0.805357,
+        0.944029
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.600446,
+        0.5,
+        0.558035
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.099035,
+        0.151125,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.486782,
+        0.402928,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.636811,
+        0.653841,
+        0.277878,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

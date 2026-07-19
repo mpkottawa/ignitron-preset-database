@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "987cd88a-11f3-4396-b0ca-46508b73d677",
+  "Name": "Ozzy Crazy Babies2",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1045,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "BassComp",
+      "IsOn": true,
+      "Parameters": [
+        0.5159,
+        0.7452
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.4002,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "SwitchAxeLead",
+      "IsOn": true,
+      "Parameters": [
+        0.4196,
+        0.8714,
+        0.8489,
+        0.2724,
+        1.0
+      ]
+    },
+    {
+      "Name": "BassEQ6",
+      "IsOn": true,
+      "Parameters": [
+        1.0,
+        0.5,
+        0.2146,
+        0.388,
+        0.4629,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.0711,
+        0.2232,
+        0.2858,
+        0.5375,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": true,
+      "Parameters": [
+        0.1474,
+        0.5067,
+        0.4179,
+        0.2682,
+        0.6023,
+        0.5941,
+        0.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

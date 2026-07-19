@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B40665E32B06001A000000",
+  "Name": "Drixyhen",
+  "Version": "1.0",
+  "Description": "Fender twin 70's style! Double track your guitars using this tone to give to give that classic phase/slap edge. An original 70's dimarzio FS-1 (like the one David Gilmour /Mark knofler used to use) in the neck. An active system is used with a high output so the signal chain is hit hard.  This in combination with playing real loud to couple the signal is the key to getting a natural sounding drive with a bite.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.577928,
+        1,
+        0.458332,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.703516
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.326172,
+        0.946062,
+        1,
+        0.091797,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.357606
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.576312,
+        0.496093,
+        0.337119,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52133E9754835C0011000000",
+  "Name": "Insane AC30 Lead",
+  "Version": "1.0",
+  "Description": "full blown AC30 with delay and screamer....HOT. Pushed to the limits...tons of gain and high end sonic madness...pinch harmonics sound mean!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.777544,
+        0.633897,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.899627,
+        0.910527,
+        0.913585,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.661905,
+        0.51645,
+        0.533334,
+        0.52013,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.673437,
+        0.586215,
+        0.307877,
+        0.322329,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.801517,
+        0.521074,
+        0.684003,
+        0.706136,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.335749,
+        0.626953,
+        0.400614,
+        0.4
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56D91DECE63C170E008218ED",
+  "Name": "Adil Count of Tuscany Intro",
+  "Version": "1.0",
+  "Description": "Adil COT",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.360677,
+        0.3846,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.59507,
+        0.654929,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.61831,
+        0.363732,
+        0.461832,
+        0.898942,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.340909,
+        0.613636,
+        0.395455,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.354947,
+        0.154766,
+        0.441565,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.310294,
+        0.382061,
+        0.632718,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

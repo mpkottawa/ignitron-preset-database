@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5314BEF20E93870011000000",
+  "Name": "U2 - Shimmer",
+  "Version": "1.0",
+  "Description": "shimmer sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.351629,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.160865,
+        0.808334,
+        0.477071
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.494307,
+        0.494675,
+        0.479167,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.656577,
+        0.52309,
+        1,
+        0.498126,
+        1
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.88841,
+        0.6,
+        0.638586,
+        0.82689,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.820244,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.707526,
+        0.6,
+        0.491727,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

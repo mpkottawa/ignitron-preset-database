@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56E58957C1087C0E00A81791",
+  "Name": "Rải tremolo wah",
+  "Version": "1.0",
+  "Description": "Rair tremolo wah lk",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.872313,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.633203
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.3,
+        0.6,
+        0.5,
+        0.761523,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.390678,
+        0.578516,
+        0.591416,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.587734,
+        0.661523,
+        0.228632,
+        0.680273,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

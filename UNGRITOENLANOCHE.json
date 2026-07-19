@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5211216E0D27160018000002",
+  "Name": "UN GRITO EN LA NOCHE",
+  "Version": "1.0",
+  "Description": "Ricarteaga",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.719333,
+        0.140625,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.847118,
+        0.493938
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.612598,
+        0.5625,
+        0.53125,
+        0.542411,
+        0.486607
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.621368,
+        0.584964
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.083197,
+        0.505497,
+        0.164453,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.450893
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.364575,
+        0.143573,
+        0.471938,
+        0.626367
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

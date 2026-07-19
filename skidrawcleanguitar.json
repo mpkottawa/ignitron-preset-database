@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A5F6BCCA7D0E0018000003",
+  "Name": "skidraw clean guitar",
+  "Version": "1.0",
+  "Description": "skidraw",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.347619,
+        0,
+        0.009524,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.669954,
+        0.899455,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.475,
+        0.472917
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.776373,
+        0.045493,
+        0.273273,
+        0.523339,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.15,
+        0.394429,
+        0.471373
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.077552,
+        0.008333,
+        1,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.910156,
+        0.5,
+        0.8,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

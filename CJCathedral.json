@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C7EF952A865000E000004",
+  "Name": "CJ Cathedral",
+  "Version": "1.0",
+  "Description": "A lot of reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.132248
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.286822,
+        0.591037,
+        0.537085,
+        0.6
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.691417,
+        0.642999,
+        0.6,
+        0.500896,
+        0.763785,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.606484,
+        0.822319,
+        0.723351,
+        0.910073,
+        0.755818,
+        0.716623,
+        0.357422
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.282813,
+        0.6,
+        0.098063,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.000309,
+        0.813165,
+        0.519922,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.895948,
+        0.684974,
+        0.414062,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

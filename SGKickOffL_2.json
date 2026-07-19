@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5EE9317DA8D178001638CE1B",
+  "Name": "SG Kick Off L",
+  "Version": "1.0",
+  "Description": "16/06/2020",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.532275,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.639738,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.496443,
+        0.6,
+        0.3,
+        0.7,
+        0.601876,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.757427,
+        0.624978,
+        0.324828,
+        0.613194,
+        0.305597,
+        0.293338,
+        0.403646
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.479365,
+        0.358958,
+        0.354987,
+        0.343696
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.855857,
+        0.014071,
+        0.189236,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.332593,
+        0.175,
+        0.28125,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

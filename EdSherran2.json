@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "561F3743EB7D8A0F00F0D6FC",
+  "Name": "Ed Sherran2",
+  "Version": "1.0",
+  "Description": "Use with neck pickup sounds Like thinking out loud",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.193756,
+        0.25433,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.630274,
+        0.551289,
+        0.155859,
+        0.846094
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.375,
+        0.712053,
+        0.5,
+        0.513392
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.692448,
+        0.32558,
+        0.451082,
+        0.458316,
+        0.720719,
+        0.001
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": true,
+      "Parameters": [
+        0.035898,
+        0.6,
+        0.260718,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.645508,
+        0.308984,
+        0.645508,
+        0.253906,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

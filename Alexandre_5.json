@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "586D26FBB86C370010499DE2",
+  "Name": "Alexandre",
+  "Version": "1.0",
+  "Description": "Space delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.565916,
+        0.590903,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.84004,
+        0.908854,
+        0.506208,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.811725,
+        0.608433,
+        0.566667,
+        0.374312,
+        0.527333,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.418165,
+        0.774104,
+        0.6,
+        0.577164,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.542369,
+        0.181071,
+        0.24459,
+        0.775516
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52192CA943A2820019000000",
+  "Name": "Wah attacks",
+  "Version": "1.0",
+  "Description": "Not bad, not bad at all.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.904618,
+        0.809848,
+        0.4,
+        0.485417
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.925194,
+        0.505031,
+        0.15151,
+        0.927592
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.445833,
+        0.63,
+        0.952952,
+        0.489583,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.680952,
+        0.552381,
+        0.271429,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.779812,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.426897,
+        0.789413,
+        0.204196,
+        0.738028,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

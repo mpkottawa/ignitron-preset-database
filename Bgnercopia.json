@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "65309C8A96A5F144D4D48118",
+  "Name": "Bgner copia",
+  "Version": "1.0",
+  "Description": "Drive baseado no Bogner",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.223893,
+        0.515257,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.520552,
+        0.509367
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.661305,
+        0.541351,
+        0.597741,
+        0.762541,
+        0.521615,
+        0.092119,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.61888,
+        0.732695,
+        0.644698,
+        0.483477,
+        0.664442
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0.198516,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148562,
+        0.555117,
+        0.619525,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

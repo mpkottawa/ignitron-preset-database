@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E566C09867B80014000002",
+  "Name": "AWM jazz Bassman",
+  "Version": "1.0",
+  "Description": "warm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.432417,
+        0.409374,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.628354,
+        0.5,
+        0.667263
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.465569,
+        0.548873,
+        0.6,
+        0.6,
+        0.679208
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.499246,
+        0.499026,
+        0.498377,
+        0.49927,
+        0.754626
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.112115,
+        0.215168,
+        0.691797,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.203683,
+        0.4,
+        0.333289,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

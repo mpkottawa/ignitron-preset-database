@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55DCC6A61DAEFA0F0053D617",
+  "Name": "Third Day Communion Solo",
+  "Version": "1.0",
+  "Description": "Christian",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.114038,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.338333,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.167672,
+        0.288132
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0,
+        0.090588,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.125616,
+        1,
+        0.253434
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.499053,
+        0.027344,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

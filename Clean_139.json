@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BC27F4CEA31020012850259",
+  "Name": "Clean",
+  "Version": "1.0",
+  "Description": "CleanIglesia",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.19375,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.5,
+        0.78732
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.582902,
+        0.34456,
+        0.823834,
+        0.690722,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.588476,
+        1,
+        0.5,
+        0.437832,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.563736,
+        0.573448,
+        0.600324,
+        0.214391,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.165505,
+        0.5,
+        0.496832,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

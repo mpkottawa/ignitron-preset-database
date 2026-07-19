@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5290CA31EA00610019000001",
+  "Name": "Limpo Melhor Sentimento",
+  "Version": "1.0",
+  "Description": "Jão",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.722365,
+        0.383483,
+        0.620919,
+        0.622266,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.653133,
+        0.505059,
+        0.410714,
+        0.65625,
+        0.366368
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.345103,
+        0.376026,
+        0.665914,
+        0.437793,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.284766,
+        0.349705,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

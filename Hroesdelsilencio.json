@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D06AC70D5D4040016608A33",
+  "Name": "Héroes del silencio",
+  "Version": "1.0",
+  "Description": "Entre dos tierras",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.380533,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.291193,
+        0.770573,
+        0.522806,
+        0.742004,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.408996,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.456092,
+        1,
+        0.634496,
+        0.542908,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.537294,
+        0.199219,
+        0.496326,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

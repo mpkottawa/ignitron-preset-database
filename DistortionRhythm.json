@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5529325EA839C2001B000004",
+  "Name": "Distortion Rhythm",
+  "Version": "1.0",
+  "Description": "High-gain Recto goodness",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.572021,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.125,
+        0.095476,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.56659,
+        1,
+        0.46424
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.624691,
+        0.692157,
+        0.650026,
+        0.843785,
+        0.777193,
+        0.790221,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.08631,
+        0.385385,
+        0.211044
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.387211,
+        0.562345,
+        1,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

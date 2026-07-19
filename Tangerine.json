@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "572BE06073AA2F0E000A56C4",
+  "Name": "Tangerine",
+  "Version": "1.0",
+  "Description": "Tangerine tone?",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.362223,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.721875,
+        0.315704,
+        0.487963,
+        0.733903,
+        1
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.25,
+        0.162271,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.23046,
+        0.421859,
+        0.679835,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.694932,
+        0.248184,
+        0.675,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.175391,
+        0.692578,
+        0.240921,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

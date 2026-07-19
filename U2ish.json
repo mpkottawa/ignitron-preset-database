@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52EF94BE63783F001B000000",
+  "Name": "U2\"ish\"",
+  "Version": "1.0",
+  "Description": "Tweed with 1/8 Delay set to tempo - Engage Chorus for extra flavor ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.061114,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.580972,
+        0.452542,
+        0.619399,
+        0.750609,
+        0.614014
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.133327,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.421256,
+        0.506827,
+        0.75665,
+        0.501403,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.407384,
+        0.2,
+        0.751758,
+        0.8
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.345703,
+        0.6,
+        0.5,
+        0.273405,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

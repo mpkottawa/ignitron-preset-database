@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5553CAD43A2B7D0013000003",
+  "Name": "Tool",
+  "Version": "1.0",
+  "Description": "Based on Adam Jones",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.770397,
+        0.187926,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.496961
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.10625,
+        0.88992,
+        0.5125
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.73999,
+        0.817011,
+        0.990241,
+        1,
+        0.671563,
+        0.969924,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.884083,
+        0.531142,
+        0.5,
+        0.738754,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.2509,
+        0.354724,
+        0.6,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.12994,
+        0.2,
+        0.10625,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

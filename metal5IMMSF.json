@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B2C7B55A77D8000C000000",
+  "Name": "metal5 IMMSF",
+  "Version": "1.0",
+  "Description": "for EMG81/85",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.661106,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.684308,
+        0.436398,
+        0.487725,
+        0.262606,
+        0.826565,
+        0.746864
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.40342,
+        0.645833,
+        0.661414,
+        0.576398,
+        0.74375,
+        0.702724,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.505588,
+        0.062792,
+        0.296024,
+        0.534124,
+        0.390103,
+        0.451311,
+        0.615235
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.817522,
+        0,
+        0.814018
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.105475,
+        0.683465,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5439C9911963480010000004",
+  "Name": "Consume Obey Lead",
+  "Version": "1.0",
+  "Description": "2014 Orange tone lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.498853,
+        0.274886,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.75,
+        0.78211
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.619792,
+        0.685203,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.774778,
+        0.718326,
+        0.724867,
+        0.152881,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.582149,
+        0.635979,
+        0.727221,
+        0.572917,
+        0.82848,
+        0.726562,
+        0.796875
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.449661,
+        0.681827,
+        0.566221,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

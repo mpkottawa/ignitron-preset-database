@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53577345B6F055001C000002",
+  "Name": "BD Electric Chorus w/Echo",
+  "Version": "1.0",
+  "Description": "Electric Guitar Chorus withEcho",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.484096,
+        0.766133,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.004966
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.603548,
+        0.4,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.482143,
+        0.665179,
+        0.383928,
+        0.540179,
+        0.747131
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.331316,
+        0.213541,
+        0.683306,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.633154
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

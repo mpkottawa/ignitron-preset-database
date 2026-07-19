@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52454D17843EEC0011000002",
+  "Name": "3 EV Wah Wah",
+  "Version": "1.0",
+  "Description": "Erdzan Aliov",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.496819,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.744546,
+        0.546992,
+        0.646875,
+        0.657617,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.57265,
+        0.807684,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.840346,
+        0.086849,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.041992,
+        0.610441,
+        0.244043
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.5,
+        0.504464,
+        0.334821,
+        0.515625
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.317969,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

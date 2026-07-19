@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E9AE7A3E2906700161EA015",
+  "Name": "The wall 1",
+  "Version": "1.0",
+  "Description": "Strato Floyd limpia",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.28835,
+        0.372944,
+        0.658738,
+        0.874346,
+        0.914469
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.866626,
+        0.706257,
+        0.074796,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.3255,
+        0.500952,
+        0.819371,
+        0.859375
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.507336,
+        0.636314,
+        0.671287,
+        0.556126,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.214082,
+        0.952196,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

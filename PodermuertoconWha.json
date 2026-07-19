@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5577FDF0B21BEE001A000007",
+  "Name": "Poder muerto con Wha 💀",
+  "Version": "1.0",
+  "Description": "Con stompboard",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.015748
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.100352,
+        0.772936
+      ]
+    },
+    {
+      "Name": "LaneyGH50",
+      "IsOn": true,
+      "Parameters": [
+        0.503523,
+        0.402817,
+        0.451057,
+        0.139084,
+        1,
+        0.500957,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.198364,
+        0.361297,
+        0.408107,
+        0.508515,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.200705,
+        0.2,
+        0.201761,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.191901,
+        0.180397,
+        0.211268,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

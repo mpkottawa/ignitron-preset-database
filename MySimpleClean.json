@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5532C366A5364B0015000003",
+  "Name": "My Simple Clean",
+  "Version": "1.0",
+  "Description": "A simple clan tone with optional TS fuzz and some slavery delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.769216,
+        0.659653,
+        0.10625,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.251295,
+        0.5,
+        0.686529,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.709811,
+        0.312751,
+        0.0099,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.166667,
+        0.222778,
+        0.239606,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.489995,
+        0.502244,
+        0.511944,
+        0.580175,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.396373,
+        0.5,
+        0.021029,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

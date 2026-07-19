@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "603A29AE4FB1C8001616B303",
+  "Name": "Bob Distortion GJ",
+  "Version": "1.0",
+  "Description": "BoB GJ Dis",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.005158,
+        0.831615,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.713058,
+        0.515922,
+        0.523146
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.594845,
+        0.876632,
+        0.909965,
+        0.821737,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.712651,
+        0.701157,
+        0.664181,
+        0.67242,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.174219,
+        0.318409,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.105868,
+        0.205652,
+        0.341394
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.041415,
+        0.815186,
+        0,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

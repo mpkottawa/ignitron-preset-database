@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BC27F6840142C00120B1A15",
+  "Name": "Rítmica",
+  "Version": "1.0",
+  "Description": "RitmicaIglesia",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.196718,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.841114,
+        0.61658,
+        0.639175,
+        1,
+        0.562176
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.288523,
+        0.748078,
+        0.806823
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.519042,
+        0.521047,
+        0.648867,
+        0.070095,
+        0.65615,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.199059,
+        0.5,
+        0,
+        0.679816,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.701854,
+        0.5,
+        0.395165,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

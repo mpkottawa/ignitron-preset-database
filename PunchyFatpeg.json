@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D9F04F17CFD90018000006",
+  "Name": "Punchy Fatpeg",
+  "Version": "1.0",
+  "Description": "A BDDI pushing into an Octaver with an Ampeg SVT smoothing out the low end umph. LA Comp compressing the outcome. Great for basses with big round tone and flats.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.730617
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.561728,
+        0.271809,
+        0.760535,
+        0.50854,
+        0,
+        0.699288
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.565471,
+        0.776054,
+        0.597511,
+        0.457548,
+        0.509524
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": true,
+      "Parameters": [
+        0.834103,
+        0.622163,
+        1
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        1,
+        0.625237,
+        0.506727,
+        0.393939,
+        0.50625
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.8625,
+        0.133333
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

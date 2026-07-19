@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E3D061341952E00AB6DFB2F",
+  "Name": "Acoustic",
+  "Version": "1.0",
+  "Description": "fg",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.339425,
+        0.505335,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.312819,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.353644,
+        0.739115
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": false,
+      "Parameters": [
+        0.396179,
+        0.6,
+        0.777263,
+        0.792842,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.763828,
+        0.332062,
+        0.500533,
+        0.625981,
+        0.390824,
+        0.718776,
+        0.479707
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.719896,
+        0.800884,
+        1,
+        1,
+        0.421466
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.50086,
+        0.829295,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

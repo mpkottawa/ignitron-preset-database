@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F86D9F2F9CC3000C000000",
+  "Name": "distr pre 3",
+  "Version": "1.0",
+  "Description": "kind of poder control",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.818939,
+        0.251768
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.472979,
+        0.78125,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.52232,
+        0.736608,
+        0.334821,
+        0.223214,
+        0.5625
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.462172,
+        0.454311,
+        0.700168,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.349499,
+        0.262139,
+        0.6,
+        0.567867,
+        0.437404,
+        0.471075,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.115478,
+        0.091311,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.071652,
+        0.6,
+        0.122523,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

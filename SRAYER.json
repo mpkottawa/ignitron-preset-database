@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5695C278CC586C0E00DB6927",
+  "Name": "SRAYER!",
+  "Version": "1.0",
+  "Description": "For da lulz",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.749662,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.814106,
+        0.60205,
+        0.624198,
+        0.639723,
+        1,
+        0.873213,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.251668,
+        0.6,
+        0.267627,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.656467,
+        0.468894,
+        0.460841,
+        0.48483,
+        0.486997,
+        0.634643,
+        0.663271
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.99886,
+        0,
+        0.218332,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.800026,
+        0,
+        0.35
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

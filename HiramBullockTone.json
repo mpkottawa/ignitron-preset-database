@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5592E3986A0BC20F00732D9F",
+  "Name": "Hiram Bullock Tone",
+  "Version": "1.0",
+  "Description": "Hiram Bullock fusion tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.087216,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.63223,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.61483,
+        0.629464,
+        0.755763,
+        0.710309,
+        0.775499
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.2,
+        0.7,
+        0.634808
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.169506,
+        0.536018,
+        0.168359,
+        0.470703
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.080463,
+        0.245912,
+        0.671287,
+        0.755705,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D9A1B117CFD9000A000000",
+  "Name": "Rhythm Pop Rock Clean",
+  "Version": "1.0",
+  "Description": "A littore distorted pop rock sound.Good for rhythm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.872313,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.209152,
+        0.28422,
+        0.470228,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.135874,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.395674,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.405415,
+        0.366313,
+        0.768451,
+        0.41768,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.34375,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.314106,
+        0.358099,
+        0.641414,
+        0.197963,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

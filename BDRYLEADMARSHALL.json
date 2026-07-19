@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D86F100501EB40016D650DA",
+  "Name": "BDRY LEAD MARSHALL",
+  "Version": "1.0",
+  "Description": "RENDRA OKTA",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.276545,
+        0.111987,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.284839,
+        1,
+        1,
+        0.475607
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.337662,
+        0.538302,
+        0.519982,
+        0.486607
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.465886,
+        0.380751,
+        0.739046,
+        0.501949,
+        0.385624,
+        0.770947
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.449219,
+        0.487255,
+        0.810812,
+        0.40361,
+        0.829232,
+        0.914062,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.290077,
+        0.160965,
+        0.917448,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.32639,
+        0.32487,
+        0.350791,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

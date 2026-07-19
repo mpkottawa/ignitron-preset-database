@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "542E2ED7C09A710012000004",
+  "Name": "TLP RIFF DRY",
+  "Version": "1.0",
+  "Description": "Timelight Panorama Riff",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.417
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.758883,
+        0.322336,
+        0.570263,
+        0.591371,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.458837,
+        0.307126,
+        0.562341,
+        0.81286,
+        0.7,
+        0.741377,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.470618,
+        0.337091,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.275011,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.189379,
+        0.20996,
+        0.401193,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.150001,
+        0.5,
+        0.335938,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A308D841E68500013C6D314",
+  "Name": "TW_Brit Over",
+  "Version": "1.0",
+  "Description": "British Overdrive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.493119,
+        0.6662,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.580301,
+        0.772638,
+        0.475808
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.681845,
+        0.646545,
+        0.471646
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.554419,
+        0.751526,
+        0.558385,
+        0.05,
+        0.517165,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.468767,
+        0.563328,
+        0.69171,
+        0.546632,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.731506,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.072251,
+        0.665914,
+        0.617213,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

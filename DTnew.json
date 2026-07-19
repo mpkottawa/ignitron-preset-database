@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B60CA80A8602000E000000",
+  "Name": "DT new",
+  "Version": "1.0",
+  "Description": "dtnew",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.162331,
+        0.180645,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.37207,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.275391,
+        0.2,
+        0.460746,
+        0.468987
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.502807,
+        0.557024,
+        0.691722,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.632124,
+        0.55425,
+        0.712695,
+        0.589973,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.173794,
+        0.19405,
+        0.833688,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.349735,
+        0.453525,
+        0.490789,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

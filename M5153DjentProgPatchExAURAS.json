@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D391C00DCE89001A000000",
+  "Name": "M5153 Djent/Prog Patch (Ex: AURAS)",
+  "Version": "1.0",
+  "Description": "Knobs set for my RGA 121 with BKP Nailbomb set to Drop Bb with D'addario 13-64 strings",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.811939,
+        0.830308
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.063585,
+        0.690841,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.498138,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.250001,
+        0.749998,
+        0.886363,
+        0.504545,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.525267,
+        0.288942,
+        0.865235,
+        0.200315,
+        1,
+        0.491504,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.591011,
+        0.11739
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.377394,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BCB4A1AA5545A00121F5844",
+  "Name": "无地自容",
+  "Version": "1.0",
+  "Description": "无地自容",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.28776,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.514519,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.30819,
+        0.745173,
+        0.637308,
+        0.765478,
+        0.758161,
+        0.691033,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.417782,
+        0.327519,
+        0.56283,
+        0.701192,
+        0.624657,
+        0.598937,
+        0.510417
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.167117,
+        0.107143,
+        0.577115,
+        0.592092,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.171683,
+        0.387659,
+        0.6,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.514866,
+        0.504613,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5574C4B5504480001B000001",
+  "Name": "Softy",
+  "Version": "1.0",
+  "Description": "Softy Rom",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.480808,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.683984,
+        0.689453,
+        0.690432,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.589817,
+        0.48,
+        0.154663,
+        0.692024
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.470119,
+        0.431928,
+        0.4,
+        0.290805,
+        1,
+        0.416678,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.619294,
+        0.602678,
+        0.75,
+        0.852679,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.183368,
+        0.270351,
+        0.081043,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.971691,
+        0.914496
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

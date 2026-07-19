@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "538513F7A8A0100012000000",
+  "Name": "abhey acoustic delay",
+  "Version": "1.0",
+  "Description": "abhey",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.64403,
+        0.561924,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.685609,
+        0.903733,
+        0.773377,
+        0.637906,
+        0.345616
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.422551,
+        0.369298,
+        0.587505,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.98868,
+        0.6,
+        0.595859,
+        0.304814,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.597486,
+        0.307381,
+        0.6,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.248626,
+        0.306208,
+        0.8
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

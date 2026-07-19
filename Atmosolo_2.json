@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "569A98A806BE880E00D89B1D",
+  "Name": "Atmosolo",
+  "Version": "1.0",
+  "Description": "P",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.870139,
+        0.901651
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.535566,
+        1,
+        0.761591
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.860933,
+        0.6,
+        0.4,
+        0.566104,
+        0.760978,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.076769,
+        0.870834,
+        0.997396,
+        1
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": false,
+      "Parameters": [
+        0.890738,
+        0.6,
+        0.656009,
+        0.696245,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.433854,
+        0.78203,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

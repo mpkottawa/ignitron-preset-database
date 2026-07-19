@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "582F9132A6FD9C0010165C7B",
+  "Name": "Thing",
+  "Version": "1.0",
+  "Description": "Bass tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.66,
+        0.4,
+        0.4,
+        0.882969,
+        0.897326,
+        0.6
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.90625,
+        0.161016,
+        0.511201
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.02474,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.289181,
+        0.6,
+        0.978386
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.65,
+        0.45,
+        0.228372,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.863316,
+        0.621955,
+        0.527922,
+        0.621997,
+        0.486607
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

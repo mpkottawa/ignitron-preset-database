@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "584D5057EE926D0050B8DD11",
+  "Name": "Heavy Tremolo",
+  "Version": "1.0",
+  "Description": "Telex",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.236928,
+        0.104961,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.25613,
+        0.480346,
+        0.650486
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.304446,
+        0.695215,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.357304,
+        0.254905,
+        0.6,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.596944,
+        0.697533,
+        0.433107,
+        0.713281,
+        0.72219
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.310573,
+        0.678884,
+        0.447922,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.449907,
+        0.813068,
+        0.473215,
+        0.191964,
+        0.748851
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

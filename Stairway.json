@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521995B3C35F8E0013000000",
+  "Name": "Stairway",
+  "Version": "1.0",
+  "Description": "Stairway",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.660344,
+        0.619549
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.572596,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.35407,
+        0.59875,
+        0.172305,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.600446,
+        0.562501,
+        0.508928,
+        0.544642,
+        0.410713
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.399795,
+        0.338721,
+        0.5,
+        0.74999,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.343553,
+        0.401737,
+        0.340742,
+        0.537956
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.395715,
+        0.604741,
+        0.34,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

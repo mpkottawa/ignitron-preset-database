@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54A81EC1DC2D0E0011000006",
+  "Name": "MerrowMetalcore",
+  "Version": "1.0",
+  "Description": "Nice Rhythm tone for Metalcore. switch the amp to lead and throw in the delay to get a great solo sound. Works awesome with EMG pickups, but a passive guitar is just as good.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.370767,
+        0.135566,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.440295
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.864648,
+        0.643366,
+        0.777933,
+        0.490033,
+        0.360156,
+        0.378882,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.291944,
+        0.053711,
+        0.348753,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.52583,
+        0.55134,
+        0.611606,
+        0.764819,
+        0.453125
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.359375,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.261027,
+        0.365916,
+        0.15585,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

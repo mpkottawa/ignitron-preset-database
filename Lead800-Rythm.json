@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CC4596ACEA6D00014158CD7",
+  "Name": "Lead 800-Rythm",
+  "Version": "1.0",
+  "Description": "Rugged but tight Rock rhythm guitar sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.232123,
+        0.122187,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.49375,
+        0.6,
+        0.381712
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6625,
+        0.65625,
+        0.791728
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.429717,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.867302,
+        0.947602,
+        0.941794,
+        0.77811,
+        0.600794
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.204773,
+        0.225,
+        0.41148,
+        0.329423
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.270051,
+        0.310583,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

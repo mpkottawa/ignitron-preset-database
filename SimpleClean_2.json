@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6159813FDD120F001731AF62",
+  "Name": "Simple Clean",
+  "Version": "1.0",
+  "Description": "Simple Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.028125,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.792224,
+        0.507058,
+        0.524001
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.571875,
+        0.63,
+        0.6,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.593817,
+        0.580403,
+        0.581399,
+        0.542857,
+        0.688482
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.495948,
+        0.578029,
+        0.59085,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.343836,
+        0.417366,
+        1,
+        0.506101,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.536157,
+        0.166472,
+        0.55333,
+        0.778125
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

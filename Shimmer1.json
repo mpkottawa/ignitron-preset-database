@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "549E23365E1ECC0013000000",
+  "Name": "Shimmer 1",
+  "Version": "1.0",
+  "Description": "Great for soloing if you add an external distortion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.765595
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.714098
+      ]
+    },
+    {
+      "Name": "Deluxe57",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.765413,
+        0.67382,
+        0.508986
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721374,
+        0,
+        0.667939,
+        0.564516,
+        0.759542
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.290761,
+        0.080431,
+        0.202905,
+        0.718959
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.099609,
+        0.091992,
+        0.349897,
+        0.495232,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.252237,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

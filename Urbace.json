@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "557C8CA581F6B60016000010",
+  "Name": "Urb ace",
+  "Version": "1.0",
+  "Description": "Is Urb bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.273093,
+        0.822788,
+        0.676234,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.209944,
+        0.8,
+        1,
+        0.6,
+        0.607891
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.82381,
+        0.454545,
+        0.576191,
+        0.542857,
+        0.839286
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.005078,
+        0.605688,
+        0.311089,
+        0.7
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.107906,
+        0.001722,
+        0.356877,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.341112,
+        0.209311,
+        0.470178,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

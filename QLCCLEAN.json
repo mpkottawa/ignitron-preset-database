@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5557AE0818B97A001B00000D",
+  "Name": "QLC CLEAN",
+  "Version": "1.0",
+  "Description": "QLC Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.480949,
+        1,
+        0.702394,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.805573,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.483255,
+        0.958333,
+        0.871078,
+        0.516518,
+        0.947917,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.903645,
+        0.622057,
+        0.8341,
+        1,
+        0.73254,
+        0.479402,
+        0.941284
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.149834,
+        0.529671,
+        0.320858
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.426962,
+        0.286145,
+        0.966146,
+        0.249328,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.596231,
+        0.215024,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

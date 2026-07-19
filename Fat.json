@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5307C282E7F91A0016000000",
+  "Name": "Fat",
+  "Version": "1.0",
+  "Description": "Like Plexy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.703042,
+        0.624371,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.635491,
+        0.505362,
+        0.919456,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.50106,
+        0.809532,
+        0.338098,
+        0.76867,
+        0.467411,
+        0.518374
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.451884,
+        0.649554,
+        0.660714,
+        0.581819,
+        0.571428
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.129207,
+        0.12322,
+        0.671287,
+        0.644928,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.68518,
+        0.705379
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55BE852DD4CA7E0F00DD7C6D",
+  "Name": "Delay experiment",
+  "Version": "1.0",
+  "Description": "Different delay setups with the blackface clean setting",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.25,
+        0.2,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.604899,
+        0.299148,
+        0.315018,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.880863,
+        0.712109,
+        0.723047,
+        0.762891,
+        0.547945
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609091,
+        0.357143,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.5,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.672999,
+        0.809548,
+        0.768143,
+        0.63,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

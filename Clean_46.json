@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "583EA3148034F600108A4581",
+  "Name": "Clean",
+  "Version": "1.0",
+  "Description": "Clean British AC 30 tone with slight chorus and delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.001302,
+        0.56861,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.483062,
+        0.623234,
+        0.731771,
+        0.661712,
+        0.525096,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.298539,
+        0.6592,
+        0.735437,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.416139,
+        0.51763,
+        0.761942,
+        0.789676,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.316051,
+        0.808333,
+        0.353685
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.327452,
+        0.246806,
+        0.44158,
+        0.236797,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.22069,
+        0.502926,
+        0.118723,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

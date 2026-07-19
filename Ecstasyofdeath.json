@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E5A71F04202C0017000000",
+  "Name": "Ecstasy of death",
+  "Version": "1.0",
+  "Description": "bogner Ecstasy blue channel on acid ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.596449,
+        0,
+        0.59707
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.301981,
+        0.638892
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.856273,
+        0.148916,
+        0.251549,
+        0.420947,
+        0.259093,
+        0.431089,
+        0.548107
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.603906,
+        0.703906,
+        0.385284,
+        0.655475,
+        0.504474,
+        0.699211,
+        0
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.546267,
+        0,
+        0.375104,
+        0.602049,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.622512,
+        0,
+        0,
+        0.000545,
+        0,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

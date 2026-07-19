@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D9212B0B0CB30010000000",
+  "Name": "Marc C. Shimmer mod",
+  "Version": "1.0",
+  "Description": "Shimmery - uses Cloner and Delay/Echo from Expansion packs.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.24901,
+        0.087908,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.294922,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.8,
+        0.439844,
+        0.549219,
+        0.382377
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.327933,
+        0.42918,
+        0.601745,
+        0.421892,
+        0.580357
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.570329,
+        0.6,
+        0.322602,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": true,
+      "Parameters": [
+        0.100391,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.248998,
+        0.812119,
+        0.833984,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56387EC56ED15F0E0065F5B4",
+  "Name": "1B HI Crunch",
+  "Version": "1.0",
+  "Description": "HI Power Crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.35
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.75,
+        0.315524
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.374082,
+        0.021484,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.7,
+        0.1,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.53476,
+        0.515635,
+        0.572258,
+        0.539062,
+        0.684896,
+        0.494792,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.540179,
+        0.540179,
+        0.5,
+        0.5,
+        0.691964
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.103111,
+        0.710296
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

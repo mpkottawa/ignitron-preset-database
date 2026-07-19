@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57D93E96087E700F000921A4",
+  "Name": "Auto wah",
+  "Version": "1.0",
+  "Description": "Wah bru",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.24863,
+        0.20652,
+        0
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.09375,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.887061
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.497892,
+        0.6,
+        0.6,
+        0.587931,
+        0.677878,
+        0.658015
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.591146,
+        0.471354,
+        0.5,
+        0.5,
+        0.689832,
+        0.797465
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.398507,
+        0.227605,
+        0,
+        0.514187,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

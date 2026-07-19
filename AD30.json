@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A33DB2575439000B000000",
+  "Name": "AD30",
+  "Version": "1.0",
+  "Description": "Best British high gain tone out there. Great for Rock, Metal, Djent, what have you. Throw it on your prog bank and wreck shit",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.811046,
+        0.786605
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.618262,
+        0.41247
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.733696,
+        1,
+        0.679348,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.725,
+        0.610416,
+        0.739293,
+        0.652083,
+        0.66875,
+        1
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.63125,
+        0.246983,
+        0.914449
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.36222,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

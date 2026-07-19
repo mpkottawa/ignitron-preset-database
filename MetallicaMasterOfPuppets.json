@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59D97E538AFDB5006F96413F",
+  "Name": "Metallica: Master Of Puppets",
+  "Version": "1.0",
+  "Description": "For corresponding bias amp. Not intended for use with stock amp. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.7,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.447941,
+        0.186851,
+        0.420404,
+        0.732764,
+        0.769896
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.373487,
+        0.578737,
+        0.472271,
+        0.573821,
+        0.67647
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.572664,
+        0.354444,
+        0.797125,
+        0.647059,
+        0.261246
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.769896,
+        0.821799,
+        0.707612,
+        0.344291,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.723267,
+        0.381879,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

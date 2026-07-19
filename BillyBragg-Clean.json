@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "534902A571FC8F000E000000",
+  "Name": "Billy Bragg - Clean",
+  "Version": "1.0",
+  "Description": "Bucket loads of treble and reverb.  should be spot on for Levi Stubbs' Tears and a lot of Billy's solo electric stuff.  Use the neck pick-up.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.510081,
+        0.511928,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.840905,
+        1,
+        0.34489,
+        0.900527,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.783731,
+        0.603726,
+        0.553772
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.554563,
+        0.832589,
+        0.591518,
+        0.747768,
+        0.353814
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.305828,
+        0.614508,
+        0.56129,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

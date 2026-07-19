@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5307DBEA1D1AA5000B000000",
+  "Name": "Ambient Acoustic",
+  "Version": "1.0",
+  "Description": "Airy Natural Acoustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.608203,
+        0.6,
+        0.348047
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.604899,
+        0.098179,
+        0.955078,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.596033,
+        0.712109,
+        0.723047,
+        0.762891,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.33677,
+        0.357143,
+        0.5,
+        0.5,
+        0.861607
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": true,
+      "Parameters": [
+        0.049609,
+        0.085672,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.234534,
+        0.17774,
+        0.665914,
+        0.215181,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

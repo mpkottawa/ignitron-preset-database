@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "528BF673AD32840018000000",
+  "Name": "urke test",
+  "Version": "1.0",
+  "Description": "trial",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.552533
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.493562,
+        0.889082,
+        0.560547,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.644922,
+        0.6,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.293922,
+        0.507066,
+        0.498249
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.399496,
+        0.602178,
+        0.358271,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

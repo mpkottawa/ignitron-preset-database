@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B4D0C4AB04C60016000000",
+  "Name": "Toyo: High-Gain 211213",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.029167,
+        0.027083,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.700341,
+        0.307596,
+        0.852887
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.802754
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.736051,
+        0.682518,
+        0.440901,
+        0.648944,
+        0.691089,
+        0.783008,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.949454,
+        0.59455,
+        0.168809,
+        0.450041,
+        0.627443,
+        0.38621,
+        0.554167
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.301687,
+        0.840167,
+        0.408248,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

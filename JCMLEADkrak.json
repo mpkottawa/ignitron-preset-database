@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527926E0977E8D0016000000",
+  "Name": "JCM LEAD krak",
+  "Version": "1.0",
+  "Description": "LEAD ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.156981,
+        0.791016,
+        0
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.312415,
+        0.602976,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.486607,
+        0.461309,
+        1,
+        0.448958,
+        0.872768
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.533474,
+        0.812132,
+        0.654716,
+        0.542809,
+        0.526131,
+        0.735169,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.179453,
+        0.2,
+        0.7,
+        0.454064
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.179243,
+        0.402947,
+        0,
+        0.281478,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.161022,
+        0.188192,
+        0.177448,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

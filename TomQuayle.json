@@ -1,0 +1,73 @@
+{
+  "PresetNumber": 127,
+  "UUID": "536ACA92F875D5000F000005",
+  "Name": "Tom Quayle",
+  "Version": "1.0",
+  "Description": "Great patch for legato and fusion players, add the Tubescreamer in for a more liquidy feel.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.543404,
+        0.5,
+        0.592803,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.63616,
+        0.5,
+        0.479911,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.278956,
+        0.293627,
+        0.671287,
+        0.50129,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.255472,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

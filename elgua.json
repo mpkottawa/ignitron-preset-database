@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531150CF1B8D12001E000000",
+  "Name": "el gua",
+  "Version": "1.0",
+  "Description": "trn",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.204582,
+        0.302032,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.293432,
+        0.5,
+        0.7478,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.761723,
+        0.099609
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.33,
+        0.4,
+        0.4,
+        0.69199,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.198993,
+        0.6,
+        0.590855,
+        0.842177,
+        0.7,
+        0.369783
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.596973,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.601055
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.175971,
+        0.5,
+        0.157072,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

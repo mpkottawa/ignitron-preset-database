@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "585893FF9CA7590010417B2E",
+  "Name": "Bone Crusher",
+  "Version": "1.0",
+  "Description": "Nasty sounding rhythm, enable effects for lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.23172,
+        0.090154,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.420447,
+        0.4962,
+        0.570055
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.623793,
+        0.369964,
+        0.784362,
+        0.60995,
+        0.819642,
+        0.703974,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.506914,
+        0.532659,
+        0.102865,
+        0.390741,
+        0.065106,
+        0.58591,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.231709,
+        0.350116,
+        0.325423,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.036458,
+        0.117519,
+        0.125962,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.293762,
+        0.252311,
+        0.255436,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

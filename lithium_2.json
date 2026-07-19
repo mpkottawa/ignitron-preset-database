@@ -1,0 +1,85 @@
+{
+  "BPM": 120.0,
+  "Checksum": "CA",
+  "Description": "",
+  "Icon": "icon.png",
+  "Name": "lithium",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "bias.noisegate",
+      "Parameters": [
+        0.5432,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "LA2AComp",
+      "Parameters": [
+        0.0,
+        0.7126,
+        0.7248
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "DistortionTS9",
+      "Parameters": [
+        0.6,
+        0.6023,
+        0.6958,
+        0.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Rectifier",
+      "Parameters": [
+        1.0,
+        0.8189,
+        0.2,
+        0.7583,
+        1.0
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Tremolo",
+      "Parameters": [
+        0.4541,
+        0.6999,
+        0.5962
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "DelayMono",
+      "Parameters": [
+        0.3818,
+        0.3983,
+        0.7363,
+        0.6,
+        0.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "bias.reverb",
+      "Parameters": [
+        0.2857,
+        0.4084,
+        0.2895,
+        0.3883,
+        0.5821,
+        0.65,
+        0.2,
+        1.0
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "88acd756-ed4d-47b1-956e-a1b3481555cf",
+  "Version": "0.7"
+}

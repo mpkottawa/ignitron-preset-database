@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57FE1B46BE029A000F4FF445",
+  "Name": "Kompliwah",
+  "Version": "1.0",
+  "Description": "KompliWah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.207139,
+        0.34632,
+        0.23068,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.466229,
+        0.715366,
+        0.525271,
+        0.739049,
+        0.647916,
+        0.804103,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.638021,
+        0.5,
+        0.5,
+        0.841893,
+        0.911691,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.804311,
+        0.275096,
+        0.732813,
+        0.63,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.732107,
+        0.783242,
+        0.321247,
+        0.934702,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.01875,
+        0.6,
+        0.398177
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

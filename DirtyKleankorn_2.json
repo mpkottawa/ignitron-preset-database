@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B68F8E914909000B000002",
+  "Name": "Dirty Klean korn",
+  "Version": "1.0",
+  "Description": "Dirty tone during breaks",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.787891,
+        0.364947,
+        0.830012,
+        0.967909,
+        0.20792,
+        0.279467,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.533913,
+        0.036893,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.054297,
+        0.389373,
+        0.056085,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.449365,
+        0.3343,
+        0.134339,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.346521,
+        0.949837,
+        0.739409,
+        0.320028,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

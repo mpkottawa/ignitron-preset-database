@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C67373A4A391000C000005",
+  "Name": "basic tone",
+  "Version": "1.0",
+  "Description": "ts twin delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.497685,
+        0.417875,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.508417,
+        0.651785,
+        0.657548,
+        0.503572,
+        0.739366
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.875,
+        0.675374,
+        0.460928,
+        0.569906,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.623721,
+        0.746031,
+        0.407173,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.368407,
+        0.468267,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.485573,
+        0.368408,
+        0.928014,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

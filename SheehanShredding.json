@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D43097E6AAC50015000000",
+  "Name": "Sheehan Shredding",
+  "Version": "1.0",
+  "Description": "Inspired by Billy Sheehan.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.102047,
+        1
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.498326,
+        0.703719,
+        0.401169,
+        0.70089,
+        0.699089,
+        0.305067
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.558036,
+        0.40625,
+        0.375,
+        0.513393,
+        0.392857
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.491885,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.696888,
+        0.198894,
+        1,
+        0.4973
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.70127,
+        0.699042
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

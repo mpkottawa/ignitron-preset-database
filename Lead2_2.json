@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55C3ED0564F35D0F00E7D9AE",
+  "Name": "Lead 2",
+  "Version": "1.0",
+  "Description": "Lead 2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.309487,
+        0.497515,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.687343,
+        0.64375,
+        0.681387,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.314024,
+        0.676867,
+        0.45661,
+        0.5625,
+        0.811563,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.304175,
+        0.44375,
+        0.322424,
+        0.59375,
+        0.59375,
+        0.794988,
+        0.5375
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.51269,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.342854,
+        0.146875,
+        0.443345,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.5,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

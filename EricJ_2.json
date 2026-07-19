@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C7C7B2941DB11001404C86D",
+  "Name": "Eric J",
+  "Version": "1.0",
+  "Description": "Eric J tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.462075,
+        0.598662,
+        0.833241,
+        0.384654,
+        1,
+        0.666891
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.677597,
+        0.447837,
+        0.625,
+        0.793367,
+        0.629771
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4877,
+        0.484018,
+        0.502206,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.369605,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

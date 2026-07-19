@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "548C1642CFB055000F000003",
+  "Name": "Dusk dismantled",
+  "Version": "1.0",
+  "Description": "Peavey amp was very epic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.286192,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.914063,
+        0.817972,
+        0.3,
+        0.560416,
+        0.778125,
+        0.86943,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.498526,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.224748,
+        0.436297,
+        0.033432,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.25628,
+        0.172173,
+        0.748407
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.446652,
+        0.703855,
+        0.356634,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

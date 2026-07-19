@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530225D732BFE80016000000",
+  "Name": "Megadeth Holy Wars",
+  "Version": "1.0",
+  "Description": "Labrek preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.442924,
+        0.24125,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.475977,
+        0.816211,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.682969,
+        0.6,
+        0.796484,
+        0.805469,
+        0.495964,
+        0.822768,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.47022,
+        0.498458,
+        0.575015,
+        0.854166,
+        0.878222,
+        0.737737,
+        0.633334
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.41145,
+        0.429735,
+        0.185956,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.268107,
+        0.475,
+        0.298433,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

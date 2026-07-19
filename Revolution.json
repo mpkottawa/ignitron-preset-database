@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "523F5BF2E04F0F0016000001",
+  "Name": "Revolution",
+  "Version": "1.0",
+  "Description": "Sounds like the Beatles Revolution guitar distortion through the console. Needed: Noise gate, B15, MXR boost and the EQ is there if you can't get your guitar tone right. EQ off with start second position. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.249906,
+        0.11753,
+        0,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.447097,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.844701,
+        0.564934,
+        0.222727,
+        0.017452,
+        0.409335
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.3375,
+        0.245703,
+        0.391016,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

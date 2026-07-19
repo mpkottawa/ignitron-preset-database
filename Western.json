@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5290AEECEA00610013000001",
+  "Name": "Western",
+  "Version": "1.0",
+  "Description": "Western moves style",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.370455,
+        0.61948,
+        0.761363,
+        0.370455,
+        0.42979
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.541783,
+        0.63,
+        0.568045,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.793246,
+        0.822114,
+        0.684507
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.085547,
+        0.457102,
+        0.159671,
+        0.3
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.887599,
+        0.028891,
+        0.00752
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.44143,
+        0.203943,
+        0.75,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

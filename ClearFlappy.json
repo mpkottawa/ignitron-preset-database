@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56A9D9E6DEB42D0E00E2CC63",
+  "Name": "Clear & 'Flappy'",
+  "Version": "1.0",
+  "Description": "Clear bass sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.466285,
+        0.656414,
+        0.811893,
+        0.556122,
+        0.718039
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.241924,
+        0.714583
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.404995,
+        0.162012,
+        0.319156,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.911066
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.773605,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

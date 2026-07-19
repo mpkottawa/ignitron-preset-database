@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "558128D531C8C70F00A3B232",
+  "Name": "Brian May TBX",
+  "Version": "1.0",
+  "Description": "Brian May VOX TBX",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.602378,
+        0.678508,
+        0.330599,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.244898,
+        0.486083,
+        0.688054,
+        0.946672,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.6,
+        0.517969,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.578756,
+        0,
+        0.498437,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.426952,
+        0,
+        0.500842,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

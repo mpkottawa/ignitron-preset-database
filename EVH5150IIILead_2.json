@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "535495D5195B510010000000",
+  "Name": "EVH 5150 III Lead",
+  "Version": "1.0",
+  "Description": "Lead patch based off the 5150 III",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.05474,
+        0.005931,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.558023,
+        0.483565,
+        0.468941,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.798157,
+        0.6,
+        0.925815,
+        0.876004,
+        0.49182,
+        0.963295,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.723921,
+        0.497848,
+        0.594034,
+        0.793994,
+        0.423498
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.182381,
+        0.1011,
+        0.605766,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.381062,
+        0.548975,
+        1,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

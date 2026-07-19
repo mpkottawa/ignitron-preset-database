@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "66E405BF69DB4498EFE0609A",
+  "Name": "G&L ASAT Tools",
+  "Version": "1.0",
+  "Description": "G&L ASAT set",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.418957,
+        0.443233,
+        0.569378,
+        0.552806,
+        0.488736
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.273102,
+        0.987523,
+        0.945679,
+        0.835095
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.36223,
+        0.811649
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.426523,
+        0.4,
+        0.7,
+        0.909877,
+        0.850611,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.420604,
+        0.083951,
+        0.671287,
+        0.651831,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.135195,
+        0.698822,
+        0.2875,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

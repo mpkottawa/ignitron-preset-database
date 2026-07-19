@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A5BC4FBE347B9001316F1E7",
+  "Name": "Tweed Lux Lead",
+  "Version": "1.0",
+  "Description": "Lead, tweed cab",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.320113,
+        0.26995,
+        0.688013
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "Deluxe57",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.65,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.593965,
+        0.591535,
+        0.581285,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.663977,
+        0.32683,
+        0.70396,
+        0.36728,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.79024,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "543EBE0CEB83900016000000",
+  "Name": "Insane",
+  "Version": "1.0",
+  "Description": "Insane",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.011044,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.690704,
+        0.442477,
+        0.289227,
+        0.451905,
+        0.678354,
+        0.645462,
+        0.62593
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.52622,
+        0.742958,
+        0.604137
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.810113,
+        0.28164,
+        0.709154,
+        0.651056,
+        0.773944,
+        0.005
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.534037
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.196698,
+        0.366701,
+        0.328454,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.212412,
+        0.263625,
+        0.792254,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

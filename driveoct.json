@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55069C00B20DDB0014000003",
+  "Name": "drive oct",
+  "Version": "1.0",
+  "Description": "Drive oct",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.951248,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.613904,
+        0.490625,
+        0.579631,
+        0.6,
+        0.9049,
+        0.4
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543162,
+        0.3,
+        0.077786,
+        0.583021,
+        0.667532,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.413937,
+        0.522321,
+        0.544643,
+        0.540179,
+        0.428571
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.437356,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.147526,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

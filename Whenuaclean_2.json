@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5541DA78FAEA410050000002",
+  "Name": "Whenua clean",
+  "Version": "1.0",
+  "Description": "Ideal for 6 strings bass guitar. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.94481,
+        0,
+        0.65
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.645382,
+        0.667418,
+        0.975542,
+        0.677869,
+        0.660399,
+        0.494225,
+        0.663863
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.000483,
+        1,
+        0.65
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.525127,
+        0.55629,
+        0.781367,
+        0.557422
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.709984,
+        0.225751
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.091499,
+        0.101702,
+        0.349605,
+        0.145908,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

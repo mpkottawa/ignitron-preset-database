@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5631143326A4D70E008EF95D",
+  "Name": "Dookie Sound",
+  "Version": "1.0",
+  "Description": "Comes close to the Marshall 1959 Plexi (with modification) used for the recording of Dookie, Nimrod, Insomniac by Bille Joe Armstrong. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.925,
+        0.472507,
+        0.566139,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.597309,
+        0.496696,
+        0,
+        0.53159,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.347728,
+        0.3,
+        0.325,
+        0.727273,
+        0.671696
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

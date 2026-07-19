@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6207FD0EE452A80017B97E06",
+  "Name": "7L Cln",
+  "Version": "1.0",
+  "Description": "FF",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.897461,
+        0.794321
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.177658,
+        0.803478,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.74293,
+        0.497023,
+        0.685587,
+        0.573958,
+        0.923858
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.623647,
+        0.679146,
+        0.561713,
+        1,
+        0.60885,
+        0.415002,
+        0.156307,
+        0.680282
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.098881,
+        1,
+        0.51218
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.375205,
+        0.327244,
+        0.146604,
+        0.367948,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.337366,
+        0.426165,
+        0.450548,
+        0.074399,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

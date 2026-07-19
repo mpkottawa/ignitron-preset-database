@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54BB96AC697D76001C000000",
+  "Name": "Fx delay/reverb",
+  "Version": "1.0",
+  "Description": "Trippy delay/reverb effekt. Very ambient.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.185926,
+        1,
+        1,
+        0.082672,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0.3
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": false,
+      "Parameters": [
+        0.31109,
+        0,
+        0.668584,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.217604,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0.3
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.106771,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

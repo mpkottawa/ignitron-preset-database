@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54C32AB2258AA7001B000006",
+  "Name": "Joe Clean",
+  "Version": "1.0",
+  "Description": "A tone for joe",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.610946,
+        0.389375,
+        0.247456,
+        0.659375
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.513631,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.568128,
+        0.490625,
+        0.798049,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.497453,
+        0.728937,
+        0.496875,
+        0.562747,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.593482,
+        0.67084,
+        0.477361,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.517275,
+        0.501585,
+        0.848699,
+        0.538044,
+        0.657511
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.77713,
+        0.510122,
+        0.379614,
+        0.346925,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

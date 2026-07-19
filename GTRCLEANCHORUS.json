@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53BD29544484D8000D000000",
+  "Name": "GTR CLEAN CHORUS",
+  "Version": "1.0",
+  "Description": "GTR CLEAN CHORUS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.466301,
+        0.470302
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.4125,
+        0.975586,
+        0.811993
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.223857,
+        0.85751,
+        0.612595,
+        0.890177,
+        0
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.747193,
+        0.6,
+        0.574188,
+        0.976572,
+        0.831357,
+        0.809037,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.5,
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.18405,
+        0.089521,
+        0.802526,
+        0.520754,
+        1
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.13583,
+        0.229816,
+        0.6,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

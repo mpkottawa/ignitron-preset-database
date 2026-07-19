@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54C8E3567DA6D5001D000004",
+  "Name": "Atlas -Air (Dirty)",
+  "Version": "1.0",
+  "Description": "Body pickup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.213613,
+        0.252446,
+        1,
+        0.571596,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.362172,
+        0.024869,
+        0.003438,
+        0.289587
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.7,
+        0.4,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.182175,
+        0.24257,
+        0.703426,
+        0.112575,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.082888,
+        0.281302,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.139727,
+        0.228185,
+        0.898916,
+        0.313302,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

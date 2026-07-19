@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E6F52E97518D001A000000",
+  "Name": "Marshall rythm driven",
+  "Version": "1.0",
+  "Description": "jcm 900",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.448929,
+        0.682633,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.0289,
+        0.192896
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.668643,
+        0.230904,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.154632,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.437917,
+        1,
+        0.722644,
+        0.8,
+        1,
+        0.853742,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.378602,
+        0.366909,
+        0.172365,
+        0.580514,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.320834,
+        0.416667,
+        0.392178,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B6F9DFBEFEB10013000006",
+  "Name": "'99 AC30BM rig (inc. delays)",
+  "Version": "1.0",
+  "Description": "Turn delays ON for Brighton Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.832031
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.498047,
+        0.164844,
+        0.158984,
+        0.8
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.977187,
+        0.623382,
+        0.635503,
+        0.673143,
+        0.515326,
+        0.21405
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.497851,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.712053,
+        0.463541,
+        0.441964,
+        0.661012,
+        0.441964
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.900391,
+        0,
+        0.49959,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.429031,
+        0,
+        0.499783,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

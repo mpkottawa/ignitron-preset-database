@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "584F03A23DB7F501F97885AD",
+  "Name": "Wah Match",
+  "Version": "1.0",
+  "Description": "Auto Wah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.656839,
+        0.628167,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.567721,
+        0.400792,
+        0.588145
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.279684,
+        0.647789,
+        0.660851,
+        0.645086,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.406012,
+        0.714561,
+        0.374068,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.204638,
+        0.309424,
+        0.713752,
+        0.624228,
+        1
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.719455,
+        0.580878,
+        0.749601,
+        0.713818,
+        0.494229
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.760173,
+        0.818191,
+        0.741937,
+        0.45727,
+        0.463307
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

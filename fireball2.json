@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526B61AB8A34850009000000",
+  "Name": "fireball 2",
+  "Version": "1.0",
+  "Description": "different configuration. little bit more balls. not much. The eq does a weird boost. toggle it off and on and see",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.975352,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.582395,
+        0.746894,
+        0.500836,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.409091,
+        0.809091,
+        0.731818,
+        0.945455
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.589174,
+        0.003593,
+        0.602113,
+        0.596947,
+        0.501957,
+        0.605017
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.466732,
+        0.626169,
+        0,
+        0.854577
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "615981D83E368B0017D2B65B",
+  "Name": "Judas Priest",
+  "Version": "1.0",
+  "Description": "Judas Priest",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.061001,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.803648,
+        0.651456,
+        0.70564
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24375,
+        0,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.476887,
+        0.421049,
+        0.126711,
+        0.527009,
+        0.56875,
+        0.5875
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.520518,
+        0,
+        0,
+        0.553328,
+        0.594241
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.70625,
+        0.674469,
+        0.58125,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.340625,
+        0.2,
+        0.4875,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

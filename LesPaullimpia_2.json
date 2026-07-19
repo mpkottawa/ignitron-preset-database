@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D42D5F8AAD3F4001680B7AD",
+  "Name": "Les Paul limpia",
+  "Version": "1.0",
+  "Description": "Les Paul limpia Variax",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.470113,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.746169,
+        0.831125,
+        0.72213,
+        0.813765,
+        0.634112
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.535444,
+        0.485672,
+        0.640996,
+        0.833716,
+        0.541122
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.431056,
+        0.146875,
+        0.7875,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.203834,
+        0.282717,
+        0.671287,
+        0.611144,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.44375,
+        0.530164,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.663042,
+        0.883398,
+        0.32065,
+        0.430859,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

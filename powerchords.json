@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "522BC2A5CD718D0011000000",
+  "Name": "power chords",
+  "Version": "1.0",
+  "Description": "a asino big fat on your strat",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.327967,
+        0.103726,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.005976,
+        0.215575,
+        1
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.047286,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.265045,
+        0.602565,
+        0.816984,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.746769,
+        0.115178,
+        0.072983,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.787946,
+        0.644941,
+        0.404018,
+        0.791965,
+        0.309524
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

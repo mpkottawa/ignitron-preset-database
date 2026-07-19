@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5494C914670B910011000006",
+  "Name": "굳",
+  "Version": "1.0",
+  "Description": "simple distortion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.478018,
+        0.442296,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.60216,
+        0.088512,
+        0.075,
+        0.352474,
+        0.598397,
+        0.241894,
+        0.942214
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.8125,
+        0.5,
+        0.836593,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.191544,
+        0.584375,
+        0.602116,
+        0.70922,
+        0.835711,
+        0.890625
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.192129,
+        0.282577,
+        0.436424,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.199219,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

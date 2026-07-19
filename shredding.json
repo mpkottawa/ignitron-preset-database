@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C89A0359EA6D001B000001",
+  "Name": "shredding",
+  "Version": "1.0",
+  "Description": "lead solo heavy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.491679,
+        0.191533,
+        0.65
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.203715,
+        0.411972,
+        1
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.73146,
+        0.655937,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.922425,
+        0.6,
+        0.390666,
+        0.779225,
+        0.872396,
+        0.666863,
+        0.747797
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.357559,
+        0.2777,
+        0.312781,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.625276,
+        0.250212,
+        0.445786,
+        0.622644,
+        0.581746,
+        0.759062,
+        0.403315
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

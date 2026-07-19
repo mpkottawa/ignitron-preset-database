@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E6411998353C000D000002",
+  "Name": "Engl",
+  "Version": "1.0",
+  "Description": "Heavy open",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.334307,
+        0.326653,
+        0.676234,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.201531,
+        0.260204,
+        0.229592,
+        0.497449,
+        0.507653
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.93082,
+        0.6,
+        0.6,
+        0.4,
+        0.832832,
+        0.910043
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.328436,
+        0.160398,
+        0.6,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

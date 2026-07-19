@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "536797619885BE000F000001",
+  "Name": "ZZ80",
+  "Version": "1.0",
+  "Description": "80",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.819336,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.091748,
+        0.070063,
+        0,
+        0.634762,
+        0
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.828541,
+        0.645782,
+        1,
+        0.748828,
+        0.721484,
+        0.772266,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.664668,
+        0.774269,
+        0.662013,
+        0.735715,
+        0.307386
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.380166,
+        0.297663,
+        0.156309,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.318555,
+        0.243391,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

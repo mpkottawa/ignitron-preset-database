@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5203E67388FCDE0010000002",
+  "Name": "maggai 5153 merrow rythm",
+  "Version": "1.0",
+  "Description": "aspherium rythm sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.531714,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.275845,
+        0.035385,
+        0.52359,
+        0.501835
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.502492,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.7,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.470982,
+        0.408482,
+        0.504464,
+        0.544644,
+        0.576989
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.205789,
+        0.658845,
+        0.924071,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.653317,
+        0.717527,
+        1,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

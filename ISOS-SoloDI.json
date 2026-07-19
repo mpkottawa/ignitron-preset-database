@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55958E69C211CC0F0085785E",
+  "Name": "ISOS - Solo DI",
+  "Version": "1.0",
+  "Description": "In Search of Sight Solo Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.177625,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.696901,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.166521,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.209161,
+        1,
+        0.6,
+        1,
+        0.7,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.707254,
+        0.406736,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.279313,
+        0.46875,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.382507,
+        0.626953,
+        0.540234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

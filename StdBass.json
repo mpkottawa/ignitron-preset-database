@@ -1,0 +1,82 @@
+{
+    "PresetNumber": 127,
+    "UUID": "4d6aabbf-df5a-4fd4-882d-34e8f516538d",
+    "Name": "$ Std Bass",
+    "Version": "0.7",
+    "Description": "Celan Bass",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.001,
+                0
+            ]
+        },
+        {
+            "Name": "BlueComp",
+            "IsOn": true,
+            "Parameters": [
+                0.424,
+                0.4278,
+                0.4,
+                0.5199
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": false,
+            "Parameters": [
+                0.767
+            ]
+        },
+        {
+            "Name": "GK800",
+            "IsOn": true,
+            "Parameters": [
+                0.6594,
+                0.6,
+                0.3661,
+                0.6,
+                0.8865
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": true,
+            "Parameters": [
+                0.5055,
+                0,
+                0.7,
+                0.5949
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.3818,
+                0.3983,
+                0.7363,
+                0.6,
+                0
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.2857,
+                0.4084,
+                0.2895,
+                0.3883,
+                0.5821,
+                0.65,
+                0.2
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

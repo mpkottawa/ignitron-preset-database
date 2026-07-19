@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5320D4A3D135A2000A000000",
+  "Name": "MidScoop",
+  "Version": "1.0",
+  "Description": "Turn on the TS for butter ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.823056,
+        0.917884
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.354545,
+        0.754546,
+        1,
+        0.668182,
+        0.813637
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.661669,
+        0.736204,
+        0.700329,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.4,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.593722,
+        0.457361,
+        0.545454,
+        0.792857,
+        0.563636
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.552817,
+        0.601775,
+        0.671472,
+        0.823017,
+        0.653581,
+        0.530174,
+        0.503941
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

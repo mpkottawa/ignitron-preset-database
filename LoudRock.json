@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "549BC26716B118001B000000",
+  "Name": "Loud Rock",
+  "Version": "1.0",
+  "Description": "[WARNING] Turn down volume low enough and then adjust volume to comfortable setting. When you're tired of hearing the hiss noise from having the volume up too high. This takes it away when you just want rock out loud!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.796086
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.036458,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "LaneyGH50",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.4,
+        0.7,
+        0.75225,
+        0.64059,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.625607,
+        0.497001,
+        0.492891,
+        1,
+        0.513081,
+        0.490382
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.250819,
+        0,
+        0.495001,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

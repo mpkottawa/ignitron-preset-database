@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "569A98822799F40E000436DA",
+  "Name": "Gothfunkprog",
+  "Version": "1.0",
+  "Description": "P",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.618861
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.5,
+        0.5,
+        1,
+        0.7,
+        0.753508,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.676436,
+        0.536474,
+        0.526209,
+        0.503881,
+        0.455752,
+        0.301894,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.660055,
+        0.816607,
+        0.642464,
+        0.50572,
+        0
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.662563,
+        0.812528,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.196538,
+        0.419518,
+        0.3,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

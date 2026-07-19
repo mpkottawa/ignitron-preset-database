@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526B60088A34850013000002",
+  "Name": "tight 5153",
+  "Version": "1.0",
+  "Description": "5153 gated to shit and boosted. tightest and heaviest I can get this sounding. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.666362,
+        0.653285,
+        0.625503
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.678316,
+        0.169159,
+        0.631344,
+        0.532747,
+        0.41101,
+        0.595987,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.457196,
+        0.633844,
+        0,
+        0.822183
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.280855,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

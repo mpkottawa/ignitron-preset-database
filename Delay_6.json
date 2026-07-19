@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5862F6AB67DEF4001055D4E8",
+  "Name": "Delay",
+  "Version": "1.0",
+  "Description": "Míos 123 +",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.870833,
+        0.73738,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.209136,
+        0.803599,
+        0.661305,
+        0.343455,
+        0.825521,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.544643,
+        0.625,
+        0.772322,
+        0.78125,
+        0.660714
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.473917,
+        0.475535,
+        0.98566,
+        0.370337,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.263802,
+        0.2,
+        0.92526,
+        0.896354
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.058401,
+        0.117559,
+        0.050626,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

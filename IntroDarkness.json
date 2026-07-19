@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54FA54B4748428005F000000",
+  "Name": "Intro Darkness",
+  "Version": "1.0",
+  "Description": "Cool intro Effect",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.696715,
+        0.528646,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.514425,
+        0.199219,
+        0.573895,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.736228,
+        0.885256,
+        0.658855,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.832084,
+        0.6,
+        0.4,
+        0.7,
+        0.616667,
+        0.65
+      ]
+    },
+    {
+      "Name": "MiniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.6,
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

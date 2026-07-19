@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A0068199A0A00010000002",
+  "Name": "DB 80s 800 Rhythm",
+  "Version": "1.0",
+  "Description": "Part of my new preset pack...this makes use of various EQs to give a great rock sound that is very versatile.  Enjoy!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.495257,
+        0.491528,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.171875,
+        0.600578,
+        0.174805,
+        0.662109,
+        0.010742,
+        0.667342,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.350586,
+        0.552734,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.699318,
+        0.350575,
+        0.600586,
+        0.599949,
+        0.710068,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.558035,
+        0.517857
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.297349,
+        0.244206,
+        0.582622,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

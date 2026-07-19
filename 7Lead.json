@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5229BF7D06B577000A000000",
+  "Name": "7% Lead",
+  "Version": "1.0",
+  "Description": "General Lead boost I use live with my cover band.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.353521,
+        0.660403,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.88163,
+        0.416501,
+        0.555403,
+        0.2,
+        0.7,
+        0.333684,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.705844,
+        0.60065,
+        0,
+        0.577516
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.054337,
+        0.097579,
+        0.118774,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.156058,
+        0.2,
+        0.870175,
+        0.90493
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

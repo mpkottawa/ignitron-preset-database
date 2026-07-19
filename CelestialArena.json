@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C3AB6499168D0010000004",
+  "Name": "Celestial Arena",
+  "Version": "1.0",
+  "Description": "simple od with thick reverb and lots of filtering.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.582734,
+        0.39363,
+        0.45922,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.139251,
+        0.298593,
+        0.215357,
+        0.317303,
+        0.911443,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.729431,
+        0.556948,
+        0.413775,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.22381,
+        0.572917,
+        0.242857,
+        0.397024,
+        0.49747
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.69856,
+        0.105166,
+        0.061903,
+        0.29871,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.790056,
+        0.084246,
+        0.835114,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.504762,
+        0.680952,
+        0.652381,
+        0.419048,
+        0.442857
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

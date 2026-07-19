@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A68A56B645B49001310B045",
+  "Name": "Pippo Styles blues",
+  "Version": "1.0",
+  "Description": "Blues semi creano",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.291186,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.882531,
+        0.41118,
+        0.5
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.689732,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.098698,
+        0.262465,
+        0.17356,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.702161,
+        0.657036
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.421701,
+        0.626953,
+        0.263054,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

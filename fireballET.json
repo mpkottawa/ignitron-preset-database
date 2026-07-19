@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526B5EB38A3485000C000002",
+  "Name": "fireball ET",
+  "Version": "1.0",
+  "Description": "a heavy fireball tone with just a little sci-fi added",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.840925,
+        0.694025,
+        0.498767,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.580563,
+        0.109155,
+        0.822114,
+        0.650303,
+        0.49648,
+        0.658115
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.470923,
+        0.710431,
+        0,
+        0.836063
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": true,
+      "Parameters": [
+        0.129882,
+        0,
+        0.424296,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.059859,
+        0.50176,
+        0,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

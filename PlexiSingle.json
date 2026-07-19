@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FAFE0B03B059000C000000",
+  "Name": "Plexi Single",
+  "Version": "1.0",
+  "Description": "Plexi",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.164658,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.315213,
+        0.408299,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.72793,
+        0.844736
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.261983,
+        0.6,
+        0.4,
+        0.254926,
+        0.86337,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.025257,
+        0.564357,
+        0.745091
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.151812,
+        0.694441,
+        0.277654,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.075836,
+        0.660652,
+        0.151076,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52AA550B2349020019000001",
+  "Name": "ROCKIN' RHYTHM  n/c",
+  "Version": "1.0",
+  "Description": "Mesa Boogie Mark V para tocar con un ampli. no hay emulación de cabina",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.872313,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.714219,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.206131,
+        0.162961,
+        0.633862,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.503278,
+        0.68454,
+        0.782719,
+        0.513429,
+        0.805601,
+        0.506738,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.544643,
+        0.53125,
+        0.366071,
+        0.642857,
+        0.531249
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.799107,
+        0.776785,
+        0.209821,
+        0.705357,
+        0.473214
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.137801,
+        0.14405,
+        0.23771,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

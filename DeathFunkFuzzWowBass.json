@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54E2E7AE31F0530015000006",
+  "Name": "Death Funk Fuzz Wow Bass",
+  "Version": "1.0",
+  "Description": "The name says it all",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.942
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.788168,
+        0.679923,
+        0.4625,
+        0.476953
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.540178,
+        0.803572,
+        0.607143,
+        0.522321,
+        0.406249
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.748642,
+        0.606771,
+        0.404297
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.43,
+        0.4,
+        0.4,
+        0.5,
+        0.630689,
+        0.6
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.62989,
+        0.485068
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.763947,
+        0.642318,
+        0.519524,
+        0.490791,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,63 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5262E29ACD04570015000000",
+  "Name": "Clean-Proberaum",
+  "Version": "1.0",
+  "Description": "Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.68891,
+        0.441091,
+        0.662756,
+        0.24606,
+        0,
+        0.75516
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": false,
+      "Parameters": [
+        0.575954,
+        0.604492,
+        0.384823,
+        0.65918,
+        0.619012,
+        0.530876
+      ]
+    },
+    {
+      "Name": "LIVE.StereoChorusRack",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.5,
+        0,
+        0.3,
+        0.5,
+        0,
+        1,
+        0,
+        0.5,
+        0,
+        0.3,
+        0.5,
+        0,
+        1,
+        0,
+        0.5,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

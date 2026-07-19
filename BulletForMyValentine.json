@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53470DA057900D002C000002",
+  "Name": "Bullet For My Valentine",
+  "Version": "1.0",
+  "Description": "Scream Aim Fire-ish tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.58283,
+        0.669849,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.8334,
+        0.645018,
+        0.75739,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.442108,
+        0.61998,
+        0
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.283789,
+        0.419719,
+        0.591131,
+        0.644217,
+        0.701637,
+        0.732529,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.586364,
+        0.7,
+        0.636364,
+        0.636364,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.285478,
+        0.545573,
+        0.569264,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.195417,
+        0.536417,
+        0.252394,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

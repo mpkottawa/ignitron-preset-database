@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5352903CE75C0A0013000000",
+  "Name": "Damn this is Loud!!!",
+  "Version": "1.0",
+  "Description": "have fun and leave a feedback ;)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.705638,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.739877,
+        0.395611,
+        0.284898,
+        0.403731,
+        0,
+        0.312599
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.651298,
+        0.696104,
+        0.82427,
+        0.550243
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.171615,
+        0.088542,
+        0.770169,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.412501,
+        0.626953,
+        0.597456,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

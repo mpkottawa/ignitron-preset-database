@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5332DE75602B670011000003",
+  "Name": "De-laid",
+  "Version": "1.0",
+  "Description": "Tweaked BIAS Blueline with delay, very ambient. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.219704,
+        0.914449,
+        0.376796,
+        0.964789,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.051056,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0,
+        0.301028,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.764158,
+        0.615569,
+        0.202391,
+        0.373944,
+        0.266473,
+        0.618767
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.802084,
+        0.852527
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

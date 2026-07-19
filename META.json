@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "525AC6561FC47B0013000002",
+  "Name": "META",
+  "Version": "1.0",
+  "Description": "LEAD900",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.245281,
+        0.376371,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.369931,
+        0.467882,
+        0.172368,
+        0.634413,
+        0
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.766003,
+        0.924296,
+        0.929578,
+        0.97466,
+        0.629959,
+        0.875
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.799134,
+        0.981239,
+        0.880282,
+        1,
+        0.285013,
+        0.578064
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.179397,
+        0.5,
+        0.225214,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.886364,
+        0.637661,
+        0.5671,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.277264,
+        0.742247,
+        0.880776,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

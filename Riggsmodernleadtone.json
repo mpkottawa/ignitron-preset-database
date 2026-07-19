@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526EC3F6A59D8C000F000000",
+  "Name": "Riggs modern lead tone",
+  "Version": "1.0",
+  "Description": "A modern buttery liquid/crystal like lead tone. Great sounding lead tone with neck or bridge.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.68286,
+        1,
+        0.63348,
+        0.820423,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.073944
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.609274,
+        0.485677,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.18662,
+        0.630666,
+        0.717211,
+        1,
+        0.5,
+        0.584412
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.161467,
+        0.106746,
+        0.744258,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.398308,
+        0.588112,
+        0.566319,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

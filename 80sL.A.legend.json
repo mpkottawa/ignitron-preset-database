@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51DEA1B2C36E720018000000",
+  "Name": "80's L.A. legend",
+  "Version": "1.0",
+  "Description": "Inspired by George Lynch's play.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.483837,
+        0.496734,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.032483,
+        0.486101
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.543057,
+        0.504296,
+        0.211139,
+        0.653652,
+        0.874333,
+        0.825043,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.341021,
+        0.557143,
+        0.530953,
+        0.683036,
+        0.486607
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.142645,
+        0.058333,
+        0.054999,
+        0.492819
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.004166,
+        0.077725,
+        0.055343,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.220155,
+        0.493503,
+        0.501964,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

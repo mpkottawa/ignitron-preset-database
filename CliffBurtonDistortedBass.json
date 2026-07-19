@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C0B13C79FB7C001F000002",
+  "Name": "Cliff Burton Distorted Bass",
+  "Version": "1.0",
+  "Description": "Metallica's best Bass players Distorted big muff Effect for For Whom The Bell Tolls and Orion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.126996,
+        1,
+        0.817948,
+        0.797788
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.818818,
+        0.460688
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.313564,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "SuperBassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.657755,
+        1,
+        0.716452,
+        0.53486,
+        1
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.820215,
+        0.499959,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59CC4901F11CE80065FFD224",
+  "Name": "HVY SCOOP",
+  "Version": "1.0",
+  "Description": "Attack EQ, no mids",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.267576,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.497927,
+        0.872402
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.289438,
+        0.517638,
+        0.502675,
+        0.480769,
+        0.850787,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.502197,
+        0.503381,
+        0.483776
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.630435,
+        0.097826,
+        0.61413,
+        0.684783,
+        0.358696
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.45519,
+        0.593801,
+        0.181653,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.09201,
+        0.245368,
+        0.054688,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59662F78B03317015DFE57D7",
+  "Name": "B tuning",
+  "Version": "1.0",
+  "Description": "B tuning ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.831016,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.357177,
+        0.570377,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.620833,
+        0.85,
+        0.39524,
+        0.694277,
+        0.650056,
+        0.758216,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.480467,
+        0.5,
+        0.833795,
+        0.53688,
+        0.228562,
+        0.4889,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.4375,
+        0.5,
+        0.441964,
+        0.535714,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.564967,
+        0.602724
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.250119,
+        0.474349,
+        0.596484,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

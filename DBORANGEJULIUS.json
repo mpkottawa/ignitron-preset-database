@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C9593CB2CAAB0012000000",
+  "Name": "DB ORANGE JULIUS",
+  "Version": "1.0",
+  "Description": "Killer cleans from a monster amp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.324919,
+        0.67415,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.409889,
+        0.551289,
+        0.155859,
+        0.350977
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.595508,
+        0.602905,
+        0.500612,
+        0.618555,
+        0.248365,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.166016,
+        0.633424,
+        0.375977,
+        0.644531,
+        0.380072,
+        0.662109,
+        0.842773
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": true,
+      "Parameters": [
+        0.035898,
+        0.6,
+        0.35344,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.308776,
+        0.334636,
+        0.607812,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

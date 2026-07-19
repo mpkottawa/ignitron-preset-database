@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C698DFDC8F60009000002",
+  "Name": "CJ Crow-hunter Blues",
+  "Version": "1.0",
+  "Description": "Clean blues-sound on a RB101",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.360135,
+        0.638944,
+        0.638426,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.302344,
+        0.335547,
+        0.338281,
+        0
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.581105,
+        0.468045,
+        0.6,
+        0.79938,
+        0.624607,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.662165,
+        0.845423
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.515552,
+        0.448609,
+        0.238743,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5530CB738A9EE1001B000000",
+  "Name": "Dreamy Ambient Chords NW",
+  "Version": "1.0",
+  "Description": "Dreamy ambience with a ghostlike echo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.327873,
+        0.5,
+        0.594727,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolator",
+      "IsOn": false,
+      "Parameters": [
+        0.625391,
+        0.34043,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.49604,
+        0.761328,
+        0.45,
+        0.05,
+        0.846484,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.231016,
+        0.6,
+        0.375381,
+        0.552558,
+        1
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": true,
+      "Parameters": [
+        0.478906,
+        0.326962,
+        0.98248,
+        0.333227,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.456615,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

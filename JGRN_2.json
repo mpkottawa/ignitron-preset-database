@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "518BBB82A2113F0014000002",
+  "Name": "JG R N",
+  "Version": "1.0",
+  "Description": "Just Amp Drive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.524631,
+        0,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.614909,
+        0.133049,
+        0.642096,
+        0.509027,
+        0.62954,
+        0.371819,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.514069,
+        0.660389,
+        0.744372,
+        0.526462,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.103125,
+        0.041016,
+        0.476953,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.067304,
+        0.23177,
+        0.166296,
+        0.754742,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

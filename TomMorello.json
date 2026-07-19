@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5998D31BDE09F6022C8A838A",
+  "Name": "Tom Morello",
+  "Version": "1.0",
+  "Description": "a recreation of Tom Morello (of Rage Against The Machine)'s pedalboard (post-2000: before then, he had an Ibanez DFL flanger in place of the Phase 90)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        0.3
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.390154,
+        0.381416,
+        0.395128,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.65,
+        0.45,
+        0,
+        0.460637,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

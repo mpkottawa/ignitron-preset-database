@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E13462C7C603200164565EE",
+  "Name": "Plexiglass OD mid boost",
+  "Version": "1.0",
+  "Description": "Mid boosted tone perfect for instrumentals",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.292949,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.690677
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.571276,
+        0.75394,
+        0.897075,
+        0.731554,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.40098,
+        0.509375
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.318002,
+        0.530302,
+        0.814606,
+        0.650285,
+        0.651066,
+        0.957031
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.692814,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

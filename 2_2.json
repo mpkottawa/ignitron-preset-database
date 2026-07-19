@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C260F6CABF88F0014085B4E",
+  "Name": "清音2",
+  "Version": "1.0",
+  "Description": "Xcw",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.186458,
+        0.491024,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.827475,
+        0.483087
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.495939,
+        0.501521,
+        0.833333,
+        0
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.063404,
+        0.112475,
+        0.439882,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.344974,
+        0.732781,
+        0.883929,
+        0.639031,
+        0.652354
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.222449,
+        0.307334,
+        0.528777,
+        0.373605
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.860513,
+        0.348785,
+        0.50072,
+        0.463657,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54CD159EE45B88001400000E",
+  "Name": "Fat chunky hi gain 800",
+  "Version": "1.0",
+  "Description": "Loads do fun to play... Marshall crunch with a touch of smooth fuzz ... Hope you enjoye it also...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.305048,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.381402,
+        0.441959
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.4922,
+        1,
+        1,
+        0.417364,
+        0.517969,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.493022,
+        0.623086,
+        0.540816,
+        0.569515,
+        0.458545
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.052918,
+        0.310588,
+        0.183377,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.222032,
+        0.085615,
+        0.292371,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.008734,
+        0.728201,
+        0.222175,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

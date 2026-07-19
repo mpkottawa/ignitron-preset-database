@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E87B33AE5ABD0011000000",
+  "Name": "VH Eruption",
+  "Version": "1.0",
+  "Description": "Back up",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.300486,
+        0.297799,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.700586,
+        0.697266,
+        0.699219,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.702346,
+        0.457422,
+        0.499219,
+        0.538867,
+        0.600391,
+        0.504258,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.631064,
+        0.428571,
+        0.537013,
+        0.576543,
+        0.504789
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.19641,
+        0.157403,
+        0.174023,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.294532,
+        0.501953,
+        0.201663,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

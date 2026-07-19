@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54A4EBF03FACEE0010000002",
+  "Name": "The Djentlemans Tone I",
+  "Version": "1.0",
+  "Description": "Bright, Tight, Tonal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.699121,
+        0.830552,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.19885,
+        0.152932,
+        0.867399,
+        0.832384,
+        0.852844
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.569658,
+        0.589583,
+        0.432615,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.495904,
+        0.599702,
+        0
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.617347,
+        0.416036,
+        0.078125,
+        0.700519,
+        0.506791,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.0867,
+        0.055653,
+        0.337857,
+        0.81707
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.484694,
+        0.403061,
+        0.629287,
+        0.560913,
+        0.530457
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

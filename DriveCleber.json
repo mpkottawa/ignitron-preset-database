@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "555BAD53B266100015000007",
+  "Name": "Drive Cleber",
+  "Version": "1.0",
+  "Description": "cleber drive base",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.064681,
+        0.3507,
+        0.6
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.454808,
+        0.848617,
+        0.6,
+        0.144175,
+        0.288357,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.529121,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.260198,
+        0.377638,
+        0.617895,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.542857,
+        0.385715,
+        0.542857,
+        0.435364
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.156732,
+        0.03716,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

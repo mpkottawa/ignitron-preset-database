@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52269C2A2A58F6001A000002",
+  "Name": "Irish Band Power",
+  "Version": "1.0",
+  "Description": "It is used in U2 song All I want is you second part",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.2,
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.378643,
+        0.48,
+        0.174592,
+        0.744176
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.299107,
+        0.357143,
+        0.271429,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.822649,
+        0.522775,
+        0.624323,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.720305,
+        0.338516,
+        0.855379,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.721911,
+        0.490311
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.188798,
+        0.64156,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

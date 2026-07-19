@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A75386B5A2480001308AEE2",
+  "Name": "Peavey EVH",
+  "Version": "1.0",
+  "Description": "Pat Brown Rythm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.610693,
+        0.431757,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.476199,
+        0.201844
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.675,
+        0.63125,
+        0.658228,
+        0.645866,
+        0.846332,
+        0.681908,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.483979,
+        0.535232,
+        0.408211,
+        0.560348,
+        0.314714,
+        0.396226,
+        0.642041
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.766151,
+        0.655662,
+        0.49972,
+        0.56875,
+        0,
+        1,
+        0.4757
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.546706,
+        0.373663,
+        0.355748,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.336716,
+        0.35625,
+        0.15625,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5713D13D5D96120E0025D6F5",
+  "Name": "AC30 Tube Room",
+  "Version": "1.0",
+  "Description": "For Strat, crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.105528,
+        0.388806,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.34584,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.853514,
+        0.9125,
+        0.226819,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.361719,
+        0.571875,
+        0.554297,
+        0,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.701815,
+        0.535714,
+        0.526786,
+        0.65625,
+        0.85567
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.518545
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.1035,
+        0.5,
+        1,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

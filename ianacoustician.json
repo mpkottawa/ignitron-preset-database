@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57A9C111E17B510E00DD1311",
+  "Name": "ian acoustician",
+  "Version": "1.0",
+  "Description": "Ian acoustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.231224,
+        0.394459,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.44423,
+        0.487571,
+        0.571513,
+        0.663415,
+        0.571875,
+        0.656883,
+        0.607414
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.103125,
+        0.161547,
+        0.497582,
+        0.740234
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.499685,
+        0.47703,
+        0.628966,
+        0.626214,
+        0.413122,
+        0.001
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.08112,
+        0.208504,
+        0.833984,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222849,
+        0.675445,
+        0.493769,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

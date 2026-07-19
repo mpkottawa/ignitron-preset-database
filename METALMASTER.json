@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58A9C62DBE59410010B1CDDD",
+  "Name": "METAL MASTER",
+  "Version": "1.0",
+  "Description": "Classic thrashmetal tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.540755,
+        0.505096,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.831734,
+        0.478138,
+        0.474498,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.557385,
+        0.491359,
+        0.662632,
+        0.508008,
+        0.676112,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.913265,
+        0.365482,
+        0.687636,
+        0.83285,
+        0.455995
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.977008,
+        0.461633,
+        0.604091,
+        0.458687
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.510023,
+        0.752916,
+        0.398045
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

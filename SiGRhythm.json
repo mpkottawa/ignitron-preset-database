@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53EC14FC333EE50014000002",
+  "Name": "SiG Rhythm",
+  "Version": "1.0",
+  "Description": "Plz check out ”SiG TRIREC” on BIAS !",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.297938,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.577995,
+        0.490951
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.368182,
+        0.613402,
+        0.858201,
+        0.531817,
+        0.546298
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.641044,
+        0.17793
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.301347,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.4,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.399487,
+        0.403703,
+        0.20158,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

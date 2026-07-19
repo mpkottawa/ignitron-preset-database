@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51DA4D6AF0763D0017000002",
+  "Name": "Eve Delay",
+  "Version": "1.0",
+  "Description": "Blues-y Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.417679,
+        0.531587,
+        0.606644,
+        1
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": false,
+      "Parameters": [
+        0.25,
+        0.2,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.721522,
+        0.679236,
+        0.364865,
+        0.382361,
+        0.704422,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.494378,
+        0.550682,
+        0.163849,
+        0.34,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.634641,
+        0.758059,
+        0.731938,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.701815,
+        0.535714,
+        0.526786,
+        0.65625,
+        0.402231
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

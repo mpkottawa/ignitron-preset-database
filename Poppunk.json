@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "580EA0459F34FD000FA88729",
+  "Name": "Pop punk",
+  "Version": "1.0",
+  "Description": "Tight/OD driven rhythm marshall tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.687661,
+        0.5,
+        0.722662,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.621973,
+        0.257143,
+        0.385714,
+        0.573512,
+        0.486607
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.426317,
+        0.711715,
+        0.479994,
+        0.7,
+        0.79375,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.449028,
+        0.804346,
+        0.684596,
+        0.513339,
+        0.746728,
+        0.400318,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.527947,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.5,
+        0.283664,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

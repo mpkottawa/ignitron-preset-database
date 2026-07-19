@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D5F7516A38C90009000002",
+  "Name": "Ola Crockett Lead",
+  "Version": "1.0",
+  "Description": "Lead preset used for Ola's Miami Vice video",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.214736,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.87683,
+        0.912827,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.400781,
+        0.600059,
+        0.810547,
+        0.70438,
+        0.376457,
+        0.493565,
+        0.446383,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.602041,
+        0.459184,
+        0.443878,
+        0.734694,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.524861,
+        0.350039,
+        0.101471,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.738671,
+        0.382976,
+        0.396875,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.214026,
+        1,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

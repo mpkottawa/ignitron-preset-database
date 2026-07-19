@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CD88BFEDA8EB70014BCD7D4",
+  "Name": "Ridi rit",
+  "Version": "1.0",
+  "Description": "SuperMe ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.264544,
+        0.674913
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.276725,
+        0.449411,
+        0.564678,
+        0.05,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.109589,
+        0.146862,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.352301,
+        0.807773,
+        0.877775,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.405347,
+        0.381667,
+        0.745936,
+        0.725077,
+        0.55625,
+        0.522715,
+        0.863052
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.924243,
+        0.378165
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.488054,
+        0.23237,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

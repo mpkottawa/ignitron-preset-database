@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "522382E70D9BD8000E000000",
+  "Name": "Black Slapback NW",
+  "Version": "1.0",
+  "Description": "Great for singlecoils, add the phaser for some outworldly fun",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.272461,
+        0.361977
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.716599,
+        0.63,
+        0.6,
+        0.699609,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.028849,
+        0.245616,
+        0.504247,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.55233,
+        0.879464,
+        0.84375,
+        0.598215,
+        0.540179
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

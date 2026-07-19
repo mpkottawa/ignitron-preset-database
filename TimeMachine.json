@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53731124FA6AC00014000000",
+  "Name": "Time Machine",
+  "Version": "1.0",
+  "Description": "Plexi with lots of sustain and delay....",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.479768,
+        0.48,
+        0.488028,
+        0.836524
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.6,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.16618,
+        0.219393,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.522898,
+        0.484433,
+        0.503156,
+        0.424802,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.495935,
+        0.50473,
+        0.488681,
+        0.63,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.493527,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

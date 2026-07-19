@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56B63C6D06AE630E00802931",
+  "Name": "Don't put me out",
+  "Version": "1.0",
+  "Description": "Michael Williams Band",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.455021,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.530614,
+        0.915612,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.299479,
+        0.861269,
+        0.6,
+        0.6,
+        0.484813
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.124221,
+        0.0531,
+        0.428776,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.409337,
+        0.355888,
+        0.273634,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

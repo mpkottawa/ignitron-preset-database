@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E19BAE32F1EF000E000000",
+  "Name": "Marc Talk",
+  "Version": "1.0",
+  "Description": "Vocal preamp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.096846
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.312734,
+        0.494074,
+        0.48942,
+        0.435759,
+        0.463729
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.234765,
+        0.051264,
+        0.192754,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.110913,
+        0.131589,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.785024,
+        0.652731
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.084156,
+        0.956401,
+        0,
+        0.3
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.262855,
+        0.112741,
+        0.345117,
+        0.625712
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

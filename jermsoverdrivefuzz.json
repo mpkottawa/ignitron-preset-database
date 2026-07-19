@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C6F9462679DA400149737BC",
+  "Name": "jerms overdrive/fuzz",
+  "Version": "1.0",
+  "Description": "ts-9 plus fuzz face",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.920304,
+        0.731149,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.786088,
+        1
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.83989,
+        0.584343,
+        0.82199,
+        0.554669,
+        0.562827
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.494412,
+        0.847514,
+        0.512713,
+        0.306601,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.351557,
+        0.688129,
+        0.852587,
+        0.393116,
+        0.791765,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

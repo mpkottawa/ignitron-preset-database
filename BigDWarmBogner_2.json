@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5223885B0D9BD8001B000002",
+  "Name": "Big D Warm Bogner",
+  "Version": "1.0",
+  "Description": "NIce Smooth Crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.598633,
+        0.723826,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.7,
+        0.654768,
+        0.396875,
+        0.621094,
+        0.602344,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.633417,
+        0.578733,
+        0.516924,
+        0.349554,
+        0.35491
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.169565,
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.046792,
+        0.136048,
+        0.362859,
+        0.4,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

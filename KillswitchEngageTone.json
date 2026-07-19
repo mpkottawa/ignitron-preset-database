@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52EDC9404939C10010000002",
+  "Name": "Killswitch Engage Tone",
+  "Version": "1.0",
+  "Description": "Really good if you want a Killswitch kind of tone that is what this patch is tailored to but this patch is all around metal. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.503752,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.670697,
+        0,
+        0.711066,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.597791,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.6,
+        1,
+        0.802083,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.614195,
+        0.487797,
+        0.811175,
+        0.425177,
+        0.765177
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.75,
+        0.535569
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

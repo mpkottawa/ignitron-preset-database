@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53345F3CAB8E01000B000000",
+  "Name": "i want you",
+  "Version": "1.0",
+  "Description": "Pipo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.376933,
+        0.442071,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.727273,
+        1,
+        0.777273,
+        0.486364,
+        0.372727
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.792783,
+        0.61131
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": false,
+      "Parameters": [
+        0.911243,
+        1,
+        1,
+        1,
+        0.395968,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.680631,
+        0.340097,
+        0.032583,
+        0.50419,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.277264,
+        0.742247,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.161291
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

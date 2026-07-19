@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59CC494EF11CE80065FFD226",
+  "Name": "HVY SCOOP LEAD REVERB",
+  "Version": "1.0",
+  "Description": "Reverberation lead sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.625899,
+        0.049392,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.97621
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.419367,
+        0.517638,
+        0.502675,
+        0.480769,
+        0.850787,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.502197,
+        0.503381,
+        0.483776
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.51087,
+        0.244565,
+        0.842391,
+        0.913044,
+        0.358696
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.811661,
+        0.857262,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.596286,
+        0.759176,
+        0.262522,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

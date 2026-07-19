@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "599607430D710501B3E79DA5",
+  "Name": "IRL rig",
+  "Version": "1.0",
+  "Description": "a close recreation of my current analog guitar rig. grimy & chimy, a lovely vehicle for syrupy-sweet psychedlia",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.518868,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.690952,
+        1
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.334635,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.136532,
+        0.301939,
+        0,
+        0.624337,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.65,
+        0.45,
+        0,
+        0.460637,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

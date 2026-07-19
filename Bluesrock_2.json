@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A40FF56CAEE7A0013544793",
+  "Name": "Blues rock",
+  "Version": "1.0",
+  "Description": "Basic blues & rock set up",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.13654,
+        0.65407,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.258325,
+        0.835938,
+        0.865234,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.570905,
+        0.534656,
+        0.936979
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.66947,
+        0.675188,
+        0.413688,
+        0.737998,
+        0.780668
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.517428,
+        0.48539,
+        0.552923,
+        0.526543,
+        0.577596
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.064022,
+        0.140047,
+        0.584267,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.105859,
+        0.211005,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

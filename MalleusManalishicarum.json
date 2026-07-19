@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "545A5FECD4E6960015000002",
+  "Name": "Malleus Manalishicarum",
+  "Version": "1.0",
+  "Description": "Judas Priest Green Manalishi minus one full order of magnitude of reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.716568,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.58442,
+        0.811442,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.851379,
+        0.630774,
+        0.525922,
+        0.725573,
+        0.7769,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.30131,
+        0.489285,
+        0.285714,
+        0.180316,
+        0.535501
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.054688,
+        0.046875,
+        0.098012,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.319848,
+        0,
+        0.255208,
+        0.7
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.654146,
+        0.70689,
+        0.651714,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57A04169682C780E00BA3A96",
+  "Name": "fender clea",
+  "Version": "1.0",
+  "Description": "Tâm key",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.841058,
+        0.524213
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.468135,
+        0.773599,
+        0.464635,
+        0.529472,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.454575,
+        0.459183,
+        0.540817,
+        0.28624,
+        0.665405
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.269497,
+        0.326128,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.366427,
+        0.320664,
+        0.59356,
+        0.614813,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.774247,
+        0.446104,
+        0.401178,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

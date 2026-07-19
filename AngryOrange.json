@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5210D1B40D27160018000000",
+  "Name": "Angry Orange",
+  "Version": "1.0",
+  "Description": "Orange Says: IN YOUR FACE!!!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.408,
+        0.453857,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.659154,
+        1,
+        0.291822,
+        0.927817,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0,
+        0.132467,
+        0.690179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.035211,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.166908,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.143532,
+        0.140493,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

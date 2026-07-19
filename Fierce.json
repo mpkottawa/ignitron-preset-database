@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "559D7177DF707C0F00541FAF",
+  "Name": "Fierce",
+  "Version": "1.0",
+  "Description": "Gravy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.265625,
+        0.267707,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.570999,
+        0.603792,
+        0.670943,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.580825,
+        0.63812,
+        0.298611,
+        0.699459,
+        0.534779,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.63083,
+        0.442091,
+        0.375181,
+        0.72165,
+        0.54797
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.227203,
+        0.303516,
+        0.274609,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.064022,
+        0.215168,
+        0.691797,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

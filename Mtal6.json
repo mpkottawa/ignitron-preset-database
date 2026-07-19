@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E4803025F7F290016CBD3B1",
+  "Name": "Métal 6",
+  "Version": "1.0",
+  "Description": "Modern metal ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.395487,
+        0.461083,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.677836,
+        0.48328,
+        0.48812,
+        0.644951,
+        0.962738,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0,
+        0.6,
+        0.2,
+        0.7,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.28923,
+        0.5,
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.122396,
+        0.312497,
+        0.366801,
+        0.033567,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.246394,
+        0.199219,
+        0.640974,
+        0.508171
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

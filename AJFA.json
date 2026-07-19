@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5574C3C8EBF62F0019000004",
+  "Name": "AJFA",
+  "Version": "1.0",
+  "Description": "AJFA Rom",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.204369,
+        0.409374,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.561516,
+        0.612111,
+        0.721236
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.760157,
+        0.625956,
+        0.692197,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.754297,
+        0.23888,
+        0.796942,
+        0.863125,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.535611,
+        0.408117,
+        0.562014,
+        0.481088,
+        0.60706
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.202694,
+        0.328695,
+        0.399671,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.944383,
+        0.911033
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

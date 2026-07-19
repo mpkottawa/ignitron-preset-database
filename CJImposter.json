@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FB22A0371C800011D2E127",
+  "Name": "CJ Imposter",
+  "Version": "1.0",
+  "Description": "Hard rock ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.602378,
+        0.678508,
+        0.330599,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.6,
+        0.748877,
+        0.847191,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.538941,
+        0.327167,
+        0.362245,
+        0.503188,
+        0.463648
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.683478,
+        0.472516,
+        0.665914,
+        0.380096,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.429831,
+        0.647698,
+        0.165286,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

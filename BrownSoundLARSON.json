@@ -1,0 +1,83 @@
+{
+    "PresetNumber": 127,
+    "UUID": "d8d20a44-2550-47bc-98b4-168031836826",
+    "Name": "Brown Sound \u2014 LARSON",
+    "Version": "0.7",
+    "Description": "Brown Soundish.. MXR would have been better but used what I had.  Classic  plexi",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.0394,
+                0.0134
+            ]
+        },
+        {
+            "Name": "BlueComp",
+            "IsOn": false,
+            "Parameters": [
+                0.4327,
+                0.5613,
+                0.1931,
+                0.416
+            ]
+        },
+        {
+            "Name": "SABdriver",
+            "IsOn": true,
+            "Parameters": [
+                0.4,
+                0.45,
+                0.8,
+                0
+            ]
+        },
+        {
+            "Name": "Plexi",
+            "IsOn": true,
+            "Parameters": [
+                0.8984,
+                1,
+                0.8037,
+                0.4749,
+                0.5562
+            ]
+        },
+        {
+            "Name": "Phaser",
+            "IsOn": false,
+            "Parameters": [
+                0.0088,
+                0.043
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.2941,
+                0.3943,
+                0.7108,
+                0.6,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.3357,
+                0.6438,
+                0.5208,
+                0.2813,
+                0.4695,
+                0.4555,
+                0.6
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

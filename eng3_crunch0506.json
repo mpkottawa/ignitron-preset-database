@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CCFD90062209000147B497B",
+  "Name": "eng3_crunch 0506",
+  "Version": "1.0",
+  "Description": "eng3 0506",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.534813,
+        0.55622,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.314745,
+        0.768624,
+        0.856297
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.462254,
+        0.6,
+        0.568143,
+        0.7,
+        0.7,
+        0.825808,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.42417,
+        0.279523,
+        0.417584,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.535355,
+        0.482042,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

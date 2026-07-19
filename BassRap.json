@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55B8079975B8C60F00C2FA16",
+  "Name": "Bass Rap",
+  "Version": "1.0",
+  "Description": "A distorted bass for rock and rap players",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.82531,
+        0.591112
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.471915,
+        0.349052,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.779898,
+        0.823156,
+        0.708652,
+        0.52799,
+        0.675092
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.42425,
+        0.510346,
+        0.494167
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.842474,
+        0.761158,
+        0.417469,
+        0.54401,
+        0.309634,
+        0.629904,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.334468,
+        0.628906,
+        0.329197,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

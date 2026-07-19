@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53AC6B904B6D7D0017000000",
+  "Name": "My overdrive 1",
+  "Version": "1.0",
+  "Description": "Rock overdrive albert",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.791374,
+        0.925137,
+        0.710976,
+        0.187768,
+        0.591966,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.29302,
+        0.282811,
+        0.6,
+        0.706394,
+        1
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.685862,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.142234,
+        0.5,
+        0.365934,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": false,
+      "Parameters": [
+        0.907106,
+        0.471803,
+        0.368593,
+        0.338751,
+        0
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.404579,
+        0,
+        0.426357,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.276558,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A17B190D051C300E5EBCD20",
+  "Name": "SS Attack",
+  "Version": "1.0",
+  "Description": "For Man Turing Tide",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.65
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.271192,
+        0.521713,
+        0.715774,
+        0.53886,
+        0.917098
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.206012,
+        0.510516,
+        0.973557,
+        0.63,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.455651,
+        0.36464,
+        0.873075
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.558031,
+        0.061708,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.610981,
+        0.1378,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.531629,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

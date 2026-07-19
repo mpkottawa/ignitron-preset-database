@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FB0FC1343814000F000002",
+  "Name": "Acoust + Echo",
+  "Version": "1.0",
+  "Description": "Acoust + Echo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.176029,
+        0.012924,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.375914,
+        0.474207,
+        0.363356,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.153788,
+        0.379554,
+        0.259911,
+        0.544944,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.418732,
+        0.480682,
+        0.500083,
+        0.3
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.27132,
+        0.156383,
+        0.208812,
+        0
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.760417,
+        0.491978,
+        0.482143,
+        0.468239,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

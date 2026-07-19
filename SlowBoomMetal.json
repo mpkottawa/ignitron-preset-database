@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E28CE4727D3660016E06607",
+  "Name": "Slow Boom Metal",
+  "Version": "1.0",
+  "Description": "More sludge doom death n roll",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.60661,
+        0.613876,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.636336,
+        0.464457,
+        0.249971,
+        0.473788,
+        0.554213
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.780067,
+        0.516458,
+        0,
+        0.621759,
+        0.114403,
+        0.643767
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.74253,
+        0.369077
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.528271,
+        0.277361,
+        0.326225,
+        0.507294,
+        0.844551
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.770712,
+        0.779679,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.106914,
+        0.220911,
+        0.196521,
+        0.195876,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

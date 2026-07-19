@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "523BFB37685C1E0016000000",
+  "Name": "eBow",
+  "Version": "1.0",
+  "Description": "naytmayer",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.302083,
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0.402295
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.360417,
+        0.566231,
+        0.232422
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.556141,
+        0.498066,
+        0.634952,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0,
+        0,
+        0.710607,
+        0.823485
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.505049,
+        0.345651,
+        0,
+        0.445554,
+        0
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.5,
+        0.5,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

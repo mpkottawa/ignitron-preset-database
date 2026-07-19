@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54794DF962892D0013000009",
+  "Name": "Funkeyed",
+  "Version": "1.0",
+  "Description": "Funked",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.617373,
+        0.606361,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.393665,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.61132,
+        0.402117,
+        0.56875,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.511688,
+        0.541126,
+        0.5,
+        0.413636,
+        0.545455
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.540625,
+        0.957702,
+        0.773716,
+        0.770045,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.257364,
+        0.172949,
+        0.43786,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.087033,
+        0.566549,
+        0.289469,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

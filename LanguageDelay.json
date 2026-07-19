@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5554FCA90A6F090011000006",
+  "Name": "Language Delay",
+  "Version": "1.0",
+  "Description": "Trying to replicate Robby Baca's delay used during The Contortionists epic song Language",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.192793,
+        0.286334
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.288481,
+        0.576196,
+        0.228677,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.609748,
+        0.120783,
+        0.283202,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "MiniVibe",
+      "IsOn": true,
+      "Parameters": [
+        0.112693,
+        0.628948,
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.401846,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.861986,
+        0.73682,
+        0.721301,
+        0.778039,
+        0.409354
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

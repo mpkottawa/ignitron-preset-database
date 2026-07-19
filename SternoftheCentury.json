@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DE5B631FB5E60009000000",
+  "Name": "Stern of the Century",
+  "Version": "1.0",
+  "Description": "An obvious nod to Mike Stern's setup using the effects available on Jam Up XT Free.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.703554,
+        0.695852,
+        0.497963,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.660863,
+        0.504464,
+        0.506995,
+        0.460268,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.501375,
+        0.803599,
+        0.702321,
+        0.300486,
+        0.69948,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.548475,
+        0.299609,
+        0.493945,
+        0.600479
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.200651,
+        0.101888,
+        0.301172,
+        0.510082,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.24668,
+        0.598809,
+        0.204889,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

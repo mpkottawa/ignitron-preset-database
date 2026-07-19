@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5967636EEF4C4E0010CBC6A0",
+  "Name": "Wash limpia",
+  "Version": "1.0",
+  "Description": "Washburn",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.127188,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.335645,
+        0.801186,
+        0.645078
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.639071,
+        0.604229,
+        0.408695,
+        0.918575,
+        0.775267
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.597723,
+        0.2,
+        0.7875,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.203834,
+        0.248342,
+        0.671287,
+        0.611144,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.645803,
+        0.530164,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.663042,
+        0.883398,
+        0.32065,
+        0.430859,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53983EDED30C6B0016000002",
+  "Name": "Hoo - Lead 800",
+  "Version": "1.0",
+  "Description": "Alternative",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.410002,
+        0.857775,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.643641,
+        0.712214,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.492744,
+        0.615563,
+        0.4,
+        0.905659
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.831902,
+        0,
+        0.4,
+        0.816197,
+        0.38779,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.028169,
+        0.33239,
+        0.751456,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.799697,
+        0.733792,
+        0.328454,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.212412,
+        0.263625,
+        0.792254,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

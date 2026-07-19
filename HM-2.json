@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DF19B0A6C462100168A64F5",
+  "Name": "HM-2",
+  "Version": "1.0",
+  "Description": "Most authentic sounding Swed Death sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.498854,
+        0.292591,
+        0.707158,
+        0.70773,
+        0.5,
+        0.350242,
+        0.251164
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0.33223,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.70977,
+        0.485668,
+        0.55875,
+        0.757971,
+        0.500322,
+        0.629178,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.699643,
+        0.703132,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.16,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

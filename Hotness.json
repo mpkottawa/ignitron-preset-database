@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "580E6198C208D1000F986E95",
+  "Name": "Hotness",
+  "Version": "1.0",
+  "Description": "Metal/djent",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.380087
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.729531,
+        0.541523,
+        0.541522,
+        0.728373,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.507409,
+        0.6,
+        0.611477,
+        0.485586,
+        0.321792,
+        0.361542
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.6,
+        0.3,
+        0.7,
+        0.760099,
+        0.62294,
+        0.849095
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.5,
+        0.718985,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

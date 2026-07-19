@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540E3CB921D6050011000006",
+  "Name": "Polyphia Lead",
+  "Version": "1.0",
+  "Description": "Replace Treadplate with Polyphia amp in BIAS, tweak to your gear.  If you don't have BIAS, almost max the treble and add a lot of mids",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.695979,
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.841121
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.828227,
+        0.005526,
+        0.4
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.2,
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.168157,
+        0.07001,
+        0.277038,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0,
+        0.59375,
+        0.839286,
+        0.262755
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

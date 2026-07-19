@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BCFDE93FCB22000F000000",
+  "Name": "warehouse blues",
+  "Version": "1.0",
+  "Description": "chamber reverb with Roland echo for a straight echo with quick decay and few reflections",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.822633
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.4625,
+        0.803222,
+        0.743316,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.265397,
+        0.636606,
+        0.934361,
+        0.619842
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.422917,
+        0.7,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.271956,
+        0.257386,
+        0.609013,
+        0.23515,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.070974,
+        0.142611,
+        0.452923,
+        0.63,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.352969,
+        0.795203,
+        0.167598,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

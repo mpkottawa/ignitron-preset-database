@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54327B2A5C5AED000D000000",
+  "Name": "Ambient Drive",
+  "Version": "1.0",
+  "Description": "Inspired by the guitar riff on The Corrs' Forgiven, Not Forgotten.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.968781,
+        0.596354,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.244792,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.663854,
+        0.875,
+        0.508854,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.461357,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.408266,
+        0.531937,
+        0.707526,
+        0.298511
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.134563,
+        0.6,
+        0.793416,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.352795,
+        0.339383,
+        0.73602,
+        0.616081,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

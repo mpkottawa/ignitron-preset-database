@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539879D4E44C200015000000",
+  "Name": "CLEAN + BIAS 76 CLEAN",
+  "Version": "1.0",
+  "Description": "Ampli ORANGE Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.499761,
+        0.789875,
+        0.738949,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.368098,
+        0.646628
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.531116,
+        0.383106,
+        0.274583,
+        0.400021,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.14608,
+        0.866071,
+        0.548741,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": true,
+      "Parameters": [
+        0.246483,
+        0.423797,
+        0.205517,
+        0.68884,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A1C903A5A88A100136DBADC",
+  "Name": "Plexi Metal",
+  "Version": "1.0",
+  "Description": "Metal solo and riffs ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.318663,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.825191,
+        0.83125,
+        0.704642,
+        0.540943
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.9125,
+        0.241999,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.853232,
+        0.6,
+        0.4,
+        0.6,
+        0.85625,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.307465,
+        0.603829,
+        0.588638,
+        0.632963,
+        0.218566
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.132044,
+        0.146875,
+        0.15653,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

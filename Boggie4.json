@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6656A669CF12E686E643DCCC",
+  "Name": "Boggie 4",
+  "Version": "1.0",
+  "Description": "High gain Bomba Ninja Style",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.54712,
+        0.332461,
+        0.568063,
+        0.484293,
+        0.670157
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.470785,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.43468,
+        0.5,
+        0.88885
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.510534,
+        1,
+        1,
+        1,
+        0.761935,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0.989583,
+        0.651886
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.836422,
+        0.676793,
+        1,
+        0.562205,
+        0.346452,
+        0.505508,
+        0.483875
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

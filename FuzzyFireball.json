@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55624EEEDE63AB0013000003",
+  "Name": "Fuzzy Fireball",
+  "Version": "1.0",
+  "Description": "Fuzzy Fireball",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.277344,
+        0.610189
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.080272,
+        0.283391,
+        0.426823
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.490625,
+        0.526302,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.701815,
+        0.535714,
+        0.621174,
+        0.684311,
+        0.532014
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.28968,
+        0.066109,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.236624,
+        0.628906,
+        0.052903,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

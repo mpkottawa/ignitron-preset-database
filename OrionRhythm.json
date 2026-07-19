@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "524A311518ADE1000E000006",
+  "Name": "Orion Rhythm",
+  "Version": "1.0",
+  "Description": "Djent",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.8875,
+        0.381331
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.754213,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.149895,
+        0.935417,
+        0.827077,
+        0,
+        0.011798,
+        0.812423,
+        0.560417
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        1,
+        0.455929,
+        1,
+        0.357508,
+        0.687067,
+        0.363121,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.634766,
+        1,
+        0.379188,
+        0.4
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.9,
+        0.4,
+        0.4,
+        0.5,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

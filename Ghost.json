@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55737152CE53E40044000001",
+  "Name": "Ghost",
+  "Version": "1.0",
+  "Description": "My first attempt to do a Ghost B.C. guitar sound. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.652453,
+        0.642458,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.774203,
+        0.412802,
+        0.483807
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.709375,
+        0.432458,
+        0.720884,
+        0.51874,
+        0.804493,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.550776,
+        0.593519,
+        0.588345,
+        0.468014,
+        0.553618
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.280353,
+        0.146875,
+        0.365971,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

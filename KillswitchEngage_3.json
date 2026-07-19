@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "61598159DD120F001731AF63",
+  "Name": "Killswitch Engage",
+  "Version": "1.0",
+  "Description": "Killswitch Engage",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.134743,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.648461,
+        0.180482,
+        0.618366,
+        0.258732,
+        0.532431,
+        0.823923
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.40625,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.505724,
+        0.70729,
+        0.728567,
+        0.178114,
+        0.627866,
+        0.512902,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.530989,
+        0,
+        0,
+        0.480029,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.162562,
+        1,
+        1,
+        0.833875
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

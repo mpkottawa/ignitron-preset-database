@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E96377AE5ABD000B000000",
+  "Name": "leorythm1",
+  "Version": "1.0",
+  "Description": "for rythm guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.262459,
+        0.155998,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.451131,
+        0.737956,
+        0.63769,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.72461,
+        0.201425,
+        0.858542,
+        0.85647,
+        0.572786,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.598214,
+        0.631696,
+        0.649554,
+        0.598214
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.820158,
+        0.578334
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.058659,
+        0.386851,
+        0.186914,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

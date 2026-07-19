@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FCA87F2DECCA0017000000",
+  "Name": "1B Crunch ENGL",
+  "Version": "1.0",
+  "Description": "Crunch ENGL",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.35
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.75,
+        0.315524
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.374082,
+        0.021484,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.524595,
+        0.434635,
+        0.635281,
+        0.297938,
+        0.756286,
+        0.420928
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.620536,
+        0.401786,
+        0.5,
+        0.696428
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.540179,
+        0.540179,
+        0.5,
+        0.5,
+        0.691964
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.103111,
+        0.710296
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

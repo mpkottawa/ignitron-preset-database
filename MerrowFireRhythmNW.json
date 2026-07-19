@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "520535E8185C9F000D000000",
+  "Name": "Merrow Fire Rhythm NW",
+  "Version": "1.0",
+  "Description": "Warning - this is loud!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.915978,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.833412,
+        0.865614,
+        0.689576,
+        0.683203,
+        0.872851,
+        0.689251
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.793415,
+        0.5,
+        0.5,
+        0.568359,
+        0.5,
+        0.647461,
+        0.514648
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.171613,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.255096,
+        0.146071,
+        0.661523,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.207698,
+        0.326172,
+        0.00695,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

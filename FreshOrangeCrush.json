@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BF96B0B0778B000A000000",
+  "Name": "Fresh Orange Crush",
+  "Version": "1.0",
+  "Description": "1st attempt",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.497513,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.800825,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.799235,
+        0.654829,
+        0.347694,
+        0.802673,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.528928,
+        0.696324,
+        0.646072,
+        0.751163,
+        0.744032,
+        0.736814,
+        0.487364
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.734119,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.15482,
+        0.5,
+        0.761354,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

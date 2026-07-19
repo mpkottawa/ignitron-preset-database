@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AF048653B27530013E0942B",
+  "Name": "Seaside",
+  "Version": "1.0",
+  "Description": "SS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.261001,
+        0.517058,
+        0.690455,
+        0.511597,
+        0.510178
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.900648,
+        0.510914,
+        0.370222,
+        0.606052,
+        0.568294,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.387288,
+        0.805412
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.065667,
+        0.213572,
+        0.351643,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.235226,
+        0.631269,
+        0.717798,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

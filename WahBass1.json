@@ -1,0 +1,92 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52965983D22897000A000000",
+  "Name": "Wah Bass 1",
+  "Version": "1.0",
+  "Description": "Bootsyish Wah Bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.774247,
+        0.416782,
+        0.5
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.694336,
+        0.6,
+        0.4,
+        0.4,
+        0.6,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.660547,
+        0.63418,
+        0.6,
+        0.573633,
+        0.075327,
+        0.351172
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.66,
+        0.4,
+        0.6,
+        0.243223,
+        0.672544,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.66,
+        0.4,
+        0.6,
+        0.501958,
+        0.749031,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

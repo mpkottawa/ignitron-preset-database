@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "529A8D4821D2E3001A000000",
+  "Name": "Funky/Thud",
+  "Version": "1.0",
+  "Description": "Punchy compressed thud",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.490625,
+        0.615225,
+        0.372902,
+        0.644922,
+        0.523438,
+        0.486328
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.777991
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.56,
+        0.490392,
+        0.475558,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.798196,
+        0
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.616016,
+        0,
+        0.388952,
+        0.451563,
+        0.693937,
+        0.691587,
+        0.705469
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.513365,
+        0.510659
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.641291,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

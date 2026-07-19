@@ -1,0 +1,82 @@
+{
+    "PresetNumber": 127,
+    "UUID": "98d39008-31b9-4e1c-ab36-1a2b42eaf6d2",
+    "Name": "Jazz Chorus",
+    "Version": "0.7",
+    "Description": "Bright",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": false,
+            "Parameters": [
+                0.2182,
+                0.0649
+            ]
+        },
+        {
+            "Name": "BlueComp",
+            "IsOn": true,
+            "Parameters": [
+                0.5327,
+                0.6153,
+                0.4,
+                0.6
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": false,
+            "Parameters": [
+                0.767
+            ]
+        },
+        {
+            "Name": "RolandJC120",
+            "IsOn": true,
+            "Parameters": [
+                0.2865,
+                0.9843,
+                0.3525,
+                0.8383,
+                0.65
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": true,
+            "Parameters": [
+                0.6908,
+                0.2247,
+                0.3087,
+                0.4661
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": true,
+            "Parameters": [
+                0.4732,
+                0,
+                0.6586,
+                0.3,
+                0
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.2857,
+                0.4084,
+                0.2895,
+                0.3883,
+                0.5821,
+                0.65,
+                0.2
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

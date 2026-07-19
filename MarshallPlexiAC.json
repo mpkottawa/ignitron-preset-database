@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "50C9716C6FA91A000D000000",
+  "Name": "Marshall Plexi (AC)",
+  "Version": "1.0",
+  "Description": "2C GM",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.398828,
+        0,
+        0.58789,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.410242,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.60875,
+        1,
+        0.558203,
+        0.6,
+        0.674609,
+        0.775391
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.556065,
+        0.483116,
+        0.627922,
+        0.558361,
+        0.104545
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.120782,
+        0.157984,
+        0.576124,
+        0.871548,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.340762,
+        0.480469,
+        0.347317,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

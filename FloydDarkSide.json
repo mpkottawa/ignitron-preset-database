@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54FC5590EBA0A40017000000",
+  "Name": "Floyd Dark Side",
+  "Version": "1.0",
+  "Description": "Good Dark Side of The Moon sound. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.649216,
+        0.438046
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.771095,
+        0.667531,
+        0.412654
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": true,
+      "Parameters": [
+        0.16257,
+        0,
+        0.307465,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.258971,
+        0.190019,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.334749,
+        0.006256,
+        0.143649,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

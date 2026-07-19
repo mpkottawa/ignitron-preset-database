@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B5FB364BE64BC00135CC537",
+  "Name": "Comfortably Numb SOLO 2",
+  "Version": "1.0",
+  "Description": "High-gain modulated Lead tone. Use the bridge pick up and artificial harmonics",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.639286,
+        0.269306,
+        0.5
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.60625,
+        0.599372,
+        0.63125,
+        0.51875,
+        0.6,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.390367,
+        0.944035,
+        0.692265,
+        0.107189,
+        0.641246
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.33125,
+        0.3375,
+        0.673562,
+        0.86584,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.300825,
+        0.626953,
+        0.172171,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

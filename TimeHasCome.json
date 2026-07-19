@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531B72C6CF110D0010000000",
+  "Name": "Time Has Come",
+  "Version": "1.0",
+  "Description": "CLC",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.570378,
+        0.544009,
+        0.837807,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.3,
+        0.6,
+        0.5,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.477342,
+        0.487499,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.627585,
+        0.441169,
+        0.487169,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.058401,
+        0.117559,
+        0.050626,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "4352e1a7-fbb1-404c-b1a4-82c6f8a73b74",
+  "Name": "Soundgarden Black ",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.0987,
+        0.1858,
+        0.0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0.0,
+        0.8524,
+        0.3731
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.1653,
+        0.1498,
+        0.8377
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1.0,
+        0.9691,
+        0.4883,
+        0.4723,
+        0.539
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": false,
+      "Parameters": [
+        0.1996,
+        0.0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.4046,
+        0.5975,
+        0.3712,
+        0.6923,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": true,
+      "Parameters": [
+        0.1737,
+        0.6774,
+        1.0,
+        0.0,
+        0.6023,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

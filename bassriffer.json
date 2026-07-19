@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5309393324CDCC0018000004",
+  "Name": "bass riffer",
+  "Version": "1.0",
+  "Description": "see the name ? well, it is it. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.82631,
+        0.272902,
+        0.601172,
+        1
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.763535,
+        0.320051,
+        0.583817,
+        0.25,
+        0.968951,
+        0.935798
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.413653,
+        0.633333,
+        0.65
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.964583,
+        0.36212,
+        0.922869,
+        0.339583,
+        0.554529,
+        0.785417,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.766667,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

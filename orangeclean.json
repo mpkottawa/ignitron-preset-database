@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526B5EF48A34850012000000",
+  "Name": "orange clean",
+  "Version": "1.0",
+  "Description": "a nice full clean tone. middle pickup setting for best results. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.478522,
+        0.739437,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.47609,
+        0.785083,
+        0.611677,
+        0.23331,
+        0.413201,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.45,
+        0.5,
+        0.845455,
+        0.745455,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.117254,
+        0.5,
+        0.38882,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.25669,
+        0.471306,
+        0.841197,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.684933,
+        0.81162,
+        0.509749,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

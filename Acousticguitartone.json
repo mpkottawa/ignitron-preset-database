@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CE5475552E27E0014801C0B",
+  "Name": "Acoustic guitar tone",
+  "Version": "1.0",
+  "Description": "Acoustic guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.683369
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.897064,
+        0.276214
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.637625
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.724097,
+        0.75409,
+        0.207971,
+        0.068251,
+        0.704759,
+        0.623741,
+        0.753215
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.375569,
+        0.400313,
+        0.167322,
+        0.072629,
+        0.184558,
+        0.005
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.594987,
+        1,
+        0.233491
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

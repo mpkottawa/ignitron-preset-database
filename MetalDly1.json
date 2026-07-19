@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539247561261AA0017000004",
+  "Name": "MetalDly1",
+  "Version": "1.0",
+  "Description": "schmetal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        1,
+        0,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.829934,
+        0.308046
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.622194,
+        0.616424,
+        0.575787,
+        0.476251,
+        0.271216,
+        0.884227,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0.149414,
+        0.54043,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.506854,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

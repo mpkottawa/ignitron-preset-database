@@ -1,0 +1,80 @@
+{
+    "PresetNumber": 127,
+    "UUID": "0565c856-087f-4108-9eba-5c57c55a4323",
+    "Name": "Ambient Moon",
+    "Version": "0.7",
+    "Description": "Cool cleans with this classic.  Just a small amount of chorus with a punchy comp",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.001,
+                0
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                0.5,
+                0.5
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": false,
+            "Parameters": [
+                0.767
+            ]
+        },
+        {
+            "Name": "Twin",
+            "IsOn": true,
+            "Parameters": [
+                0.5102,
+                0.63,
+                0.6,
+                0.6,
+                0.58
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": true,
+            "Parameters": [
+                0.2433,
+                0,
+                0.7,
+                0.5949
+            ]
+        },
+        {
+            "Name": "DelayMultiHead",
+            "IsOn": true,
+            "Parameters": [
+                0.6111,
+                0.7623,
+                0.5444,
+                0.65,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.8,
+                0.6066,
+                0.7139,
+                0.7465,
+                0.6249,
+                0.4316,
+                0.5
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FB27E63EC0A50011945080",
+  "Name": "CJ Carpe Diem",
+  "Version": "1.0",
+  "Description": "Trad rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.484766,
+        0.812648,
+        0.790388,
+        0.835366
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.405324,
+        0.646019,
+        0.362138,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.454699,
+        0.431773,
+        0.362019,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.606087,
+        0.65,
+        0.667797,
+        0.546718,
+        0.442187,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.832186,
+        0.823444,
+        0.821529,
+        0.822709,
+        0.458984,
+        0.398438,
+        0.348263
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.337529,
+        0.167453,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

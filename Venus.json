@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "61BB0A33D3742B001785802A",
+  "Name": "Venus",
+  "Version": "1.0",
+  "Description": "Venus Shoking Blues accompamento",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.326653,
+        0.676234
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.749808,
+        1,
+        0.709599,
+        0.450471,
+        0.446388
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.0912,
+        0.496365,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.591301,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.787006,
+        0.272438,
+        0.51944,
+        0.181333
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.206953,
+        0.748638,
+        0.424654,
+        0.309905,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

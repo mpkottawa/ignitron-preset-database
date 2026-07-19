@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "538DA6978A01F9000A000002",
+  "Name": "Tool",
+  "Version": "1.0",
+  "Description": "Tool sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.124577,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.601695,
+        0.493812,
+        0.628048,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.52551,
+        0.72012,
+        0.629118,
+        0.497448,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.536797,
+        0.533117,
+        0.535282,
+        0.524675,
+        0.668182
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.087979,
+        0.485403,
+        0.245678,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.46831,
+        0.500679,
+        0.514281,
+        0.251299,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.294083,
+        0.497675
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

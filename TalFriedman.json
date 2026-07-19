@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5574C4525044800019000002",
+  "Name": "Tal Friedman",
+  "Version": "1.0",
+  "Description": "Friedman Rom",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.370293,
+        0.227614,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.808244,
+        0.655831,
+        0.652094,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.829278,
+        0.724052,
+        0.605401,
+        0.715572,
+        0.818101,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.544792,
+        0.549107,
+        0.605209,
+        0.537117,
+        0.723214
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.82824,
+        0.776806
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.81234,
+        0.231469,
+        0.138359,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

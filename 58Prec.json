@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C2BDF30A4BF880014633E03",
+  "Name": "'58 Prec.",
+  "Version": "1.0",
+  "Description": "1958 Precision - Warm & Fat",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.758586
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.4,
+        0.54375,
+        0.351385
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": false,
+      "Parameters": [
+        0.891928,
+        0.307407,
+        0.5,
+        0.338053,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.137863,
+        0.500024,
+        0,
+        0.7
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.755218,
+        0.247396
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.69084,
+        0.5,
+        0.573791,
+        0.535624,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.562178,
+        0.203906,
+        0.729948,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

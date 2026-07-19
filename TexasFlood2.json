@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58359E287F8D6C00107E85C1",
+  "Name": "Texas Flood 2",
+  "Version": "1.0",
+  "Description": "Srv Texas Flood",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.623602,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.859375,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.377911,
+        0.539612,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.655216,
+        0,
+        0.181934,
+        0.548346,
+        0.217558
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0,
+        0.584897,
+        0.240872
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.217877,
+        0.220304,
+        0.157628,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

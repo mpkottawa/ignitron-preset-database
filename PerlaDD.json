@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B78ECBA25FD920013241190",
+  "Name": "Perla DD",
+  "Version": "1.0",
+  "Description": "Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.251302,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.305298,
+        0.308097
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.446085,
+        0.502083,
+        0.19614,
+        0.500513,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.69885,
+        0.499819
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.399167,
+        0.077152,
+        0,
+        0.05564,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.301823,
+        0.34849,
+        0.33606,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

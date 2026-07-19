@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "567DD52D3149C50E00D71978",
+  "Name": "Death War",
+  "Version": "1.0",
+  "Description": "For the Lulz",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.192835,
+        0.307414,
+        0.511062,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.002795,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0.383985,
+        0.772309,
+        1,
+        1,
+        0.510023
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.999823,
+        0.754884,
+        0.006306,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.327282,
+        1,
+        0.757462,
+        1,
+        0.341637,
+        0.651818
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53833A4566C37D0017000000",
+  "Name": "sultans",
+  "Version": "1.0",
+  "Description": "rz",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.016898,
+        0.399039,
+        0.300207,
+        0.05,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.69331,
+        0.6,
+        0.297174,
+        0.6,
+        0.864732,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.003976,
+        0.170775,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.257381,
+        0.5,
+        0.102113,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.137183,
+        0.2,
+        0.448893,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

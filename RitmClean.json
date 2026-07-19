@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57E2A238E9526B37009225ED",
+  "Name": "Ritm Clean",
+  "Version": "1.0",
+  "Description": "Ritm duo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.22958,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.392129,
+        0.396831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.761172,
+        0.770573,
+        1,
+        0.856518,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.644253,
+        0.428571,
+        0.775353,
+        0.571997,
+        0.419597
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.486071,
+        0.199219,
+        0.05911,
+        0.316794
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

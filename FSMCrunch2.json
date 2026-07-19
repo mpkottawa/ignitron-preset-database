@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A2B977575439000E000004",
+  "Name": "FSM Crunch2",
+  "Version": "1.0",
+  "Description": "Metal Rhythm ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.322225,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.8147
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.575245,
+        0.433721,
+        0.367811,
+        0.519083,
+        0.61722,
+        0.700671,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.495873,
+        0.346429,
+        0.551066,
+        0.545467,
+        0.525
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.156076,
+        0.6,
+        0.5,
+        0.314473,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.250577,
+        0.240892,
+        0.671287,
+        0.498469,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

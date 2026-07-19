@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "654F68B72DAD723A7CB4C022",
+  "Name": "Bright Crunch 4 Strato",
+  "Version": "1.0",
+  "Description": "A bright crunch for  a classic stratocaster (SSS)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.776675,
+        0.417354,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.666185,
+        0.567676
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.667781,
+        0.554759
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.702378,
+        0.750893,
+        0.325291,
+        0.234896,
+        0.806117,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.519198,
+        0.204475,
+        0.376,
+        0.240507,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.289538,
+        0.623478,
+        0.252777,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

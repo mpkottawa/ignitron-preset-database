@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5688D4A0385E640E00167C9B",
+  "Name": "ACOUSTIC",
+  "Version": "1.0",
+  "Description": "Piezo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.005359,
+        0.016771,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.557753,
+        0.404996,
+        0.284477,
+        0.6
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.570605,
+        0.002,
+        0,
+        0.706384,
+        0.4,
+        0.580956,
+        0.002
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.409385,
+        0.5,
+        0.5,
+        0.670793,
+        0.841884,
+        0.374377,
+        0.702574
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.217773,
+        0.208333,
+        0.6,
+        0.731446,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.710524,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "536EF12A452AA9000E000000",
+  "Name": "Langlada Bass",
+  "Version": "1.0",
+  "Description": "a roomed and powered set for bassers",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.283083,
+        1
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.643219,
+        0.406641,
+        0.474609
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.50625,
+        0.804688,
+        0.434923,
+        0.729702,
+        0.69082,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.433036,
+        0.756696,
+        0.794643,
+        0.473214,
+        0.676339
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.141593,
+        0.47385,
+        0.152745,
+        0.315613,
+        0
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.25,
+        0.510161,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

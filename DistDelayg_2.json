@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58E95BDD7B6F4000105649A6",
+  "Name": "Dist Delay  +g",
+  "Version": "1.0",
+  "Description": "Yo+",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.941146,
+        0.781651,
+        0.831297,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.21918,
+        1,
+        0.431436,
+        0.343455,
+        0.741841,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.899235,
+        0.887086,
+        0,
+        0.07526,
+        0.790485
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.557157,
+        0.475535,
+        0.98566,
+        0.370337,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.422657,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.476957,
+        0.066705,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55D139E29F68110F0000FF3B",
+  "Name": "Judas Priest solo",
+  "Version": "1.0",
+  "Description": "Judas Priest high sustain solo sent from the Hellion itself !!!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.358847,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.766275,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.81558,
+        0.797774,
+        0.3,
+        0.7,
+        0.822396,
+        0.874375,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.377273,
+        0.496753,
+        0.664286,
+        0.635633,
+        0.459334
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.042803,
+        0.1125,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.192863,
+        0.273646,
+        0.551172,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.047535,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

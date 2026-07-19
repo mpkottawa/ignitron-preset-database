@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BC49E1101A1B700121BF609",
+  "Name": "不再犹豫—Solo",
+  "Version": "1.0",
+  "Description": "不再犹豫",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.28776,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.514519,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.257732,
+        0.2,
+        0.824194,
+        0.830249,
+        0.645767,
+        0.67432,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.375432,
+        0.750507,
+        0.885527,
+        0.979239,
+        0.238396
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.313246,
+        0.309853,
+        0.355223,
+        0.592092,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.269243,
+        0.387659,
+        0.6,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.514866,
+        0.504613,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

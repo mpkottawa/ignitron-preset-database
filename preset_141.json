@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C7D0DAFE27C60020000000",
+  "Name": "ＲＯＣＫ",
+  "Version": "1.0",
+  "Description": "LEAD900",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.208176,
+        0.201175,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.277264,
+        0.742247,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.640909,
+        0.82857,
+        0.603464,
+        0.901948,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.369931,
+        0.467882,
+        0.172368,
+        0.634413,
+        0
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.639085,
+        0.347301,
+        0.393247,
+        0.6,
+        0.630823
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        1,
+        0.4,
+        0.7,
+        0.969004,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.316071,
+        0.497354,
+        0.377394,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

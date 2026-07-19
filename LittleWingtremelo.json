@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "528D09454B5FD2000D000000",
+  "Name": "Little Wing tremelo",
+  "Version": "1.0",
+  "Description": "SRV Bill Johnson",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.275792,
+        0.006841,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.387233,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.282893,
+        0.507368,
+        1,
+        0.971377,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.564141,
+        0.685471,
+        0.383522,
+        0.596144,
+        0.667532
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.164374,
+        0.331365,
+        0.685829,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.322323,
+        1,
+        0.819996,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

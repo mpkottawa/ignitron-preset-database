@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C1F58951B0D490014C0CF2F",
+  "Name": "Lead",
+  "Version": "1.0",
+  "Description": "Vanderberg Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.258344,
+        0.475767,
+        0.391329,
+        0.302348,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3645,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.3,
+        0.349356,
+        0.455401,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.205486,
+        0.233515,
+        0.117427,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.269877,
+        0.029558,
+        0.049705,
+        0.501471,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.701017,
+        0.701018,
+        0.382951,
+        0.571247,
+        0.734096
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "66CF9C066DA55017D17CB817",
+  "Name": "Toradan Lead",
+  "Version": "1.0",
+  "Description": "Metal lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.422112,
+        0.497128,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.78392,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.92539,
+        1,
+        1,
+        0.389293,
+        0.002381,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.469847,
+        1,
+        0.899319,
+        0.366904,
+        0.599225
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.733091,
+        0.803923,
+        0.062213,
+        0.443135,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.259023,
+        0.071997,
+        0.521316,
+        0.262796
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.218345,
+        0.548478,
+        0.159831,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

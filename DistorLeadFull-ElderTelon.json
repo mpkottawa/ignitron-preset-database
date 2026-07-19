@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5FF377DC79D53D00167AD026",
+  "Name": "Distor Lead Full - Elder Telon",
+  "Version": "1.0",
+  "Description": "Distor Lead Full - Elder Telon",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.0601,
+        0.282161,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.633738,
+        0.652576,
+        0.630468,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.688176,
+        0.5,
+        0.815003,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.902494,
+        0.501551,
+        0.923543,
+        0.741235,
+        0.804168,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.078086,
+        0.2,
+        0.7,
+        0.781246
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.34375,
+        0.133705,
+        0.245997,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.592305
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54FB7C591858C00010000012",
+  "Name": "Luke Brody's",
+  "Version": "1.0",
+  "Description": "Lead Sound for Steve Lukather's Song \"Brody's\"",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.843016,
+        0.808275
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.293945,
+        0.503054,
+        0.649646,
+        0.571583,
+        0.666326,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.395412,
+        0.234734,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.254022,
+        0.179722,
+        0.641371,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.307235,
+        0.281387,
+        0.304935,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

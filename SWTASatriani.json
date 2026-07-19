@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53C17255CFC6E40011000000",
+  "Name": "SWTA Satriani",
+  "Version": "1.0",
+  "Description": "First attempt at a preset, Surfing lead sound. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.663265,
+        0.42602,
+        0.507653,
+        0.701531,
+        0.566326
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.410358,
+        0.904629,
+        0.684961
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.307548,
+        1,
+        1,
+        0.555996,
+        0
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.352107,
+        0.6,
+        0.917969,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.210983,
+        0.090154,
+        0.370948,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.380029,
+        0.091945,
+        0.42122,
+        0.644727
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

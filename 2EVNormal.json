@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52454C5C843EEC0009000000",
+  "Name": "2 EV Normal",
+  "Version": "1.0",
+  "Description": "Erdzan Aliov",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.496819,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.513084,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.494152,
+        0.813794,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.87793,
+        0.14913,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.041992,
+        0.610441,
+        0.244043
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.5,
+        0.504464,
+        0.334821,
+        0.515625
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.317969,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

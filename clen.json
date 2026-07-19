@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53043CC2266C130013000000",
+  "Name": "clen",
+  "Version": "1.0",
+  "Description": "mana style clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.225007,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.840986,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.560069,
+        0.666666,
+        0.826191,
+        0.906846,
+        0.485715
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.664219,
+        0.326659,
+        0.692964,
+        0.755248,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.317037,
+        0.062778,
+        0.383771,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.181006,
+        0.073044,
+        0.398957,
+        0.995833
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.466515,
+        0.600168,
+        0.327809,
+        0.440713,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

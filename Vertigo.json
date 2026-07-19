@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54626662DE44C3000E000005",
+  "Name": "Vertigo",
+  "Version": "1.0",
+  "Description": "Ethereal clean patch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.325172,
+        0.328037,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.601672,
+        0.533172
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.352438,
+        0.772485,
+        0.627736
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.331146,
+        0.244903,
+        0.497679,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.7375,
+        0.48125,
+        0.293077,
+        0.546876,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.629298,
+        0.232924,
+        0.841929,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.208275,
+        0.457813,
+        0.563075,
+        0.121352,
+        0.678596
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

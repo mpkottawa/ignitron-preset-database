@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5714C4991F9D1B0E0001D121",
+  "Name": "ACDC Tone 🎸🎸",
+  "Version": "1.0",
+  "Description": "Angus Young Romeo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.712901,
+        0.502481,
+        0.809688,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.486979,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.639323,
+        0.38556,
+        0.622723,
+        0.371651,
+        0.610221,
+        0.595796,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.206066,
+        0.530678,
+        0.337702,
+        0.539906
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.317294,
+        0.307412,
+        0.356595,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

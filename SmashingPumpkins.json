@@ -1,0 +1,80 @@
+{
+    "PresetNumber": 127,
+    "UUID": "e2e398d2-2611-41e4-87b4-2d874e515167",
+    "Name": "Smashing Pumpkins",
+    "Version": "0.7",
+    "Description": "Description for Bass Preset 1",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0,
+                0
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                1
+            ]
+        },
+        {
+            "Name": "GuitarMuff",
+            "IsOn": true,
+            "Parameters": [
+                0.6647,
+                0.4038,
+                1
+            ]
+        },
+        {
+            "Name": "Twin",
+            "IsOn": true,
+            "Parameters": [
+                0.5469,
+                1,
+                0.1993,
+                0.5841,
+                0.8008
+            ]
+        },
+        {
+            "Name": "Phaser",
+            "IsOn": false,
+            "Parameters": [
+                0,
+                0.0064
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.1633,
+                0.2147,
+                0.3558,
+                0.32,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.3975,
+                0.3929,
+                0.4611,
+                0.3921,
+                0.4882,
+                0.4664,
+                0.3
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "62BF4393DF471A0015E8D5FB",
+  "Name": "Plexy distortion",
+  "Version": "1.0",
+  "Description": "Heavy Distortion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.35
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.373575,
+        0.240008,
+        0.339278,
+        0.584984
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.717836,
+        0.746063,
+        0.769855
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.835752,
+        0.360499,
+        0.506854,
+        0.183918
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.25314,
+        0.663579,
+        0.404931,
+        0.413695,
+        0.896843,
+        0.494718,
+        0.49785
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.100604,
+        0.206696,
+        0.849646,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.511018,
+        0.574096,
+        0.499545,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

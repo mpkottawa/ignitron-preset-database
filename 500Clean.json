@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E8B9E67FFB71A00168DF040",
+  "Name": "500 Clean",
+  "Version": "1.0",
+  "Description": "Aluminum neck guitar sounds",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.625333,
+        0.377849
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.690036,
+        0.437484,
+        0.55707,
+        0.51941,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.703563,
+        0.853755,
+        0.857819,
+        0.621997,
+        0.708829
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.265866,
+        0.525405,
+        0.816437,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.593064,
+        0.408141,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

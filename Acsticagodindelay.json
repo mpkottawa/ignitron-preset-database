@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "598C3BC5AAE542004C909D30",
+  "Name": "Acústica godin delay",
+  "Version": "1.0",
+  "Description": "Special godin multiac nylon delata",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.254168,
+        0.263442,
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.234057,
+        0.4,
+        0.771264
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.447329,
+        0.001,
+        0.415442,
+        0.6,
+        0,
+        0.6,
+        0.001
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.580569,
+        0.274346,
+        0.314167,
+        0.565918,
+        0.618425
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.514478,
+        0.365228,
+        0.496477,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

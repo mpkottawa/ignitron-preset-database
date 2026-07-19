@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A440A18C31F00019000002",
+  "Name": "283 lead ver.2",
+  "Version": "1.0",
+  "Description": "ver.2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.39375,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.416368,
+        0.517112,
+        0.550298,
+        0.499702,
+        0.499999
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.504168,
+        0.563543,
+        0.547916,
+        0.657326,
+        0.537989,
+        0.571251,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.499999,
+        0.527852,
+        1,
+        0.542943,
+        0.306012,
+        0.499999,
+        0.4875
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.151161,
+        0.029165,
+        0.483332,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.101636,
+        0.39599,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

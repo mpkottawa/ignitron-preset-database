@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5585B44688DF6C0F00033D7A",
+  "Name": "radio",
+  "Version": "1.0",
+  "Description": "TBS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.287161,
+        0.062008,
+        0.676234,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.681695,
+        0.569725,
+        0.329203,
+        0.447287,
+        0.654869,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.256803,
+        0.32453,
+        0.6,
+        0.630891,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.503193,
+        0.442688
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.742207,
+        0.676191,
+        0.524675,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

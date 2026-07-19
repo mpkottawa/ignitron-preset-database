@@ -1,0 +1,87 @@
+{
+  "BPM": 120.0,
+  "Checksum": "33",
+  "Description": "Chunky Recto Rhythm on the Ola War with a little bit of delay and room reverb ",
+  "Icon": "icon.png",
+  "Name": "Chunk-O-Rama",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "NoisegateKeith",
+      "Parameters": [
+        0,
+        0.5816,
+        0.35
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "RectifierOla",
+      "Parameters": [
+        0.518,
+        0.637,
+        0.7227,
+        0.5219,
+        0.6789,
+        0.747,
+        0.3751,
+        0.7539
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "PQ4Jeff",
+      "Parameters": [
+        0.6039,
+        0.5,
+        0.5,
+        0.6289,
+        0.3647,
+        0.5667,
+        0.5
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "GraphicalEQ7",
+      "Parameters": [
+        0.6298,
+        0.5491,
+        0.5045,
+        0.5089,
+        0.5
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "NoiseFilter",
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "DelayOla",
+      "Parameters": [
+        0.7282,
+        0.0772,
+        0.0502,
+        0,
+        1
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "FreeVerb",
+      "Parameters": [
+        0.0687,
+        0.589,
+        0.1307,
+        0.7
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "522BEB4C05946C000C000006",
+  "Version": "0.7"
+}

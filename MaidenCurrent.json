@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A2FA8BED31960014000001",
+  "Name": "Maiden Current",
+  "Version": "1.0",
+  "Description": "The Prisoner",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.835191,
+        0.201929,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.122767,
+        0,
+        0.334821,
+        0.620536,
+        0.796874
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.458332
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.251035,
+        0.169099,
+        0.649436,
+        0.875863
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.735785,
+        0.008778,
+        0.155527,
+        0.577671,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.529274,
+        0.687618,
+        0.665914,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.227418,
+        0.292226,
+        0.050239,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

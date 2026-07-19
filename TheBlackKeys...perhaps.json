@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54A3A4014E79430016000000",
+  "Name": "The Black Keys...perhaps.",
+  "Version": "1.0",
+  "Description": "General Black Keys set up...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.295451,
+        0.055239,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.864527,
+        0.31597
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.545,
+        0.528769
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.667939,
+        0.474555,
+        0.362595,
+        0.510178,
+        0.306616
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.599135,
+        0.7,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.221065,
+        0.34928
+      ]
+    },
+    {
+      "Name": "MiniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.213098,
+        0.6,
+        0.6,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

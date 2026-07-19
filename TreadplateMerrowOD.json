@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54318C1195577C000D000002",
+  "Name": "Treadplate Merrow OD",
+  "Version": "1.0",
+  "Description": "Treadplate Merrow OD Merrow Gate Metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.167078,
+        0.487477
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.373976,
+        0.966334,
+        0.65
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.756696,
+        0.506696,
+        0.247768,
+        0.673469
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.751427,
+        0.790094,
+        0.184112
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.944336,
+        0.560938,
+        0.832806,
+        0.129713,
+        0.66875,
+        0.731448,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.872449,
+        0.563776,
+        0.543367,
+        0.392857,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.073524,
+        0.004272,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

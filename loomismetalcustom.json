@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E20A1AA6EF6A001A000000",
+  "Name": "loomis metal custom",
+  "Version": "1.0",
+  "Description": "Jeff loomis gear with some tweaks. very heavy.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.332716,
+        0.223607,
+        0.35
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.186677,
+        0.493308,
+        0.714986
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.621801,
+        0.753813,
+        0.661884,
+        0.61427,
+        0.594853,
+        0.535141,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.764697,
+        0.690208,
+        0.672719,
+        0.648566,
+        0.667222,
+        0.208312,
+        0.39269
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.125221,
+        0.6,
+        0.6,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.450084,
+        0.20652,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5232F233DBCB60000D000000",
+  "Name": "acdc phil",
+  "Version": "1.0",
+  "Description": "rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.661236,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.458332
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.617187,
+        0.613078,
+        0.5179,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.792501,
+        0.6,
+        0.401563,
+        0.855471,
+        0.587305,
+        0.630243,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.508328,
+        0.502231,
+        0.671875,
+        0.430803,
+        0.433035
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.354467,
+        0.253501,
+        0.665914,
+        0.246714,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.184703,
+        0.541992,
+        0.134037,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

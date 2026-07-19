@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531FA732713A180017000002",
+  "Name": "Deftones Romantic Dreams",
+  "Version": "1.0",
+  "Description": "Romantic Dreams",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.593039,
+        0.714492,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.585233,
+        0.725333,
+        0.445066,
+        0.419544,
+        0.384407,
+        0.706621
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.599961,
+        0.737812,
+        0.357031,
+        0.383536,
+        0.7,
+        0.58723,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.564141,
+        0.439935,
+        0.552922,
+        0.669724,
+        0.651758
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.63,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.547489,
+        0.59951,
+        0.324265,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

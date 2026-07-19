@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6063F1698ADB290016B12A8E",
+  "Name": "Steve Vai yngwie 2",
+  "Version": "1.0",
+  "Description": "Base algo estilo Vai o yngwie",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.789012,
+        0.861102,
+        0.871779
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.159787,
+        0.065104,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.784257,
+        0.489483,
+        0.6875,
+        0.618239,
+        0.370069,
+        0.556312,
+        0.56434
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.276769,
+        0.338123,
+        0.271353,
+        0.287271,
+        0.727979
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.810045,
+        0.859376,
+        0.7478,
+        0.943533,
+        0.725684,
+        0.959375,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.299358,
+        0.213385,
+        0.284318,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.11649,
+        0.166505,
+        0.207334,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D143B4474C4C000E000001",
+  "Name": "Americana SoundSystem",
+  "Version": "1.0",
+  "Description": "disto octa",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.233724,
+        0.944452,
+        0.349419
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.38035,
+        0.662367
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.910937,
+        0.6,
+        0.6,
+        0.2,
+        0.7,
+        0.674833,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.5,
+        0.850744,
+        0.520536,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.029297,
+        0.75,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

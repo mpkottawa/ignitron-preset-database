@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A65D6A274BE8000F000002",
+  "Name": "Blau over rat",
+  "Version": "1.0",
+  "Description": "Rat",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.468615,
+        0.32843,
+        0.622583,
+        0.82327,
+        0.613636
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.587634,
+        0.194438,
+        0.548136,
+        0.806474
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.743044,
+        0.66732,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.850777,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.396231,
+        0.705682,
+        0.540471,
+        0.095946,
+        0.758513,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

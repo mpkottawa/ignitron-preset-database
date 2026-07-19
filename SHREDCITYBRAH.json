@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C8FF5AF5E68D000C000002",
+  "Name": "SHRED CITY BRAH!",
+  "Version": "1.0",
+  "Description": "Dynamic blues tone driven by screamer",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.821238,
+        0.82734,
+        0.169854
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.585287,
+        0.848113,
+        0.317832,
+        0.699886,
+        0.679196,
+        0.67125,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.81543,
+        0.497829,
+        0.641465,
+        0.491484,
+        0.636715,
+        0.823901,
+        0.615932
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.324391,
+        0.341025,
+        0.266583,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.444054,
+        0.377181,
+        0.289551,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

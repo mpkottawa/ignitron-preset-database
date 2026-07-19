@@ -1,0 +1,82 @@
+{
+    "PresetNumber": 127,
+    "UUID": "33113d27-7b51-4d18-9aaa-02789b9fcf4d",
+    "Name": "Landslide",
+    "Version": "0.7",
+    "Description": "1-Clean",
+    "Icon": "icon.png",
+    "BPM": 138,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.1201,
+                0.3314,
+                1
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                0.3335,
+                0.9991
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": true,
+            "Parameters": [
+                0.5591
+            ]
+        },
+        {
+            "Name": "Acoustic",
+            "IsOn": true,
+            "Parameters": [
+                0.6398,
+                0.4782,
+                0.5115,
+                0.5308,
+                0.5195
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": true,
+            "Parameters": [
+                0.2317,
+                0.2797,
+                0.7458,
+                0.5678
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": true,
+            "Parameters": [
+                0.309,
+                0.2331,
+                0.5846,
+                0.6068,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.3646,
+                0.3293,
+                0.4387,
+                0.6937,
+                0.4882,
+                0.4664,
+                0.3,
+                1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

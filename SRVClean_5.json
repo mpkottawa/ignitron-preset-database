@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59F5E1835FA356001188AF33",
+  "Name": "SRV Clean",
+  "Version": "1.0",
+  "Description": "Clean Blues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.825607,
+        0.193918,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.80751,
+        0.885177
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.765207,
+        1,
+        0.915121,
+        0.276435,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.739297,
+        0.909544,
+        0.674108,
+        0.790179,
+        0.566964
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.058036,
+        0.201219,
+        0.136761,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.105868,
+        0.205652,
+        0.341394
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.581778,
+        0.8207,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

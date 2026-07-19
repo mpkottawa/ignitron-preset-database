@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54C3FE75BE65AD0017000002",
+  "Name": "Mío",
+  "Version": "1.0",
+  "Description": "Sonidazo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.61292,
+        0.86691,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.221871,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.847092,
+        1,
+        0.819991,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.860222,
+        0.959019,
+        0.620888,
+        0.518492,
+        0.576408,
+        0.963542,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.728415,
+        0.425194,
+        0.211734,
+        0.70727,
+        0.730964
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.388307,
+        0.195313,
+        0.178539,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

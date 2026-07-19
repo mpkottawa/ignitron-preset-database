@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56A4BBD31C8C510E008D3B0A",
+  "Name": "Clean Metal",
+  "Version": "1.0",
+  "Description": "Warm, clean Maiden tone.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.792539,
+        0.6319,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.617048
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.382292,
+        0.268307,
+        0.548958,
+        0.88724
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.256724,
+        0.247816,
+        0.238775,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.271827,
+        0.605688,
+        0.311089,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

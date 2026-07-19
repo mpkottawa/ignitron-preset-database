@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57A1C822B994F80E005494BB",
+  "Name": "Metal clean",
+  "Version": "1.0",
+  "Description": "Rhtym metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.79185,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.479971
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.143229,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.725,
+        1,
+        0.605777,
+        0.7625,
+        0.520573
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.606961,
+        0.30105,
+        0.528646,
+        0.479356,
+        0.489036,
+        0.665365
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.086339,
+        0.482813,
+        0.411447,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

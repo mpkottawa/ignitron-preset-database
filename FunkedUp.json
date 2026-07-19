@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5507899FFB98FC0012000000",
+  "Name": "Funked Up",
+  "Version": "1.0",
+  "Description": "Clean with appropriate fx.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.492187,
+        0.592652,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.384115,
+        0.494792
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.608203,
+        0.6,
+        0.578848
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.367647,
+        0.17201,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.66,
+        0.4,
+        0.4,
+        0.614556,
+        0.420573,
+        0.4
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.208221,
+        0.059896,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

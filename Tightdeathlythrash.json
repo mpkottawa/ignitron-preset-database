@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "566A5DC0E947690E00DB1465",
+  "Name": "Tight deathly thrash",
+  "Version": "1.0",
+  "Description": "Thrashy seven string",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.04424,
+        0.04052,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.991674,
+        0.874501,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.387794,
+        0.722843,
+        0.711482,
+        0.689089,
+        0.628006,
+        0.334426,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.655009,
+        0.169642,
+        0.674107,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.1828,
+        0.180111,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

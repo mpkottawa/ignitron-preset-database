@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F9F21CED7BAC001C000002",
+  "Name": "SugaPsych",
+  "Version": "1.0",
+  "Description": "Super clean ballad w/ psychedelic overtones",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.875712,
+        0.273619
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.658789,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.052461,
+        0.490926,
+        0.865798,
+        0.910849,
+        1
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.171387,
+        1,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.276341
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.208116,
+        0.31366,
+        0.584925,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.025406,
+        0.4,
+        0.816797,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

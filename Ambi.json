@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5404CE436A2A470012000006",
+  "Name": "Ambi",
+  "Version": "1.0",
+  "Description": "Ambient guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.285504,
+        0,
+        0.65
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.604413,
+        0.441945,
+        0,
+        0.85625,
+        1,
+        1,
+        0.564071
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.65,
+        0.678182,
+        0.05,
+        0.528125,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.76075,
+        0,
+        0.450777,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.484019,
+        0.682148,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.50625,
+        0.53729,
+        0.591894,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

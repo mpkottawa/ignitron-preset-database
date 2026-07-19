@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "555892DA15E5A3001A000000",
+  "Name": "Deep Purple 6",
+  "Version": "1.0",
+  "Description": "Bau",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.162746,
+        0.165166,
+        0.148572,
+        0.155904,
+        0.287018
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.537013,
+        0.590179,
+        0.280654
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.167137,
+        0.825157,
+        0.53474,
+        0.157417,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.03125,
+        0.032751,
+        0.496765,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.113901,
+        0.089343,
+        0.671287,
+        0.64839,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "533371FA8F8DAE0019000004",
+  "Name": "Alx Dr.Z Strat",
+  "Version": "1.0",
+  "Description": "Vintage Crunch Strat Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.314869,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.642701,
+        0.627261
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.610789,
+        0.576099,
+        0.996094
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.998047,
+        0.211336
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": false,
+      "Parameters": [
+        0.25,
+        0.32304,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.433985,
+        0.137109,
+        0.362271,
+        0.625533,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.135454,
+        0.146925,
+        0.353842,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

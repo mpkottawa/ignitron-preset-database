@@ -1,0 +1,86 @@
+{
+    "PresetNumber": 127,
+    "UUID": "2e0e2fa3-c714-4862-b346-b301588d94fd",
+    "Name": "The Hypnotized Never Lie",
+    "Version": "0.7",
+    "Description": "",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": false,
+            "Parameters": [
+                0.3169,
+                0.3042,
+                0
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                0
+            ]
+        },
+        {
+            "Name": "MaestroBassmaster",
+            "IsOn": false,
+            "Parameters": [
+                1,
+                0,
+                0
+            ]
+        },
+        {
+            "Name": "94MatchDCV2",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                0.7499,
+                0.8531,
+                0.6068,
+                0.8952
+            ]
+        },
+        {
+            "Name": "GuitarEQ6",
+            "IsOn": true,
+            "Parameters": [
+                0.281,
+                0.5,
+                0.3338,
+                0.5237,
+                0.5871,
+                0.6557,
+                0.5
+            ]
+        },
+        {
+            "Name": "DelayRe201",
+            "IsOn": true,
+            "Parameters": [
+                0.1404,
+                0.1902,
+                0.3183,
+                0.2052,
+                0
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.5786,
+                0.2393,
+                0.6438,
+                0.4964,
+                0.3393,
+                0.6394,
+                0.7
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A530190F45B2D00138BC604",
+  "Name": "Muse Bass 2",
+  "Version": "1.0",
+  "Description": "The Bill Show ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.230469,
+        0.80616
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.279297,
+        0.828825
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.297852,
+        0.525391
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.007608,
+        0.638867,
+        0.6,
+        0.47207,
+        0.30076
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.728317,
+        0.580136,
+        0.457885,
+        0.491732,
+        0.385204
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

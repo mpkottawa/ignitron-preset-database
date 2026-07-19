@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55571EB00669A2001B000015",
+  "Name": "Lead Tacks",
+  "Version": "1.0",
+  "Description": "Bau",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.000489,
+        0.66275,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.036167,
+        1,
+        0.695645,
+        0.115673,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.803434
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.467201,
+        0.850543,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.537013,
+        0.590179,
+        0.280654
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.113901,
+        0.212265,
+        0.508792,
+        0.64839,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

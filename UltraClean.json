@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5307C157CC52E6001B000000",
+  "Name": "Ultra Clean",
+  "Version": "1.0",
+  "Description": "Very Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.703042,
+        0.624371,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.635491,
+        0.505362,
+        0.919456,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.5095,
+        0.529126,
+        0.228457,
+        0.615545,
+        0.367093,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.451884,
+        0.649554,
+        0.660714,
+        0.581819,
+        0.767857
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.129207,
+        0.12322,
+        0.671287,
+        0.644928,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.68518,
+        0.705379
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FEFF26116D6600D9E8ABF0",
+  "Name": "Plexi 1",
+  "Version": "1.0",
+  "Description": "Basic classic rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.109896,
+        0.340365,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.980469
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.756997
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.388913,
+        0.6,
+        0.765104,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.143229,
+        0.408187,
+        0.402633,
+        0.938281
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.229969,
+        0.252604,
+        0.702864,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.064342,
+        0.493741,
+        0.177427,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

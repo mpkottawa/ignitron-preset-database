@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56BD047C25E3880E00100122",
+  "Name": "Volantiraptor I",
+  "Version": "1.0",
+  "Description": "attention: the volantiraptor is a beast armed with sharp teeth and claws that will rip your flesh off your bones! a growling and biting hi-gain amp with a grainy skin.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.405453,
+        0
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.822546,
+        0.711278,
+        0
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0.383607,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.78933,
+        0.941177,
+        0.89781,
+        0.679354,
+        0.213411
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.146875,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

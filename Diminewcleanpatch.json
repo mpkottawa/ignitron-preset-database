@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56E0E56C40023E0E005BC065",
+  "Name": "Dimi new clean patch",
+  "Version": "1.0",
+  "Description": "Adil pure acoustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.680545,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.88638
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.172494,
+        0.107794,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.49375,
+        0.458677,
+        0.4,
+        0.827528,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.760069,
+        0.466666,
+        0.600002,
+        0.759227,
+        0.315178
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.335564,
+        0.131211,
+        0.397873,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.316221,
+        0.43229,
+        0.698908,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

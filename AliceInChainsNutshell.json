@@ -1,0 +1,82 @@
+{
+    "PresetNumber": 127,
+    "UUID": "0a6c7580-53e3-4737-a256-485cdec2ffb9",
+    "Name": "Alice In Chains: Nutshell",
+    "Version": "0.7",
+    "Description": "Description for Acoustic Preset 1",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.1432,
+                0,
+                1
+            ]
+        },
+        {
+            "Name": "BlueComp",
+            "IsOn": true,
+            "Parameters": [
+                0.5851,
+                0.5253,
+                0.3347,
+                0.5739
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": false,
+            "Parameters": [
+                0.767
+            ]
+        },
+        {
+            "Name": "FlatAcoustic",
+            "IsOn": true,
+            "Parameters": [
+                0.4016,
+                0.6378,
+                0.685,
+                0.5512,
+                0.539
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": true,
+            "Parameters": [
+                0.4463,
+                0.1929,
+                0.9509,
+                0.7432
+            ]
+        },
+        {
+            "Name": "VintageDelay",
+            "IsOn": true,
+            "Parameters": [
+                0.0038,
+                0.6467,
+                0.2619,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.6147,
+                0.3118,
+                0.6462,
+                0.7,
+                0.4483,
+                0.4486,
+                0.4
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

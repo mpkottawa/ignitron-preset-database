@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C72C7F105F810015000004",
+  "Name": "DB Orange Scream",
+  "Version": "1.0",
+  "Description": "Nice and smooth but nasty when you want it",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.495257,
+        0.491528,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.171875,
+        0.640471,
+        0.454854,
+        0.662109,
+        0.279297,
+        0.615435,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.354883,
+        0.552734,
+        0.611976,
+        1
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.185382
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.604493,
+        0.351367,
+        0.503516,
+        0.6,
+        0.752344,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.471406,
+        0.5,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.568359,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

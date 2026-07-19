@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "62AD875616CBB60015C3B6C8",
+  "Name": "Zega 001",
+  "Version": "1.0",
+  "Description": "Bass 01",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "SuperBassman",
+      "IsOn": true,
+      "Parameters": [
+        0.410612,
+        0.679594,
+        0.605155,
+        0.683894,
+        0.184309,
+        0.538379,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.302062,
+        0.695361,
+        0.278866,
+        0.709989
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.43,
+        0.4,
+        0.6,
+        0.418971,
+        0.775773,
+        0.6
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.891237
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.163124,
+        0.600596,
+        0.144003,
+        0.7
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.791326,
+        0.529361
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

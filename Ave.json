@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5ABF97CCB38BB10013E2F1D1",
+  "Name": "Ave",
+  "Version": "1.0",
+  "Description": "Ace1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.686858,
+        0.638588
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.303826,
+        0.675947,
+        0.594094,
+        0.185037,
+        0.83838,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.235157,
+        0.185677,
+        0.463433,
+        0.498324
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.198437,
+        0.481127,
+        0.486631,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

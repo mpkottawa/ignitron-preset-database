@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FB3FB1371C800011D2E15B",
+  "Name": "CJ Acu3",
+  "Version": "1.0",
+  "Description": "Acustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.414568,
+        0.48,
+        0.27368,
+        0.374771
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.62832,
+        0.5,
+        0.487304,
+        1
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.693291,
+        0.680652,
+        0.702076,
+        0.436712,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.668075,
+        0.700335,
+        0.66157,
+        0.377066,
+        0.35356,
+        0.630251,
+        0.637836
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.372648,
+        0.321545,
+        0.483094,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.092617,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

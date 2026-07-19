@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5344B79DB438AE001B000000",
+  "Name": "Santana Jam",
+  "Version": "1.0",
+  "Description": "use neck humbucker",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.034812,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.679102,
+        0.34986,
+        0.676017,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.643478,
+        0.425909,
+        1,
+        0.501394,
+        0.863803,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.533482,
+        0.736607,
+        0.53378,
+        0.504465,
+        0.397321
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.818352,
+        0.125747
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.112516,
+        0.6,
+        0.822957,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.180668,
+        1,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

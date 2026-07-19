@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526C8090A1A94F0018000000",
+  "Name": "metal delay",
+  "Version": "1.0",
+  "Description": "melody maker.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.867578,
+        0.764027,
+        0.506816,
+        0.52456,
+        0.739062,
+        0.733962,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.657597,
+        0.330952,
+        0.125,
+        0.727679,
+        0.509225
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.52237,
+        0.334459,
+        0.475401,
+        0.930636,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.264895,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

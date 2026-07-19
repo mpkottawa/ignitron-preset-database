@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "50FA96BDB37B420018000005",
+  "Name": "We Came Her To Rock",
+  "Version": "1.0",
+  "Description": "Saxon",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.602378,
+        0.678508,
+        0.330599,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.798394,
+        0.7,
+        0.571294,
+        0.60677,
+        0.5,
+        0.40276,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.565471,
+        0.519344,
+        0.534524,
+        0.670536,
+        0.818749
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.243604,
+        0.235152,
+        0.182757,
+        0.806885
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.12172,
+        0.137631,
+        0.75289,
+        0.375461,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.439852,
+        0.628906,
+        0.407315,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

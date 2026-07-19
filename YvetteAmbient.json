@@ -1,0 +1,82 @@
+{
+    "PresetNumber": 127,
+    "UUID": "b3cda091-b8e2-47ba-bd24-2a81cd4d228b",
+    "Name": "Yvette Ambient",
+    "Version": "0.7",
+    "Description": "1-Clean",
+    "Icon": "icon.png",
+    "BPM": 132,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.055,
+                0.1153,
+                1
+            ]
+        },
+        {
+            "Name": "BlueComp",
+            "IsOn": true,
+            "Parameters": [
+                0.4931,
+                0.7032,
+                0.1863,
+                0.7289
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": false,
+            "Parameters": [
+                0.77
+            ]
+        },
+        {
+            "Name": "TwoStoneSP50",
+            "IsOn": true,
+            "Parameters": [
+                0.5809,
+                0.5077,
+                0.611,
+                0.5,
+                0.4602
+            ]
+        },
+        {
+            "Name": "Flanger",
+            "IsOn": true,
+            "Parameters": [
+                0.4138,
+                0.663,
+                0.6552
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": true,
+            "Parameters": [
+                0.2417,
+                0.3983,
+                0.7363,
+                0.6,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.8355,
+                0.5652,
+                0.6467,
+                0.6669,
+                0.4882,
+                0.2164,
+                0.3
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5935C5D199C27600DE99F080",
+  "Name": "Milk",
+  "Version": "1.0",
+  "Description": "Milk...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.653657,
+        0.60004,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.18652,
+        0.81472,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.534909,
+        0.627093,
+        0.446614,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.613915,
+        0.512278,
+        0.782948,
+        0.581108,
+        0.584339,
+        0.665902
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.814286,
+        0.682823,
+        0.819047,
+        0.680952,
+        0.276233
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.127712,
+        0.335417,
+        0.527707,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.255412,
+        0.19431,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

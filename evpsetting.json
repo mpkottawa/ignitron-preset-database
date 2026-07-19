@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "581A642A0EBCAF000FCB2BA2",
+  "Name": "evpsetting",
+  "Version": "1.0",
+  "Description": "evp preset rarecordings",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.708984,
+        0.294922,
+        0.4
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0.655441,
+        0,
+        0.750883
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.689453,
+        0.578232,
+        0.104031,
+        0.691406,
+        0.5,
+        0.508752,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.243533,
+        0.191962,
+        0.473722,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

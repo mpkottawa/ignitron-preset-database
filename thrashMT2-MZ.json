@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FD349E5D544B0010000002",
+  "Name": "thrash MT2-MZ",
+  "Version": "1.0",
+  "Description": "Similar to my other Testament patch this one with room reverb.   YouTube link to a very rough draft of the original patch: http://m.youtube.com/watch?v=a1lQOBvrgXU ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.714117,
+        0.734701,
+        0
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.815142,
+        0.611772,
+        0.193938,
+        0.379381,
+        0.596264,
+        0.735401
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.7,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.674727,
+        0.56273,
+        0.548706,
+        0.250393,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.285714,
+        0.661905,
+        0.333333,
+        0.680952,
+        0.47619
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

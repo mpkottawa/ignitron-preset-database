@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55CAEBACD983E40F0026C711",
+  "Name": "ac30",
+  "Version": "1.0",
+  "Description": "AC 30 spank",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.690319,
+        0.521982,
+        0.397135
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.433673,
+        0.739797,
+        0.242346,
+        0.59949,
+        0.626913
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.396245,
+        0.811028
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.678182,
+        0.679493,
+        0.662859,
+        0.697309,
+        0.821615,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.402905,
+        0.876369,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.434347,
+        0.499689,
+        0.625728,
+        0.110561,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.287828,
+        0.20911,
+        0.169407,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

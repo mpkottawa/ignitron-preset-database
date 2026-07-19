@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53327056602B670013000004",
+  "Name": "Ev Metal Lead",
+  "Version": "1.0",
+  "Description": "Metalcore Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.635456,
+        0.281725
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.74988,
+        0.713944,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.177255,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.637167,
+        0.6,
+        0.6,
+        0.719983,
+        0.723263,
+        0.667432,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.488839,
+        0.700147,
+        0.816964,
+        0.594047,
+        0.859375
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.217821,
+        0.488137,
+        0.473176,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.644775,
+        0.535977,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

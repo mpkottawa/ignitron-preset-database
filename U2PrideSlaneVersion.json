@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51EE68C894BC800015000000",
+  "Name": "U2 Pride Slane Version",
+  "Version": "1.0",
+  "Description": "Play at 105BPM, half or full step down",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.207031,
+        0.507434,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.582031,
+        0.377091,
+        0.428125
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.531342,
+        0.637154,
+        0.23056,
+        0.119141,
+        0.943274,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.518714,
+        0.096467,
+        0.76365,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.63777,
+        0.0559,
+        0.833398,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.882687,
+        0.732142,
+        0.53125,
+        0.816965,
+        0.486607
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

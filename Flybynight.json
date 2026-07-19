@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58973E178F588E015EB40CC9",
+  "Name": "Fly by night",
+  "Version": "1.0",
+  "Description": "Rush ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.462438,
+        0.494374,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.33341,
+        0.383927,
+        0.584821,
+        0.649554,
+        0.606208
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.760844,
+        0.881164,
+        0.553015,
+        0.449541,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.351639,
+        0.2,
+        0.483131,
+        0.477037
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.486438
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.499523,
+        0.474094,
+        0.505352,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.14581,
+        0.520117,
+        0.306614,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

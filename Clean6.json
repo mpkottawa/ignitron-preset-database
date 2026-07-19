@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "562651FD0C239A0E00F00031",
+  "Name": "Clean 6",
+  "Version": "1.0",
+  "Description": "Clean 6",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.639583,
+        0.909252,
+        0.6,
+        0.244133,
+        0.186338
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.164862,
+        0.350995,
+        0.464205,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.479752,
+        0.8911,
+        0.682752,
+        0.742188,
+        0.388813,
+        0.46875,
+        0.627841
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.541317,
+        0.288404,
+        0.427817,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.56,
+        0.735871,
+        0.790361,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

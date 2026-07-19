@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53FE6EF7F6CC7E001B000000",
+  "Name": "RB-800 km/h",
+  "Version": "1.0",
+  "Description": "My first attempt to build a well gated assault to fill the bottom end. Merrow NG / DI Driver / RB 800 / Merrow NG",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.695159,
+        0.022423,
+        0.35
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.728906,
+        0.610934,
+        0.903487,
+        0.660306,
+        0.008751,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.561225,
+        0.530613,
+        0.505101,
+        0.607142,
+        0.556122
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.724827,
+        0.890123,
+        0.706433,
+        0.531112,
+        0.582558,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.749666,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.244929,
+        0.606904
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.394319,
+        0.6,
+        0.685572,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539A5F4304A846000D000004",
+  "Name": "Synyster Gates",
+  "Version": "1.0",
+  "Description": "syn city of evil, Nightmare,Walking the fallen tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.034812,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.810493,
+        0.5375,
+        0.858162,
+        0.870833,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.679102,
+        0.34986,
+        0.676017,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.728895,
+        0.425909,
+        1,
+        0.738185,
+        0.863803,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.533482,
+        0.736607,
+        0.53378,
+        0.504465,
+        0.397321
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.635417,
+        0.845833,
+        0.407397,
+        0.680236,
+        0.597917,
+        0.560417,
+        0.535417
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.180668,
+        1,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

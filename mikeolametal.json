@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54A97FEBBA91F00019000006",
+  "Name": "mike ola metal",
+  "Version": "1.0",
+  "Description": "Mike ola metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.877238,
+        0.856457,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.51549,
+        1,
+        0.492449,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.386443,
+        0.7,
+        0.58314,
+        0.3,
+        0.752606,
+        0.53241,
+        0.622967,
+        0.782166
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.230366,
+        0.821043,
+        0.686789,
+        0.21351,
+        0.629352,
+        0.576859,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.621027,
+        0.429348,
+        0.459397,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

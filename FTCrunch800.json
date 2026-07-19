@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55B4E34E79F2BE0F007D54F1",
+  "Name": "FT Crunch 800",
+  "Version": "1.0",
+  "Description": "Francisco Tomas Marshall Crunch 800",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.246094,
+        0.251758,
+        0.397958,
+        0.47815
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.40078,
+        0.491211,
+        0.977539,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.480986,
+        0.089485,
+        0.481705,
+        0.484347,
+        1,
+        0.624155,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.417411,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.219715,
+        0.120183,
+        0.222866,
+        0.562866,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148438,
+        0.318294,
+        0.238054,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

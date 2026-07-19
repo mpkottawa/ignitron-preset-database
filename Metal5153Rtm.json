@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5490A6F87DD8F90018000002",
+  "Name": "Metal 5153 Rtm",
+  "Version": "1.0",
+  "Description": "K Merrow's signature overdrive in front of his 5153.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.179687,
+        1,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.475072
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.567318,
+        0.540028,
+        0.366114,
+        0.691665,
+        0.720976,
+        0.533614,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.524952,
+        0.574373,
+        0.62275,
+        0.575242,
+        0.330893,
+        0.393578,
+        0.504883
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.39474,
+        0.578603,
+        0.103516,
+        0.643628
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.69082,
+        0.300878,
+        0.168197,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.397457,
+        0.364505,
+        0.119008,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

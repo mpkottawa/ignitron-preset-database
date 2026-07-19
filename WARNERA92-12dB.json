@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "557FED0CA14FD00F002CB347",
+  "Name": "WAR NERA 9,2 -12dB",
+  "Version": "1.0",
+  "Description": "Marco Paoletti",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.201218,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.596233,
+        0.358456,
+        0.778256,
+        0.751677
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        0.354437,
+        0.019987,
+        0.5
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.429388,
+        0.7,
+        0.6,
+        0.3,
+        0.7,
+        1,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.326376,
+        0.605954,
+        0.886719
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.550891,
+        0.533079
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.198681,
+        0.224489,
+        0.515975,
+        0.417589,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BB9D93EADC940015000004",
+  "Name": "fender deluxe no spk",
+  "Version": "1.0",
+  "Description": "elbirto",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.314453
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.475351,
+        0.61586,
+        1,
+        0.461444,
+        0.367157,
+        0.473715
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.814286,
+        0.652381,
+        0.594643,
+        0.738095,
+        0.5875
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.220313,
+        0.6,
+        0.234544
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.408621,
+        0.160485,
+        0.215566,
+        0.317471,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.396037,
+        0.305871,
+        0.28399,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

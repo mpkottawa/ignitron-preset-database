@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "563923A694802A0E0052256F",
+  "Name": "My acoustic bass rig",
+  "Version": "1.0",
+  "Description": "My acoustic bass rig",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.432104,
+        0.645409
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.308453,
+        0.01,
+        0.207829,
+        0.7
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": false,
+      "Parameters": [
+        0.164966,
+        0.518061,
+        0.551579
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.704958,
+        0.540544,
+        0.132812,
+        0.213263
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.36306,
+        0.291188,
+        0.23251,
+        0.402413
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.575194,
+        1,
+        0.744964,
+        0.256981,
+        0.782769,
+        0.36,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.312847,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

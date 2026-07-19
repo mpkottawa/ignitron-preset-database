@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F66047F25150000C000000",
+  "Name": "R.Fire Lead",
+  "Version": "1.0",
+  "Description": "Ta93",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.499817,
+        0.503347,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.402404,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.594633,
+        0.546989,
+        0.598556,
+        0.397954,
+        0.804105,
+        0.6027,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.531399,
+        0.433035,
+        0.433334,
+        0.636607,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.15388,
+        0.150117,
+        0.602766,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.301514,
+        0.598943,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.496154,
+        0.293931,
+        0.469445,
+        0.494026
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

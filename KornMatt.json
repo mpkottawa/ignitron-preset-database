@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D6E8E88D3499D00166EA95F",
+  "Name": "Korn Matt",
+  "Version": "1.0",
+  "Description": "For korning",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.5803,
+        0.053481,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.792496,
+        0.389056,
+        0.773376,
+        0.114883,
+        0.736979,
+        0.655208,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.524438,
+        0.3689,
+        0.708108,
+        0.64696,
+        0.479592
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.13811,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.346521,
+        0.949837,
+        0.739409,
+        0.320028
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

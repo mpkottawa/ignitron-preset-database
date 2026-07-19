@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52219A471B744A0019000000",
+  "Name": "boule de feu",
+  "Version": "1.0",
+  "Description": "fireball",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.365234,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.139015,
+        0.485313,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.537824,
+        0.753879,
+        0.618161,
+        0.773856,
+        0.80991,
+        0.633213
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.655208,
+        1,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.842856,
+        0.652382,
+        0.790475,
+        0.795239,
+        0.538095
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.25195,
+        0.295837
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+    "PresetNumber": 127,
+    "UUID": "c6ad975f-ee4c-445b-806c-adb3d7eef3fa",
+    "Name": "Reggae tone",
+    "Version": "0.7",
+    "Description": "",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.1535,
+                0.571,
+                0
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                0.6476,
+                0
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": false,
+            "Parameters": [
+                0.7031,
+                0.2781,
+                0.6898
+            ]
+        },
+        {
+            "Name": "Acoustic",
+            "IsOn": true,
+            "Parameters": [
+                0.5527,
+                0.4782,
+                0.5115,
+                0.5308,
+                0.3978
+            ]
+        },
+        {
+            "Name": "Phaser",
+            "IsOn": true,
+            "Parameters": [
+                0.7499,
+                0.8339,
+                0
+            ]
+        },
+        {
+            "Name": "DelayEchoFilt",
+            "IsOn": true,
+            "Parameters": [
+                0.1897,
+                0.461,
+                0.1997,
+                0.4638,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.2857,
+                0.4084,
+                0.2895,
+                0.3883,
+                0.5821,
+                0.65,
+                0.2
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

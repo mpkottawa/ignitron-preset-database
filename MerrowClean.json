@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52FE1CEBEA29B4000E000000",
+  "Name": "Merrow Clean",
+  "Version": "1.0",
+  "Description": "Merrow Clean Nts",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.837172,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.447571,
+        0.219953,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.809524,
+        0.585714,
+        0.452381,
+        0,
+        0.904762
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.802083,
+        0.512935,
+        0.316427,
+        0.985417,
+        0.351476,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.113216,
+        0.385447,
+        0.280723,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.655796,
+        0.166366,
+        0.432162,
+        0.272641
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.480486,
+        0.400649,
+        0.76978,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

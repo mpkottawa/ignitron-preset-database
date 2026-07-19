@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54150AD473840C000D000005",
+  "Name": "Dave Dirty #",
+  "Version": "1.0",
+  "Description": "Fender amp with ts",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.118553,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.859818,
+        0.30648,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.230456,
+        0.09782,
+        0.352583,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.4,
+        0.519896,
+        0.6,
+        0.376808,
+        0.629722
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.64608,
+        0.428571,
+        0.527922,
+        0.651971,
+        0.498759
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.616233,
+        0.274378,
+        0.156,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

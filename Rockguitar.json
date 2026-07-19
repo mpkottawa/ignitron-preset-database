@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57EA771FBBE3430F0064A57E",
+  "Name": "Rock guitar",
+  "Version": "1.0",
+  "Description": "Rock guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.409322,
+        0.336914,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.386018,
+        0.75471,
+        0.6
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.6125,
+        0.686572,
+        0.329926,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.416235,
+        0.307586,
+        0.145196,
+        0.809917,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.810881,
+        0.582902,
+        0.396373,
+        0.810881,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

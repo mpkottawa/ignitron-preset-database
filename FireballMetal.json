@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "524457350C412D0012000000",
+  "Name": "Fireball Metal",
+  "Version": "1.0",
+  "Description": "Heavy ENGL Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.311559,
+        0.669102
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.557448,
+        0.562781,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.604075,
+        0.648207,
+        0.81493,
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.391503,
+        0.475,
+        0.53697,
+        0.660732,
+        0.776848,
+        0.476361
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.011918,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.390349,
+        0.448896,
+        0.687961,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.528571,
+        0.347619,
+        0.542858,
+        0.419047,
+        0.595238
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

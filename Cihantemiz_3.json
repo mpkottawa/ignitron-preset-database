@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58E90768E2FE0402AE75B40A",
+  "Name": "Cihan temiz",
+  "Version": "1.0",
+  "Description": "Temiz",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.513353,
+        0.491711,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.514571,
+        0.522809
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.320272,
+        0.152169,
+        0.26206,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.524143,
+        0.346987,
+        0.308267,
+        0.299155,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.622737,
+        0.54053,
+        0.41107,
+        0.714854,
+        0.603954
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.42982,
+        0.226575,
+        0.252808,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.199219,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

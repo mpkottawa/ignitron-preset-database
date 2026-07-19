@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530182A274C314001A000002",
+  "Name": "Orange Peel",
+  "Version": "1.0",
+  "Description": "Joe Bonamassa Leadtone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.014597,
+        0.4
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.645401,
+        0.5
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.862266,
+        0.586563,
+        0.330078,
+        0.696753,
+        0.641473,
+        0.557594
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.53434,
+        0.690663
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.635301,
+        0.194568,
+        0.705859,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.198175,
+        0.691884,
+        0.643462,
+        0.3
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.468466,
+        0.640057,
+        0.624319,
+        0.64902,
+        0.589655,
+        0.581931,
+        0.694725
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

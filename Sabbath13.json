@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51EA6299805E1D000E000000",
+  "Name": "Sabbath 13",
+  "Version": "1.0",
+  "Description": "Tony Iommi's tone on Black Sabbath's latest album. Please comment to let me know what you think. by Julian Emdon",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.715625,
+        0.468372,
+        0.541862,
+        0.873406,
+        0.94111,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.512882,
+        0.351298,
+        0.684335,
+        0.508036,
+        0.467045
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.294822,
+        0.453569,
+        0.238694
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.099996,
+        0.336994,
+        0.3698,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.82811,
+        0.75,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5450DACF171FB50010000003",
+  "Name": "Bass Drive",
+  "Version": "1.0",
+  "Description": "Boosted DI Preamp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.496691,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.240515,
+        1
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.150733,
+        1,
+        0.462917
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.65246,
+        1,
+        0.6,
+        1,
+        1,
+        0.657037
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.373826,
+        0.246125,
+        0.499002,
+        0.796193,
+        0.48622,
+        0.639389,
+        0.658784
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.914062,
+        0.494607
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": false,
+      "Parameters": [
+        0.7,
+        0.384989,
+        1,
+        0.023321,
+        0.52959,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

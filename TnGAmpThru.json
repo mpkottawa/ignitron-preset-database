@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57E89B432B053B0F00C18BDD",
+  "Name": "TnG Amp Thru",
+  "Version": "1.0",
+  "Description": "TnG live presets",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.446232,
+        0.35
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.253222,
+        0.687374,
+        0.611767,
+        0.681061,
+        0.339849,
+        0.381624,
+        0.601414,
+        0.420573
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.580995,
+        0.466092,
+        0.592474,
+        0.470961,
+        0.844446
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.569714,
+        0.342308
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.477099,
+        0.550891,
+        0.489822,
+        0.395674,
+        0.545801
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

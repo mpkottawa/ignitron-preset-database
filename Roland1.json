@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "543BF07EBD78C3000D000002",
+  "Name": "Roland1",
+  "Version": "1.0",
+  "Description": "Roland chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.523095
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.516497,
+        0.690683,
+        0.49166,
+        0.603942
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.539134,
+        0.405943,
+        0.330357,
+        0.472577,
+        0.605994
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.482533,
+        0.290365,
+        1,
+        0.582096,
+        0.5,
+        0.697671,
+        0.596813
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.349793,
+        0.628567,
+        0.595601,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.5,
+        0.529948,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

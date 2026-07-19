@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54BC7EC8AA9F300015000000",
+  "Name": "Habitat",
+  "Version": "1.0",
+  "Description": "Fuzz through the Lanny fifty for slight cascading distortion. Filter, mod, delu and rvrb added...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.956968
+      ]
+    },
+    {
+      "Name": "LaneyGH50",
+      "IsOn": true,
+      "Parameters": [
+        0.190307,
+        0.316393,
+        0.845764,
+        0.558663,
+        0.756738,
+        0.224615,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.829427,
+        0.199219,
+        1,
+        0.699659
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.351503,
+        0.312497,
+        0.836052,
+        0.104581,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.334357,
+        0.485893,
+        0.469622,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

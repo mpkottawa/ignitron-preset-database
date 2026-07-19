@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54E32C4DCADC050019000000",
+  "Name": "Pll2",
+  "Version": "1.0",
+  "Description": "(Please ignore, just merging sounds from two devices)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.606278,
+        0.566668,
+        0.5
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.793845,
+        0.323418,
+        0.682503,
+        1
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.337274,
+        0.009605
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.627232,
+        0.608197,
+        0.384862,
+        0.22991,
+        0.611607
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.190119,
+        0.2,
+        0.181523,
+        0.241507
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.458823,
+        0.581205
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

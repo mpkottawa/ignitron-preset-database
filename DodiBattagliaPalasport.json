@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FB14963EC0A50011945064",
+  "Name": "Dodi Battaglia Palasport",
+  "Version": "1.0",
+  "Description": "Dodi Battaglia Lead in Palasport Album",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.140672,
+        0.308625,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.40342,
+        0.697481,
+        0.597526,
+        0.813968,
+        0.514843,
+        0.838863,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.610014,
+        0.680479,
+        0.520266,
+        0.713708,
+        0.573342
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.360112,
+        0.641672
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.491062,
+        0.626953,
+        0.306955,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

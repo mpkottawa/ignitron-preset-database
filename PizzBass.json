@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E4A871E5D6E310016DEFD35",
+  "Name": "Pizz Bass",
+  "Version": "1.0",
+  "Description": "Strong attack",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.989213
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0,
+        0.576916
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.905253,
+        0.350958,
+        0.6219,
+        0.665373,
+        1,
+        0.517778
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.492367,
+        0.657761,
+        0.779451,
+        0.950629,
+        0.836086
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.289085,
+        0.831455,
+        0.74352,
+        0.770839,
+        0
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": false,
+      "Parameters": [
+        0.810138,
+        0.716119,
+        0.665686,
+        0.666764,
+        1
+      ]
+    },
+    {
+      "Name": "MiniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.654301,
+        0.839523,
+        0.6,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

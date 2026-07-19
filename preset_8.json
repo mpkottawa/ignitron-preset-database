@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BC4A0773CC45000122A6CF2",
+  "Name": "俱乐部",
+  "Version": "1.0",
+  "Description": "向阳花",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.514519,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.403909,
+        0.521591,
+        0.768558,
+        0.809922,
+        0.808531,
+        0.803533,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.417782,
+        0.327519,
+        0.528099,
+        0.663217,
+        0.575654,
+        0.607022,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.225746,
+        0.447353,
+        0.355223,
+        0.636537,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.514866,
+        0.504613,
+        0.7
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.577019,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

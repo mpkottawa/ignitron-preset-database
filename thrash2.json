@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52FE8AEB1E95B80018000000",
+  "Name": "thrash 2",
+  "Version": "1.0",
+  "Description": "high gain metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.64403,
+        0.463009,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.374758,
+        0.938402
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.72869,
+        0.79438,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.736259,
+        0.918327,
+        0.275358,
+        0.35823,
+        0.88125,
+        0.700417,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.736259,
+        0.537012,
+        0.567532,
+        0.771889,
+        0.602625
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.060417,
+        0.103126,
+        0.098057,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.371097,
+        0.626953,
+        0.337484,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

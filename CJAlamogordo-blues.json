@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C69D94B480B000A000002",
+  "Name": "CJ Alamogordo-blues",
+  "Version": "1.0",
+  "Description": "Blues on a Black Lux",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.312988
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.585989,
+        0.4,
+        0.389639
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.825739,
+        0.5,
+        0.228501,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.184637,
+        0,
+        0.311089,
+        0.6
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.787891,
+        0.776042,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.364626,
+        0.428571,
+        0.576191,
+        0.377551,
+        0.403062
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.381062,
+        0.382785,
+        0.49418,
+        0.245908,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

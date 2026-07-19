@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B261EF01EF040011000000",
+  "Name": "Acústico para sheckter emulation 2",
+  "Version": "1.0",
+  "Description": "abhey emulacion acustica sheckter",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AttackEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.762135
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.474582
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.504577,
+        0.192718,
+        0.720242,
+        0.343871,
+        0.418515,
+        0.004
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.435163,
+        0.649999,
+        0.23125
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.46584,
+        0.403142,
+        0.306476,
+        0.63591,
+        0.388594,
+        0.9441,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.240204,
+        0.165011,
+        0.652083,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

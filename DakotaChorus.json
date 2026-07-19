@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "581F3A397B0EF4000FFA3232",
+  "Name": "Dakota Chorus",
+  "Version": "1.0",
+  "Description": "Dakota Verse n Chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.517143,
+        0.65
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.665526,
+        0.65,
+        0.45,
+        0.538402,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.338583
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.515806,
+        0.430311,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.48,
+        0.469342,
+        0.455706
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.034859,
+        0.628906,
+        0.165286,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

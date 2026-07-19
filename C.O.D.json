@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D7FC9137A052001A000000",
+  "Name": "C.O.D",
+  "Version": "1.0",
+  "Description": "Cliff of Dover (replace amp with my C.O.D or C.O.D 2 amp in bias",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.571149,
+        0.495117,
+        0.486328,
+        1
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.390039,
+        0.708008,
+        0.37207
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.187129,
+        0.470784,
+        0.039062,
+        0.63457,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.102539,
+        0.028125,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.293359,
+        0.182031,
+        0.228906,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.477539,
+        0.994141,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

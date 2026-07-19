@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "d31bf10e-0032-4986-9585-99ffaf81335a",
+  "Name": "slave",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1295,
+        0.3551,
+        1.0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.4863,
+        0.6572,
+        0.4931,
+        0.6441
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.8145,
+        0.2839,
+        0.8212,
+        0.0
+      ]
+    },
+    {
+      "Name": "6505Plus",
+      "IsOn": true,
+      "Parameters": [
+        0.8078,
+        0.7471,
+        0.5054,
+        0.6677,
+        0.7
+      ]
+    },
+    {
+      "Name": "GuitarEQ6",
+      "IsOn": true,
+      "Parameters": [
+        0.5865,
+        0.8868,
+        0.7816,
+        0.7051,
+        0.7391,
+        0.755,
+        1.0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.2126,
+        0.2629,
+        0.3077,
+        0.4,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": false,
+      "Parameters": [
+        0.7668,
+        0.2137,
+        0.5158,
+        0.6358,
+        0.2478,
+        0.2718,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

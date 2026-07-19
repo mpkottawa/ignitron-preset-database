@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5304DE46266C13001C000003",
+  "Name": "My Deluxe Reverb",
+  "Version": "1.0",
+  "Description": "Clean Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.803607,
+        0.770573,
+        0.522806,
+        0.742004,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.42733,
+        0.428571,
+        0.568831,
+        0.125568,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.099132,
+        0.102356,
+        0.671287,
+        0.315577,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.176152,
+        0.123047,
+        0.239202,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

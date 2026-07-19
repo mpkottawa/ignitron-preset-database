@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E4261A942338000C000000",
+  "Name": "glassy chaos",
+  "Version": "1.0",
+  "Description": "single coil, sonic port line 6",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.268993,
+        0.338006,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.151155,
+        0.166016,
+        0.466488,
+        0.597181
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.46875,
+        0.5,
+        0.5,
+        0.486607,
+        0.888393
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.595703
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": false,
+      "Parameters": [
+        0.066345,
+        0.407031,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.120423,
+        0.249054,
+        0.312158,
+        0.756053,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

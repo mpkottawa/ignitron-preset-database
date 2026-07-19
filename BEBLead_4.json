@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D6B6D16000CC2001634D40F",
+  "Name": "BEBLead",
+  "Version": "1.0",
+  "Description": "123",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.847656,
+        0.714306,
+        0.84479
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.507909,
+        0.54375,
+        0.874859
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.406658,
+        0.397818,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.749692,
+        0.747303,
+        0.698,
+        0.552267,
+        0.815061,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.493304,
+        0.673293,
+        0.69896,
+        0.339285,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.280151,
+        0.110001,
+        0.925657,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.419147,
+        0.462172,
+        0.426188,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52800C114288230016000004",
+  "Name": "Sco'",
+  "Version": "1.0",
+  "Description": "John Scofield's main sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.34375,
+        0.691964,
+        1,
+        0.455357
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.087984,
+        1,
+        0.672708
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.12998,
+        0.044922,
+        0,
+        0.995888,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.091565,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.008375,
+        0,
+        0,
+        0.3
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.626094,
+        0.523655,
+        0.446094,
+        0.475413,
+        0.620242,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

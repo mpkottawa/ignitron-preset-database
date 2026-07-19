@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5221DFD51B744A000F000000",
+  "Name": "AcoBass",
+  "Version": "1.0",
+  "Description": "acoustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.047489,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.903107,
+        0.859426
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.668167,
+        0.334503,
+        0.852784,
+        0.736095,
+        0.702645,
+        0.756359,
+        0.150232
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.838021,
+        0.004,
+        0.383694,
+        0.446008,
+        0.83037,
+        0.651925,
+        0.004
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.59612,
+        0.219531,
+        0.738334,
+        0.479176
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.076353,
+        0.195111,
+        0.301918,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.165286,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

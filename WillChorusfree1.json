@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D4C7B0883474E00166586EE",
+  "Name": "Will Chorus free 1",
+  "Version": "1.0",
+  "Description": "A big chorusy clean tone loosely based on Modern Day Babylon's clean tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.850065,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.583125,
+        0.798341,
+        0.644027,
+        0,
+        0.498828,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.330357,
+        0.741071,
+        0.732441,
+        0.739285,
+        0.482143
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.51731,
+        0.064923,
+        1,
+        0.948438
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.337378,
+        0.972989,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.527188,
+        0.3774,
+        0.738037,
+        0.811746,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

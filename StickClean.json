@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5681B2EAF359CA0E004F3B2D",
+  "Name": "Stick Clean",
+  "Version": "1.0",
+  "Description": "Stick Basic clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        0,
+        0.411911,
+        0.813459,
+        0.443359,
+        0.558594
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.584821,
+        0.680804,
+        0.756696,
+        0.252232,
+        0.580357
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.062795,
+        0.860352,
+        0.145508,
+        0.538226,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.10332,
+        0.689803,
+        0.506035,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.039893,
+        0.483789,
+        0.486144
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.649232,
+        0.613013,
+        0.496422,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

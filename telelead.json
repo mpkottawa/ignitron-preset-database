@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527E51C1B715800018000002",
+  "Name": "tele lead",
+  "Version": "1.0",
+  "Description": "A telecaster lead plexi preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.72109,
+        0.041532,
+        0.401889,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.342857,
+        0.733333,
+        0.480952,
+        0.3,
+        0.82381
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.330837,
+        0.6,
+        1,
+        0.352372,
+        0.600226,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.110417,
+        0.126512,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.114193,
+        0.380885,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

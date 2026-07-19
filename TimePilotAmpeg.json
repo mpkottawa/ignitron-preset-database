@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5505818C6FB5E40018000007",
+  "Name": "Time Pilot Ampeg",
+  "Version": "1.0",
+  "Description": "Rock and roll,",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.667969,
+        0.344651
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.533424,
+        0.582465,
+        0.208791
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.487094,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.647583
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.260217,
+        0.496136,
+        0.523675,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.18792,
+        0.067304,
+        0.216404,
+        0.880056,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.207526,
+        0.35887,
+        0.290519,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

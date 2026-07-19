@@ -1,0 +1,76 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5678FF32319AF90E007D4053",
+  "Name": "Ola War",
+  "Version": "1.0",
+  "Description": "Play with a hot pickup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "LIVE.TS9",
+      "IsOn": true,
+      "Parameters": [
+        0.10026,
+        0.401558,
+        0.903646
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.6,
+        0.3,
+        0.7,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "LIVE.EQ10",
+      "IsOn": true,
+      "Parameters": [
+        0.227621,
+        0.216364,
+        0.360082,
+        0.493283,
+        0.509336,
+        0.502942,
+        0.716049,
+        0.800531,
+        0.723526,
+        0.767024,
+        0.829427,
+        0.372569,
+        1
+      ]
+    },
+    {
+      "Name": "LIVE.EQ6",
+      "IsOn": true,
+      "Parameters": [
+        0.292157,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.566667
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

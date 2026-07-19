@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "535472A513B01D0009000000",
+  "Name": "Ola Englund's Satan",
+  "Version": "1.0",
+  "Description": "Crushing Engine of Destruction",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.166428,
+        0.324747,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.666099,
+        0.6,
+        0.678127
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.357636,
+        0.199219,
+        0.706471,
+        0.5
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.149924,
+        0.957007,
+        1,
+        0.548952,
+        0.557486,
+        0.656566,
+        0.753365,
+        0.690256
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.641616,
+        0.495536,
+        0.631331,
+        0.679141,
+        0.569197
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.677599,
+        0.240627,
+        0.088127,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.183314,
+        0.5,
+        0.267297,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

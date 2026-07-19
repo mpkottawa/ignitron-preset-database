@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D9C007733C45000F000002",
+  "Name": "MUTRON Tank",
+  "Version": "1.0",
+  "Description": "Gallien Mutron based",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.66,
+        0.6,
+        0.6,
+        0.441088,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.888424,
+        0.763399
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.711719,
+        0.584375,
+        0.289229,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.67942,
+        0.702387,
+        0.575309,
+        0.640534,
+        0.486779
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.177573,
+        0.582301,
+        0.076122,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.278776,
+        0.258754,
+        0.408725,
+        0.958933,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

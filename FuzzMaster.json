@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5949DC1754F2CF001046AA7D",
+  "Name": "Fuzz Master",
+  "Version": "1.0",
+  "Description": "Metal Rock Fuzz Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.850385,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.728541
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.835577,
+        0.691719
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.936266,
+        0.855744,
+        0.603742,
+        0.388296,
+        0.843317
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": true,
+      "Parameters": [
+        0.15132,
+        0.386836,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.686529,
+        0.593264,
+        0.5,
+        0.5,
+        0.582902
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

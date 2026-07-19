@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5977701FB25B6200107ADDD6",
+  "Name": "Zemir's Rock Bass",
+  "Version": "1.0",
+  "Description": "Super Bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.777591,
+        0.5,
+        0.523619,
+        0.701781,
+        0.516543,
+        0.5,
+        0.343602
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.603735,
+        0.770594,
+        0,
+        0,
+        0.57,
+        0.432584
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.830287,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.784264,
+        0.298948,
+        0.265228,
+        0.830182,
+        0.563452
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.435183,
+        0.3,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

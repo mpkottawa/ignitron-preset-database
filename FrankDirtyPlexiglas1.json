@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "595AB9776E06310010AD6A47",
+  "Name": "Frank Dirty Plexiglas 1",
+  "Version": "1.0",
+  "Description": "fat dirty plexiglas ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.179201,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.699539,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.575893,
+        0.558036,
+        0.620536
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.62054,
+        0.6,
+        0.415625,
+        0.713281,
+        0.891364,
+        0.886719
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.389681,
+        0.041674,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.066406,
+        1,
+        0.001953,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54020EF12D11890012000000",
+  "Name": "WSOD Orange Crunch",
+  "Version": "1.0",
+  "Description": "live Sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.234375,
+        0.298559,
+        0.35
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.619348,
+        0.459375,
+        0.608593
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.349932,
+        0.391333,
+        0.408594,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.971693,
+        0.590573,
+        0.662509,
+        0.521242,
+        0.715673,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.188426,
+        0.6,
+        0.235547,
+        0.6
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.779372,
+        0.293047
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.70581
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

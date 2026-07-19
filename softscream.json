@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C59C3EACC6E60016000002",
+  "Name": "soft scream",
+  "Version": "1.0",
+  "Description": "crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.546241,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.300781,
+        0.814958,
+        0.5,
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.712305
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.420036,
+        1,
+        0.020902,
+        0.998047,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.700081,
+        0.306777,
+        0.27565,
+        0.806493,
+        0.473052
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.6,
+        0.245804,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.851652,
+        0.75,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

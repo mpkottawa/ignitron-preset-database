@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5681B7F9942B140E00952A4C",
+  "Name": "Eddy Flanger",
+  "Version": "1.0",
+  "Description": "Eddy Flanger ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.818359,
+        0.82027,
+        0.828512,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.722865,
+        0.476659,
+        0.385675,
+        0.829837,
+        0.268359,
+        0.864916
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.089339,
+        0.130772,
+        0,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.050195,
+        0.268224,
+        0.617694
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.638256,
+        0.644033,
+        0.499778,
+        0.814844
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.303529,
+        0.478292,
+        0.492516,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

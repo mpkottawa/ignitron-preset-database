@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539BF14AFDC8F60009000000",
+  "Name": "Acoustic Sim heavy verb",
+  "Version": "1.0",
+  "Description": "Acoustic Sim amp, Acoustic EQ and Heavy Acoustic Verb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.248496,
+        0.121864
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        1,
+        0.319141,
+        0.575203,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.713284,
+        0.055664,
+        0.837624,
+        0.316908
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.199451,
+        0.839362,
+        0.684877,
+        0.909966,
+        0.004
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.92533,
+        0.885357,
+        0.66213,
+        0.401248,
+        0.575195,
+        0.5,
+        0.802197
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.362896,
+        0.856772,
+        0.543412,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.9922,
+        0.709617
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

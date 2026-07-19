@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5611CAA3607ACD0F00E30E8A",
+  "Name": "Hammerbass",
+  "Version": "1.0",
+  "Description": "Derek boyer bass sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.624237,
+        0,
+        1,
+        0,
+        0,
+        0.578323,
+        0.937674
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.603735,
+        0.770594,
+        0,
+        0,
+        0.57,
+        0.432584
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.830287,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.784264,
+        0.298948,
+        0.265228,
+        0.830182,
+        0.563452
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.435183,
+        0.3,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

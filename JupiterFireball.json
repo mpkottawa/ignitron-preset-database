@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "600320BA92AF5C0016471966",
+  "Name": "Jupiter Fireball",
+  "Version": "1.0",
+  "Description": "Use with Jupiter Pickups",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.297646,
+        0.388737,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.449155,
+        0.56638,
+        0.493627
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.607466,
+        0.582124,
+        0.406083,
+        0.64117,
+        0.7,
+        0.595414
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.6274,
+        0.42405,
+        0.52695,
+        0.647,
+        0.45345
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.64404,
+        0.101051,
+        0.18662,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.365435,
+        0.63834,
+        0.4,
+        0.45834
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.240389,
+        0.574426,
+        0.211879,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

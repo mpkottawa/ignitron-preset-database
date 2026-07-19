@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "581D20F0B9A09E000FC6887C",
+  "Name": "Fuzzy crunch",
+  "Version": "1.0",
+  "Description": "Royal Blood type tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.807611,
+        0.933585
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.247396,
+        0.01198,
+        0.35
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.213198,
+        0.517112,
+        0.816964,
+        0.652083,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.30926,
+        0.644687,
+        0.702882,
+        0.751691,
+        0.66965,
+        0.724735,
+        0.040336,
+        0.946029
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.625226,
+        0.486537,
+        0.583417
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.326519,
+        0.157983,
+        0.435553,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

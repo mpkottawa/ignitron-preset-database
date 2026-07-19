@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54877FF0D50CD3001100000B",
+  "Name": "Violão Clean",
+  "Version": "1.0",
+  "Description": "Heaven Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.501016,
+        0.004,
+        0.7,
+        0.6,
+        0.569738,
+        0,
+        0.004
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.280069,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.492177,
+        0.428571,
+        0.687866,
+        0.721428,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.616808,
+        0.267449,
+        0.33641,
+        0.246749,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.115079,
+        0.2,
+        0.7,
+        0.597075
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.609176,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

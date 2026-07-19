@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A050420799DAB0294260135",
+  "Name": "tre rym",
+  "Version": "1.0",
+  "Description": "treesp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.887075,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.674255,
+        0.85633,
+        0.755433,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.229438,
+        0.438773,
+        0.854013,
+        0.302853,
+        0.517969,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.494337,
+        0.473372,
+        0.643876,
+        0.316043,
+        0.524345
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.146498,
+        1,
+        0.910162
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

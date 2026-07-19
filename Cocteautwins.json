@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "522E37D12C2FBA000A000002",
+  "Name": "Cocteau twins",
+  "Version": "1.0",
+  "Description": "like Robin Guthrie, with endless reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.511624,
+        0.334382,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.370283,
+        0.834365,
+        0.490203
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.779425,
+        0.369023,
+        0.735416,
+        0.38397
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.365009,
+        0.367231,
+        0.539639,
+        0.63,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.750071,
+        0.863789,
+        0.519025,
+        0.489583,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.547619,
+        0.82684,
+        0.899567,
+        0.714286,
+        1
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.687498,
+        1,
+        0.701044,
+        0.401087,
+        0.752744
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

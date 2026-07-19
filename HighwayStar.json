@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E6B1F5B31153300169DD0C0",
+  "Name": "Highway Star",
+  "Version": "1.0",
+  "Description": "Over Drive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.514533,
+        0.01875,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.790545,
+        0.5,
+        0.715278
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.571606,
+        0.49209
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.703138,
+        0.618598,
+        0.518859,
+        0.480093,
+        0.501206
+      ]
+    },
+    {
+      "Name": "CrunchChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.650278,
+        0.5,
+        0.644789,
+        0.267813,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.75,
+        0.6,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

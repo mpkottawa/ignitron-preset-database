@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "32519f6c-232b-4d1d-9e09-345a666016e4",
+  "Name": "RADIO FRIENDLY UNIT SHIFTER - NIRVANA",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.2191,
+        0.2478,
+        0.0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.8579,
+        0.2874,
+        0.4898,
+        0.1169
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.8325,
+        0.3635,
+        1.0
+      ]
+    },
+    {
+      "Name": "FlatAcoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.6274,
+        1.0,
+        0.6688,
+        0.2678,
+        0.3452
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": false,
+      "Parameters": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": false,
+      "Parameters": [
+        0.1114,
+        0.7968,
+        0.2893,
+        0.2346,
+        0.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": true,
+      "Parameters": [
+        0.2857,
+        0.4084,
+        0.2895,
+        0.3883,
+        0.5821,
+        0.65,
+        0.2,
+        1.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

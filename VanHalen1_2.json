@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55BD9020694B330F0095DB5A",
+  "Name": "Van Halen 1",
+  "Version": "1.0",
+  "Description": "Van Halen first Album.  Don't for to adjust the amps eq depending on your pickups. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.759375,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.009375,
+        1,
+        0.838361
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.255489,
+        1,
+        0.471963
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.702062,
+        0.6,
+        0.494208,
+        0.722041,
+        0.7,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.27831,
+        0.640264,
+        0.669128,
+        0.462727,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0.480017,
+        0.550442,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.682699,
+        0.629322,
+        0.326118,
+        0.250722,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

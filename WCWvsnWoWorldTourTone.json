@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5341A93E4088CC001C000000",
+  "Name": "WCW vs nWo: World Tour Tone",
+  "Version": "1.0",
+  "Description": "WCW vs nWo: World Tour N64",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.490329,
+        0.020549,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.097447,
+        0.537316,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.713475,
+        0.569691,
+        0.925476,
+        0.799614,
+        0.723437,
+        0.583834,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.701597,
+        0.513041,
+        0.811825,
+        0.622808,
+        0.455357
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.710744,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.460901,
+        0.333902,
+        0.634702,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

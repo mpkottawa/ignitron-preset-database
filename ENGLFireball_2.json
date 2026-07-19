@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55308B893EC8E0001B000007",
+  "Name": "ENGL Fireball",
+  "Version": "1.0",
+  "Description": "Very clean tone w/extra crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.175996,
+        0.738713
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.651042,
+        0.236979,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.637015,
+        0.618967
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.503911,
+        0.776041,
+        0.675,
+        0.58066,
+        0.586368,
+        0.583896
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.417006,
+        0.308282,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.601741,
+        0.355605,
+        0.761287,
+        0.697465,
+        0.614583,
+        0.445188,
+        0.673217
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.520833,
+        0.297256,
+        0.201262,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

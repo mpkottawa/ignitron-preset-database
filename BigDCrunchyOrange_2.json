@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521D620D9D00A20019000002",
+  "Name": "Big D Crunchy Orange",
+  "Version": "1.0",
+  "Description": "Nice all round rock tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.671671,
+        0.306414,
+        0.470172
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.787899,
+        0.694904,
+        0.208152,
+        0.555078,
+        0.713892,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.601437,
+        0.524553,
+        0.464286,
+        0.667411,
+        0.311567
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.094349,
+        0.075935,
+        0.671287,
+        0.385168,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.153539,
+        0.16875,
+        0.131744,
+        0.745313
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

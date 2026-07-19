@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56592DFEDF9AE30E00F632EB",
+  "Name": "[Con] Clean",
+  "Version": "1.0",
+  "Description": "Bright and shimmering with delay and a touch of verb. Best with single coils. By Jason Constantine",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.397675,
+        0.311186
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.647286,
+        0.717891,
+        0.338446,
+        0.618042,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.119732,
+        0.281927,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.581976,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

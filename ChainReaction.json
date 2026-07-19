@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5153BC4C9D420D01C6000000",
+  "Name": "Chain Reaction",
+  "Version": "1.0",
+  "Description": "Chain reaction",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.536336,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.881015,
+        0.699373,
+        0.203312,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.716667,
+        0.681251,
+        0.3,
+        0.924747,
+        0.715643,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.68928,
+        0.462202,
+        0.467857,
+        0.803868,
+        0.623511
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.868108,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.618937,
+        0.191001,
+        0.665914,
+        0.493291,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.217635,
+        0.628906,
+        0.165286,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

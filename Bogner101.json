@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5414F18BD3923F0010000002",
+  "Name": "Bogner 101",
+  "Version": "1.0",
+  "Description": "Ofih bogner",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.74085,
+        0.724947
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.688167
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.977591,
+        0.857571,
+        0.3,
+        0.6,
+        0.747916,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.541667,
+        0.395833,
+        0.425,
+        0.379012,
+        0.781527,
+        0.789393,
+        0.593101
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.400855,
+        0.578856,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.608696,
+        0.478261,
+        0.597826,
+        0.663043,
+        0.375
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

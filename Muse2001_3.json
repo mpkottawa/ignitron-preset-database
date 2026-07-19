@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A52F976C633A40013389D6E",
+  "Name": "Muse 2001",
+  "Version": "1.0",
+  "Description": "The Bill Show ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.38758,
+        0.301753,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.353174,
+        0.853418
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.462554,
+        0.789179,
+        0.490909,
+        0.574052
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.389009,
+        0.636994,
+        0.299744,
+        0.314319,
+        0.353492,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.158031,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.303306,
+        0.467025,
+        0.365312,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A412892B685480013B58733",
+  "Name": "fuzzy wah lead",
+  "Version": "1.0",
+  "Description": "Play that funky music lead H6",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.579803,
+        0.57885,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.416397,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.535377,
+        0.97104
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.715661,
+        0.778791,
+        0.885624,
+        0.669342,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.604025,
+        0.638988,
+        0.584821,
+        0.553572,
+        0.540475
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.052893,
+        0.097,
+        0.323831,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.194652,
+        0.628906,
+        0.264895,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

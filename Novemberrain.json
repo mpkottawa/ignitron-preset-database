@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5FC128E3206D77001683D683",
+  "Name": "November rain",
+  "Version": "1.0",
+  "Description": "November rain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.004635,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.51722,
+        0.512289,
+        0.702463
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        1,
+        0.497788,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.482448,
+        0.487133,
+        0.48564,
+        0.48776,
+        0.7,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.086866,
+        0.399479,
+        0.49656,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.160156,
+        0,
+        0.299028,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.255782,
+        0,
+        0,
+        0.486144
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

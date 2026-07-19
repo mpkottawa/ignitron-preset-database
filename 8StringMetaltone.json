@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5381687A1633E7001A000000",
+  "Name": "8 String Metal tone",
+  "Version": "1.0",
+  "Description": "Volume 6, Tone 4, Schecter w/ Active humbuckers",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.211308,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.645834,
+        0.652963,
+        0.615795
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.642136,
+        0.555986,
+        0.121127,
+        0.500352,
+        0.497667,
+        0.68125
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.511905,
+        0.375541,
+        0.315585,
+        0.488312,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.488268,
+        0.361592,
+        0.551172,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.357683,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5275BA3D5FDB330012000000",
+  "Name": "Don't pick this One",
+  "Version": "1.0",
+  "Description": "might be a little to heavy ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.176434,
+        0.487053,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.978263,
+        0.41296,
+        0.834921,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.599899,
+        0.499772
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.651395,
+        0.333098,
+        0.183432,
+        0.243845,
+        0.738378,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.981922,
+        0.280799,
+        0.265868,
+        0.169536,
+        0.19595,
+        0.317098,
+        0.763673
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.555812,
+        0.009258,
+        0.035865,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.209152,
+        0.100254,
+        0.225351,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

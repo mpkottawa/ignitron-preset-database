@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D42D5AB070C8A0016F1A1EC",
+  "Name": "Strato limpia",
+  "Version": "1.0",
+  "Description": "Strato Variax",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.429646,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.546981,
+        0.511009,
+        0.756723,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.480574,
+        0.589708,
+        0.390602,
+        0.69671,
+        0.671875
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.450325,
+        0.288021,
+        0.591783,
+        0.516995
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.302486,
+        0.198866,
+        0.671287,
+        0.541042,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.448545,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.865081,
+        0.595638,
+        0.127415,
+        0.430859,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

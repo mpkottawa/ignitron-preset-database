@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "592A210386937B006A956060",
+  "Name": "Adam Jones",
+  "Version": "1.0",
+  "Description": "Tool",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.302095,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.287992,
+        0,
+        0.585178,
+        0.781904,
+        0.7,
+        0.50534,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.497597,
+        0.385525,
+        0.601895,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.051779,
+        0.509648,
+        1,
+        0.069975,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.501599,
+        0.499286,
+        0.500832,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

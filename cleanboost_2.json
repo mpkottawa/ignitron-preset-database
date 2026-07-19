@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521636F3D5FAC80009000002",
+  "Name": "clean boost",
+  "Version": "1.0",
+  "Description": "bd tones v2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.111627,
+        0.4
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.48896,
+        0.832195,
+        0.4,
+        0.7,
+        0.604243,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.433914,
+        1,
+        0.037579,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.09375,
+        0.152083,
+        0.6,
+        0.65809,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.643466
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527A5BBC7E8B420013000000",
+  "Name": "Clean BOOST",
+  "Version": "1.0",
+  "Description": "BDOTSON tones v5",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.064583,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.628571,
+        0.280953,
+        0.352381,
+        1,
+        0.2
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.669221,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.536334,
+        0.65,
+        0.634745,
+        0.206088,
+        0.373258,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.275932,
+        0.31528,
+        0,
+        0.65809,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.697633
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

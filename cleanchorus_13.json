@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A4124BACAEE7A00135447FC",
+  "Name": "clean chorus",
+  "Version": "1.0",
+  "Description": "Accoustic chorus H6",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.624709,
+        0.763924,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.736316,
+        0.087905
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.580103,
+        0.195899,
+        0.417288,
+        0.782667
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.647861,
+        0.873146,
+        0.8,
+        0.77517
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.653133,
+        0.505059,
+        0.522321,
+        0.65625,
+        0.674404
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.392302,
+        0.057495,
+        0.665914,
+        0.493383,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.421579,
+        1,
+        0.314967,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

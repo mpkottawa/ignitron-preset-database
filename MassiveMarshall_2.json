@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "60A084911BE94300160424CC",
+  "Name": "Massive Marshall",
+  "Version": "1.0",
+  "Description": "DB Marshall tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.257583,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "MiniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.6,
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.437783,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.481623,
+        1,
+        0.554911,
+        0.864416,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.648309,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.691626,
+        0.2,
+        0.7,
+        0.50477
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

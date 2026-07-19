@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5678FF610AB61586034B4FBB",
+  "Name": "Modern Metal",
+  "Version": "1.0",
+  "Description": "Play with a hot pickup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.171875,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.821108,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.253125,
+        0.596016,
+        0.7,
+        0.604844,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.248299,
+        0.617048,
+        0.428754,
+        0.784987,
+        0.520356
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.499723,
+        0.5,
+        0.367188,
+        0.583334,
+        0.36198,
+        0.583334,
+        0.70932
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

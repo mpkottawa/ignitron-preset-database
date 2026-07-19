@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B99D966E60FE000D000000",
+  "Name": "283 HiGain",
+  "Version": "1.0",
+  "Description": "283 HiGain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.402083,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.347146,
+        0.604163,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.649997,
+        0.601102,
+        0.752334,
+        0.4,
+        0.679165,
+        0.51875,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.639584,
+        0.5,
+        0.5,
+        0.541667,
+        0.30625,
+        0.4875,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.045908,
+        0.122608,
+        0.395881,
+        0.435133,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.097469,
+        0.550157,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

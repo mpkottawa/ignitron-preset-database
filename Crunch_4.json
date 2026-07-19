@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C8D529C0794110014FB2253",
+  "Name": "Crunch",
+  "Version": "1.0",
+  "Description": "2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.182268,
+        0.023997,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.000463,
+        0.73738,
+        0.880776
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.358033,
+        0.573506,
+        0.596732,
+        0.002225,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.058673,
+        0.486005,
+        1,
+        0.839286,
+        0.839428
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.153211,
+        0.10724,
+        0.809587,
+        0.042902,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.081473,
+        0.312298,
+        0.315179,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.377394,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

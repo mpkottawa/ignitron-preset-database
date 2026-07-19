@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55CAEB8D8400940F00AF81D6",
+  "Name": "fender clea",
+  "Version": "1.0",
+  "Description": "Fender clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.841058,
+        0.524213
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.468135,
+        0.773599,
+        0.464635,
+        0.529472,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.647959,
+        0.459183,
+        0.540817,
+        0.492347,
+        0.754464
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.269497,
+        0.326128,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.5298,
+        0.387074,
+        0.59356,
+        0.61023,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.774247,
+        0.446104,
+        0.401178,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

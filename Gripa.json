@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "545145BA3E0DEF0012000005",
+  "Name": "Gripa",
+  "Version": "1.0",
+  "Description": "Cachivache gripa",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.651741,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.489733,
+        0.480859,
+        0.525781,
+        0.506113,
+        1,
+        0.485938
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.293872,
+        0.805362,
+        0.638603,
+        0.798823,
+        0
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.494345,
+        0.668359,
+        0.474219,
+        0.6,
+        0.344283,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.175006,
+        0.246154,
+        0.493147,
+        0.48631,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.202734,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

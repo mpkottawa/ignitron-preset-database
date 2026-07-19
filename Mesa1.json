@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58448EDD4D207B00104767F8",
+  "Name": "Mesa 1",
+  "Version": "1.0",
+  "Description": "Drop A 7 string ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.705029,
+        0.59707,
+        0.483921,
+        0.984206,
+        0.569023,
+        0.789329,
+        0.304224
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.809611
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.487239,
+        0.603905,
+        0.6,
+        0.2,
+        0.7,
+        0.617114,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.542666,
+        0.238837,
+        0.173188
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.501739,
+        0.115117,
+        0.151526,
+        0.85922,
+        0.650054,
+        0.520034,
+        0.427917
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

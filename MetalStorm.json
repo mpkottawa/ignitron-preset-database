@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54BF0029AD035C0019000006",
+  "Name": "Metal Storm",
+  "Version": "1.0",
+  "Description": "Exodus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.253209,
+        0.20652,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.517567,
+        0.585293,
+        0.488522,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.61875,
+        0.698485,
+        0.756141,
+        0.267087,
+        0.870936,
+        0.771875,
+        0.604851,
+        0.736845
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.690625,
+        0.344249,
+        0.619948,
+        0.811908,
+        0.6023,
+        0.6875,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.130558,
+        0.410062,
+        0.259375,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

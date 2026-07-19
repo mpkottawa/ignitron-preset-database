@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58EAC10EB652990010EF9E04",
+  "Name": "5150 modern",
+  "Version": "1.0",
+  "Description": "Modern settings on this 5150. Great for metal and harder rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.454703,
+        0.096875,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.731565,
+        0.65
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.654375,
+        0.871875
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.53114,
+        0.849374,
+        0.560057,
+        0.599935,
+        0.333374,
+        0.607248,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.752187,
+        0.642732,
+        0.834375,
+        0.603927,
+        0.787956,
+        0.584375,
+        0.584661
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.499591,
+        0.691906,
+        0.90212,
+        0.654361
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

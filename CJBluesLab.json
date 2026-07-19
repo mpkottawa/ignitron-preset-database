@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58F9C5D3AEC7F901CDDF00A7",
+  "Name": "CJ Blues Lab",
+  "Version": "1.0",
+  "Description": "Traditional Blues/Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.828149,
+        0.48,
+        0.4,
+        0.717285
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.326653,
+        0.8125,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.074043,
+        0.360773,
+        0.308025,
+        0
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.756363,
+        0.6,
+        0.7,
+        0.1,
+        0.686545
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.889904,
+        0.382454
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.439844,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

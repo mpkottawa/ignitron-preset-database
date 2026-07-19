@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57AF70A452A2360E00E0884F",
+  "Name": "5150",
+  "Version": "1.0",
+  "Description": "Sopa con Tierra",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.368631,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.68905,
+        0.489476,
+        0.503582,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.639063,
+        0.419628,
+        0.657772,
+        0.552811,
+        0.7,
+        0.643376,
+        1
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.226787,
+        0.185338,
+        0.250028,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.670953,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.606614
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.327574,
+        0.368003,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

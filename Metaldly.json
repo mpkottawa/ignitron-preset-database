@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5EDF23027E3BD30016A2630F",
+  "Name": "Metal dly",
+  "Version": "1.0",
+  "Description": "Metal +DLY for creepy melody ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.485884,
+        0.291431,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.850443,
+        0.776471,
+        0.380639
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.858667,
+        0.37469,
+        0.6,
+        0.289547,
+        0.856884,
+        0.815766
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.550934,
+        0.627308,
+        0.85214,
+        0.470569,
+        0.71727,
+        1,
+        0.336896
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.687711,
+        0.429012,
+        0.719372,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.576108,
+        0.785286,
+        0.677453,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

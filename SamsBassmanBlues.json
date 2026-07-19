@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "535DA31F37F9040011000000",
+  "Name": "Sams Bassman Blues",
+  "Version": "1.0",
+  "Description": "comped tube driven Bassman blues with a nice hint of chorus and reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.219558,
+        0.455243,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.538798,
+        0.396501
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.40229,
+        0.369008,
+        0.330839,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.818147,
+        0.723762,
+        0.414849,
+        0.70632,
+        0.988667
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.375,
+        0.660714,
+        0.785713,
+        0.709822,
+        0.799106
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.104562,
+        0.079963,
+        0.254712,
+        0.083842
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.13028,
+        0.271043,
+        0.109229,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

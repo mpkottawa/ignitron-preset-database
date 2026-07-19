@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B99D6662DA5C0015000006",
+  "Name": "fender 70 tube",
+  "Version": "1.0",
+  "Description": "grooving blues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.577928,
+        1,
+        0.458332,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.347266,
+        0.539453,
+        0.431702
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.326172,
+        0.946062,
+        1,
+        0.091797,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.357606
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.571184
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.576312,
+        0.496093,
+        0.337119,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

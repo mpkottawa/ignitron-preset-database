@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58DA0294BD0FAD0010C79FBE",
+  "Name": "AMJ 800 Lead",
+  "Version": "1.0",
+  "Description": "Slash w delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.8,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.748783,
+        0.6,
+        0.58782,
+        0.5375,
+        0.594257,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.551038,
+        0.52499,
+        0.68391,
+        0.429446,
+        0.575892
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.287131,
+        0.465625,
+        0.415625
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.430053,
+        0.253501,
+        0.547164,
+        0.747281,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.086327,
+        0.628906,
+        0.165286,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

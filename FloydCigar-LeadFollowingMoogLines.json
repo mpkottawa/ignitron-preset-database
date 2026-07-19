@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "559A4F888E066A0F00594B85",
+  "Name": "Floyd Cigar - Lead Following Moog Lines",
+  "Version": "1.0",
+  "Description": "Trying to get heavier sound to play the Moog lines in their absence. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.221975,
+        0.377294,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.257763,
+        0.645798,
+        0.559896,
+        0.75,
+        0,
+        0.660156
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.660156,
+        0.667897
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.507813,
+        0.609025,
+        0.783742
+      ]
+    },
+    {
+      "Name": "Hiwatt103",
+      "IsOn": true,
+      "Parameters": [
+        0.499038,
+        0.623215,
+        0.488403,
+        0.533644,
+        0.781314,
+        0.891969,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.193637,
+        0.190744,
+        0.396879,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.332061,
+        0.426209,
+        0.60687,
+        0.647583,
+        0.525445
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F026DA63783F0018000001",
+  "Name": "Tight djent Type Rhythm",
+  "Version": "1.0",
+  "Description": "decent for 7/8 strings",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.001593,
+        0.037738,
+        0.636725,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.254464,
+        0.517112,
+        0.816964,
+        0.652083,
+        0.919643
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.746681,
+        0.006911,
+        0
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.791074,
+        0.632617,
+        0.853856,
+        0.320388,
+        0.69121,
+        0.641439,
+        0.086247,
+        0.727157
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.326519,
+        0.157983,
+        0.435553,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.039257,
+        0.204913,
+        0.297232,
+        0.515038,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

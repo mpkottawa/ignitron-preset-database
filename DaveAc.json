@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57ED721BE5F94F000F141B77",
+  "Name": "Dave Ac",
+  "Version": "1.0",
+  "Description": "Patch for Acoustic Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AcousticImg",
+      "IsOn": false,
+      "Parameters": [
+        0.596196,
+        0,
+        0.3247,
+        0.58698,
+        0.465104,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.601563,
+        0.611979,
+        0.695539,
+        0.564655,
+        0.5,
+        0.666667,
+        0.625845
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.6337
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.101042,
+        0.289921,
+        0.624479,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.526042,
+        0.598512,
+        0.403646
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.529149,
+        0.566963,
+        0.495535,
+        0.553572,
+        0.49238
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

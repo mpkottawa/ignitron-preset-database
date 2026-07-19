@@ -1,0 +1,76 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54ECF0C5659AC00012000005",
+  "Name": "Laser Fart",
+  "Version": "1.0",
+  "Description": "fuzz + flange + phase = micro synth ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.367293,
+        0.544498,
+        0.6,
+        0.018006,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.391372,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.538358,
+        1
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.481109,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.105469
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

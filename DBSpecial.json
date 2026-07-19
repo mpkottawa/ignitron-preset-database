@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539738567111570017000004",
+  "Name": "DB Special",
+  "Version": "1.0",
+  "Description": "Nice gain Orange for a full sounding 80's rock/metal tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.312734,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.78669,
+        0.593109,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.598047,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.660937,
+        0.532812,
+        0.456445,
+        0.558008,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.096983,
+        0.013477,
+        0.7,
+        0.563672
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.318116,
+        0.327819,
+        0.620831,
+        0.560647,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

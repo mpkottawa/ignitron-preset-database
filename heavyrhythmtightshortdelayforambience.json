@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E41F5E4A0611001D000003",
+  "Name": "heavy rhythm, tight, short delay for ambience",
+  "Version": "1.0",
+  "Description": "humbucker, sonic port line 6",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.395059,
+        0.404297,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.464891,
+        0.293359,
+        1,
+        0.484446
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.437381,
+        0.863786,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.522321,
+        0.348214,
+        0.535714,
+        0.522321
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.161439,
+        0.120148,
+        0.294942,
+        0.121097,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.802911,
+        0.638556,
+        0.489118,
+        0.57265,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

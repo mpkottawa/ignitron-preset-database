@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B31D2644D8B8001B000000",
+  "Name": "GuruS lead",
+  "Version": "1.0",
+  "Description": "GuruS lead channel with various modulation and delay effects. If you nee Bit  more then step on the treble boost",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": false,
+      "Parameters": [
+        0.796875
+      ]
+    },
+    {
+      "Name": "LeadChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.79375,
+        0.801172,
+        0.6,
+        0.456641,
+        0.572542,
+        1,
+        0,
+        0.64
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.30644,
+        0.048828,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.193834,
+        0.144967,
+        0.433392,
+        0.533335,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.113623,
+        0.553286,
+        0.723506,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

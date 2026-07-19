@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "659D8D147F2355243FB1ECB1",
+  "Name": "Flanger son 1",
+  "Version": "1.0",
+  "Description": "Flanger son 1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.180515,
+        0.301186,
+        0.623623,
+        0.868185
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.372251,
+        0.051555,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.222436,
+        0.320413,
+        0.466981,
+        0.628359
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.005107,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.832039
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.261131,
+        0.630274,
+        0.115274,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

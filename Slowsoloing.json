@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "574AFCA8D6BCDC0E0083E17F",
+  "Name": "Slow soloing",
+  "Version": "1.0",
+  "Description": "Have fun. Use middle or neck pickup. I made this on my old Teisco guitar, so you might have to tweak it to sound good on your guitar. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.490443,
+        1
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.489553,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.206805,
+        0.002407,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.256763,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.28819,
+        0.574027,
+        0.576991,
+        0.099243,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

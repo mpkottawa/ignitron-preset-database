@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A8A7B7ACA3F2034F000000",
+  "Name": "Custom High Gain Lead!",
+  "Version": "1.0",
+  "Description": "Guitar wankers dream!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.777086,
+        0.467527,
+        0.676342,
+        1
+      ]
+    },
+    {
+      "Name": "LaneyGH50",
+      "IsOn": true,
+      "Parameters": [
+        0.891953,
+        0.6,
+        0.906407,
+        0.2506,
+        0.871875,
+        0.87243,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.512644,
+        0.916848,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.415816,
+        0.92347,
+        0.586735,
+        0.098852,
+        0.418367
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.071566,
+        0.281641,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.018945,
+        0.156556,
+        0.198592
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.288151,
+        0.757812,
+        0.190214,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B2BBB144D8B8000A000000",
+  "Name": "Shima-Z Plexi 03",
+  "Version": "1.0",
+  "Description": "Boost有",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.005748,
+        0.02089,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.736625,
+        0.74478
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.677465,
+        0.688727,
+        1,
+        0.420088,
+        0.772178,
+        0.846686
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.770233,
+        0.447916,
+        0.572619,
+        0.446726,
+        0.499918
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.057052,
+        0,
+        0.693575,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.30862,
+        0.356117,
+        0.639422,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

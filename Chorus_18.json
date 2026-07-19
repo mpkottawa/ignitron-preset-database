@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59FB1847442C7800113C8268",
+  "Name": "Chorus",
+  "Version": "1.0",
+  "Description": "Control",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.318598,
+        0.881769,
+        0.886255
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.577277,
+        0.778978,
+        0.3
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.686235,
+        0.608784,
+        0.389114,
+        0.765532,
+        0.845725,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.515377,
+        0.721192,
+        0.795021,
+        0.642094,
+        0.727171
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

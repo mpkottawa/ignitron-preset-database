@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5626536FF150E00E007C4C33",
+  "Name": "Clean 6 loud + trem",
+  "Version": "1.0",
+  "Description": "Clean 6 loud + trem",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.167514,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.617047,
+        0.929097,
+        0.6,
+        0.244133,
+        0.301389
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.164862,
+        0.350995,
+        0.464205,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.90355,
+        0.685355,
+        0.694598,
+        0.390846,
+        0.5,
+        0.703125
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.541317,
+        0.288404,
+        0.427817,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.100906,
+        0.821355,
+        0.77448
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

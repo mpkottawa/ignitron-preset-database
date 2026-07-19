@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57492516A40FE00E00938ABA",
+  "Name": "AthenA800",
+  "Version": "1.0",
+  "Description": "A",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.811523,
+        0.704834
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.328444,
+        0.565581,
+        0.536352,
+        0.279633,
+        0.493623
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.142017,
+        0.435306,
+        0.668467
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.717143
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.5515,
+        0.381435,
+        0.754218,
+        0.606588,
+        0.809129,
+        0.609791,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.408625,
+        0.426165,
+        0.450548,
+        0.075023,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

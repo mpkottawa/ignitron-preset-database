@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B229E8DE5F03D0013DFF0C1",
+  "Name": "Funky wah wah",
+  "Version": "1.0",
+  "Description": "70's funky wah wah rythm only",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.474235,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.497462,
+        0.492386,
+        0.088832
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.448833,
+        0
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.56,
+        0.4,
+        0.4,
+        0.738213,
+        0.806602,
+        0.4
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.829173,
+        0,
+        0.493885,
+        0.506716,
+        0.617148
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.042367,
+        0.117821,
+        0.487696,
+        0.498577,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.14922,
+        1,
+        0.440271,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

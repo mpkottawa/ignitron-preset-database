@@ -1,0 +1,74 @@
+{
+  "PresetNumber": 127,
+  "UUID": "557A5A39DAD0870019000005",
+  "Name": "Electric wizard fuzz",
+  "Version": "1.0",
+  "Description": "Dopethrone fuzz",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.733892,
+        0.187385,
+        0.35
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.613655,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.706522,
+        0.777174,
+        0.646739,
+        0.5,
+        0.277174
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

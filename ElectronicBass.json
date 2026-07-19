@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51ED370E3873240021000002",
+  "Name": "Electronic Bass",
+  "Version": "1.0",
+  "Description": "Plug in your bass; it will sound like a MIDI sequence",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.971631,
+        0.5
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        1,
+        0.757039,
+        0.6,
+        0.6,
+        0.75,
+        0.409444
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.986679,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.349793,
+        0.628567,
+        0.595601,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.352046,
+        0.628906,
+        0.724717,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59E537117DE61D006D899A7A",
+  "Name": "Acústico cultura",
+  "Version": "1.0",
+  "Description": "Caleb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.380834,
+        0.909777,
+        0.889586,
+        0.85316
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.808951,
+        0.238551,
+        0.400284,
+        0.731403,
+        0.745841,
+        0.004
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.351288,
+        0,
+        0,
+        0.306616
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.493201,
+        0.359073,
+        0.35041
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.664694,
+        0.521453,
+        0.173893,
+        0.47773,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.452403,
+        0.292284,
+        0.312571,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526B5FFC7BA7AE0019000004",
+  "Name": "fireball 1",
+  "Version": "1.0",
+  "Description": "fireball heavy tone. best I can do. my personal favourite for straight up \"hair doesn't grow on steel\" ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.975352,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.485808,
+        0.614739,
+        0.632892
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.728587,
+        0.003593,
+        0.602113,
+        0.596947,
+        0.505479,
+        0.605017
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.134469,
+        0.598591,
+        0.471207,
+        0.567865,
+        0.608396,
+        0.746157,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.60342,
+        0.829119
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.663916,
+        0.555746,
+        0,
+        0.854577
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B2E36B7ADB33A00133241BC",
+  "Name": "Clean TUBE",
+  "Version": "1.0",
+  "Description": "Clean tube sound for blues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.346354,
+        0.60467
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.671875,
+        0.652604
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.328118,
+        0.6,
+        0.660242,
+        0.653796,
+        0.84974,
+        0.148966,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.447104,
+        0.625637,
+        0.693157,
+        0.702168,
+        0.361606
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.234043,
+        0.130305,
+        0.276573,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

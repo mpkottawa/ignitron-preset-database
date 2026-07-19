@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "582F6F7D2D1E070010992813",
+  "Name": "Orange",
+  "Version": "1.0",
+  "Description": "Don't use with headphone. Use aux to an amp or speakers. Make sure not to clip .",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.659153,
+        0.398501
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.668691,
+        0.482475,
+        0.35
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.530144,
+        0.514315,
+        0.4
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.533609,
+        0.551675,
+        0.528786,
+        0.543025,
+        0.175568,
+        0.661005
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.496962,
+        0.808684,
+        0.491436,
+        0.60135,
+        0.625504,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.533942,
+        0.166955,
+        0.49037,
+        0.91634,
+        0.67986,
+        0.806555,
+        0.515153
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

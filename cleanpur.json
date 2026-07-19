@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5343361F58AB2A000F000000",
+  "Name": "clean pur",
+  "Version": "1.0",
+  "Description": "clean pur",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.090046,
+        0.522898,
+        0.07738,
+        0.6
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.277228,
+        0.484624,
+        0.610742,
+        0.783461,
+        0.916069,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.202155,
+        0.2,
+        0.715625,
+        0.862264
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.754613,
+        0.591517,
+        0.379464,
+        0.287946,
+        0.482143
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.177496,
+        0.198621,
+        0.246933,
+        0.387378,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

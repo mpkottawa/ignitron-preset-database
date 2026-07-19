@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55E0E74972F75F8B00EEC2EE",
+  "Name": "Distortion clean",
+  "Version": "1.0",
+  "Description": "Clean distorsión",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.337025,
+        0.26277,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.617188,
+        0.281327,
+        0.713811
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.531133,
+        0.471828,
+        0.52281,
+        0.566326,
+        0.463648
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.556048,
+        0.322672,
+        0.3,
+        0.828906,
+        0.741149,
+        0.389461,
+        0.445273
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.906481,
+        0.346532,
+        0.240902,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

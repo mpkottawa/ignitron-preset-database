@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5402519B7E5FF50016000002",
+  "Name": "Kaiser Coming Home Bass",
+  "Version": "1.0",
+  "Description": "Bass sound from Kaiser Chiefs Coming Home",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.141638,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.823845,
+        0.38602,
+        0.564138,
+        0.434198,
+        0.261354,
+        0.815559
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.495238,
+        0.497619,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.664389,
+        0.574175
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.7,
+        0.4,
+        0.6,
+        0.4,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.217463,
+        0.443359,
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.118665,
+        0.220916,
+        0.303483,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

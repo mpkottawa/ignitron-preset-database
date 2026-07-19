@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E87BC5005C82001A000002",
+  "Name": "Crunch JG",
+  "Version": "1.0",
+  "Description": "Back up",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.200195,
+        0.197885,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.521973,
+        0.442207,
+        0.630195,
+        0.533361,
+        0.566152
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.66,
+        0.4,
+        0.4,
+        1,
+        0.896667,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.700467,
+        0.704835,
+        0.704795,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.600976,
+        0.459375,
+        0.503703,
+        0.539844,
+        0.701274,
+        0.499375,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.296373,
+        0.500977,
+        0.302734,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "60BC489874D35F0016F4411F",
+  "Name": "Electric gypsyi",
+  "Version": "1.0",
+  "Description": "Electric gypsy chest ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.779234,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.61636,
+        0.673361,
+        0.180508
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.942708,
+        0.477938,
+        0
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.928808,
+        0.309251,
+        0.375612,
+        0.932291,
+        0.650487,
+        0.63075,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.629534,
+        0.38601,
+        0.557641,
+        0.659874,
+        0.427461
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.408735,
+        0.235341,
+        0.198607,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.407022,
+        0.298035,
+        0.270236,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

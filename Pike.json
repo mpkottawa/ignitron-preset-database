@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58BDC598A5D47C0010034163",
+  "Name": "Pike",
+  "Version": "1.0",
+  "Description": "Matt Pike of High on Fire/Sleep inspired tones",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.822535,
+        0.5375,
+        0.208825,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.593962,
+        0.59375,
+        0.266956,
+        0.5,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.308951,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.893911,
+        0.278135,
+        0.442668,
+        0
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.420472,
+        0.728518,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.59375,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

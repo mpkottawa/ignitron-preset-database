@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A7B880B2E3B91001376F367",
+  "Name": "Chorus",
+  "Version": "1.0",
+  "Description": "Smooth Deluxe Chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.189787,
+        0.85
+      ]
+    },
+    {
+      "Name": "Deluxe57",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.588118,
+        0.700848,
+        0.860907
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.834662,
+        0.823933,
+        0.785195,
+        0.450241
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.861393,
+        0.277344,
+        0.661373,
+        0.705704
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.095833,
+        0.11458,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.322651,
+        0.543555,
+        0.45309,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

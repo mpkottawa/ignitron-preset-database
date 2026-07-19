@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A119E1E11383000CF72C488",
+  "Name": "Acoustic 1 chorus reverb",
+  "Version": "1.0",
+  "Description": "Acoustic chorus GNL",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.552396,
+        0.43637,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.517017,
+        0.550643,
+        0.372498,
+        0.456134,
+        0.504834
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.224109,
+        0.805323
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.774579,
+        0.6,
+        0.4875,
+        0.354097,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.200971,
+        0.176,
+        0.167372,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.61915,
+        0.711707,
+        0.546875,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.836629,
+        0.216969,
+        0.5875,
+        0.688824
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

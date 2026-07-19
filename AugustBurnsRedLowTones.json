@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54FB1DC21858C0001E000002",
+  "Name": "August Burns Red Low Tones",
+  "Version": "1.0",
+  "Description": "Jeff Burns",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.555656,
+        0.26129,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.770421,
+        0.775954,
+        0.73923,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.525202,
+        0.769521,
+        0.595532,
+        0.324916,
+        0.622429,
+        0.689857,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.80307,
+        0.603278,
+        0.539237,
+        0.634251,
+        0.680664,
+        0.7242,
+        0.597161
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.562292,
+        0.304271,
+        0
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.35008,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

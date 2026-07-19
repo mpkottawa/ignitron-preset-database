@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "542B9BB4172337004A000004",
+  "Name": "Délay",
+  "Version": "1.0",
+  "Description": "Tamboura délay ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.272566
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.56916,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.133089,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.706836,
+        0.001,
+        0.218135,
+        0.6,
+        0.4,
+        0.470318,
+        0.001
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.262765,
+        0.6,
+        0,
+        0.420892,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.249082,
+        0.087886,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.526989
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

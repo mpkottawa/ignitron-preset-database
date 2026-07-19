@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5223742A0D9BD8001B000000",
+  "Name": "Rectified Phaser",
+  "Version": "1.0",
+  "Description": "A Rectified sound with phaser",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.00163,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.100294,
+        0.722707
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.883594,
+        0.356984,
+        0.278964,
+        0.663995,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.645654,
+        0.400086,
+        0.361123,
+        0.779546
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.837974
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.257451,
+        0.317515,
+        0.175178,
+        0.713128,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.251349,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "534A82984FFA440016000004",
+  "Name": "CJ - Blues Rock 03",
+  "Version": "1.0",
+  "Description": "Blues Rock version 03. Use Channel 2 for more crunchy/rocking sound. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.476562
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.435536,
+        0.807886,
+        0.765327,
+        0.82979
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.415171,
+        0.519179,
+        0.747311,
+        0.426795,
+        0.69906,
+        0.374584,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.486016,
+        0.109578,
+        0.093101,
+        0.669724,
+        0.819318
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

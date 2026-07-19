@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D02B7A41F087000B000000",
+  "Name": "Anesthesia",
+  "Version": "1.0",
+  "Description": "Inspired by Cliff Burton.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.497672,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.56,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.498906,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0,
+        0.5,
+        0.103307,
+        0.501767,
+        0.40386,
+        0.702539
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.203564,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.29736,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.499114,
+        0.202926
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

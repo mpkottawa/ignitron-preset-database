@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A378FB1D628020013ABB91D",
+  "Name": "LTD 5150+",
+  "Version": "1.0",
+  "Description": "Ktulkx LTD5150+",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.280026,
+        0.852274,
+        0.634434
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.776068,
+        0.550702,
+        0.47728,
+        0.516449,
+        0.950059,
+        0.749598,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.684851,
+        0,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.703696,
+        0.293568,
+        0.908296,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D66FB63C426A500167CCBC8",
+  "Name": "Alice in Chains",
+  "Version": "1.0",
+  "Description": "Veder",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.68834,
+        0.290213,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.815018,
+        0.368001,
+        0.330616
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.31,
+        0.476481,
+        0.657072,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.779528
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.360231,
+        0.501551,
+        0.923543,
+        0.741235,
+        0.680798,
+        0.802779,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.111752,
+        0.133705,
+        0.245997,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.189085,
+        0.65094,
+        0.689488,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

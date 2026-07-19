@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54626646DE44C3001600000A",
+  "Name": "Godge Clean",
+  "Version": "1.0",
+  "Description": "Standard clean patch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.325172,
+        0.328037,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.601672,
+        0.533172
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.824377,
+        0,
+        0.772485,
+        0.627736
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.215004,
+        0.626736,
+        0.186932
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.823908,
+        0.438751,
+        0.086088,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.419816,
+        0.252009,
+        0.761949,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.208275,
+        0.462968,
+        0.511529,
+        0.193517,
+        0.647668
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

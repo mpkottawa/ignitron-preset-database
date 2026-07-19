@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "595E99F5F182FD00100F4B27",
+  "Name": "Tame impala mind mischief",
+  "Version": "1.0",
+  "Description": "Best",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.643882
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.816747,
+        0.721027,
+        0.4,
+        0.414366,
+        0.895323,
+        0.559348,
+        1
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.363976,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.2625,
+        0,
+        0.071875,
+        0.596875
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.428125,
+        0.4625,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.870684
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

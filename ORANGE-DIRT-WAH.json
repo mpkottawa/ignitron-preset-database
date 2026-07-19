@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C8B4FFF5E68D0012000000",
+  "Name": "ORANGE - DIRT - WAH",
+  "Version": "1.0",
+  "Description": "---TPC---",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.174695
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.661914,
+        0.91359,
+        0.441056,
+        0.721595,
+        0.659052,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.320025,
+        0.324854,
+        0.491432,
+        0.821869,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.850446,
+        0.428571,
+        0.426339,
+        1,
+        0.520089
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.848215,
+        0.524554,
+        0.540178,
+        1,
+        0.415179
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.723215,
+        0.477679,
+        0.473215,
+        0.892858,
+        0.401787
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

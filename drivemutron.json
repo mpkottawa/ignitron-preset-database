@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BD9181D45C86000B000003",
+  "Name": "drive mutron",
+  "Version": "1.0",
+  "Description": "j harp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.210848,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.460835,
+        0.777577,
+        0.50771,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.34,
+        1
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.66,
+        0.27748,
+        0.600093,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.625,
+        0.69767,
+        1,
+        0.41754,
+        0.379167
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.909077,
+        0.79303
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

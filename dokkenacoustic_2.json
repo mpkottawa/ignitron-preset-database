@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6533AE3C5839DD57107756B1",
+  "Name": "dokken acoustic",
+  "Version": "1.0",
+  "Description": "dokken",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.211259,
+        0.478143,
+        0.477894
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.645556,
+        0.564564,
+        0.240198,
+        0.010345,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.165888,
+        0.505059,
+        0.410714,
+        0.682113,
+        0.366368
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.115375,
+        0.147968,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.097656,
+        0.253501,
+        0.665914,
+        0.905611,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.524229,
+        0.623463,
+        0.601707,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

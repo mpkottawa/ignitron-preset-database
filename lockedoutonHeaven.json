@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53341AA8DF369C0015000003",
+  "Name": "locked out on Heaven",
+  "Version": "1.0",
+  "Description": "my sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.006126,
+        0.713835,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.618201
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.275545,
+        0.17229,
+        0.504721,
+        0.150815,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.742935,
+        0.6,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.147033,
+        0.5,
+        0.26377,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

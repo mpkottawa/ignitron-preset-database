@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53CA8AD6A5B719001C000000",
+  "Name": "Infierno Supremo 800",
+  "Version": "1.0",
+  "Description": "Setting for Classic Heavy Metal.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.699028,
+        0.30588,
+        0.302279,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.692618,
+        0.870508,
+        0.269727,
+        0.651758,
+        0.517969,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.496572,
+        0.260742,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.361914
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.292813,
+        0.229297,
+        0.267917,
+        0.484979
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.189262,
+        0.178943,
+        0.576563,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.22314,
+        0.507812,
+        0.165286,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

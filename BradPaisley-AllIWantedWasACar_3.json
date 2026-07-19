@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59F5E072C85442001126DD05",
+  "Name": "Brad Paisley - All I Wanted Was A Car",
+  "Version": "1.0",
+  "Description": "Hot Country",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.77033,
+        0.212559,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.677191,
+        0.283173
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.195833,
+        0.06875,
+        0.274653,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.64951,
+        0.932822,
+        0.707143,
+        0.5,
+        0.419048
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.654125,
+        0.350193,
+        0.403336,
+        0.353855,
+        0.823667,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

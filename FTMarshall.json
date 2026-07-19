@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55B4E21222C41D0F00697F1C",
+  "Name": "FT Marshall",
+  "Version": "1.0",
+  "Description": "Francisco Tomas Marshall BIAS AMP",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.246094,
+        0.251758,
+        0.397958,
+        0.47815
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.317446,
+        0.44694,
+        0.977539,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.395048,
+        0.089485,
+        0.518163,
+        0.402315,
+        1,
+        0.681446,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.432717,
+        0.505089,
+        0.5,
+        0.494911,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.244454,
+        0.15013,
+        0.21896,
+        0.594577,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148438,
+        0.359961,
+        0.218523,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

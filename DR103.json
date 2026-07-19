@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526AB8158EE2C00013000002",
+  "Name": "DR103",
+  "Version": "1.0",
+  "Description": "Cool cleans with this classic.  Just a small amount of chorus with a punchy compressor.  Spiced up with some digital delay and reverb for some great blues fun.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.001,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.673409,
+        0.441374,
+        0.408217
+      ]
+    },
+    {
+      "Name": "Hiwatt103",
+      "IsOn": true,
+      "Parameters": [
+        0.910156,
+        0.36797,
+        0.626182,
+        0.500156,
+        0.655653,
+        0.763024,
+        0
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.283109,
+        0.665259
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.229858,
+        0.292082,
+        0.303394,
+        0.205159,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5648E9654C007A0E0098B07A",
+  "Name": "Djent Metal",
+  "Version": "1.0",
+  "Description": "This tone is really great for djent, just the right amount of distortion. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.483696,
+        0,
+        0.597826,
+        0.608696
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.81875,
+        1,
+        0,
+        0.513037,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.559783,
+        0,
+        0,
+        0.51087,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

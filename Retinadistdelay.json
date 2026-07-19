@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "562653960C239A0E00F00033",
+  "Name": "Retina dist delay",
+  "Version": "1.0",
+  "Description": "Retina dist delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.427971,
+        0.223558,
+        0.824219,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.726042,
+        0.6,
+        0.211979,
+        0,
+        0.791146,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.40306,
+        0.667995,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.154183,
+        0.183362,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.851835,
+        0.5,
+        0.813369,
+        0.4
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.216247,
+        0.519922,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

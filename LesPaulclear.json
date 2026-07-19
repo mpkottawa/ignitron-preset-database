@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59427F6BF5D58200105F0B67",
+  "Name": "Les Paul clear",
+  "Version": "1.0",
+  "Description": "Les Paul limpia",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.719141,
+        0.701544
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148649,
+        0.207552,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.693819,
+        0.649305,
+        0.764063,
+        0.679668,
+        0.547945
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.55617,
+        0.428571,
+        0.537013,
+        0.708735,
+        0.595087
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.319055,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.268215,
+        0.160216,
+        0.671287,
+        0.622838,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5977C5471D777F00106DF738",
+  "Name": "Cliff button",
+  "Version": "1.0",
+  "Description": "Use with warm sound on bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.520774,
+        0.950816,
+        0
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.74536
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.821262,
+        0.569416,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.406574,
+        0.614187,
+        0.634948,
+        0.624567,
+        1
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.512712,
+        0.387931,
+        0.57378,
+        0.710727,
+        0.6,
+        0.5,
+        0.49714
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

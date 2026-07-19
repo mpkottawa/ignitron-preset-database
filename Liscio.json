@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55585ACF98C71B0012000004",
+  "Name": "Liscio",
+  "Version": "1.0",
+  "Description": "Liscio fender attilrace",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.264487,
+        0.778964
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.620733,
+        0.848222
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.729592,
+        0.5,
+        0.683674,
+        0.5,
+        0.489796
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.768229,
+        0.4972,
+        1,
+        0.755208,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.119417,
+        0.0049,
+        0.281004,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.225274,
+        0.823651,
+        0.64222,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

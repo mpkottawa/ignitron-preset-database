@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F64D69D6D0FC0010000000",
+  "Name": "Driving Bass",
+  "Version": "1.0",
+  "Description": "700RB with a bit of EQ at the front end and an HPF and LA Comp limiting on the backend, this preset allows for a big, round tone with a good mid definition without being overly edgy. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.173025,
+        0.114557,
+        0.65
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.785873,
+        0.415697
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.344159,
+        0.712326
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.566666,
+        0.705208,
+        0.909377,
+        0.531995,
+        0.351338
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.6,
+        0.74987,
+        0.639049,
+        0.510284
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.296837,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

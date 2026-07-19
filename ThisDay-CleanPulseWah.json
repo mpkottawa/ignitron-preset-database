@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "532E593E615CF20019000002",
+  "Name": "This Day - Clean Pulse Wah",
+  "Version": "1.0",
+  "Description": "This Day - Clean Pulse Wah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.46561,
+        0.492886,
+        0.457242,
+        0.498106,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.740845
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.79555,
+        0.518581,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.430181,
+        0.120255,
+        0.021127,
+        0.543609,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.202817,
+        0.192254,
+        0.284509,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

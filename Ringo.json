@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53ADCB4D166B390012000000",
+  "Name": "Ringo",
+  "Version": "1.0",
+  "Description": "Vocaloid",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.01298,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.337662,
+        0.771388,
+        0.641599,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.57339,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.951172,
+        0.487255,
+        0.623312,
+        1,
+        0.071115,
+        0.915663,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.385842,
+        0.372661,
+        0.732126,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.755702,
+        0.787517,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

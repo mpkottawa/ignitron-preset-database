@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "2fbdcb85-6feb-4360-885d-612e13aa152d",
+  "Name": "Zakk Wylde",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1045,
+        0.2325,
+        0.0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.683,
+        0.3273
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1.0,
+        0.2122,
+        1.0
+      ]
+    },
+    {
+      "Name": "YJM100",
+      "IsOn": true,
+      "Parameters": [
+        1.0,
+        0.7703,
+        0.5553,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.4083,
+        0.3689,
+        0.6948,
+        0.6166
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.0711,
+        0.2232,
+        0.2858,
+        0.5375,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": true,
+      "Parameters": [
+        0.1474,
+        0.5067,
+        0.4179,
+        0.2682,
+        0.6023,
+        0.5941,
+        0.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

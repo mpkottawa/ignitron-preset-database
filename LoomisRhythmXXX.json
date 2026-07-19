@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56D12DB57B2E980E00F9D56E",
+  "Name": "Loomis Rhythm XXX",
+  "Version": "1.0",
+  "Description": "Nice drive tone for rhythm. Lots of options form pedals and backside to modify the tone to your desires.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.57907,
+        0.223607,
+        0.35
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.640625,
+        0.493839,
+        0.919974
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.342071,
+        0.237698,
+        0.337059,
+        0
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.743083,
+        0.6,
+        0.3,
+        0.7,
+        0.872791,
+        0.719971,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.15945,
+        0,
+        0.548773,
+        0.15327,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.090542,
+        0.634303,
+        0.458432,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.175874,
+        0.20652,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

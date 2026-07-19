@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540DB44686716C0010000000",
+  "Name": "Lead rock solo",
+  "Version": "1.0",
+  "Description": "For rock solo,, lets try \\m/",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.258471,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.643678,
+        0.595052,
+        0.424921,
+        0.876953
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.790599,
+        0.647761,
+        1
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.807213,
+        0.147272
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.671019,
+        0.711645,
+        0.491544,
+        0.632686,
+        0.672465,
+        0.491484,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.117253,
+        0.284337,
+        0.061915,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.31981,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

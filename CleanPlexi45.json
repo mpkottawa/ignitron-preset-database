@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52EE95A7F9272F0009000000",
+  "Name": "Clean Plexi 45",
+  "Version": "1.0",
+  "Description": "Slight Grit with a touch of Delay/Reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.713066,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.733333,
+        0.819048,
+        1,
+        0.666667
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.449667,
+        0.658829,
+        0.393555,
+        0.585425,
+        0.680535,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.29671,
+        0.365776,
+        0,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.338357,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.559271,
+        0.757647,
+        0.636768,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

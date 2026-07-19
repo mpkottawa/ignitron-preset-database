@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "543D5AC438AA4F0013000002",
+  "Name": "Disto",
+  "Version": "1.0",
+  "Description": "Circoncellions3",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.596982,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.384044,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.256828,
+        0.325892,
+        1,
+        0.582271,
+        0.630102
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.606792,
+        0.727787,
+        0.6,
+        0.882812,
+        0.841797,
+        0.495663,
+        0.626953,
+        0.517659
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.428571,
+        0,
+        0.979592,
+        0.571429,
+        0.540179
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.628769,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

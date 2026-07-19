@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53541F8C195B510011000002",
+  "Name": "Alx - Dr.Z Scooped Strat",
+  "Version": "1.0",
+  "Description": " Scooped Crunch Strat Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.443359,
+        0.453125,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.672977,
+        0.356878,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.700048,
+        0.724166,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.959624,
+        0.296777
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.631004,
+        0.65502,
+        0.65902,
+        0.571428,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.217188,
+        0.101953,
+        0.154297,
+        0.541408,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148047,
+        0.116105,
+        0.245977,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

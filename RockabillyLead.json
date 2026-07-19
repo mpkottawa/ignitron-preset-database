@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B216A8BA96AFE0013BAB84F",
+  "Name": "Rockabilly Lead",
+  "Version": "1.0",
+  "Description": "Bills most used",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.84071,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.534241,
+        0.949319,
+        0.619531
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.738555,
+        0.646045,
+        0.702168,
+        0.673357,
+        0.616071
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.555078,
+        0.763261,
+        0.791552,
+        0.827865,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.280152,
+        0.279688,
+        0.792357,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.163042,
+        1,
+        0.059943,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59533CED864B440046B01F68",
+  "Name": "Rock",
+  "Version": "1.0",
+  "Description": "70s",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.030174,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.202848,
+        0.711051,
+        0.816633,
+        0.465028,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.821429,
+        1,
+        0.494924,
+        1,
+        0.195431
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.509675,
+        0.517434,
+        0.129922,
+        0.515589,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.607262,
+        0.142593,
+        0.106067,
+        0.370614,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.755283,
+        0,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        1,
+        0.660717,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

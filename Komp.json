@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55DF7BD09FDC040F00677CFC",
+  "Name": "Komp",
+  "Version": "1.0",
+  "Description": "Kilo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.819336,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.826617,
+        0.813238,
+        0.227872
+      ]
+    },
+    {
+      "Name": "Hiwatt103",
+      "IsOn": false,
+      "Parameters": [
+        0.286078,
+        0.511407,
+        0.44102,
+        0.546263,
+        0.741386,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.512882,
+        0.351298,
+        0.662013,
+        0.490179,
+        0.641152
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.16956,
+        0.2,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.236549,
+        0.381832,
+        0.818221,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.529176,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

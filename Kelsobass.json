@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53249B50466B76001A000000",
+  "Name": "Kelso bass",
+  "Version": "1.0",
+  "Description": "djenty",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.553114,
+        0.649414
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.401364,
+        0.568206,
+        0.600586,
+        0.80797,
+        0.299049,
+        0.97144,
+        0.402344
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.374414,
+        0.563028,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.350313,
+        0.809068,
+        0.551608,
+        0.371094,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

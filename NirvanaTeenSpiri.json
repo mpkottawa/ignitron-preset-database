@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "43eb31bf-faef-4a60-aad7-1aaddd853b3d",
+  "Name": "Nirvana Teen Spiri",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1162,
+        0.0606,
+        0.0
+      ]
+    },
+    {
+      "Name": "BBEOpticalComp",
+      "IsOn": true,
+      "Parameters": [
+        0.5397,
+        0.4,
+        0.0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.59,
+        0.7,
+        0.53
+      ]
+    },
+    {
+      "Name": "Invader",
+      "IsOn": true,
+      "Parameters": [
+        0.5974,
+        0.5077,
+        0.3896,
+        0.6154,
+        0.5779
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.55,
+        0.62,
+        0.0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.0929,
+        0.1652,
+        0.5093,
+        0.6,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": true,
+      "Parameters": [
+        0.8,
+        0.1805,
+        0.5786,
+        0.6786,
+        0.6249,
+        0.3571,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

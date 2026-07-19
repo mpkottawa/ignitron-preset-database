@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "552B6421AEAB520010000000",
+  "Name": "Nocaster (esar)",
+  "Version": "1.0",
+  "Description": "Fender",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.289618,
+        0.049511,
+        0.4
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.429995,
+        0.903009
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.182462,
+        0.362943,
+        0.143501
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.358009,
+        0.322035,
+        0.301764,
+        0.420293,
+        0.560492,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.662049,
+        0.340522,
+        0.482714,
+        0.384757,
+        0.715645,
+        0.587903,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.14753,
+        0.833518,
+        0.292017,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.338016,
+        0.229491,
+        1,
+        0.700586,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

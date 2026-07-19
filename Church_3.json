@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56D4AD0647C0530E008BBCB0",
+  "Name": "Church",
+  "Version": "1.0",
+  "Description": "Cool tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.674952,
+        0.162942,
+        0.35
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.991772,
+        0.687991,
+        0.983829,
+        0.749517,
+        0.680265,
+        0.680191,
+        0.553394
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.357294,
+        0.325975,
+        0.521695,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.056365,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.63,
+        0.65,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.94364,
+        0.438517,
+        0.699848,
+        0.371277,
+        0
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        0.251969
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

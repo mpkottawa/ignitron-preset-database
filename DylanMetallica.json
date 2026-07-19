@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53AB7E028F57E40014000002",
+  "Name": "Dylan Metallica",
+  "Version": "1.0",
+  "Description": "Metallica",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.066667,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.858737,
+        0.459304,
+        0.233528,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.293799,
+        0.392544,
+        0.171931,
+        0.665693,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.481716,
+        0.681098,
+        0.457459,
+        0.237812
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.244205,
+        0.721759,
+        0.75785,
+        0.3
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.63074,
+        0.579167,
+        0.889583,
+        0.40295,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

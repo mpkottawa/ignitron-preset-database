@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5378BE78884CF90016000004",
+  "Name": "under pressure",
+  "Version": "1.0",
+  "Description": "David Bowie and The Queen Bass - under pressure",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.65887,
+        0.628203
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.460078,
+        0.422911,
+        0.714879,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.319039,
+        0.97983,
+        0.671287,
+        0.410277,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.242188,
+        0.407671,
+        0.528125,
+        0.96289
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.4375,
+        0.5625,
+        0.594886,
+        0.29164,
+        0.486607
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.138672,
+        0.362643,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

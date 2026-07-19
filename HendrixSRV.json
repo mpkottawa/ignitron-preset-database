@@ -1,0 +1,85 @@
+{
+    "PresetNumber": 127,
+    "UUID": "1609bd49-43f2-491b-b44f-6ea5fa14dc28",
+    "Name": "Hendrix & SRV",
+    "Version": "0.7",
+    "Description": "Pink Floyd  all pedals are set up experiment for all different tones",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.0079,
+                0.5666,
+                0
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                0.8761,
+                0.7979
+            ]
+        },
+        {
+            "Name": "SABdriver",
+            "IsOn": false,
+            "Parameters": [
+                0.3264,
+                0.4608,
+                0.7884,
+                0
+            ]
+        },
+        {
+            "Name": "OverDrivenLuxVerb",
+            "IsOn": true,
+            "Parameters": [
+                0.2931,
+                0.253,
+                0.8885,
+                0.2842,
+                0.6602
+            ]
+        },
+        {
+            "Name": "MiniVibe",
+            "IsOn": false,
+            "Parameters": [
+                0.3101,
+                0.2558,
+                0.6,
+                0.5
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": true,
+            "Parameters": [
+                0.1682,
+                0.1637,
+                0.1588,
+                0.4,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.3143,
+                0.3983,
+                0.3,
+                0.3804,
+                0.5883,
+                0.5863,
+                0.3,
+                1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

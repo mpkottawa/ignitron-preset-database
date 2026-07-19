@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B097DADA68750019000000",
+  "Name": "Jorsh Insane",
+  "Version": "1.0",
+  "Description": "Suicide Silence",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.20652,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.70251,
+        0.504773,
+        0.192665,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.378131,
+        0.619381,
+        0.525482,
+        0.608232,
+        0.627997,
+        0.660548,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.704082,
+        0.461735,
+        0.698979,
+        0.772959,
+        0.645408
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.290951,
+        0.367366,
+        0.306772,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.279519,
+        0.554735,
+        0.597024,
+        0.387023,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

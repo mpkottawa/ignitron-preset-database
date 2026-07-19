@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BCE7BE7945DF90012B796AD",
+  "Name": "Acoustic",
+  "Version": "1.0",
+  "Description": "Kro_5",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.428853,
+        0.464781,
+        0.65
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.725305,
+        0.162581,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.583799,
+        0.93166,
+        0.604754
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.133083,
+        0.775655,
+        0.780487,
+        0.623226,
+        0.733676,
+        0.004
+      ]
+    },
+    {
+      "Name": "Tremolator",
+      "IsOn": false,
+      "Parameters": [
+        0.244866,
+        0.076161,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.249486,
+        0.158944,
+        0.593889,
+        0.275726,
+        0.517589,
+        0.072145,
+        0.283701
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

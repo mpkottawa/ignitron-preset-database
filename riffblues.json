@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D85498CC10F4000C000000",
+  "Name": "riffblues",
+  "Version": "1.0",
+  "Description": "riffblues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.328932,
+        0.35
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.831884,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.96429,
+        0.766699,
+        0.786479
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.558871,
+        0.759105,
+        0.525995,
+        0.639453
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.674882,
+        0.376365,
+        0.283128,
+        0.755662,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.238754,
+        0.197397,
+        0.004203,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.081841,
+        0.087247,
+        0.355749,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CA655E779E06F00147B1ADC",
+  "Name": "Riffs",
+  "Version": "1.0",
+  "Description": "High gain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.187605,
+        0.272508,
+        0.617748,
+        0.698994,
+        0.656794
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.821473,
+        0.265876,
+        0.87869
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.7,
+        0.65
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.10625,
+        0.169749,
+        0.571483,
+        0.807442,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.394899,
+        0.415844,
+        0.840892,
+        0.529839,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.817147,
+        0,
+        0.833925,
+        0.561927
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

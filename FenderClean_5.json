@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530585F2C15F0E000B000000",
+  "Name": "Fender Clean",
+  "Version": "1.0",
+  "Description": "Clean tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.201834,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.319107,
+        0.48,
+        0.561236,
+        0.751409
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.348215,
+        0.473214,
+        0.294643,
+        0.63616,
+        0.703125
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.43825,
+        0.65888,
+        0.674219,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.326351,
+        0.319344,
+        0.030852,
+        0.453283,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.263213,
+        0.621536,
+        0.173589,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

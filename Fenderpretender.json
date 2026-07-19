@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A41265C16D88D001375A09A",
+  "Name": "Fender pretender",
+  "Version": "1.0",
+  "Description": "All Fender - Pretenders H6",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.181768,
+        0.280744,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.466916,
+        0.364204,
+        0.921519
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.580103,
+        0.195899,
+        0.417288,
+        0.782667
+      ]
+    },
+    {
+      "Name": "Deluxe57",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.65,
+        0.797505,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.528133,
+        0.580952,
+        0.651785,
+        0.602679,
+        0.598511
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.150231,
+        0.125113,
+        0.665914,
+        0.636991,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.250279,
+        0.307336,
+        0.475328,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

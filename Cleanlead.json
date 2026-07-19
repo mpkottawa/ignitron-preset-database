@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5916E8E747B61D00105BA903",
+  "Name": "Clean lead",
+  "Version": "1.0",
+  "Description": "clean lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.417374,
+        0.196262
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.148649,
+        0.207552,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.773061,
+        0.513281,
+        0.764063,
+        0.55,
+        0.547945
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.493599,
+        0.501235,
+        0.630438,
+        0.486373,
+        0.601488
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.44375,
+        0.5,
+        0.229666,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.134073,
+        0.132176,
+        0.451037,
+        0.567682,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

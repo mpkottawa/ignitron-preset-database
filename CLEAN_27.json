@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DF24ECE79F8850016C59E7D",
+  "Name": "CLEAN",
+  "Version": "1.0",
+  "Description": "12345",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.266153,
+        0.352682
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.283339
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.503223,
+        0.794626,
+        0.526541,
+        0.60065,
+        0.730916
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.13106,
+        0.248315,
+        0.168359,
+        0.36083
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.223819,
+        0.512712,
+        0.652344,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

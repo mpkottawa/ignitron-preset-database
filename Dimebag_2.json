@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "621A8841CEDEA4001752C333",
+  "Name": "Dimebag",
+  "Version": "1.0",
+  "Description": "Dimebag",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.636459,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.48727,
+        0.440836,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.728006,
+        0.649088,
+        0.643919,
+        0.096354,
+        0.639503,
+        0.819513,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.167968,
+        0.343229,
+        0.433073,
+        0.803906
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.534738,
+        0.066406,
+        0.451331,
+        0.165364,
+        0.921875,
+        0.919271,
+        0.844559
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.09201,
+        0.245368,
+        0.054688,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

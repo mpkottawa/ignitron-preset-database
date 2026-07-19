@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5274A759DCB496000D000000",
+  "Name": "Ethereal Lead Full OD",
+  "Version": "1.0",
+  "Description": "Ethereal - Power Metal Band - Paraguay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.528979,
+        0.244591,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.897461,
+        0.512248,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.554492,
+        0.639063,
+        0.536523,
+        0.473437,
+        0.541992,
+        0.932617,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.793402,
+        0.517857,
+        0.606777,
+        0.565301,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.294879,
+        0.226062,
+        0.48607,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.492192,
+        0.402152,
+        0.662592,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

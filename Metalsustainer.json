@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53815EA21633E70012000002",
+  "Name": "Metal sustainer",
+  "Version": "1.0",
+  "Description": "Metal with good sustain. Makes cheap guitars grind. \\m/",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.60661,
+        0.613876,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.867852,
+        0.636336,
+        0.464457,
+        0.464547,
+        0.802985,
+        0.554213
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.499644,
+        0.92832,
+        0.047535,
+        0.516495,
+        0.475051,
+        0.691064
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.53169,
+        0.523048
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.580087,
+        0.311905,
+        0.33052,
+        0.554545,
+        0.664502
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.46019,
+        0.492324,
+        0.4,
+        0.657806
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.390069,
+        0.314417,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

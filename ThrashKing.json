@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51DF121F59D41C001A000000",
+  "Name": "Thrash King",
+  "Version": "1.0",
+  "Description": "Super touch-sensitive, very loud, and just plain crazy! Ever wanted to play some cool metal licks in a warehouse? Now you can, without ever leaving your home!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.532296,
+        0.48307,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.545724,
+        0.96127,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.427311,
+        0.318475,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.933492,
+        0.722879,
+        0.316618,
+        0.21702,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.747917,
+        0.602679,
+        0.350446,
+        0.464435,
+        0.1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.443032,
+        1,
+        0.2388,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.352381,
+        0.619048,
+        0.404762,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

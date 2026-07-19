@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D42D468657C2A00169FF596",
+  "Name": "The wall dist",
+  "Version": "1.0",
+  "Description": "The wall solo Variax",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.588781,
+        0.917108
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.434183,
+        0.81797,
+        0.49638,
+        0.654825,
+        0.838542
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.001599,
+        0.287033,
+        0.830608,
+        0.633333,
+        0.69111,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.302486,
+        0.217718,
+        0.671287,
+        0.556126,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.16064,
+        0.382139,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

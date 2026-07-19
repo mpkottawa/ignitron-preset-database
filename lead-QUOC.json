@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B8F9B06E60FE000C000002",
+  "Name": "lead-QUOC",
+  "Version": "1.0",
+  "Description": "QUOC",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.237788,
+        0.373047,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.845742,
+        0.178707,
+        0.060845,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.482482,
+        0.976875,
+        0.096831,
+        0.496875,
+        0.864286
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.661905,
+        0.361905,
+        0.271429,
+        0.742857,
+        0.419048
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.011719,
+        0.626953,
+        0.159671,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F02581C9F0580009000002",
+  "Name": "5153 Rhythm NW",
+  "Version": "1.0",
+  "Description": "Chunky rhythm sound, great for humbuckers. Add the TubeScreamer for some extra overdrive. 5153 on rhythm channel.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.724885,
+        0.56819,
+        0.513793,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.75625,
+        0.6,
+        0.3,
+        0.7,
+        0.808398,
+        0.64,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.473759,
+        0.389177,
+        0.722512,
+        0.473093,
+        0.643587
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.757726,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.26273,
+        0.830873,
+        0.760417,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

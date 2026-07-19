@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FA41713438140011000002",
+  "Name": "Great Lead Tone",
+  "Version": "1.0",
+  "Description": "Burning Lead Tones from the Peavey 5150. Tiny bit of chorus with nice reverb.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.39478,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.650538,
+        0.670203,
+        0.612117
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.110915,
+        0.715448,
+        0.953144,
+        0.666791,
+        0.821711,
+        0.757721,
+        0.565141
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.330322,
+        0.771959,
+        0.947512,
+        1,
+        0.712183,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.347327,
+        0.115542,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.170354,
+        0.83396,
+        0.672357,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}
