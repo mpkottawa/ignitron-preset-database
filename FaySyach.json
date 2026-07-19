@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "559A998C730A414B00C3A281",
+  "Name": "FaySyach",
+  "Version": "1.0",
+  "Description": "My Ibanez RG-450LTD Blue, PU Dimarzio PAF Pro neck & bridge, middle chopper.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.36499,
+        0.227397,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.404297,
+        1,
+        0.612741
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.437477,
+        0.494793,
+        0.351629,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.402177,
+        0.5,
+        0.549479,
+        0.342928,
+        0.197917,
+        0.440104,
+        0.493912
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.628255,
+        0.397209,
+        0.613696,
+        0.569889,
+        0.411977,
+        0.504296,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.09201,
+        0.245368,
+        0.054688,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.058371,
+        0.101562,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

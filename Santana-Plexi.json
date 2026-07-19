@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53473A0D1C4C53001C000005",
+  "Name": "Santana -Plexi",
+  "Version": "1.0",
+  "Description": "Santana -Plexi",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.48898,
+        0.140625,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.6,
+        0.514453,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.345455
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.296875,
+        0.253501,
+        0.437168,
+        0.226768,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.242671,
+        0.628906,
+        0.33392,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

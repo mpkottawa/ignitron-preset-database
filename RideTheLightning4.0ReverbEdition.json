@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58B66DE639710C0010BCF3CD",
+  "Name": "Ride The Lightning 4.0 (Reverb Edition)",
+  "Version": "1.0",
+  "Description": "Welcome to RTL 4.0. I have listened to the guitar tracks of almost every RTL song and meticulously tried to match it exactly. I think this is as close as you can get without heavy studio editing. I have edited a Ride The Lightning amp and shared it in the tonecloud of Bias  amp ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.709074,
+        1,
+        0.663968,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.552646,
+        1,
+        0.569792,
+        1,
+        0.902554,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.523934,
+        1,
+        0.397683,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.39569,
+        0,
+        0.008141,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.793103,
+        0.740484,
+        0.374741,
+        0.879883,
+        0.441379
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.585634,
+        0.325546,
+        0.752368,
+        0.700107,
+        0.34429
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.021827,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

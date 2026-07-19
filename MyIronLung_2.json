@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "551529524DE1A6001C000005",
+  "Name": "My Iron Lung",
+  "Version": "1.0",
+  "Description": "Radiohead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.807511
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.001981,
+        0.000379,
+        0.000201,
+        0.028089,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.627604,
+        0.5,
+        0.492827,
+        0.5
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.9,
+        0.505082,
+        0,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.490705,
+        0.607812,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

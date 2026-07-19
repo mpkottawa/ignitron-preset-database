@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58DCA1A743930B016612F13A",
+  "Name": "Clean",
+  "Version": "1.0",
+  "Description": "Very clean preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.03715,
+        0.65
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.658621
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.658808,
+        0.218951,
+        0.601077,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.7,
+        0.6,
+        0.4,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

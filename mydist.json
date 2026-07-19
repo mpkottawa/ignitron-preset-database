@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C1D451C41EAC0015000000",
+  "Name": "my dist",
+  "Version": "1.0",
+  "Description": "ardy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.33985,
+        0.56781
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.201909,
+        0.818749,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.392329,
+        0,
+        0.65
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.254464,
+        0.517112,
+        0.816964,
+        0.652083,
+        0.919643
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.892862,
+        0.325596,
+        0.233628,
+        0.287349,
+        0.246835,
+        0.800765,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.027105,
+        4.3e-05,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.231137,
+        0.18049,
+        0.667947,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

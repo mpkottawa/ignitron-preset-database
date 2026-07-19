@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58A6747A7A137C074DDE07D9",
+  "Name": "Snowpiercer",
+  "Version": "1.0",
+  "Description": "Shiv",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.13751,
+        0.197314,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.304592,
+        0.627293,
+        0.947971
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.650596,
+        0.537524,
+        0.990302,
+        0.655127,
+        0.645097,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.800921,
+        0.678228,
+        0.465496,
+        0.665416,
+        0.747513,
+        0.495936,
+        0.483324
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.242421,
+        0.385707,
+        0.5,
+        0.224834,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.366983
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.234668,
+        0,
+        0.424064,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

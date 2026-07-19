@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5511F450859F550010000005",
+  "Name": "BB King Lucille",
+  "Version": "1.0",
+  "Description": "First attempo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.118187,
+        0.248664,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.254168,
+        0.389113,
+        0.6
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.835394,
+        0.342514
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.647851,
+        0.883123,
+        0.551471,
+        0.415833,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.158847,
+        0.207792,
+        0.685575,
+        0.947785,
+        0.618425
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.064022,
+        0.215168,
+        0.691797,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.277219,
+        0.896688,
+        0.336428,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

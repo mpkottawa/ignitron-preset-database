@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "564A21E2F9C98F0E00C91CE5",
+  "Name": "C2",
+  "Version": "1.0",
+  "Description": "K's",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.550526,
+        0.384008,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.479292,
+        0.510387,
+        0.7,
+        0.7125,
+        0.88122,
+        0.61875,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

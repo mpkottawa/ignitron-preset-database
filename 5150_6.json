@@ -1,0 +1,76 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59663041958B1301D0975CEF",
+  "Name": "5150",
+  "Version": "1.0",
+  "Description": "5150 F#",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.642113,
+        0.354671,
+        0.3,
+        0.639586,
+        0.788366,
+        0.674462,
+        1
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.298731,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.672449,
+        0.531189
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.838759,
+        0.854074,
+        0
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.826725,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.102395,
+        0.579621
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "528FAAD6DB779F000C000000",
+  "Name": "Flawless Matchless NW",
+  "Version": "1.0",
+  "Description": "Loud and full of rock!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.642969,
+        0.612718
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.97223,
+        0.6,
+        0.914849,
+        0.109315,
+        0.662152
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.760065,
+        0.836283,
+        0.629464
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.700443,
+        0.700586
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.382812,
+        0.5,
+        0.685547,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

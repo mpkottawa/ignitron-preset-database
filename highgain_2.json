@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53177654798FE7001B000002",
+  "Name": "high gain",
+  "Version": "1.0",
+  "Description": "dienty high gain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.749192,
+        0.786928,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.965791
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.343227,
+        0.657722,
+        0.697917,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.40342,
+        0.7,
+        0.820443,
+        0.900918,
+        0.695833,
+        0.811057,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.585714,
+        0.607143,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

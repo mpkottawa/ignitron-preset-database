@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "552330017D85480018000003",
+  "Name": "5153 for pre-heating",
+  "Version": "1.0",
+  "Description": "A 5150 preset, for pre-heating with a distortion pedal. I use MH Pocket Metal Muff. Very angry!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.964955,
+        1,
+        0.474917,
+        0.786938,
+        0.407657,
+        0.840625,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.638474,
+        0.6,
+        0.8,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.25205,
+        0.380214,
+        0.837909,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.779365,
+        1,
+        1,
+        0.810159,
+        0.149485
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

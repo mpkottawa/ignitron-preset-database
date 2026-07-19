@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51DC5751ED1C290013000002",
+  "Name": "Reale Orange Rotary",
+  "Version": "1.0",
+  "Description": "Clean sound with rotary effect",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.485047,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.663419,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.487038,
+        0.261808,
+        0.508179,
+        0.541858,
+        0.765975,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.493304,
+        0.5,
+        0.513393,
+        0.339285,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.330574,
+        0.508203,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.437477,
+        0.66582,
+        0.6,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

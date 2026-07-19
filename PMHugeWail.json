@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54658A556EBDD7000F000002",
+  "Name": "PM HugeWail",
+  "Version": "1.0",
+  "Description": "PLAYMESS band - BW Guitar for heavy metal / punk sound with crying wah and sonic wall",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.292325,
+        0.128906,
+        0.35
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.486478,
+        0
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.906764,
+        1,
+        0.514008,
+        0.788282,
+        0.506586,
+        0.986157
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.303639,
+        0.460213,
+        0.043836,
+        0.607422,
+        0.764193,
+        0.602337,
+        0.582722
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.603102,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

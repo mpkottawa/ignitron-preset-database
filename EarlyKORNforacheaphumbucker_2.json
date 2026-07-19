@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "554DF9559E467D0011000001",
+  "Name": "Early KORN for a cheap humbucker",
+  "Version": "1.0",
+  "Description": "I set it up for my nephew's cheap guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.692603,
+        0.389056,
+        0.773376,
+        0.114883,
+        0.830729,
+        0.755208,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.633134,
+        0.510204,
+        0.822238,
+        0.538265,
+        0.479592
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.309059,
+        0.59631,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.449365,
+        0.3343,
+        0.134339,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.346521,
+        0.949837,
+        0.739409,
+        0.320028,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

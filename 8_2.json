@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "569A981B2799F40E000436D6",
+  "Name": "8",
+  "Version": "1.0",
+  "Description": "P",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        1,
+        0.616865,
+        0.534443,
+        0.477621,
+        0.707098,
+        0.795488
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.25,
+        0.6,
+        0.7,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.747389,
+        0.367525
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.343459,
+        0.374066,
+        0.866329
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.196538,
+        0.419518,
+        0.3,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

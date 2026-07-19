@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5779635D0F07870E000C11D2",
+  "Name": "Save Me Rhythm",
+  "Version": "1.0",
+  "Description": "Acoustic Gaze",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.571061,
+        0,
+        0.648129
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.229666,
+        0,
+        0.825489,
+        0.920195,
+        0.9125,
+        0.3934,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.031178,
+        0.656083,
+        0.036573
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.348675,
+        0.442242,
+        0.027576,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.461487,
+        0.106544,
+        0.592683,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.948097,
+        0.750865,
+        0.917241
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

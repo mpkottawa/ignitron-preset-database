@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51CE8D79A22E8A000B000002",
+  "Name": "Dirty Texas",
+  "Version": "1.0",
+  "Description": "I made this preset using humbuckers and maple neck. I think it's between Gilbert and Timmons sound.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.462789,
+        0.616994,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.837531,
+        0.184393,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.769013,
+        0.149454,
+        0.683226,
+        0.700352,
+        0.49616,
+        0.742253,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.821625,
+        0.372176
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.106649,
+        0.154912,
+        0.882695,
+        0.685827,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

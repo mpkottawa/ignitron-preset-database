@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "532FC1A930EF0D0014000000",
+  "Name": "Underwater",
+  "Version": "1.0",
+  "Description": "Chorus Delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.233193,
+        0.301417,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.74219,
+        0.536198,
+        0.660501,
+        0.420715,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.332793,
+        0.206592,
+        0.273037,
+        0.310886
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.303841,
+        0.43233,
+        0.593342,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.593305,
+        0.616211,
+        0.691754,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

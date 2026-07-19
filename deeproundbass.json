@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53AA3C6F1E292B0017000002",
+  "Name": "deep round bass",
+  "Version": "1.0",
+  "Description": "Deep",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.683003
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.471088,
+        0.403486,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.813061,
+        0.6,
+        0.36201,
+        0.553786,
+        0.820846
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.066819,
+        0.049311,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.851437,
+        0.508928,
+        0.706493,
+        0.836283,
+        0.589286
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.807473,
+        0.278755
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

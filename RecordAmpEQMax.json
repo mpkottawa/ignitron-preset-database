@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "60509A398D8ECE0016B7F6F8",
+  "Name": "Record AmpEQ Max",
+  "Version": "1.0",
+  "Description": "Test Recording",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.763565,
+        0.750672,
+        0.668064,
+        0.584261,
+        0.226778,
+        0.499683,
+        0.500499
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.045573,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.698437,
+        0.309896,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.602605
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.849998,
+        0.933331,
+        1,
+        0.798175,
+        0.115793,
+        0.953124,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.666666,
+        0.666075,
+        0.14323,
+        0.501303,
+        0.496701,
+        0.621288,
+        0.498697
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.46849,
+        0.197916,
+        0.640422,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

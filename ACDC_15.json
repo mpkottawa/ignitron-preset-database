@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A7FC63ACA3F20010000000",
+  "Name": "AC¶DC",
+  "Version": "1.0",
+  "Description": "AC¶DC Drive for les paul guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.670409,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.489623,
+        0.587635,
+        0.500663,
+        1
+      ]
+    },
+    {
+      "Name": "SexyChannel",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.758203,
+        0.742686,
+        0.516339,
+        0.53444,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.715796,
+        0.622867,
+        0.540816,
+        0.383291,
+        0.484055
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.042318,
+        0.274242,
+        0.397857,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.383296,
+        0.301162,
+        0.0647,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

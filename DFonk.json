@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5332DDD636A8B0000C000000",
+  "Name": "D'Fonk",
+  "Version": "1.0",
+  "Description": "Auto Wah with Phaser and Echo Filter and room ambience. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.962304,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.219704,
+        0.753089,
+        0.376796,
+        0.871868,
+        0
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.270954,
+        0.208163,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.764158,
+        0.615569,
+        0.202391,
+        0.373944,
+        0.266473,
+        0.618767
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.802084,
+        0.852527
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

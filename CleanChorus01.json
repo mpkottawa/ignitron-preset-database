@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58622A279EA54B001047CF82",
+  "Name": "Clean Chorus 01",
+  "Version": "1.0",
+  "Description": "nice lush clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.733582,
+        0.229272,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.761526,
+        0.466028,
+        0.688542
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.409516,
+        0.582292,
+        0.45,
+        0.050873,
+        0.790533,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.560283,
+        0.538714,
+        0.691771,
+        0.460581
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.160956,
+        0.5,
+        0.477528,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

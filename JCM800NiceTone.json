@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54C010351DA76E001D000000",
+  "Name": "JCM 800 Nice Tone",
+  "Version": "1.0",
+  "Description": "Clean,Delay,Chorus And Reverb.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.341835,
+        0.486601,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.73738,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.598544,
+        0.199125,
+        0.551552,
+        0.39809,
+        1,
+        0.304621,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

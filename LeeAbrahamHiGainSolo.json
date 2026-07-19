@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5267D47E59C7A70011000002",
+  "Name": "Lee Abraham Hi Gain Solo",
+  "Version": "1.0",
+  "Description": "single coil telecaster",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.18054,
+        0.215732,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.746094,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.838281,
+        0.6,
+        0.447461,
+        0.67168,
+        0.7,
+        0.848286,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.255456,
+        0.615583,
+        0.78125,
+        0.36668,
+        0.710957
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.134375,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.079102,
+        0.263517,
+        0.272301,
+        0.631256,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

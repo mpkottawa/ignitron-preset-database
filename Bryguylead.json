@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "547EAD111A6B5B0010000002",
+  "Name": "Bryguy lead",
+  "Version": "1.0",
+  "Description": "yup!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.731148,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.861267,
+        0.7,
+        0.643662,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.538095,
+        0.500297,
+        0.525,
+        0.647619,
+        0.499701
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.121903,
+        0.265882,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.173363,
+        0.256281,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.53552,
+        1,
+        0.226668,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

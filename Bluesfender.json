@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56106DBEB102A10F00CDFA32",
+  "Name": "Blues fender",
+  "Version": "1.0",
+  "Description": "Blues Fender",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.635964,
+        0.015575,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.566959,
+        0.864957
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.494184,
+        0.510057,
+        0.212131,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        1,
+        0.523693,
+        0.416746,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.210331,
+        0.497354,
+        0.377394,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

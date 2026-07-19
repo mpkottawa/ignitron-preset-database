@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FE769509F4940013000000",
+  "Name": "pfmanconi-chorus-004",
+  "Version": "1.0",
+  "Description": "chorus delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.494382,
+        0.687201
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.555078,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.750991,
+        0.424107,
+        0.606777,
+        0.770658,
+        0.486607
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.451451,
+        0.365822,
+        0.340364,
+        0.414538
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.288782,
+        0.157292,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

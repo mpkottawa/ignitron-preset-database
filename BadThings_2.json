@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5579DE5D40AABA0010000000",
+  "Name": "Bad Things",
+  "Version": "1.0",
+  "Description": "The Bill Show",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.287161,
+        0.062008,
+        0.676234,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.681695,
+        0.569725,
+        0.329203,
+        0.447287,
+        0.503637,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.256803,
+        0.32453,
+        0.6,
+        0.630891,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.742207,
+        0.676191,
+        0.524675,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

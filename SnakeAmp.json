@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A04F6C2799DAB0294260109",
+  "Name": "Snake Amp",
+  "Version": "1.0",
+  "Description": "Snake Mountain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.670854,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.281467,
+        0.5
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.4,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.653271,
+        0.375136,
+        0.817976,
+        0.700893,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.272697,
+        0.659615,
+        0.397496,
+        0.563776,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.396275,
+        0.353425,
+        0.823251,
+        0.3
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.554453,
+        0.397669,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

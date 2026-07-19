@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5303FB3BB2DACD0016000000",
+  "Name": "roosterAC",
+  "Version": "1.0",
+  "Description": "E5150",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.434028,
+        0.860768,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.161841,
+        0.565454
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.324525,
+        0.407865,
+        0.870161,
+        0.339547,
+        0.418073
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.209236,
+        0.29087,
+        0.302266
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.407415,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

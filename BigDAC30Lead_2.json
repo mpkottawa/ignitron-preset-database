@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521D5B38BD8ED9000E000002",
+  "Name": "Big D AC30 Lead",
+  "Version": "1.0",
+  "Description": "Trying for a higher gain Brian May",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.579809,
+        0.567272,
+        0.804664,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.793599,
+        0.737706,
+        0.433354,
+        0.444546,
+        0.479057,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.550951,
+        0.668262,
+        0.606413,
+        0.317736,
+        0.363839
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.248606,
+        0.133789,
+        0.576124,
+        0.535185,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.127637,
+        0.480469,
+        0.347317,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

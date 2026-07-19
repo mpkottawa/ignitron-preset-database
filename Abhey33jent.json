@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531CF564E87FE5001A000004",
+  "Name": "Abhey33 jent",
+  "Version": "1.0",
+  "Description": "Heavy sound for drop tunings or baritone guitars",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.865137,
+        0.124962,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.867,
+        0.362305,
+        0.213614
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.914865,
+        0.123005,
+        0.456903,
+        0.802539,
+        0.375433
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.540039,
+        0.418723,
+        0.356837,
+        0.714844,
+        0.617516,
+        0.464316,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

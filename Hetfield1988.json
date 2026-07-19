@@ -1,0 +1,82 @@
+{
+    "PresetNumber": 127,
+    "UUID": "87539308-b61d-4e23-9725-7e3730f1a6b3",
+    "Name": "Hetfield 1988",
+    "Version": "0.7",
+    "Description": "ruch",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.3646,
+                0.0965
+            ]
+        },
+        {
+            "Name": "LA2AComp",
+            "IsOn": false,
+            "Parameters": [
+                0,
+                0.7126,
+                0.7248
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": true,
+            "Parameters": [
+                0.7485,
+                0.4915,
+                0.5433
+            ]
+        },
+        {
+            "Name": "Rectifier",
+            "IsOn": true,
+            "Parameters": [
+                0.5721,
+                0.83,
+                0,
+                0.6153,
+                0.5037
+            ]
+        },
+        {
+            "Name": "Tremolo",
+            "IsOn": false,
+            "Parameters": [
+                0.4541,
+                0.6999,
+                0.5962
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.3818,
+                0.3983,
+                0.7363,
+                0.6,
+                0
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": false,
+            "Parameters": [
+                0.3593,
+                0.5067,
+                0.4179,
+                0.3008,
+                0.6023,
+                0.5941,
+                0
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

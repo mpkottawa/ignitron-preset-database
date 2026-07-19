@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C5C9E2546A2AB0014364C01",
+  "Name": "Akustik",
+  "Version": "1.0",
+  "Description": "akustik rik,pok,jing,tek,nyuk",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.721058,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.841146,
+        0.328866,
+        0.529687,
+        0.6,
+        0.455214,
+        0.004
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.584218,
+        0.53517,
+        0.533117,
+        0.297885,
+        0.56824
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.233236,
+        0.199219,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

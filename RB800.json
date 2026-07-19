@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59D567D10054840011100052",
+  "Name": "RB 800",
+  "Version": "1.0",
+  "Description": "Normalize",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.238539,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.35075,
+        0.6,
+        0.4,
+        0.4,
+        0.6,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.46039,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.199219,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

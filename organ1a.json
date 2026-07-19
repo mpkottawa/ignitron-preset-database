@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B37B45E32B06000F000004",
+  "Name": "organ 1a",
+  "Version": "1.0",
+  "Description": "trying to get an organ sound. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.488893,
+        0.57739,
+        0.813078,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.8,
+        0.6,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.53125,
+        0.785714,
+        0.017857,
+        0,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.106925,
+        0.210812
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.169411,
+        0.891243,
+        0.601342
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

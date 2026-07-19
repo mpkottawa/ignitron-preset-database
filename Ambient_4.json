@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "559BACFEC4DB360F007A932E",
+  "Name": "Ambient",
+  "Version": "1.0",
+  "Description": "My ambient present",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.293591,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.165047,
+        0.396875,
+        0.278321,
+        0.487853,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.107448,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.724644,
+        0.447584,
+        0.805615,
+        0.8125,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.125,
+        0.478716,
+        1,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.61875,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.190299,
+        0.2,
+        0.223505,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

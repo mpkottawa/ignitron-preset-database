@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5280DDBE0DC19E0016000002",
+  "Name": "solo comp/chor",
+  "Version": "1.0",
+  "Description": "beta",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.895575,
+        0.805867,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.649987,
+        0.696839,
+        0.86087,
+        0.409867,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.53927,
+        0.846657
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.697266
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.254687,
+        0.791198,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.249057,
+        0.735672,
+        0.160032,
+        0.7
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.82753,
+        0.580701,
+        0.482031,
+        0.48619,
+        0.476834,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

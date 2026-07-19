@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A728B50344549001386C628",
+  "Name": "Solo",
+  "Version": "1.0",
+  "Description": "Good for solos ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.318663,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.29696,
+        0.126344,
+        0.14164
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.825191,
+        0.435098,
+        0.554642,
+        0.540943
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.49375,
+        0.49375,
+        0.70625,
+        0.50625
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.5025,
+        0.5,
+        0.4,
+        0.5,
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.307465,
+        0.603829,
+        0.588638,
+        0.509252,
+        0.600009
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.257192,
+        0.146875,
+        0.15653,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

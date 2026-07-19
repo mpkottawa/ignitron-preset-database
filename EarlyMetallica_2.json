@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "621A86BB5012E300172C8E10",
+  "Name": "Early Metallica",
+  "Version": "1.0",
+  "Description": "Early Metallica KEAl RTL MOP",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.36463,
+        0.096535,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.748476,
+        0.4915,
+        0.543293
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.50371,
+        0.646765,
+        0.615273,
+        0,
+        0.83003,
+        0.572142,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.811856,
+        0.612403,
+        0.159794,
+        1,
+        0.626227
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.110677,
+        0,
+        0.175379,
+        0.58617
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.09201,
+        0.245368,
+        0.054688,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

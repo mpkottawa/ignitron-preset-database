@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "593C902DF98DF70010909139",
+  "Name": "Fire 2",
+  "Version": "1.0",
+  "Description": "Fire it up!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.511566,
+        0.588595,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.961828,
+        0.663739,
+        0.971785
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.54855,
+        0.685194,
+        0.686522,
+        0.543864,
+        0.7,
+        0.612584
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.552719,
+        0.608576,
+        0.243758,
+        0.631056,
+        0.381803,
+        0.667081,
+        0.601893
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.407495,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.117631,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.855857,
+        0.014071,
+        0.189236,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C7C374B480B001B000000",
+  "Name": "CJ - Piper to the end",
+  "Version": "1.0",
+  "Description": "Mark Knopflers 'Piper To The End'-solo!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.495257,
+        0.491528,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.568486,
+        0.552734,
+        0.812166,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.551181,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.732143,
+        0.5,
+        0.700892,
+        0.419643
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.297349,
+        0.244206,
+        0.26876,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.527222,
+        0.6,
+        0.5,
+        0.5,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "552175B92D5435001C000004",
+  "Name": "Clean Blas",
+  "Version": "1.0",
+  "Description": "Clean Blas",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.1375,
+        0.297292,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.294317,
+        0.817063
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.059375,
+        0.472515,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.738837,
+        0.7,
+        0.6,
+        0.8,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.319048,
+        0.5,
+        0.671429,
+        0.444159
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

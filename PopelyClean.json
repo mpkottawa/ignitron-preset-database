@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5294270E6A62FF0018000004",
+  "Name": "Popely Clean",
+  "Version": "1.0",
+  "Description": "For all guitars",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.137732,
+        1,
+        0.503509,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.590476,
+        0.714286,
+        0.895238
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.329909,
+        1,
+        0.807888,
+        0.098611,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.49375,
+        0.6,
+        0.3,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

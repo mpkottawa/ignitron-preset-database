@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A511EF97797420013A6909D",
+  "Name": "Bassman Cip",
+  "Version": "1.0",
+  "Description": "ALPHARD Bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.624352,
+        0.831606,
+        0.551813,
+        0.634715,
+        0.458549
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.680088,
+        0.489697,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.822133,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": false,
+      "Parameters": [
+        0.278331,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.285412,
+        0.457579,
+        0.6,
+        0.428974,
+        0,
+        0.130925
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

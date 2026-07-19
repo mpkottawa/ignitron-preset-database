@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56A2C82A859D2F0E00891669",
+  "Name": "Fly on the wall",
+  "Version": "1.0",
+  "Description": "Sound of AC/DCs later albums such as Fly on the Wall",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.364286,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.669385,
+        0.5,
+        0.710847,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.70625,
+        0.45,
+        0.7,
+        0.78125,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.493599,
+        0.324765,
+        0.433144,
+        0.571213,
+        0.580033
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

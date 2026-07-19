@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "512E43368C04C6000B000000",
+  "Name": "Almaz's Orange Lead Patch",
+  "Version": "1.0",
+  "Description": "Orange Fuzz Face ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.842773,
+        0.872446
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.357143,
+        0.497023,
+        0.700893,
+        0.573958,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.161178,
+        0.933594,
+        0
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": false,
+      "Parameters": [
+        0.752353,
+        0.602344,
+        0.853856,
+        0.341889,
+        0.680468,
+        0.782617,
+        0.224609,
+        0.727157
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.098881,
+        1,
+        0.51218
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

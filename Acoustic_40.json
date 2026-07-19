@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56E585B9AFB5DC0E00799C45",
+  "Name": "Acoustic",
+  "Version": "1.0",
+  "Description": "Acoustic lk",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.662753
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.579769,
+        0.762355,
+        0.889293,
+        0.891602,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.753711,
+        0.001,
+        0,
+        0.33838,
+        0.526291,
+        0.569727,
+        0.001
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.427766,
+        0.459961,
+        0.5,
+        0.5,
+        0.827701,
+        0.492188,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.502551,
+        0.502551,
+        0.5,
+        0.5,
+        0.77551
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.571244,
+        0.495817,
+        0.656443
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

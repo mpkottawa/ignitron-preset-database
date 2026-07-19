@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5268A1376A8B340011000002",
+  "Name": "Neo-Classic",
+  "Version": "1.0",
+  "Description": "Yngwie-ish type of tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.207031,
+        0.730212,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.783594,
+        0.5,
+        0.782227
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.29113,
+        0.6,
+        0.4,
+        0.50625,
+        0.367258,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.377591,
+        0.146875,
+        0.475,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

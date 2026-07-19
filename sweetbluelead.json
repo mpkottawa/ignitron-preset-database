@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A4126FA16D88D001375A09C",
+  "Name": "sweet blue lead",
+  "Version": "1.0",
+  "Description": "Sweet blue heavy lead H6",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.000804,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.272552,
+        0.941323,
+        0.991773,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.723089,
+        0.522506,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.756728,
+        0.679902,
+        0.783532,
+        0.792556,
+        0.721503,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.517428,
+        0.48539,
+        0.552923,
+        0.526543,
+        0.541883
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.163834,
+        0.192446,
+        0.864335,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.336701,
+        1,
+        0.416574,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F9E7EC3438140011000000",
+  "Name": "Mike's Metal",
+  "Version": "1.0",
+  "Description": "noise gate, metal zone, chorus, positive grid amp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.25,
+        0.25,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.7,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "590159DE4BCAF80011730691",
+  "Name": "Lead 1",
+  "Version": "1.0",
+  "Description": "Nice lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.232916,
+        0.738425,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.520252,
+        0.426776,
+        0.5875
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.552412,
+        0.345096,
+        0.55672,
+        0.629494,
+        0.470744,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.574357,
+        0.551543,
+        0.645158,
+        0.549819,
+        0.364669
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.261838,
+        0.253501,
+        0.401259,
+        0.367286,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.22926,
+        0.628906,
+        0.373228,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

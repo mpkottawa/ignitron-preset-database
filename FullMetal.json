@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54F1BE640A58770013000000",
+  "Name": "Full Metal",
+  "Version": "1.0",
+  "Description": "Full Metal By Nui Sang",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.791146,
+        0.889228,
+        0.813691,
+        0.282351,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.593801,
+        0.758813,
+        0.890625,
+        1
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        0.367641,
+        0.892834,
+        0.490557
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.264322,
+        0.104378,
+        0.35
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.372449,
+        0.60116,
+        0.687866,
+        0.586735,
+        0.634207
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": false,
+      "Parameters": [
+        0.609626,
+        1,
+        0.630033
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

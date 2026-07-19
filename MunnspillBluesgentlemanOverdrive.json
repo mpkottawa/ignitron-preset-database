@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "65A31D521BFD5967B15F4905",
+  "Name": "Munnspill Blues gentleman Overdrive",
+  "Version": "1.0",
+  "Description": "Bluesharp Gentle Tubedrive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.329897,
+        0.5,
+        0.527222,
+        0.548012,
+        0.554264
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.337551,
+        0.719379,
+        0.448439,
+        0.385965,
+        0.990885,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.495924
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.205534,
+        0.235623,
+        0.135186,
+        0.048992,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.513312,
+        0.377604,
+        0.005208,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

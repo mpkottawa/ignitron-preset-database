@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539D56A3141E850012000002",
+  "Name": "Plexi+reverb",
+  "Version": "1.0",
+  "Description": "Fifou",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.585938,
+        0.580078
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.926897,
+        0.592773,
+        0.782676,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.223599,
+        0.791735,
+        0
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.707652,
+        0.7,
+        0.377518,
+        0.363523,
+        0.557617,
+        0.643359,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.745536,
+        0.588541,
+        0.408482,
+        0.580654,
+        0.787946
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

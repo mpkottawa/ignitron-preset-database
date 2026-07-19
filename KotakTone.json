@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E105F6E35F23001A000002",
+  "Name": "Kotak Tone",
+  "Version": "1.0",
+  "Description": "Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.317626,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.364724,
+        0.519849,
+        0.394671,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.470582,
+        0.960568,
+        0.542627,
+        1,
+        0.956521,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.640424,
+        0.48,
+        0.4,
+        0.679688
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.719388,
+        0.382653,
+        0.436862,
+        0.650509,
+        0.362245
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.34318,
+        0.128101,
+        0.213796,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.209152,
+        0.28422,
+        0.470228,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

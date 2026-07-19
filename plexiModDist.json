@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52ED12CBF121DC000C000000",
+  "Name": "plexiModDist",
+  "Version": "1.0",
+  "Description": "KMN rocky ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.226626,
+        0.545533,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.714286,
+        0.352679,
+        0.330357,
+        0.696429,
+        0.525892
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.463878,
+        0.950302
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.874797,
+        0.226466,
+        0.392644,
+        0.066721
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.480475,
+        0.142412,
+        0.305944,
+        0.18444,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.437489,
+        0.628906,
+        0.165286,
+        0.7
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.505483,
+        0.642924,
+        0.4094,
+        0.733615,
+        0.72669,
+        0.862921
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

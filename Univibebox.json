@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58C64DB7C5C7700010131D79",
+  "Name": "Univibe box",
+  "Version": "1.0",
+  "Description": "Cigar box distortion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.906657
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.130097,
+        1,
+        0.4157,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.760537,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0.882812,
+        0.40495,
+        0.224424,
+        0.092009
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.17713,
+        0.227244,
+        1,
+        0.077153,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.19515,
+        0,
+        0.117138,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

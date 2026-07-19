@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E0C7883958BCE0016CB0041",
+  "Name": "DB Orange Scream",
+  "Version": "1.0",
+  "Description": "Louna crunch screamed ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.495257,
+        0.491528,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.171875,
+        0.640471,
+        0.454854,
+        0.662109,
+        0.279297,
+        0.615435,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.354883,
+        0.552734,
+        0.611976
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.77648,
+        0.60332,
+        0.503516,
+        0.6,
+        0.752344,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.101507,
+        0.096484,
+        0.504687,
+        0.553315
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.251451,
+        0.244206,
+        0.582622,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

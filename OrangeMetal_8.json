@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57C9C447F448E90F0014F57A",
+  "Name": "Orange Metal",
+  "Version": "1.0",
+  "Description": "Bright metal tone.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.398089,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.497473,
+        0.702368
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.7,
+        0.4,
+        0.6,
+        0.795722,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.665625,
+        0.582283,
+        0.658209,
+        0.6375,
+        0.534375,
+        0.499367,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.125221,
+        0.6,
+        0.6,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.117631,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.855857,
+        0.014071,
+        0.189236,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

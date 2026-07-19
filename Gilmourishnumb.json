@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53FDEA3F094C4E000E000002",
+  "Name": "Gilmourish(numb)",
+  "Version": "1.0",
+  "Description": "Comfortably numb solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.312014,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        1,
+        1,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.623246,
+        0.179167,
+        0.314146,
+        0.75452,
+        0.595442,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.410374,
+        0.187301,
+        1,
+        0.649297,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.192086,
+        0.376319,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.500781,
+        0.757812,
+        0.517119,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

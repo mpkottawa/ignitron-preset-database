@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D9B66C1364F00016000002",
+  "Name": "Black clean",
+  "Version": "1.0",
+  "Description": "black clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.001,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.212677,
+        0.223079
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.120168,
+        0.200076,
+        0.6
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.56875,
+        0.477961,
+        0.590451,
+        0.426172,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.564262,
+        0.710228,
+        0.474188,
+        0.412581,
+        0.703246
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.171401,
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.295321,
+        0.328452,
+        0.217096,
+        0.606563,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

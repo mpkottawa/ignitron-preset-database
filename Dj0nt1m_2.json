@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52942703C7D5620019000002",
+  "Name": "Dj0nt #1 \\m/",
+  "Version": "1.0",
+  "Description": "Works for Burns and 7-String",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.27369,
+        1,
+        0.10625,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.533333,
+        0.609524,
+        0.438095,
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.749421,
+        0.85,
+        0.58136,
+        0,
+        1,
+        0.76694,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.147761,
+        1,
+        0.377394,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

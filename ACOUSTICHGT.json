@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "567BBDA706FCF50E009FB306",
+  "Name": "ACOUSTIC HGT",
+  "Version": "1.0",
+  "Description": ":)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.021444,
+        0.380057,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.359127,
+        0.358152,
+        0,
+        0.337435
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.817983,
+        0.512974,
+        0.429958,
+        0.59572,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.446657,
+        0.398434,
+        0.635957,
+        0.648278,
+        0.616364,
+        0.323242,
+        0.581672
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.360791,
+        0.982439,
+        0.4,
+        0.8127,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.378309,
+        0.442081,
+        0.117937,
+        0.500083,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.246746,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

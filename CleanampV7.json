@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5828EE96B8F61F0010CB181E",
+  "Name": "Clean amp V7",
+  "Version": "1.0",
+  "Description": "Really cool amp, I have some cool thing added to it, but you got to see what it is.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.002421,
+        0.017063,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "Deluxe57",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.027932,
+        0.713735,
+        0.753509
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.571997,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.199219,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

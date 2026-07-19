@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "548DBCD7CA6F63001A000003",
+  "Name": "Ärzte Akkustik",
+  "Version": "1.0",
+  "Description": "Ä Akkus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.207139,
+        0.34632,
+        0.23068,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.528729,
+        0.715366,
+        0.525271,
+        0.739049,
+        0.647916,
+        0.601828,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.655088,
+        0.5,
+        0.5,
+        0.557292,
+        0.640625,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.42933,
+        0.398585,
+        0.337148,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.067237,
+        0.2,
+        0.225965,
+        0.491106
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.256319,
+        0.213566,
+        0.485935,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

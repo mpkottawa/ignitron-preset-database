@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5255DACBB0BDC70011000000",
+  "Name": "rocky",
+  "Version": "1.0",
+  "Description": "messing around",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.536271,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.729028,
+        0.5,
+        0.531921,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.72885,
+        0.327484,
+        0.71334,
+        0.795627,
+        0.872086,
+        0.522004,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.426735,
+        0.695238,
+        0.330953,
+        0.844941,
+        0.296131
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.146875,
+        0,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.991911,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.453516,
+        0.191224,
+        0.365234,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

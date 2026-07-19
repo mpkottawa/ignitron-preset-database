@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51CF71BA92A1320009000006",
+  "Name": "Whom Shall I Fear (God of Angel Armies)",
+  "Version": "1.0",
+  "Description": "tape delay with a little reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.350973,
+        0.821353,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.571518,
+        0.672798,
+        0.49188,
+        0
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.016317,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.49484,
+        0.794165,
+        0.718061,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.120579,
+        0.6,
+        0.014139,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.326006,
+        0.75,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

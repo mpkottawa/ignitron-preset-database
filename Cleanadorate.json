@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59BFE080CB818F0011A81079",
+  "Name": "Clean adorate",
+  "Version": "1.0",
+  "Description": "Good sound for worship music!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.552396,
+        0.43637,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.517017,
+        0.761983,
+        0.372498,
+        0.023144,
+        0.56701
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.224109,
+        0.805323
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.329096,
+        0.23225,
+        0.167372,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.951054,
+        0.854273,
+        0.483536,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.185719,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

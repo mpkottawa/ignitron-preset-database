@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56B678CDCF87DD0E00288FBC",
+  "Name": "August Burns Red Low Tones",
+  "Version": "1.0",
+  "Description": "August Burns Metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.315625,
+        0.096875,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.629179,
+        0.358621,
+        0.84548,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.597077,
+        0.654269,
+        0.679907,
+        0.646791,
+        0.622429,
+        0.689857,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.80307,
+        0.603278,
+        0.539237,
+        0.634251,
+        0.680664,
+        0.7242,
+        0.597161
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.564487,
+        0.810508,
+        0.851645,
+        0.654852
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.353972,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.34679,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

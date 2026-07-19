@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53297B0FBC0EBD000B000000",
+  "Name": "Clean   Tong 2",
+  "Version": "1.0",
+  "Description": "TongMong",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.933595,
+        0.001277,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.883227,
+        0.532253,
+        0.353516,
+        1,
+        0.818622,
+        0.585564
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.207763,
+        0.481445,
+        0.456575,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.665486,
+        0.142044,
+        0.178431,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.615234,
+        0.268394,
+        0.542374,
+        0.539055
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

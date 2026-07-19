@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C76AA52A8650010000008",
+  "Name": "CJ Marshall Classic",
+  "Version": "1.0",
+  "Description": "Classic Marshall-Sound on a Lead 800",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.820141,
+        0.735702
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.692747,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.53335,
+        0.873443,
+        0.249402,
+        0.890725,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.328571,
+        0.662013,
+        0.494724,
+        0.776785
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.447005,
+        0.480362,
+        0.437592,
+        0.032064,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.104567,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

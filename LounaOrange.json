@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DDE0575FAF29A0016B68B70",
+  "Name": "Louna Orange",
+  "Version": "1.0",
+  "Description": "Louna Orange",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.092706,
+        0.05181,
+        0.060843
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.58151,
+        0.4,
+        0.49974,
+        0.774994,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.449109,
+        0.659786,
+        0.413486,
+        0.693384,
+        0.823155
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.501855,
+        0.489497,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.178249,
+        0.149916,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

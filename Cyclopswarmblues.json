@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54ED3C41E5D4AB0015000000",
+  "Name": "Cyclops warm blues",
+  "Version": "1.0",
+  "Description": "warm reverb distort",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.375462,
+        0.619009,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.385168,
+        0.383118,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.668367,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.570703,
+        0.714595,
+        0.5,
+        0.6,
+        0.6,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.73242,
+        0.710747,
+        0.319744,
+        0.580454,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

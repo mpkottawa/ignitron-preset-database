@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55FAF18181E72E0F0060BFD7",
+  "Name": "Rithm",
+  "Version": "1.0",
+  "Description": "TaterraTanga Rithm ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.281188,
+        0.030317,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.068246,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.821692,
+        0.048405,
+        1,
+        0.560687
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.922244,
+        0.829891,
+        0.750937,
+        0.414207,
+        0.843533,
+        0.348382,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.860051,
+        0.792621,
+        0.47201,
+        0.627226,
+        0.372774
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.27691,
+        0.603225,
+        0.170152,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.3793,
+        0.493346,
+        0.488811,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

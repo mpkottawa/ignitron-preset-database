@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "583FD5CF9B85C10010248CA2",
+  "Name": "Rook 5150 Crunch",
+  "Version": "1.0",
+  "Description": "Nice heavy tone. Same things I use when I play live.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.515916,
+        0.282715,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.304532,
+        0.298237,
+        0.811531,
+        1
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.607097,
+        0.523441,
+        0.592464,
+        1
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": false,
+      "Parameters": [
+        0.073698,
+        0
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.436932,
+        0.503125,
+        0.577158,
+        0.7,
+        0.351075,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

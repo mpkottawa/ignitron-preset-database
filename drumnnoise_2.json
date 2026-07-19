@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F08CF7C42A5F0014000001",
+  "Name": "drum n' noise",
+  "Version": "1.0",
+  "Description": "another resource for reggae and dub ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.163079,
+        0.156015,
+        0.5,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.173079,
+        0.383487,
+        0.529012,
+        0.34,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.742042,
+        0.696292,
+        0.200217,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.65
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.797962,
+        0.4,
+        0.807031,
+        0.160706
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.981071
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.423149
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

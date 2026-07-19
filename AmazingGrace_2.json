@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59654AA2E0639402D444E055",
+  "Name": "Amazing Grace",
+  "Version": "1.0",
+  "Description": "Blues,Solo, activate humbucker neck Pickup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.142484,
+        0.195039,
+        0.5
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.225366,
+        0.6,
+        0.88005,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.560753,
+        0.705682,
+        0.540471,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.583825,
+        0.535223,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.326165,
+        0.368709,
+        0.365052,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

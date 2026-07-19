@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BF4E4FECC6C4001A000001",
+  "Name": "Godge Lead",
+  "Version": "1.0",
+  "Description": "Lead/solo patch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.146875,
+        0.96875,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.426848,
+        0.560778,
+        0.354187,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.626769,
+        0.28978,
+        0.843544,
+        0.462168,
+        0.9625,
+        0.303125,
+        0.829398
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.132241,
+        0.583317,
+        0.520019,
+        0.199749,
+        0.622166
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.153106,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.703125,
+        0.122989,
+        0.128705,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.0875,
+        0.309375,
+        0.467161,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

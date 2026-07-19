@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52EF741D81E7820017000000",
+  "Name": "Angus Young",
+  "Version": "1.0",
+  "Description": "AC/DC type hard rock sound, good for rhythm or adding a bit of reverb for leads...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.632947,
+        0.015857,
+        0.35
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.941201,
+        0.378829,
+        0.29937,
+        0.820303,
+        0.5,
+        0.476763,
+        0.514067
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.285589,
+        1,
+        0.827465
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.460352,
+        0.7,
+        0.503873,
+        1,
+        0.773662,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.178249,
+        0.149916,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5423624A0447380045000002",
+  "Name": "Cody merrow 2",
+  "Version": "1.0",
+  "Description": "Another metal preset based on merrows fireball. More mesa/orange sounding. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.381123,
+        0.525699
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.538043,
+        0.727484,
+        1,
+        0.84177,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.405806,
+        0.444616,
+        0.35
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.49375,
+        0.471465,
+        0.601538,
+        0.997917,
+        0.49375
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.148843,
+        0.6,
+        0.233333,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

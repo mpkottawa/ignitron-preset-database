@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55FAF1F8F146750F00BDF855",
+  "Name": "Acoustic",
+  "Version": "1.0",
+  "Description": "TaterraTanga Acoustic ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.155877,
+        0.515497,
+        0.35
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.751905,
+        0.250247,
+        0.44301,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.331717,
+        0.2,
+        0.69156,
+        0.652982
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.4,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.624464,
+        0.6,
+        0.653892,
+        0.634853,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.788374,
+        1,
+        0.838471,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

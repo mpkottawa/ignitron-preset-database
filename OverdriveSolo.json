@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F6E587B71B0A000F000000",
+  "Name": "Over drive Solo",
+  "Version": "1.0",
+  "Description": "Green box stack with gainy AC 30",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.167969,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.818156,
+        0.48067,
+        0.838004,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.833018,
+        0.478868,
+        0.488254,
+        0.169735,
+        0.541361,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.513392,
+        0.611905,
+        0.663393,
+        0.508929
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.471397,
+        0.82368,
+        0.485015,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.188933,
+        0.129428,
+        0.131531,
+        0.91378,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

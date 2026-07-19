@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "586D27D6B86C370010499DE5",
+  "Name": "Rythme drive",
+  "Version": "1.0",
+  "Description": "Rythme drive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.577083,
+        0.666834,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.381679,
+        0.889131,
+        0.492222,
+        0.764212,
+        0.759542
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.805808,
+        0.883214,
+        0.713576,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.794732,
+        0.616419,
+        0.540986,
+        0.114065,
+        0.235714,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.259223,
+        0.644314,
+        0.121735,
+        0.409218
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.131732,
+        0.471593,
+        0.396354,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

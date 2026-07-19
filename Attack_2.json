@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5675F505C69A2C0E004D9750",
+  "Name": "Attack",
+  "Version": "1.0",
+  "Description": "A Djentier type tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.653455,
+        0.65
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.41391,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.59375,
+        0.243135
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.179348,
+        0.228261,
+        1,
+        0.576087,
+        0.505435
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.721875,
+        0.6,
+        0.45625,
+        0.7,
+        0.496875,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.494565,
+        0.304348,
+        0.782609,
+        0.413043,
+        0.777174
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.212045,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

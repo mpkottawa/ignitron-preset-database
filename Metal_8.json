@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58004B44828693000FD723B9",
+  "Name": "Metal",
+  "Version": "1.0",
+  "Description": "Rafaelo Metal Leff",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.626417,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.166345,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.954235,
+        0.885416,
+        0.657245,
+        1,
+        0.585836
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.377604,
+        0.763021,
+        1,
+        0.204255,
+        0.835937,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.885574,
+        0.614756,
+        0.776132,
+        0.958614,
+        0.16536
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.256024,
+        0.471919,
+        0.551172,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.049479,
+        0.496745,
+        0.143872,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

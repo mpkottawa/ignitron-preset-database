@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58684BD06C20210010CDA9B4",
+  "Name": "Keith P's Clean",
+  "Version": "1.0",
+  "Description": "Go to clean sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.267564,
+        0.39654
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.604899,
+        0.299148,
+        0.315018,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.866802,
+        0.33375,
+        1,
+        0.898724,
+        0.547945
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.702194,
+        0.357143,
+        0.707612,
+        0.115917,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.336382,
+        0.2,
+        0.197138,
+        0.822622
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.428367,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

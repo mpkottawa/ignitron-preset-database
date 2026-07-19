@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53ED16B83B6B330017000002",
+  "Name": "Metal/Djent",
+  "Version": "1.0",
+  "Description": "This ones a little better",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.362712,
+        0.779999,
+        0.693252,
+        0.858268,
+        0.919643
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.742177,
+        0.7,
+        0.619137,
+        0.390381,
+        1,
+        0.624541,
+        0.4,
+        0.543018
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

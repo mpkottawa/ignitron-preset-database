@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DAB8E121576DD00168A0D8A",
+  "Name": "Dotted 8 - Delay Crunch",
+  "Version": "1.0",
+  "Description": "Crunch American Sound with Dotted 8th Delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.37964,
+        0.384364,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.568157,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": false,
+      "Parameters": [
+        0.824246
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.32423,
+        0.774694,
+        0.772536,
+        0
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.765127,
+        1,
+        0.299389,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.336399,
+        0.519669,
+        0.592736,
+        0.485768,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.398939,
+        0.55625,
+        0.500768,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

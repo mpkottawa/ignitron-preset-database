@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53FD369952AC3C000A000002",
+  "Name": "M5153",
+  "Version": "1.0",
+  "Description": "My take on the Merrow 5153",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.671181,
+        0.701666,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.132935,
+        0.219003,
+        0.4
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.706647,
+        0.527514,
+        0.677585,
+        0.601884,
+        0.225316,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.540327,
+        0.535395,
+        0.540797,
+        0.554975,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.156847,
+        0.6,
+        0.3,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

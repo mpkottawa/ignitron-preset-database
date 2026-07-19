@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "545648E35499390011000001",
+  "Name": "S1 verse",
+  "Version": "1.0",
+  "Description": "Verse awesomeness ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.534738,
+        0.35
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.858451,
+        0.058715,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.472221,
+        0.777371,
+        0.59516
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.6,
+        0.3,
+        0.7,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.650526,
+        0.413252,
+        0.614383,
+        0.60638,
+        0.742943,
+        0.425678,
+        0.556144
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.5,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.22926,
+        0.628906,
+        0.373228,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

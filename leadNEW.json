@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A6CFAACA7D0E001F000002",
+  "Name": "lead NEW",
+  "Version": "1.0",
+  "Description": "danimal cannon lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.614762,
+        0.820102,
+        0.638902,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.253712,
+        0.570833,
+        1,
+        0.008472,
+        0.289008,
+        0.004669,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.723171,
+        0.421555,
+        0,
+        0.468155,
+        0.298576,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0.188807,
+        0.576172,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

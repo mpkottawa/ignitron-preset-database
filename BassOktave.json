@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "579B83FB1FB0950E00A1C039",
+  "Name": "Bass Oktave",
+  "Version": "1.0",
+  "Description": "Octave bass 1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.377363,
+        0.394783,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.382972,
+        0.784168,
+        0.810115,
+        0.439979,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.720982,
+        0.5,
+        0.5,
+        0.34375,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.661198,
+        0.291627,
+        0.854713,
+        0.164196,
+        0,
+        0.641251
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.224777,
+        0.509375,
+        0.470228,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

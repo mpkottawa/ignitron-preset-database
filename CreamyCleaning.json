@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5222263B878E7F0010000001",
+  "Name": "Creamy Cleaning",
+  "Version": "1.0",
+  "Description": "Fender Bassman-Like Sounding",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.670737,
+        0.678508,
+        0.35599,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.524392,
+        0.565625,
+        0.465234,
+        0.444867,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.865471,
+        0.638392,
+        0.410714,
+        0.65625,
+        0.575892
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.225325,
+        0.221017,
+        0.413326,
+        0.377317,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.584543,
+        0.628906,
+        0.596625,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

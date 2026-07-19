@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5959A1E191F18D009F051B43",
+  "Name": "Jazz",
+  "Version": "1.0",
+  "Description": "Noiz Faktory Jazz",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.68475,
+        0.42062
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.719531,
+        0.515186,
+        0.716131,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.800098,
+        0.165178,
+        0.267857,
+        0.354911,
+        0.392857
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.235653,
+        0.222396,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.486107,
+        0.403589,
+        0.531212,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.563031,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

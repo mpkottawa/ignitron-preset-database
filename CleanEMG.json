@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5574C562EBF62F0014000003",
+  "Name": "Clean EMG",
+  "Version": "1.0",
+  "Description": "Rom",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.080923,
+        0.103694,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.037109,
+        0.041016,
+        0.041016,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.243667,
+        0.274219,
+        0.330648,
+        0.318619
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.522321,
+        0.455357,
+        0.446429,
+        0.808035,
+        0.714286
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0.8,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.811672,
+        0.870024
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

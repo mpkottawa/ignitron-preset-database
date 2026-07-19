@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57A4BFA0AF621B0E0098270C",
+  "Name": "Solo Echo",
+  "Version": "1.0",
+  "Description": "Echoes",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.83,
+        0.51,
+        0
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.75,
+        0.33,
+        0.604605
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.73,
+        0.81,
+        1,
+        0.67
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.51,
+        0.41,
+        0.59,
+        0.7,
+        0.62
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.51,
+        0.18,
+        0.33,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.32,
+        0.6,
+        0.3,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.27,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

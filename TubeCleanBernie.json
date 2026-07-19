@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A2A719AA3A03A0013B86692",
+  "Name": "Tube Clean Bernie",
+  "Version": "1.0",
+  "Description": "\" Low Noise \"",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.246268,
+        0.297917,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.222917,
+        0.833333,
+        0.304167,
+        0.285417,
+        0.668749,
+        0.720833
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.142556,
+        0.149465,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.477239,
+        0.302368,
+        0.395833,
+        0.503759,
+        0.684141,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.267445,
+        0.203321,
+        0.503247,
+        0.336578,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

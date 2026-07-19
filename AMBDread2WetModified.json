@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "564F1F9D2E427F0E00E1A4E3",
+  "Name": "AMB Dread 2 Wet Modified",
+  "Version": "1.0",
+  "Description": "Acoustic simulation adapted for EMG 85",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.234346,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.702253
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.5,
+        0.5,
+        1,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.6,
+        0.37612,
+        1,
+        0.001
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.51671,
+        0.328027,
+        0.145214,
+        0.8
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.165677,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

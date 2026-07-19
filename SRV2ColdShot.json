@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FAD811947CA6000E000000",
+  "Name": "SRV 2 Cold Shot",
+  "Version": "1.0",
+  "Description": "Tremolo added",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.673726,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.623071,
+        0.48545,
+        0.738672
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.771669,
+        0.48933,
+        0.34813,
+        0.754868,
+        0.378966,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.25174,
+        0.115252,
+        0.464473,
+        0.637832,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.120746,
+        0.507875,
+        0.080939,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.493834,
+        0.49264,
+        0.516883,
+        0.501217,
+        0.628598
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

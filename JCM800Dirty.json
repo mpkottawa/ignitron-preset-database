@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "538EFA48A5D79A0016000002",
+  "Name": "JCM 800 Dirty",
+  "Version": "1.0",
+  "Description": "f",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.73216,
+        0.268434,
+        0.420951,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.380923,
+        0.4,
+        0.7,
+        0.952083,
+        0.404919,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.261905,
+        0.214286,
+        0,
+        0.657143
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.199894,
+        0.283334,
+        0.331671,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57342602-0097-4675-9fa1-cd2bc48df013",
+  "Name": "IN BLOOM - NIRVANA",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.0953,
+        0.2423,
+        0.0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.5151,
+        0.7324,
+        0.4916,
+        0.4158
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.6937,
+        0.3991,
+        0.75
+      ]
+    },
+    {
+      "Name": "FlatAcoustic",
+      "IsOn": true,
+      "Parameters": [
+        1.0,
+        0.9284,
+        0.8833,
+        0.548,
+        0.5559
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": true,
+      "Parameters": [
+        0.1554,
+        0.0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.0,
+        0.1184,
+        0.0,
+        0.3,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4331,
+        0.0417,
+        0.2895,
+        0.3883,
+        0.5821,
+        0.7287,
+        0.2,
+        0.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

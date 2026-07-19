@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5334ACC0AB8E010013000001",
+  "Name": "Solo Guns",
+  "Version": "1.0",
+  "Description": "Guns n' Roses Solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.787924,
+        0.575786,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.30227,
+        0.603592,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.559961,
+        1,
+        0.290064,
+        0.451838,
+        0.666213,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.706818,
+        0.171753,
+        0.502923,
+        0.481088,
+        0.441152
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.273695,
+        0.264973,
+        0.235867,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.468471,
+        0.229139,
+        0.678302,
+        0.4
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.67612,
+        0.512695,
+        0.4,
+        0.656641
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6517357708816B6D68007679",
+  "Name": "Breathe (In The Air)",
+  "Version": "1.0",
+  "Description": "For Pink Floyd's \"Breathe\"",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.249139,
+        0.226191,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.395532,
+        0.396631,
+        0.358664,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.429688,
+        0.319362,
+        0.533333,
+        0.727083
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": false,
+      "Parameters": [
+        0.558919,
+        0.659861,
+        0.755755,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.680706,
+        0.582348,
+        0.643831,
+        0.768831,
+        0.614346
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.209389,
+        0.291412,
+        0.307045
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.264311,
+        0.290134,
+        0.498862,
+        0.611336,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D5EFDD0C613F0017000000",
+  "Name": "Light delay",
+  "Version": "1.0",
+  "Description": "Light delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.31,
+        0.695056,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.334307,
+        0.326653,
+        0.676234,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.435611,
+        0.238354,
+        0.217495,
+        0.4559,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.33865,
+        0.351037,
+        0.371771,
+        0.509565,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.257414,
+        0.2,
+        0.411023,
+        0.8
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": false,
+      "Parameters": [
+        0.7,
+        0.4,
+        0.802141,
+        0.620325,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

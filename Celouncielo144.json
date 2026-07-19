@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CD88CBDFC87540014858674",
+  "Name": "Celo un cielo 144",
+  "Version": "1.0",
+  "Description": "SuperMe ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.8116,
+        0.55216
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.369235,
+        0.575,
+        0.389896,
+        0.633864,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.630632,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.260784,
+        0.23237,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

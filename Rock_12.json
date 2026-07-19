@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56A05CDD00B8210E00EB672A",
+  "Name": "Rock",
+  "Version": "1.0",
+  "Description": "Dirty Loomis",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.796787,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.397917,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.661905,
+        0.361905,
+        0.233334,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.33125,
+        0,
+        0.551172,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.507657,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "533819856C6112001C000002",
+  "Name": "JG R DLY N AWAH",
+  "Version": "1.0",
+  "Description": "Just The Amp drive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.296484,
+        1,
+        0.497656,
+        0.807505,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.524631,
+        0,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.614909,
+        0.144584,
+        0.642096,
+        0.503168,
+        0.62954,
+        0.371819,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.514069,
+        0.660389,
+        0.767099,
+        0.539855,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.103125,
+        0.041016,
+        0.476953,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.067304,
+        0.229817,
+        0.166296,
+        0.755007,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

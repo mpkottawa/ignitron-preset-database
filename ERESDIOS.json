@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "532B5D8DD40C37001B000000",
+  "Name": "ERES DIOS",
+  "Version": "1.0",
+  "Description": "MCV",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.044023,
+        0.501471,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.30887,
+        0.289153,
+        0.955804
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.718369,
+        0.644948,
+        0.459639,
+        0.502876,
+        0.760503,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.326229,
+        0.677049,
+        0.39419,
+        0.523517,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.180857,
+        0.458639,
+        0.275509,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "538BD69022A3850014000000",
+  "Name": "Define the Great Marshall",
+  "Version": "1.0",
+  "Description": "Smooth palm mutes (purr-y) with a darker tone, think Underoath's \"Define the Great Line\"... ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.813841,
+        0.80824
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.075,
+        0.4
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.516382,
+        0.146615,
+        0.4875
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.60113,
+        0.264583,
+        0.42561,
+        0.499078,
+        0.8,
+        0.903012,
+        1
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.168189,
+        0.475,
+        0.42141,
+        0.641161,
+        0.308124
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.222406,
+        0.419047,
+        0.814394,
+        0.542858,
+        0.833333
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

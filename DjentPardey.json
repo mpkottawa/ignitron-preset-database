@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F78A94FA0C72000D000000",
+  "Name": "Djent Pardey",
+  "Version": "1.0",
+  "Description": "djenty tone with a nice low end.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.684495,
+        0.821147
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.643566,
+        0.000638,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.750023,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.821174,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.813049,
+        0.708818,
+        0.706055,
+        0.615246,
+        0.361771,
+        0.739666,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.686225,
+        0.308674,
+        0.67602,
+        0.612245,
+        0.688776
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.646928,
+        0.598323,
+        0.879325,
+        0.321261,
+        0.398339,
+        0.620436,
+        0.50199
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

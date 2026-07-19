@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "541675F82F75FD0012000004",
+  "Name": "Heavy Grit",
+  "Version": "1.0",
+  "Description": "A thick Guru grit...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.068343,
+        0.925272,
+        0.35
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.659366,
+        0.64516,
+        1,
+        0.815967
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.943897,
+        0.788625,
+        0.819462,
+        1
+      ]
+    },
+    {
+      "Name": "LeadChannel",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.673242,
+        0.518164,
+        0.7625,
+        1,
+        0,
+        0.64
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.461735,
+        0.514668,
+        0.459184,
+        0.152354,
+        0.676657
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.23351,
+        0.442969,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

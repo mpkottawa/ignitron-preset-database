@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "542094BC745CC40012000000",
+  "Name": "Joe Bonamassa",
+  "Version": "1.0",
+  "Description": "Tweak the knobs.....it's close",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.702739,
+        0.498498,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.525407,
+        0.54798,
+        0.398674,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.7,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.75238,
+        0.809632,
+        0.675676,
+        0.486607
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.31543,
+        0.074389,
+        0.7,
+        0.632244
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.234211,
+        0.271133,
+        0.209404,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.171734,
+        0.541016,
+        0.365234,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

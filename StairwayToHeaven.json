@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54573A6A7A8D23001100000E",
+  "Name": "Stairway To Heaven",
+  "Version": "1.0",
+  "Description": "Led Zeppelin",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.861831,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.063796,
+        0.895343,
+        0.62019,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.172494,
+        0.107794,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.567393,
+        0.467173,
+        0.179282,
+        0.76875,
+        0.65,
+        0.635417
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.745783,
+        0.023809,
+        0.490477,
+        0.740179,
+        0.500892
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.141617,
+        0.275923,
+        0.273924,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.193678,
+        0.866084,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

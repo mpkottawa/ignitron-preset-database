@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B95C82F428EC001A000000",
+  "Name": "Massive and Tight",
+  "Version": "1.0",
+  "Description": "For Progressive Metalcore!! Please use the OD if you need straight tones.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.799706,
+        0.808473
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.277273,
+        0.5,
+        0.931818,
+        0.581818,
+        0.836364
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.100822,
+        1,
+        0.764657,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.30101,
+        0.433432,
+        1,
+        0.685305,
+        0.775346,
+        0.404051,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.294528,
+        1,
+        0.625253,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5297546C91E9F1000E000000",
+  "Name": "Duane Eddy",
+  "Version": "1.0",
+  "Description": "use neck pickup, pick close to bridge and really hit the strings!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.644474,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.107883,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.598654,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

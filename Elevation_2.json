@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5314C1C90E93870015000002",
+  "Name": "Elevation",
+  "Version": "1.0",
+  "Description": "elevation",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.351629,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.154362,
+        0,
+        0.37743,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.483857,
+        0.649979,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.471991,
+        0.460053
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.506874,
+        0,
+        0.48125,
+        0.3
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.519333,
+        0.803599,
+        0.661305,
+        0.343455,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.570378,
+        0.544009,
+        0.837807,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

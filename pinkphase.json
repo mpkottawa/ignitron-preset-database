@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5280DD934288230018000000",
+  "Name": "pink phase",
+  "Version": "1.0",
+  "Description": "beta test",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.869573,
+        0.805867,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.649987,
+        0.696839,
+        0.86087,
+        0.409867,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.767126,
+        0.335305
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.395739,
+        0.848337,
+        0.652713,
+        1
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.825593,
+        0.49867,
+        0.482031,
+        0.594041,
+        0.56657,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.822266,
+        0.015812,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.517857,
+        0.553571,
+        0.352679,
+        0.517857,
+        0.5625
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

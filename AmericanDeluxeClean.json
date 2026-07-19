@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55520C216E99380016000000",
+  "Name": "American Deluxe Clean",
+  "Version": "1.0",
+  "Description": "A nice full clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.101261,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.803604,
+        0.6,
+        0.261765
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.604923,
+        0.60718
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.042969,
+        0.821076,
+        0.5,
+        0.056518,
+        0
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.485574,
+        0.7,
+        0.68296,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.767338,
+        0.492003,
+        0.57888,
+        0.69084,
+        0.571246
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

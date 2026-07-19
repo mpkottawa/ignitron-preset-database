@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6554E67021AD00FDE2EDD361",
+  "Name": "DNA Chorus",
+  "Version": "1.0",
+  "Description": "Chorus analog vintage",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.50345,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.119792,
+        0.136719,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.314583,
+        0.75,
+        0.319595,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.429642,
+        0.326813,
+        0.509402,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.135304,
+        0.15928,
+        0.426204,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.650882,
+        0.360944,
+        0.40599,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.819912,
+        0.850515,
+        0.750368,
+        0.416468,
+        0.692792
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

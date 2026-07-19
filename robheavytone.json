@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530F49FCCDE6180018000004",
+  "Name": "rob heavy tone",
+  "Version": "1.0",
+  "Description": "smooth and crisp at same time..",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.645835,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.645834,
+        0.589583,
+        0.839583
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.639033,
+        0.6,
+        0.6,
+        0.4,
+        0.561047,
+        0.68125
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.661905,
+        0.561905,
+        0.442858,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.920102,
+        0.626877,
+        0.4
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.357683,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

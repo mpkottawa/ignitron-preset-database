@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54DE6A0C167A180018000003",
+  "Name": "purple rain",
+  "Version": "1.0",
+  "Description": "Distorted 80s Prince",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.490909,
+        0.5,
+        0.6,
+        0.522727
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.783817,
+        0.141289,
+        1,
+        0.42841,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.385647,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.247709,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.291052,
+        0.201761,
+        0.427293,
+        0.994607
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

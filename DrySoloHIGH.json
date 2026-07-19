@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "557FD825E03AF30F0064AA54",
+  "Name": "Dry Solo HIGH",
+  "Version": "1.0",
+  "Description": "Dri high solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.012274,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.07194,
+        0.740258,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.474368,
+        0.48,
+        0.530673,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.460778,
+        0.433354,
+        0.646428,
+        0.59375,
+        0.826531
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.498837,
+        0.502189,
+        0.615528,
+        0.204682,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.067899,
+        0.609657,
+        0,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.332624,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

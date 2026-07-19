@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AF0BC5752A8600013F9449B",
+  "Name": "Failure - Another space song",
+  "Version": "1.0",
+  "Description": "Use middle switch on les Paul switch to treble when desired.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.495257,
+        0.491528,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.182486,
+        0.485571,
+        0.625266
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.0375,
+        0.104941,
+        0.10625,
+        0.3375,
+        0.079389,
+        0.43125,
+        0.8625
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.679309
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.089316,
+        0.5,
+        0.55625
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.629333,
+        0.480337,
+        0.4,
+        0.502824,
+        0.702148,
+        0.705476,
+        0
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": true,
+      "Parameters": [
+        0.099992,
+        0,
+        0.102329,
+        1,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C8D6FCC730F9A0014BE452C",
+  "Name": "5150 Lead",
+  "Version": "1.0",
+  "Description": "Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.180903,
+        0.324986,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.066371,
+        0.824464,
+        0.741103
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.661301,
+        0.626536,
+        0.343134,
+        0.715651,
+        0.725698,
+        0.624244,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.819797,
+        0.669019,
+        0.310357,
+        0.457934,
+        0.684983,
+        0.61513,
+        0.450521
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": false,
+      "Parameters": [
+        0.262871,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.307059,
+        0.15038,
+        0.281445,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.151485,
+        0.302634,
+        0.403549,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

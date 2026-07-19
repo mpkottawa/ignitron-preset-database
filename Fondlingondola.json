@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "568C52155049D50E00DAF014",
+  "Name": "Fondlin' gondola",
+  "Version": "1.0",
+  "Description": "Lobster socks ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.577348,
+        0.477604,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.618182,
+        0.759091,
+        0.602272,
+        0.75,
+        0.346568
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.011833,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

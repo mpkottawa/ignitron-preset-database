@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526EC262A59D8C0010000000",
+  "Name": "Riggs clean punchy distortion",
+  "Version": "1.0",
+  "Description": "That impossible tone we chase for in modern production. it's nice and tight, unforgiving and will punch you right in the balls.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.40057,
+        0.358333,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.824936,
+        0.180403
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.928889,
+        0.6,
+        0.618645,
+        0.622289,
+        0.737503,
+        0.72546,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.503523,
+        0.470071,
+        0.766985,
+        0.490705,
+        0.494534,
+        0.49648,
+        0.492696
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.702959,
+        0.43057
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.021562,
+        0.626953,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

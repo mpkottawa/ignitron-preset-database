@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54B337A80723CA000E000003",
+  "Name": "7 string death metal",
+  "Version": "1.0",
+  "Description": "Intended for a 7 string with passive pickups. Made with an ibanez rg3217",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.460246,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.688592,
+        0.429117
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.923073,
+        0.917969,
+        0.113044
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.638043,
+        0.700942,
+        0.110463,
+        0.449361,
+        0.80026,
+        0.204879
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.568703,
+        0.446565,
+        0.354962,
+        0.548346,
+        0.601781
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.182688,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

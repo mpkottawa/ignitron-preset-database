@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540B62BACBC9C60010000005",
+  "Name": "Punchy Bass",
+  "Version": "1.0",
+  "Description": "Punchy & Dry",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.001,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.850089,
+        0.724929,
+        0.679418,
+        0.678505,
+        0.495891,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.640561,
+        0.73263,
+        0.742329,
+        0.843182,
+        0.650405
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.290082,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.356836,
+        0,
+        0.6625,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

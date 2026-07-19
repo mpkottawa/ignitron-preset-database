@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A6D7EF6B34D0C0013F2A4D9",
+  "Name": "Chorus",
+  "Version": "1.0",
+  "Description": "Chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.375969
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.145313,
+        0.7,
+        0.924365
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.706667,
+        0.555475,
+        0.696234,
+        0.540179,
+        0.649873
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.419995,
+        0.509911,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.501562,
+        0.312055,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.411476,
+        0.227425,
+        0.551172,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

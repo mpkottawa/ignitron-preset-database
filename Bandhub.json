@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5964CC130E33570010E81111",
+  "Name": "Bandhub",
+  "Version": "1.0",
+  "Description": "Great bass frequencies with sustained slaps ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.247203,
+        0.4
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.330679,
+        1,
+        0.895222
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.975266,
+        0.90161,
+        0.6,
+        1,
+        0.744486,
+        0.877459
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.568444,
+        0.963481,
+        0.826923,
+        0.656215,
+        0.832089,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.146875,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.136148,
+        1,
+        0.114599,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

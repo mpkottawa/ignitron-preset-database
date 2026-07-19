@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53343C16F067600010000000",
+  "Name": "mash",
+  "Version": "1.0",
+  "Description": "mash",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.333041,
+        0.967802,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.428572,
+        0.614285,
+        0.438096,
+        0.347619,
+        0.519048
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.619084,
+        0.369328,
+        0.281265,
+        1
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.590126,
+        0.6,
+        0.735729,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.790708,
+        0.2,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.225451,
+        0.066667,
+        0.997917,
+        0.822806,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.320833,
+        0.502115,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530787BD73790B0017000000",
+  "Name": "Streets Have No Name",
+  "Version": "1.0",
+  "Description": "U2 - Where the streets have no name",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.212508,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.54862,
+        0,
+        0.136772,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.789037,
+        0.953125,
+        0.344531,
+        0.835918,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.430332,
+        0.467269,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.53256,
+        0.223492,
+        0.170134,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.315723,
+        0.71875,
+        0.725081,
+        0.5,
+        0.647321
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

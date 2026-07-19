@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57CA3832F6D65F0F00C5BE44",
+  "Name": "地球表面扣",
+  "Version": "1.0",
+  "Description": "Chu",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.488421,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.643678,
+        0.595052,
+        0.424921,
+        0.876953
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.733618,
+        0.790599,
+        0.647761,
+        1
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.807213,
+        0.147272
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.598379,
+        0.472326,
+        0.505567,
+        0.632686,
+        0.617501,
+        0.627115,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.43462,
+        0.441099,
+        0.812434,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.31981,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

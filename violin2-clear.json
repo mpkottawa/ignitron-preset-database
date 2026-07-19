@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DD718F850D1620016082760",
+  "Name": "violin2-clear",
+  "Version": "1.0",
+  "Description": "Acoustic Violin",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": false,
+      "Parameters": [
+        0.614052,
+        0.003,
+        0.76326,
+        0.690394,
+        0.569637,
+        0.5125,
+        0.003
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.009779,
+        0.5,
+        0.5,
+        0.766956,
+        0.740245,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.725681,
+        0.005452,
+        0.378358,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.692584,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.339985,
+        0.643668,
+        0.648964,
+        0.575864,
+        1,
+        0.898763
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

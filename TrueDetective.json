@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53068E992309D30009000000",
+  "Name": "True Detective",
+  "Version": "1.0",
+  "Description": "Using this for the True Detective theme song...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.4,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.604238,
+        0.658829,
+        0.804905,
+        0.391167,
+        0.573219,
+        0.647559
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0.8,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

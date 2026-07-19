@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5268CDF96A8B340011000004",
+  "Name": "Merrow Metal Solo",
+  "Version": "1.0",
+  "Description": "Ideal Seeker",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.770331,
+        0.317482,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.503977
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.424705,
+        0.607813,
+        0,
+        0.496575,
+        0.64929,
+        0.717188
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.486328,
+        0.501953
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.388539,
+        0.235377,
+        0.052651,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

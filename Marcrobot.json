@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E19BDA67A60E001A000000",
+  "Name": "Marc robot",
+  "Version": "1.0",
+  "Description": "Distortion robot Vox",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.096846
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.312734,
+        0.494074,
+        0.48942,
+        0.435759,
+        0.463729
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.446831,
+        0.194375,
+        0.121693,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.152989,
+        0.689561,
+        0.917253,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.551546,
+        0,
+        0.731959
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.785024,
+        0.652731
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.262855,
+        0.112741,
+        0.345117,
+        0.625712
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

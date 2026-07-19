@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "545A8767F3D11F0013000004",
+  "Name": "NYHC Bass",
+  "Version": "1.0",
+  "Description": "SOIA Bass Style",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.600037,
+        1,
+        0.397842,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.491594,
+        0.724714,
+        1,
+        0,
+        0.332084,
+        0.818603
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.212327,
+        0.834331
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.536169,
+        0.496183,
+        1,
+        0,
+        0.708651
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0,
+        1,
+        0.393371,
+        1,
+        0,
+        0.502067
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.653555,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.481114,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

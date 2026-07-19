@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D5CEE46DCE660013000000",
+  "Name": "Metallic, Rhythmic Cheese",
+  "Version": "1.0",
+  "Description": "Heavy Metal Rhythm patch.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.618079,
+        0.773534,
+        0.505078,
+        0.7,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.473759,
+        0.389177,
+        0.722512,
+        0.368182,
+        0.527516
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0.311856,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        0.565276,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.830873,
+        0.760417,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

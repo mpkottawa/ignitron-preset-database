@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58F72D473118A300117BA3AD",
+  "Name": "Les Paul '54 Clean",
+  "Version": "1.0",
+  "Description": "Clean tone for my Gibson Les Paul",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.057112,
+        0.026272,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.501893,
+        0.502833,
+        0.48045
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.402407,
+        0.360608,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.801038
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.335714,
+        0.335599
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.42397,
+        0.246708,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.314178,
+        0.153657,
+        0.362643,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

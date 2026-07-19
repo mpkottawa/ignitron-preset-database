@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CED720157E160010000004",
+  "Name": "YAMAHA SEQ1",
+  "Version": "1.0",
+  "Description": "warm for tech",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.601726,
+        0.550174
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.755958,
+        0.531895,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.676339,
+        0.857143,
+        0.520089,
+        0.397321,
+        0.506697
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.244073,
+        0.27622,
+        0.181359,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.688247,
+        0.269997,
+        0.068969,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

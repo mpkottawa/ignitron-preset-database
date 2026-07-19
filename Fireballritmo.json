@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55571D5BD908FD0055000006",
+  "Name": "Fireball ritmo",
+  "Version": "1.0",
+  "Description": "Fireball ritmo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.347238,
+        0.441852,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.316088,
+        0.406073,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.787861,
+        0.526758,
+        0.499414,
+        0.779753,
+        0.56263,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.44997,
+        0.719727,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.434896,
+        0.2,
+        0.146438,
+        0.480506
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.499507,
+        0.628906,
+        0.329197,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

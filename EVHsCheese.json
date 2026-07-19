@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FBF964D61B830011000002",
+  "Name": "EVH's Cheese",
+  "Version": "1.0",
+  "Description": "EVH phasers n photon torpedos",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.721658,
+        0.492159,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.468066,
+        0.5302,
+        0.492493,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.593567,
+        0.680338,
+        0.499219,
+        0.659165,
+        1,
+        0.836985,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.170963,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.404743,
+        0.157403,
+        0.174023,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.244532,
+        0.501953,
+        0.201663,
+        0.3
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.674911,
+        0.346977,
+        0.594727,
+        0.429289,
+        0.610096,
+        0.573226,
+        0.479167
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

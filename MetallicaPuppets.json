@@ -1,0 +1,86 @@
+{
+    "PresetNumber": 127,
+    "UUID": "9d8a77fc-a69c-4c81-b2d4-da60733351cb",
+    "Name": "Metallica Puppets",
+    "Version": "0.7",
+    "Description": "shredder's delight",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.1849,
+                0.2153,
+                1
+            ]
+        },
+        {
+            "Name": "BlueComp",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                0.4135,
+                0.7338,
+                0.513
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": true,
+            "Parameters": [
+                0.1713,
+                0.2483,
+                1,
+                0
+            ]
+        },
+        {
+            "Name": "SwitchAxeLead",
+            "IsOn": true,
+            "Parameters": [
+                0.8045,
+                0.6643,
+                0.5826,
+                0.6338,
+                1
+            ]
+        },
+        {
+            "Name": "Tremolo",
+            "IsOn": false,
+            "Parameters": [
+                0.4541,
+                0.6999,
+                0.5962
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.0844,
+                0.1142,
+                0.3877,
+                0.6,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.2162,
+                0.1475,
+                0.1564,
+                0.4221,
+                0.1898,
+                0.3121,
+                0.2,
+                1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

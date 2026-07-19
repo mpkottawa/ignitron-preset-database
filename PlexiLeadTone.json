@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526A78558EE2C00013000000",
+  "Name": "Plexi Lead Tone",
+  "Version": "1.0",
+  "Description": "Lush Joe Bonamassa ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.5,
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.380377,
+        0.627344,
+        0.756972,
+        0.252583,
+        0.616171,
+        0.626734
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.263491,
+        0.206139,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F6337BCDDA2F90016C90621",
+  "Name": "Time solo",
+  "Version": "1.0",
+  "Description": "Bridge humbuker pickup. Enjoy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.944106,
+        0.793396
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.73048,
+        0.595062,
+        0.630864,
+        0.646705,
+        0.824691,
+        0.704686
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.899081
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.319769,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.364008,
+        0.057336,
+        0.827161,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.502081,
+        0.112347,
+        0.506618,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

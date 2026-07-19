@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5496819C0B5619000F000004",
+  "Name": "Nahs/clean/acoustic",
+  "Version": "1.0",
+  "Description": "Nahs/clean/acoustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.410002,
+        0.857775,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.623239,
+        0.427817,
+        0.454225,
+        0.420059,
+        0.726299,
+        0.417154,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.737731,
+        0.373633,
+        0.649226,
+        0.302383,
+        0.812032,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.485153,
+        0.754881,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.304509,
+        0.272541,
+        1
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": false,
+      "Parameters": [
+        0.442063,
+        0.148835,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.212412,
+        0.263625,
+        0.792254,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

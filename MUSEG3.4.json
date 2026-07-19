@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "554BC0B3535A490019000003",
+  "Name": "MUSE G3.4",
+  "Version": "1.0",
+  "Description": "Guitar Version 3.4",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.666406,
+        0.48,
+        0.698828,
+        0.697784
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.650864,
+        0.556508,
+        1
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.407281,
+        0.506068
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.121368,
+        0.693174,
+        0.671641,
+        0.542074,
+        0.599093,
+        0.815019,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.440688,
+        0.607781,
+        0.80421,
+        0.68686,
+        0.27135
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.534264,
+        0.691007,
+        0.718476
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.632498,
+        0.391075,
+        0.65741,
+        0.380212,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CE36709702CF0012000002",
+  "Name": "Vox Concept",
+  "Version": "1.0",
+  "Description": "vox clean agressive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.65,
+        0.45,
+        0.05,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.698279
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.229377,
+        0.090572,
+        0.837177,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

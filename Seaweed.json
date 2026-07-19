@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5492DBE70208EA0018000000",
+  "Name": "Seaweed",
+  "Version": "1.0",
+  "Description": "Seaweed",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.125,
+        0.321748,
+        0.540625,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.524536,
+        0.770573,
+        0.710502,
+        0.742004,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.582867,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.034571,
+        0.06875,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.199219,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.149012,
+        0.5,
+        0.858025,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

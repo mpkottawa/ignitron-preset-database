@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54AE12608235CF0012000007",
+  "Name": "F",
+  "Version": "1.0",
+  "Description": "Mine",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.751467,
+        0.545908,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.651435,
+        0,
+        0.649607,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.704168,
+        0.652085,
+        0.598438,
+        0.601041,
+        0.800522,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.55102,
+        0.5,
+        0.5,
+        0.44898,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.036919,
+        0.15947,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.045465,
+        0.499479,
+        0.052413,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

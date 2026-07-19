@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57E7050F3A640E0F008EE7EF",
+  "Name": "Shred",
+  "Version": "1.0",
+  "Description": "Shred",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.215951,
+        0.458981,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.549678,
+        0.608173,
+        0.287098
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.538064,
+        0.547149,
+        0.435527,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.208452,
+        0.638535,
+        0.026724,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.09981,
+        0.108115,
+        0.158173,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.623788,
+        0.549047,
+        0.429881,
+        0.621417
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.4,
+        0.7,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

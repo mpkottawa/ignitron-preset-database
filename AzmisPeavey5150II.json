@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521CA9260CB2820011000002",
+  "Name": "Azmi's Peavey 5150 II",
+  "Version": "1.0",
+  "Description": "just trying to clone the sound from my 6505, the tone is big on mid and high freq, so it's not a mid scooped metal tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.619171,
+        0.5,
+        0.331477
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.799813,
+        0.49378,
+        0.90669,
+        0.588698,
+        0.838719,
+        0.783561,
+        1
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.533926,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.628392,
+        0.646676,
+        0.725969,
+        0.421486,
+        0.476175,
+        0.690629,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

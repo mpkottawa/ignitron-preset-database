@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E7A8C4F80239000C000002",
+  "Name": "Jake.E.Lee",
+  "Version": "1.0",
+  "Description": "80's",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.191546,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.702486,
+        0.213069
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.433334,
+        0.928571,
+        0.676191,
+        0.542857,
+        0.619048
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.148798,
+        0.425044,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.253976,
+        0.526595,
+        1,
+        0.333648,
+        1,
+        0.755906
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.229109,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C9FF4005E8910010000002",
+  "Name": "pastorized",
+  "Version": "1.0",
+  "Description": "pastorius",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.617606,
+        0.6
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.699131,
+        0.151408,
+        0.500002,
+        0.648058,
+        0.402817,
+        0.36,
+        0.820508
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.192197,
+        0.087668,
+        0.158246,
+        0.231259,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.592744,
+        0.252028,
+        0.097078,
+        0.851705,
+        0.244074
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.125,
+        0.444036,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55152B4D91201F001C000000",
+  "Name": "The Trooper",
+  "Version": "1.0",
+  "Description": "Iron Maiden",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.040702,
+        0.048796,
+        0.03603,
+        0.053756,
+        0.075615,
+        0.065217
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.51984,
+        0.408739,
+        0.442788,
+        0.594351,
+        0.369146,
+        0.481862,
+        0.440577
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.43472,
+        0.513021,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

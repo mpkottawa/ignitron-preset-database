@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FE09696CE5140011074BA0",
+  "Name": "Paul Gilbert",
+  "Version": "1.0",
+  "Description": "Paul Gilbert's Gain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.47801,
+        0.120371,
+        0.65
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.553881,
+        1,
+        0.689364,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.298716,
+        0.784134,
+        1,
+        0.468765,
+        0.537338,
+        0.506177,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.119943
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.497455,
+        0.5,
+        0.5,
+        0.416031,
+        0.498728
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.240598,
+        0.252553,
+        0.20253,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.298014,
+        0.281607,
+        0.328409,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

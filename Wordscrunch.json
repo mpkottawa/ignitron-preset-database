@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "529F37DA99A0A00014000000",
+  "Name": "Words crunch",
+  "Version": "1.0",
+  "Description": "a2c ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.617079,
+        0.7321,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.62431,
+        0.69964,
+        0.45,
+        0.623621,
+        0.818988,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.256756,
+        0.4,
+        0.734155,
+        0.323376,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.895455,
+        0.690909,
+        0.813636,
+        0.586364,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54E9A9ACD8F87B001600000A",
+  "Name": "MESA Drive",
+  "Version": "1.0",
+  "Description": "Mesa",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.681191,
+        0.5,
+        0.699764,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.652755,
+        0.578392,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.688589,
+        0.231445,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.255198,
+        0.686504,
+        0.406526,
+        0.387547,
+        0.650195,
+        0.920874,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.880102,
+        0.704082,
+        0.839286,
+        0.829081,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

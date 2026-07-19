@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5FC3022F12DA900016FDAEF6",
+  "Name": "Phase",
+  "Version": "1.0",
+  "Description": "Phase",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.404912,
+        0.37072,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.231493,
+        0.248712
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.259619,
+        0.325106,
+        0.281964,
+        0.617032,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.316134,
+        0.338179,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.395266,
+        0.592169,
+        0.6,
+        0.451852,
+        0.7,
+        0.444445,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.396484,
+        0.234114,
+        0.414062,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.62934,
+        0.698922,
+        0.669036,
+        0.553572,
+        0.453313
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

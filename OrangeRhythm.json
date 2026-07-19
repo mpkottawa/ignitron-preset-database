@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B474459FDC91F0013CBC1EF",
+  "Name": "Orange Rhythm",
+  "Version": "1.0",
+  "Description": "Orange rhythm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.502083,
+        0.485937,
+        0.495833,
+        0.659896,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.492177,
+        0.570703,
+        0.601572,
+        0.736734,
+        0.439086
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.32749,
+        0.797917,
+        0.385448,
+        0.378884,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.15677,
+        0.459375,
+        0.160539,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

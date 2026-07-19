@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54920081DE48010019000006",
+  "Name": "Touch",
+  "Version": "1.0",
+  "Description": "Touch - Amp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.033535,
+        1,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.706821,
+        0.704244,
+        0.5,
+        0.428571,
+        0.538415
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.319489,
+        0.307312,
+        0.538064,
+        0.34,
+        1
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.493564,
+        0.369066,
+        0.736719,
+        0.4,
+        0.500262
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "520307D6FAC675000F000000",
+  "Name": "Bass Rig",
+  "Version": "1.0",
+  "Description": "gig setup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.273093,
+        0.822788,
+        0.676234,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.643066,
+        0.8,
+        0.6,
+        0.6,
+        0.607891
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.82381,
+        0.454545,
+        0.576191,
+        0.542857,
+        0.839286
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.005078,
+        0.605688,
+        0.311089,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.341112,
+        0.209311,
+        0.470178,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

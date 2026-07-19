@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51CD62764BA87E000C000000",
+  "Name": "Overdriven SVT",
+  "Version": "1.0",
+  "Description": "A big in-your-face distorted bass tone.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.197069,
+        0.900391,
+        1
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0,
+        0,
+        0.195867,
+        0.402269,
+        0.501045,
+        0.800023
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.491885,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.696888,
+        0.198894,
+        1,
+        0.4973
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.600037,
+        1,
+        0.397842,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.699126,
+        0.304764
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

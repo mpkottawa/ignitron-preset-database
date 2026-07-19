@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53348A8AB147500009000002",
+  "Name": "Sweep/Shred",
+  "Version": "1.0",
+  "Description": "The perfect distorted tone for clean sweep picking and shredding",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.647795,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.378818,
+        0.164445,
+        1,
+        0.304457,
+        0.512103,
+        0.83492
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.829166,
+        0.638218,
+        0.654601,
+        0.720217,
+        0.540957,
+        0.852005,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.237408,
+        0.27548,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.210213,
+        0.605688,
+        0.319422,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.523809,
+        0.314286,
+        0.157142,
+        0.695238,
+        0.642858
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

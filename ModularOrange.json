@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5ACAC9E0B8302C00132A2F86",
+  "Name": "Modular Orange",
+  "Version": "1.0",
+  "Description": "The Modular Monster band distortion.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.65011,
+        0.640202,
+        0.5
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.786215
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.661198,
+        0.399877,
+        0.493405,
+        0.373372
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.746875,
+        0.624479,
+        0.641867,
+        0.723585,
+        0.647136,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0.126791,
+        0.551172,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.39313,
+        0.520356,
+        0.418575,
+        0.563613,
+        0.617048
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.265235,
+        0.555338,
+        0.258629,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59533CA3864B440046B01F67",
+  "Name": "Dublin",
+  "Version": "1.0",
+  "Description": "Dublín ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.013996,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.682694,
+        0.325864
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.500354
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.009393,
+        0.5,
+        0.552964
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.522902,
+        0.637007,
+        0.493264,
+        0.006108,
+        0.518822,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.163542,
+        0.332293,
+        1,
+        0.476604,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.21035,
+        0.193355,
+        0.258938,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

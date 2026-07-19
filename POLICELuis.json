@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530A5C48CFEE97001A000002",
+  "Name": "POLICE Luis",
+  "Version": "1.0",
+  "Description": "copia de preset ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.042077,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.344482,
+        0.639029
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.488026,
+        0.416833,
+        0.555783,
+        0.693815
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.014325,
+        0.703824,
+        0.816126,
+        0.650044,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.610357,
+        0.789299,
+        0.64383,
+        0.380438,
+        0.75
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.237564,
+        0.297738,
+        0.62792,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.168869,
+        0.628906,
+        0.189812,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

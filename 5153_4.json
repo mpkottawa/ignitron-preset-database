@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56D90CB9E63C170E008218E2",
+  "Name": "5153",
+  "Version": "1.0",
+  "Description": "Revarb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.513227,
+        0.499666,
+        0.29187
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.501531,
+        0.59375,
+        0.477066,
+        0.491943,
+        0.455966,
+        0.488379,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.165199,
+        0,
+        0.304719,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.298643,
+        0.065104,
+        0.175429,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

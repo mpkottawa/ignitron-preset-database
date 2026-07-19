@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54304B502E66F2000D000000",
+  "Name": "#rævva",
+  "Version": "1.0",
+  "Description": "Ræva sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.315755,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.190608,
+        0.621668,
+        0.387818
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.703663,
+        0.668744,
+        0.454989,
+        0.660963,
+        0.728016,
+        0.683852,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.509759,
+        0.330729,
+        0.321437,
+        0.517717,
+        0.545573,
+        0.597656,
+        0.563802
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.540969,
+        0.612322,
+        0.784896
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.420313,
+        0.211328,
+        0.767216,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.398437,
+        0.4174,
+        0.327116,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "598C36799EDF620032D32052",
+  "Name": "Acústic godin echo",
+  "Version": "1.0",
+  "Description": "Special godin multiac nylon normal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.254168,
+        0.263442,
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.406155,
+        0.551673,
+        0.4,
+        0.771264
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.824159,
+        0.004,
+        0.415442,
+        0.6,
+        0,
+        0.791457,
+        0.004
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.580569,
+        0.419174,
+        0.490638,
+        0.700866,
+        0.618425
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.514478,
+        0.365228,
+        0.496477,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.572446,
+        0.837306,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5351978890E73F0013000004",
+  "Name": "Long Flange",
+  "Version": "1.0",
+  "Description": "Atmospheric, spacey sound. Good for ambient melodies.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.803076,
+        0.120915,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.730282,
+        0.6,
+        0.031959,
+        0.351648,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.602809,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.548835,
+        0.030697,
+        1,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.015845,
+        0.822633,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.262692,
+        0.747887,
+        0.4,
+        0.7,
+        0.43633,
+        0.384919,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.608874,
+        0.750866,
+        0.74632,
+        0.67619,
+        0.726191
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

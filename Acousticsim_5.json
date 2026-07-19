@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5744BBC32DD41A0E008F8CA1",
+  "Name": "Acoustic sim",
+  "Version": "1.0",
+  "Description": "Makes my electric sound like an acoustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.090681,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.520989,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.4,
+        0.6,
+        0.6,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.377394,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

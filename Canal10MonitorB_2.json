@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DB8231F885EC50016C63994",
+  "Name": "Canal 10 Monitor B",
+  "Version": "1.0",
+  "Description": "B",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.588229,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.128584,
+        0.63382,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.322794,
+        0.668492,
+        0.208124,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.628281,
+        0.623438,
+        0.373958,
+        0.602344,
+        0.633595,
+        0.895696,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.552902,
+        0.665343,
+        0.324828,
+        0.6796,
+        0.327732,
+        0.455469,
+        0.388021
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

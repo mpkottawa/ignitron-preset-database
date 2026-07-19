@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DFA957419F8E0019000000",
+  "Name": "Green K One",
+  "Version": "1.0",
+  "Description": "My take on Eddie Van Halen's tone around Fair Warning.....kick the phaser in and jam Unchained",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.204928,
+        0.264312,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.582422
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.536892,
+        0.587891,
+        0.345703,
+        0.609463,
+        0.62662,
+        0.588005
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5625,
+        0.316964,
+        0.566964,
+        0.669643,
+        0.474919
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.189793,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.242671,
+        0.628906,
+        0.33392,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

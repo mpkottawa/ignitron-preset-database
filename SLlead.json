@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "67754D5054A5E23670E1FCE7",
+  "Name": "SL lead",
+  "Version": "1.0",
+  "Description": "steve",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.185716,
+        0.075521,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.905121,
+        0.693547,
+        0.409615,
+        0.353482,
+        0.698273,
+        0.61388,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.630142,
+        0.358983,
+        0.583923,
+        0.543434,
+        0.520805
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.209894,
+        0.2604,
+        0.833142,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.403422,
+        0.5,
+        0.416667,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

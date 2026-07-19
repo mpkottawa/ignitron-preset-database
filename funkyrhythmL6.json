@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B213C8168192A0013441D4B",
+  "Name": "funky rhythmL6",
+  "Version": "1.0",
+  "Description": "Funk rythm strat with Line 6 port",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.579803,
+        0.57885,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.901375,
+        0.664737,
+        0.394375,
+        0.506579
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.560161,
+        0.279674,
+        0.683041,
+        0.453775,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.156296,
+        0.80625,
+        0.660655
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.580968,
+        0.544179,
+        0.542848,
+        0.594394,
+        0.691612
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.133084,
+        0.105124,
+        0.153956,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.194652,
+        0.628906,
+        0.264895,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

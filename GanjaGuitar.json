@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "553AD657E6B3C00010000005",
+  "Name": "Ganja Guitar",
+  "Version": "1.0",
+  "Description": "Utility Reggae ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.495257,
+        0.491528,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.571429,
+        0.560914,
+        0.439086,
+        0.586294,
+        0.606599
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.572003,
+        0.636012
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.477785,
+        0.608343,
+        0.681193,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.67658,
+        0.786243,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.296819,
+        0.273567,
+        0.504687,
+        0.553315
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.110826,
+        0.202539,
+        0.480068,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

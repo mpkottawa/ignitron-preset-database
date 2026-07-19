@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5FD1618BDE9E760016565D36",
+  "Name": "MONTsterrat",
+  "Version": "1.0",
+  "Description": "Rudolph",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.811523,
+        0.704834
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.254464,
+        0.517112,
+        0.816964,
+        0.652083,
+        0.919643
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.728916,
+        0.632617,
+        0.853856,
+        0.341889,
+        0.69121,
+        0.526758,
+        0.224609,
+        0.727157
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

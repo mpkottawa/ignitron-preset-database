@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "545734172E8894001500000C",
+  "Name": "Holy Diver",
+  "Version": "1.0",
+  "Description": "Dio",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.787924,
+        0.575786,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.23977,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.572553,
+        0.049396,
+        1,
+        0.35851,
+        0.474299,
+        0.700526,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.252232,
+        0,
+        0.431494,
+        0.132874,
+        0.74245
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.064022,
+        0.215168,
+        0.691797,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

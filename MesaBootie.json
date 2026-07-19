@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A753897F030A90013C656A6",
+  "Name": "Mesa Bootie",
+  "Version": "1.0",
+  "Description": "Dual rect tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.323384,
+        0.431757,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.476199,
+        0.436533
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.6,
+        0.426994,
+        0.925526,
+        0.74465,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.136696,
+        0,
+        1,
+        0.471961
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.483979,
+        0.535232,
+        0.408211,
+        0.560348,
+        0.314714,
+        0.396226,
+        0.642041
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.546706,
+        0.373663,
+        0.49911,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.336716,
+        0.35625,
+        0.15625,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

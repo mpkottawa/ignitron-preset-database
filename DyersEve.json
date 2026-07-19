@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51BCF53A1722E500BF000000",
+  "Name": "Dyers Eve",
+  "Version": "1.0",
+  "Description": "And Justice For All",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.267857,
+        0.497769,
+        0,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.402112,
+        0.164659,
+        0.664585,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.703493,
+        0.907227,
+        0.86531,
+        0.072266,
+        0.434375,
+        0.622554,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.433036,
+        0.227678,
+        0.265625,
+        0.524554,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.168034,
+        0.507115,
+        0.789453,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.159765,
+        0.626953,
+        0.635055,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

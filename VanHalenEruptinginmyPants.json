@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "523F20316CEE530014000000",
+  "Name": "Van Halen Erupting in my Pants",
+  "Version": "1.0",
+  "Description": "as close aaa I could get to eruption ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.358847,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.631605,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.706244,
+        0.541312,
+        1,
+        0.805164,
+        1,
+        0.539789,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.377273,
+        0.496753,
+        0.664286,
+        0.635633,
+        0.459334
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.047535,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.192863,
+        0.273646,
+        0.551172,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.849571,
+        1,
+        0.159671,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

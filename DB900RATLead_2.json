@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6094575AA240B600161A9C57",
+  "Name": "DB 900 RAT Lead",
+  "Version": "1.0",
+  "Description": "900 & a ProCo Rat...what else do you want?",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.495257,
+        0.491528,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.60602,
+        0.501679
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.171875,
+        0.601563,
+        0.174805,
+        0.662109,
+        0.010742,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.304761,
+        0.5,
+        0.61211
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.709866,
+        0.588281,
+        0.526619,
+        0.700977,
+        0.603321,
+        0.81019
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.52009,
+        0.515624,
+        0.602679,
+        0.466518,
+        0.466517
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.251451,
+        0.244206,
+        0.582622,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

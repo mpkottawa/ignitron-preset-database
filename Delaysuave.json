@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55063B1650CE6C001A000003",
+  "Name": "Delay suave",
+  "Version": "1.0",
+  "Description": "Delay suave",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.487946,
+        0.629347,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.734424,
+        0.8,
+        0.6,
+        0.8,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.45117,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.371884,
+        0.234039,
+        0.665914,
+        0.905611,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.435164,
+        0.48,
+        0.4,
+        0.852605
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.264895,
+        0.4
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.370063,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

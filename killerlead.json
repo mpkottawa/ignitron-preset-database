@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531E409DBB64EC0011000001",
+  "Name": "killer lead",
+  "Version": "1.0",
+  "Description": "super lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.253788,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.02417,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.778133,
+        0.656645,
+        0.111865,
+        0.181641,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.397321,
+        0.397321,
+        0.629464,
+        0.625,
+        0.767857
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.313324,
+        0.259766,
+        0.390565,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.272297,
+        0.008814
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.6,
+        0.76188,
+        0.17873,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

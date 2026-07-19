@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "62065B366D2C330017765A99",
+  "Name": "Death Metal Lead",
+  "Version": "1.0",
+  "Description": "Satán Death Metal Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.502618,
+        0.502271,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.596875,
+        0.6,
+        0.6,
+        0.2,
+        0.7,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.44375,
+        1,
+        0.5,
+        0,
+        0.471875,
+        0.625
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.354469,
+        0.399999,
+        1,
+        0.711354,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.245833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

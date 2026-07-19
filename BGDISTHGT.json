@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56768DA208742B0E00959A35",
+  "Name": "BG DIST HGT",
+  "Version": "1.0",
+  "Description": "Thử tiếng này xem sao Hoà nhé",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.262714,
+        0.3319,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.474701,
+        0.338618,
+        0.707231,
+        0.237175
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.665147,
+        0.57653,
+        0.625138,
+        0.752564,
+        0.648215,
+        0.485638,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.468569,
+        0.42327,
+        0.625063,
+        0.615459,
+        0.57594,
+        0.379557,
+        0.500943
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.360791,
+        0.982439,
+        0.4,
+        0.8127,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.378309,
+        0.156594,
+        0.117937,
+        0.651886,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.280714,
+        0.603229,
+        0.026305,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

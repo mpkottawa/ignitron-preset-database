@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55A1C257D89C580F00CB2E14",
+  "Name": "fight drive",
+  "Version": "1.0",
+  "Description": "metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.65,
+        0.5125,
+        0.516403,
+        0.675,
+        0.709596,
+        0.860566,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.60625,
+        0.575,
+        0.687679,
+        0.6375,
+        0.683897,
+        0.565625
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.593264,
+        0.556995,
+        0.603627,
+        0.670984,
+        0.556995
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.181497,
+        0.478125,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

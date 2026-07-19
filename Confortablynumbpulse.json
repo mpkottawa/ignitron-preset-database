@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54651BD07C39EA0014000009",
+  "Name": "Confortably numb pulse",
+  "Version": "1.0",
+  "Description": "Pink floyd numb live pulse",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.24212,
+        0.277817,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.402083,
+        0.667726,
+        0.513281,
+        0.742188
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.653385,
+        0.31967,
+        0.363281,
+        1
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.375336,
+        0.362883,
+        0.589428
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.940316,
+        0.6,
+        0.70599,
+        0.7,
+        0.728646,
+        0.65
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.546463,
+        0.656292,
+        0.470239,
+        0.46637,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.434225,
+        0.043081,
+        0.112121,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B86E40CC2F025001301945F",
+  "Name": "Wide Open",
+  "Version": "1.0",
+  "Description": "Green box stack with gainy AC 30",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.670659,
+        0.464607,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.000312,
+        0.604902,
+        0.350695
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.748964,
+        0.573791
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.505456,
+        0.468977,
+        0.498078,
+        0.349007,
+        0.424094,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.559727,
+        0.65816,
+        0.650652,
+        0.437145,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.129154,
+        0.6,
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

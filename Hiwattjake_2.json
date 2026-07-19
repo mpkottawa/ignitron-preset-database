@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A71E08312ECC001C000002",
+  "Name": "Hiwatt jake",
+  "Version": "1.0",
+  "Description": "A",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.472305,
+        0.488957,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.65608,
+        0.69043
+      ]
+    },
+    {
+      "Name": "Hiwatt103",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.54043,
+        1,
+        0.011574,
+        0.351884,
+        0.669297,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.795918,
+        0.94898,
+        0,
+        0.257653
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

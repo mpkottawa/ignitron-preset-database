@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A272D0A813AED00811C8DDF",
+  "Name": "Jazz Lead",
+  "Version": "1.0",
+  "Description": "Bills most used",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.73738,
+        0.880776
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.573154,
+        0.40123,
+        0.6,
+        0.715809,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.457996,
+        0.388258,
+        1,
+        0.631069,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.347761,
+        0.723912,
+        0.634345,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.637593,
+        0.516096,
+        0.759397,
+        0.736241,
+        0.591141
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

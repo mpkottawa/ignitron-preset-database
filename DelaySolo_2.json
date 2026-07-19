@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A96094BA612E300133F826D",
+  "Name": "Delay Solo",
+  "Version": "1.0",
+  "Description": "Rock TMM",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.517489,
+        0.553502,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.300703,
+        0.442885
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.40342,
+        0.737761,
+        0.664669,
+        0.502501,
+        0.590897,
+        0.539171,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.278868,
+        0.51763,
+        0.60678,
+        0.69324,
+        0.524872
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.359255,
+        0.213617,
+        0.404792,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.240495,
+        0.610962,
+        0.289542,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

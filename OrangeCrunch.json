@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52ABA2787E5A010019000001",
+  "Name": "Orange Crunch",
+  "Version": "1.0",
+  "Description": "Rockerverb 50: crunch channel",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.709375,
+        0.553711,
+        0.574219,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.613003,
+        0.611781
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.010084,
+        0.066355,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.680602,
+        0.660487,
+        0.171677,
+        0.882461,
+        0.738289,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.051064,
+        0.189787,
+        0.353046,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.264739,
+        0.386702,
+        0.556848,
+        0.248022,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.072876,
+        0.90216,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

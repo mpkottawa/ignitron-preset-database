@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "542EBC5F1AEEAB0015000005",
+  "Name": "The Looking Glass",
+  "Version": "1.0",
+  "Description": "Let me know if you like this ala DT's The Looking Glass tone ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.449051,
+        0.395424,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.171875,
+        0.2,
+        0.360702,
+        0.495313
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.695313,
+        0.244292,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.56599,
+        0.449239,
+        0.75808,
+        0.591371,
+        0.703046
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.517708,
+        0.6,
+        0.423239,
+        0.559049,
+        0.7,
+        0.480208
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.129483,
+        0.20996,
+        0.401193,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.372396,
+        0.5,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

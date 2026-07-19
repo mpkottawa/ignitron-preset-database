@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "543C88D83DE94C001300000A",
+  "Name": "Herbert Metal Djent",
+  "Version": "1.0",
+  "Description": "Use the Herbert amp in BIAS from the expansion pack",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.842773,
+        0.829834
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.162946,
+        0.463541,
+        0.879464,
+        0.741369,
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.4,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.378436,
+        0.606809,
+        0.672709
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.242661,
+        0.596568,
+        0.771169
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.59949
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5411FE88E4012F001300000A",
+  "Name": "Green Manalishi",
+  "Version": "1.0",
+  "Description": "A tone for the Judas Priest classic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.546736,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.471784,
+        0.16758,
+        0.648895,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.254464,
+        0.883929,
+        0.852678,
+        0.566964,
+        0.714286
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.594784,
+        0.2848,
+        0.640521,
+        0.92004,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.088752,
+        0,
+        0.355402,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.395508,
+        0.634371,
+        0.335938,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.008284,
+        0.006463,
+        1,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

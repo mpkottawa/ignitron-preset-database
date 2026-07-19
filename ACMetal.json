@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C8CD7E3673950012000002",
+  "Name": "AC Metal",
+  "Version": "1.0",
+  "Description": "I made this tone for my other band Mileage. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.03916
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.359413,
+        0.491561,
+        0.63738,
+        0.83597
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.0125,
+        0,
+        0,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.452381,
+        0.347619,
+        0.57619,
+        0.504762,
+        0.576191
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.491294,
+        0.587727,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.360736,
+        0.500029,
+        0.705398,
+        0.944146,
+        0.7,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

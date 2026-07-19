@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "563AD5712A57EF0E00E56E3C",
+  "Name": "Worship Patch",
+  "Version": "1.0",
+  "Description": "Great all around worship patch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.727909,
+        0.65241,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.626725
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.645078,
+        0.61658,
+        0.645078,
+        0.594172
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.49375,
+        0.222126,
+        0.49375,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.35625,
+        0.568746,
+        0.2,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F152E00E3A1F001D000000",
+  "Name": "plexi lead 2",
+  "Version": "1.0",
+  "Description": "Nice lead with not much drive but enough to sing. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.158338,
+        0.442707,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.795052,
+        0.498322,
+        0.768555,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.458398,
+        0.4,
+        0.6,
+        0.7,
+        0.701644
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.517428,
+        0.38539,
+        0.648377,
+        0.462906,
+        0.733238
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.146053,
+        0.193684,
+        0.434349,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

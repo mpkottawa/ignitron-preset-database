@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CC3C656449D2000E000002",
+  "Name": "Overdrive Bass",
+  "Version": "1.0",
+  "Description": "Paco Morales",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.525,
+        0.515909,
+        0.511364,
+        0.487744,
+        0.52293
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.482283,
+        0.63125,
+        0.295568,
+        0.668359,
+        0.553573,
+        0.662215
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.562787,
+        0.124609,
+        0.794684
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.314937,
+        0.016138,
+        0.0596,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        0,
+        0.477638,
+        0.349024,
+        0.339155,
+        0.69747
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.213572,
+        0.085884,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.459371,
+        0.256094,
+        0.72041,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "570927526702790E00C03710",
+  "Name": "ZACKLYS CLEAN",
+  "Version": "1.0",
+  "Description": "Clean sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.304427,
+        0.48,
+        0.533087,
+        0.708073
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.741147,
+        0.589323,
+        0.707067,
+        0.670998,
+        0.160052,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.635959,
+        0.505394,
+        0.385017,
+        0.489278
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.727303,
+        0.073028,
+        0.6792,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.609415,
+        0.538168,
+        0.5,
+        0.632316
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.19988,
+        0.48907,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

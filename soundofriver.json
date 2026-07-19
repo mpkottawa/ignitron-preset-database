@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "547B5872E940990015000004",
+  "Name": "sound of river",
+  "Version": "1.0",
+  "Description": "whos make this",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.65
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.520833
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.192197,
+        0.087668,
+        0.158246,
+        0.685313,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.875034,
+        0.50625,
+        0.25,
+        0.396874,
+        0.7643
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.565471,
+        0.447483,
+        0.587987,
+        0.728977,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.414864,
+        0.78922,
+        0.572553
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.125,
+        0.444036,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

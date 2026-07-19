@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F1794F0E3A1F0015000002",
+  "Name": "Suffo Rythm",
+  "Version": "1.0",
+  "Description": "made with EMG 81 and ESP M2 guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.661174,
+        0.230172,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.699829,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.721118,
+        0.390789,
+        0.717894,
+        0.7,
+        0.79462,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.596973,
+        0.524553,
+        0.515625,
+        0.540179,
+        0.412946
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.352349,
+        0.431047,
+        0.296238,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.109024,
+        0.417584,
+        0.194937,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.089454,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

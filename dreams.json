@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "548BF6D4CFB055001D000000",
+  "Name": "dreams",
+  "Version": "1.0",
+  "Description": "shimmer",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.198293,
+        0.400479
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.511618,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.742281,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.506311,
+        0.180197,
+        0,
+        0.817881,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.738277,
+        0.340719,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

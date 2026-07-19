@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "50FA97F387BEDF000D000002",
+  "Name": "Kajuku Wah",
+  "Version": "1.0",
+  "Description": "Crunch amp rig with Wah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.602378,
+        0.678508,
+        0.330599,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.484339,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.698805,
+        0.628868,
+        0.615476,
+        0.365774,
+        0.585416
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        0.015686
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.12172,
+        0.137631,
+        0.75289,
+        0.375461,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.439852,
+        0.628906,
+        0.407315,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

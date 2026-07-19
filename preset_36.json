@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BDC5A7816A0D10012CF195F",
+  "Name": "轻失真",
+  "Version": "1.0",
+  "Description": "Xcw",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.165365,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.512283,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.741124,
+        0.303331,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.49502,
+        0.488951,
+        0.702691,
+        1,
+        0.426209
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.449417,
+        0.453893,
+        0.471336,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.231298,
+        0.351047,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.181865,
+        0.234497,
+        0.158647,
+        0.365806,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

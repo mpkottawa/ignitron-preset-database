@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53988639E44C20001A000003",
+  "Name": "Merrow Simple",
+  "Version": "1.0",
+  "Description": "Merrow 5153 simple rhythm channel, noise gate, nothing else. Beefy!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.25669,
+        0.494718,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.651056,
+        0.490845,
+        0.641549,
+        0.7,
+        0.758098,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.227273,
+        0.745455,
+        0.627273,
+        0.5,
+        0.99091
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.042545,
+        0.277912
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.099609,
+        0.253501,
+        0.665914,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.242671,
+        0.628906,
+        0.33392,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

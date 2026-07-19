@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BE491FF14A35B0013B35D03",
+  "Name": "Monkey See",
+  "Version": "1.0",
+  "Description": "Chimp Spanner influence on this rig",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.811174,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.595477
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.713047,
+        0.683323,
+        0.690573,
+        0.696883,
+        0.692455,
+        0.680391
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.372774,
+        0.736641,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.517417,
+        0.853572,
+        0.714903,
+        0.286548,
+        0.706787,
+        0.913173,
+        0.384758
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

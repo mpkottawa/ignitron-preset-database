@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58F3374C5EDB4A03859FF699",
+  "Name": "Kinda Bluesy",
+  "Version": "1.0",
+  "Description": "1st Attempt at making a warm tone. Tell me what you think.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.676054,
+        0.608963,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.152491,
+        0.597925,
+        0.350862,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.356321,
+        0.387227
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.795851,
+        0.63,
+        0.6,
+        0.18108,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.314174,
+        0.439437,
+        0.602932,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.30275,
+        0.644576,
+        0.229998,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.554545,
+        0.486364,
+        0.464377,
+        0.413636,
+        0.699919
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

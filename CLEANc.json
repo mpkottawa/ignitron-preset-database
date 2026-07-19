@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56AC2F16EB6EA20E000C2E85",
+  "Name": "CLEAN đức",
+  "Version": "1.0",
+  "Description": "Hehe",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.005359,
+        0.016771,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.135356,
+        0.876041
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.45616,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.757779,
+        0.425196,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.544261,
+        0.5,
+        0.786472,
+        0.5,
+        0.5,
+        0.5,
+        0.679044
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.217773,
+        0.208333,
+        0.6,
+        0.731446,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672158,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

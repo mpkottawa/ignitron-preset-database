@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521C2614BABF49001B000000",
+  "Name": "Piezo Guitar",
+  "Version": "1.0",
+  "Description": "lesson",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.367394,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.595455,
+        0.209091,
+        0.840909,
+        0.672727,
+        0.45
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.355956,
+        0.50493,
+        0.4,
+        0.499649,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.114779,
+        0.196208,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

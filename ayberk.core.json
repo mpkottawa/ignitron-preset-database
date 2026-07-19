@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "533E4D10C95FC2000C000008",
+  "Name": "ayberk.core",
+  "Version": "1.0",
+  "Description": "this is fair enough distortion for metal songs",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.451563,
+        0.590051,
+        0.679102,
+        0.242718,
+        0.528706,
+        0.697656,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.796875,
+        0.573661,
+        0.419643,
+        0.151786,
+        0.857061
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.099609,
+        0.253501,
+        0.665914,
+        0.311422,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.22926,
+        0.628906,
+        0.373228,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CA858229BEE6C0014EC6CC5",
+  "Name": "Nü metal",
+  "Version": "1.0",
+  "Description": "Nü metal style",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.51651,
+        0.790732,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.034606,
+        0.135176,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.81341,
+        0.995368
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.813252,
+        0.938542,
+        0.674009,
+        0.770775,
+        0.64063,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.657585,
+        0.718818,
+        0.235965,
+        0.64433,
+        0.486607
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52ACA0DE32D3DF0009000001",
+  "Name": "feeling",
+  "Version": "1.0",
+  "Description": "rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.512882,
+        0.887662,
+        0.862013,
+        0.594724,
+        0.486607
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.835016,
+        0.524687,
+        0.376976,
+        0.631817,
+        0.404463,
+        0.741521,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.263747,
+        0.217476,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.326039,
+        0.78248,
+        0.6939,
+        0.673539,
+        0.470999,
+        0.501761,
+        0.489437
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.323337,
+        0.29357,
+        0.290167,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

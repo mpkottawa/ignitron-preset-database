@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C6B1752A8650010000006",
+  "Name": "CJ Highway Blues",
+  "Version": "1.0",
+  "Description": "Full blues-rig on a Tube Power",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.701747,
+        0.377705,
+        0.365625
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.729513,
+        0.857488,
+        0.741901,
+        0.713094,
+        0.750537
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.153754,
+        0.653337
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.026239,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

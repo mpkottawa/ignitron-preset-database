@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52ECEA2F4939C10010000000",
+  "Name": "Lenny",
+  "Version": "1.0",
+  "Description": "Hard rock Laney",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.495257,
+        0.491528,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.171875,
+        0.635503,
+        0.174805,
+        0.662109,
+        0.010742,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.538731,
+        0.790722,
+        0.408817
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.508886,
+        0.7,
+        0.4,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.100599,
+        0.152541,
+        1,
+        0.54707
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.255357,
+        0.244206,
+        0.582622,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

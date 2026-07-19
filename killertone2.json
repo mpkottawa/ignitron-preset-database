@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5918606C06A5030010F82986",
+  "Name": "killer tone 2",
+  "Version": "1.0",
+  "Description": "killer tone 2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.225554,
+        0.195826,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.606511,
+        0.817708,
+        0.635417,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.262273,
+        0.653385,
+        0.926926,
+        0.741667,
+        0.66875,
+        0.649219,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.660156,
+        0.845052,
+        0.764323,
+        0.635417,
+        0.693132,
+        0.290176,
+        0.374403
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.097131,
+        0.145313,
+        0.128775,
+        0.754427
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0.191406,
+        0.388158,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

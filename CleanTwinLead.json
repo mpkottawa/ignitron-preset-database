@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "524BE9145BC3C90009000000",
+  "Name": "*Clean Twin Lead",
+  "Version": "1.0",
+  "Description": "Albert's Clean Twin Lead Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.893498,
+        0.783245
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.491176,
+        1,
+        0.4,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.669633,
+        0.800152,
+        0.194132,
+        0.507849,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.514286,
+        0.5,
+        0.571429,
+        0.609523
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.079412,
+        0.105838,
+        0.414586,
+        0.538841,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.317399,
+        0.324219,
+        0.408877,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

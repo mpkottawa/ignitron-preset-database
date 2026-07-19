@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A7F5C5658338100130C08F7",
+  "Name": "Satriani",
+  "Version": "1.0",
+  "Description": "Satriani with heavy attack",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.351318,
+        0.620469,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.51207,
+        0.6,
+        0.385543
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.634078,
+        0.653288,
+        0.58683
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.4,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.824862,
+        0.810437,
+        0.439155,
+        0.435586,
+        0.42602
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.213958,
+        0.206317,
+        0.858664,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.297359,
+        0.868546,
+        0.269379,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "61957F87CA71A1001779319D",
+  "Name": "Prueba",
+  "Version": "1.0",
+  "Description": "Insane ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.664476,
+        0.741877,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.644444,
+        0.644444,
+        0.254321,
+        0.7,
+        0.7,
+        0.664691,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.396484,
+        0.234114,
+        0.414062,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.529149,
+        0.442335,
+        0.424668,
+        0.629326,
+        0.318911
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.232581,
+        0.252638,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

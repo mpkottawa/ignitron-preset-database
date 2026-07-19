@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54F39BB4A9873D0019000006",
+  "Name": "MAF 5150 v.2",
+  "Version": "1.0",
+  "Description": "Update to my previous tone. All that I can say is it's Metal As Fuck! ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.757253,
+        0,
+        0.332346,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.193605,
+        0.350693,
+        0.23722,
+        0.215612,
+        0.194742,
+        0.243317,
+        0.721875
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.24647,
+        0.59834,
+        0.505214,
+        0.6913,
+        0.337401,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.255652,
+        0.270497,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.563215,
+        0.397391,
+        0.221041,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.326371,
+        0.319014,
+        0.35892,
+        0.316733,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57FAC5B972582E000F3AC9C4",
+  "Name": "Mikel ENGL Crusher",
+  "Version": "1.0",
+  "Description": "ENGL and screamer......really, enough said",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.840048,
+        0.586296,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.586717,
+        0.532787,
+        0.768555,
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.871094,
+        0.6,
+        0.261933,
+        0.791406,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.517428,
+        0.38539,
+        0.648377,
+        0.462906,
+        0.479788
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.064022,
+        0.215168,
+        0.691797,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.06262,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

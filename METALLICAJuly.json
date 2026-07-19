@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5411F3D6E4012F0014000002",
+  "Name": "METALLICA July",
+  "Version": "1.0",
+  "Description": "the real \"And Justice for All\" sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.64403,
+        0.561924,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.832905,
+        0.5,
+        0.840767,
+        1
+      ]
+    },
+    {
+      "Name": "LeadChannel",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.6,
+        0.4,
+        0.7,
+        1,
+        1,
+        0.64
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.651298,
+        0.696104,
+        0.82427,
+        0.338946
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.171615,
+        0.146875,
+        0.770169,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.818638,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

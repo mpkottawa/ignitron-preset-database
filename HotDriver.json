@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "544DC7468F49EE0011000015",
+  "Name": "Hot Driver",
+  "Version": "1.0",
+  "Description": "Mande in Brazil",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.338527,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.18039,
+        0.480249,
+        0.555162,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.7,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.380207,
+        0.360254,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.527922,
+        0.621997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.544428,
+        0.391771,
+        0.586693
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53618FA2CDFF5D001A000000",
+  "Name": "Psychadelic Rock",
+  "Version": "1.0",
+  "Description": "A 70s psychadelic rock sound with fuzz",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.491211,
+        0.498498,
+        0.5
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": true,
+      "Parameters": [
+        0.578896,
+        0.6,
+        0.867188,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.644839,
+        0.537691,
+        0.657617,
+        0.391506,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.337662,
+        0.662013,
+        0.490179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.318116,
+        0.327819,
+        0.508526,
+        0.58907,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F2A936390D20A001638C3F6",
+  "Name": "Fireball",
+  "Version": "1.0",
+  "Description": "Heavy rock sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.841772,
+        0.565945,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.318672,
+        0.822615,
+        0.871103
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.335324,
+        0.489873,
+        0.518441,
+        0.472152,
+        0.56962,
+        0.660805
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.195846,
+        0.089873,
+        0.16313,
+        0.839241
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.459192,
+        0.601453,
+        0.591224,
+        0.482723,
+        0.557679
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.320839,
+        0.605688,
+        0.311089,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.400403,
+        0.148491,
+        0.705063,
+        0.196243,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5209B2B2BEE1C0000D000000",
+  "Name": "bitchslap bass",
+  "Version": "1.0",
+  "Description": "echoey slaptastic greatness galore",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.001,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.793875,
+        0.222699
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.765882,
+        0.373563,
+        0.4,
+        0.653872,
+        0.608778,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.322656,
+        0.268298,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.66,
+        0.802734,
+        0.239798,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2763,
+        0.099741,
+        0.556395,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

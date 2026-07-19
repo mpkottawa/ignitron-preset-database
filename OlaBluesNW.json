@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FFF618B20EB10015000000",
+  "Name": "Ola Blues NW",
+  "Version": "1.0",
+  "Description": "Ola's Peace Amp with a hint of dirt and some chorus, great for blues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.283424,
+        0.535316,
+        0.4
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.382227,
+        0.5,
+        0.465285
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.75918,
+        0.79629,
+        0.481836,
+        0.714961,
+        0.305434,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.675828,
+        0.351298,
+        0.662013,
+        0.490179,
+        0.641152
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.171613,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.255096,
+        0.146071,
+        0.661523,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.207698,
+        0.326172,
+        0.00695,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

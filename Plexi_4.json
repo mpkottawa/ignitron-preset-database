@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "543A97F4152A070016000000",
+  "Name": "Plexi",
+  "Version": "1.0",
+  "Description": "Plexi sound with fun",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.328571,
+        0.662013,
+        0.494724,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.267578,
+        0.6,
+        0.857813
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.497422,
+        0.6,
+        0.4,
+        0.7,
+        0.7,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.31543,
+        0.074389,
+        0.7,
+        0.632244
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.299219,
+        0.437453,
+        0.165159,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.171734,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

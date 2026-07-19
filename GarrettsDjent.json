@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "552C0E7D2002600016000001",
+  "Name": "Garrett's Djent",
+  "Version": "1.0",
+  "Description": "High gain with nice bite. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.343201,
+        0.453427,
+        0.35
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.675976,
+        0.315482,
+        0.481604
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.459184,
+        0.607143,
+        0.698469,
+        0.780613,
+        1
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.69725,
+        0.698271,
+        0.927488,
+        0.15399,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.730208,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.542001,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

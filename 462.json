@@ -1,0 +1,83 @@
+{
+    "PresetNumber": 127,
+    "UUID": "94620747-4af8-43b8-a547-352ae48aa424",
+    "Name": " 46 & 2",
+    "Version": "0.7",
+    "Description": "Tool Bass 46 & 2 Intro",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.7704,
+                0.1531
+            ]
+        },
+        {
+            "Name": "LA2AComp",
+            "IsOn": false,
+            "Parameters": [
+                0,
+                0.7126,
+                0.7248
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": true,
+            "Parameters": [
+                0.6,
+                0.5,
+                0.5
+            ]
+        },
+        {
+            "Name": "Hammer500",
+            "IsOn": true,
+            "Parameters": [
+                0.7,
+                0.6,
+                0.4,
+                0.8501,
+                0.546
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": true,
+            "Parameters": [
+                0.5,
+                0.2,
+                0.7,
+                0.8
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": true,
+            "Parameters": [
+                0.2272,
+                0.6,
+                0.6,
+                0.3,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.2857,
+                0.4084,
+                0.2895,
+                0.3883,
+                0.5821,
+                0.65,
+                0.2
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

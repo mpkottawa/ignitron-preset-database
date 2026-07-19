@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51B3C3805D4F42001C000004",
+  "Name": "EVH No Love",
+  "Version": "1.0",
+  "Description": "Ain't Talkin' Bout Love flange tone.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.390336,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        0.540436,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.620199,
+        0.7,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.461612,
+        0.671121
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.24993,
+        0.182952,
+        0.503719,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.14076,
+        0.2608,
+        0.28861,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.652273,
+        0.5,
+        0.5,
+        0.5,
+        0.372727
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

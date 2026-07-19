@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "544E56B7982DF80013000003",
+  "Name": "Full Harmonic Kotak",
+  "Version": "1.0",
+  "Description": "Romeo Harmonic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.085543,
+        0.47686,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.636105,
+        0.341878,
+        0.402514
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.781398,
+        0.556211,
+        0.319819,
+        0.562808,
+        0.581824,
+        0.498487,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.55676,
+        0.452807,
+        0.501913,
+        0.711734,
+        0.524234
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.394754,
+        0.332845,
+        0.355098,
+        0.781273,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.303382,
+        0.208848,
+        0.325261
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.312857,
+        0.557601,
+        0.340275,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5459D3E2A0CFF9001200000D",
+  "Name": "Lead fx",
+  "Version": "1.0",
+  "Description": "Use my amp \"thall\" in bias for this",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.100531,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.2,
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.730801,
+        0.207949,
+        0.434244,
+        0.3572,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.74745,
+        0.596938,
+        0.783163,
+        0.739796,
+        0.637755
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.214658,
+        0.5,
+        0.5,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

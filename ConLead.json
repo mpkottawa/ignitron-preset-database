@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56592D23D04E540E009DE69E",
+  "Name": "[Con] Lead",
+  "Version": "1.0",
+  "Description": "Fat Lead with delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.943155,
+        0.173828,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.209806,
+        0.6,
+        0.930391,
+        1,
+        0.796344,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.667241,
+        0.688144,
+        0.768557,
+        0.72165,
+        0.365979
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.253802,
+        0.3125,
+        0,
+        0.609221,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.284839,
+        1,
+        1,
+        0.475607,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

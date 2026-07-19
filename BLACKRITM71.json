@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5413290C119B310013000000",
+  "Name": "BLACK RITM 7,1",
+  "Version": "1.0",
+  "Description": "Bau",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.010551,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.992725,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.511253,
+        0.51264,
+        0.014558,
+        0.246138,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.587053,
+        0.609375,
+        0.717155,
+        0.549107,
+        0.439732
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.209573,
+        1,
+        0.140663,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.083008,
+        0.154696,
+        0.74048,
+        0.658629,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

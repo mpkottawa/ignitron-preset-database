@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5387AF26166139001A000000",
+  "Name": "abhey djent",
+  "Version": "1.0",
+  "Description": "abhey ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.811939,
+        0.830308
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.075909,
+        0.763024,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.050544,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.87837,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.250001,
+        0.749998,
+        0.886363,
+        0.504545,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.571706,
+        0.511199,
+        0.645165,
+        0.710831,
+        1,
+        0.321011,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

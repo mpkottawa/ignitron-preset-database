@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56B17B327494C00E00533FB8",
+  "Name": "Heavy Full Gain Rhythm/Lead",
+  "Version": "1.0",
+  "Description": "Perfect for all really heavy metal, such as metalcore, death metal, melodic metal, etc. modeled after the tone on The Depths by Of Mice & Men",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.271484,
+        0,
+        1,
+        0.515858
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.99974,
+        1,
+        0.049791,
+        0.664959,
+        0.665625,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.841934,
+        0.227955,
+        0.599958,
+        1,
+        1,
+        0.636197,
+        0.099978
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.270549,
+        0.35
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

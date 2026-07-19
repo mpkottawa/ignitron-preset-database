@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B8F0F7F075E1900136AECEF",
+  "Name": "Clean",
+  "Version": "1.0",
+  "Description": "Pop clean w reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.375025,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.502186,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.812347,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.694961,
+        0.513281,
+        0.764063,
+        0.55,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.575231,
+        0.659398,
+        0.605013,
+        0.700659,
+        0.632372
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.408594,
+        0.5,
+        0.229666,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.134073,
+        0.074884,
+        0.451037,
+        0.670035,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

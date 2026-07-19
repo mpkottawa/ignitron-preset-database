@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F6FECD9F0590000A000002",
+  "Name": "wasa say treadplate metal",
+  "Version": "1.0",
+  "Description": "tread plate metal distortion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.90332,
+        0.805592,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.594939,
+        0.7,
+        0.6,
+        0.38703,
+        0.7,
+        0.804218,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.587197,
+        0.425595,
+        0.61503,
+        0.446726,
+        0.575811
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.314779,
+        0.000287,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.226808,
+        0.253501,
+        0.665914,
+        0.513919,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.249768,
+        0.628906,
+        0.373228,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

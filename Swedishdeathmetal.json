@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "557A5A78E2FC080017000004",
+  "Name": "Swedish death metal",
+  "Version": "1.0",
+  "Description": "   This is the actual one I meant to post, the other is and electric wizard fuzz",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.109755,
+        0.260548,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.637921,
+        0.773035,
+        1,
+        0.865625,
+        1,
+        0.639651
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.466546,
+        0.472115,
+        0.85108,
+        0.41508,
+        0.88125,
+        0.527167,
+        0.475749
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.532609,
+        0.663043,
+        0.505435,
+        0.538044,
+        0.543478
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

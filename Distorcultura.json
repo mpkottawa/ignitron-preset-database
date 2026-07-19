@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59801BD4600A9F0010835CE0",
+  "Name": "Distor cultura",
+  "Version": "1.0",
+  "Description": "No ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.31591,
+        0.350485,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.449907,
+        0,
+        0,
+        0.126913
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.920039,
+        0.271232,
+        0.360966,
+        0.562557,
+        0.215853,
+        0.950796
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.259618,
+        0.623312,
+        0,
+        0.394892,
+        0.73398,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.598045
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.639325,
+        0.601298,
+        0.768533,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.606262,
+        0.541016,
+        0.530857,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

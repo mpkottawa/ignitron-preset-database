@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D6E9477FD64F60016B327D9",
+  "Name": "Drop A Matt",
+  "Version": "1.0",
+  "Description": "drop a",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.646601,
+        0.05,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.755459,
+        0.545322,
+        0.716706,
+        0.163725,
+        0.651105,
+        0.562375,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.358639,
+        0.856021,
+        0.651832,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.085411,
+        0.626953,
+        0.255275,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

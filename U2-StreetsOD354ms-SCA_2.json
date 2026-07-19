@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F148C200053AE0016C207EC",
+  "Name": "U2 - Streets OD 354ms - SCA",
+  "Version": "1.0",
+  "Description": "Use with Fender Strat pos 1 single coil and picked with the grip",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.081286,
+        0.388529,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.787098,
+        0.376874
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.728114,
+        0.741828
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.515473,
+        0.809687,
+        0.6,
+        0.78869,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.149618,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.200284,
+        0.964877,
+        1,
+        0.484445,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.437607,
+        0.097285,
+        0.639293,
+        0.802366
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

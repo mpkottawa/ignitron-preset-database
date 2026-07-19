@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54D9FAF50EFAE5001D000006",
+  "Name": "Metal iii",
+  "Version": "1.0",
+  "Description": "Metal Sound for Elody Eflute",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.002886,
+        0.479164,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.066158,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": true,
+      "Parameters": [
+        0.497185,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.842057,
+        0.870248,
+        0.885169,
+        0
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.984904,
+        0.979669,
+        0.027514,
+        0.515715,
+        0.837254,
+        0.725355
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0.6,
+        1,
+        1,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

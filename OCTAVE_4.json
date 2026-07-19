@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F7F465D2383C700163E3993",
+  "Name": "OCTAVE",
+  "Version": "1.0",
+  "Description": "Baglama",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.288892,
+        0.293728,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.319967,
+        0.012996,
+        0,
+        0.183243
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.547183,
+        0.756483,
+        0.68863,
+        0.382512,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.438629,
+        0.095624,
+        1,
+        0.32347,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.393082,
+        0.415396,
+        0.315018,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

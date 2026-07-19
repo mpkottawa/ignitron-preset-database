@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AB43A5AF658C30013BF3575",
+  "Name": "Derek Leka heavy 3",
+  "Version": "1.0",
+  "Description": "Heavy sound low gain good for Rock or heavy metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.407205,
+        0.476211,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.199394,
+        0.127564,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.664289,
+        0.678424,
+        0.584251
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.527885,
+        0.844345,
+        0.045515,
+        0.469446,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.591766,
+        0,
+        0.071163,
+        0.5637
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.606599,
+        0.088832,
+        0.535533,
+        0.307754,
+        0.606598
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.345831,
+        0.34631,
+        0.383854,
+        0.447941,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

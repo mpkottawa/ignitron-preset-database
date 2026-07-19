@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57E6D3F0F4F1490F00E8FAC4",
+  "Name": "Hi gain 1",
+  "Version": "1.0",
+  "Description": "Metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.476994,
+        0.528125,
+        0.435099,
+        0.477554,
+        0.446144,
+        0.471875,
+        0.536953
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.154882,
+        0.50124,
+        0.1,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.852618,
+        0.6,
+        0.5029,
+        0.475425,
+        0.7,
+        0.463634,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.334427,
+        0.05,
+        0.040625,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.244792,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

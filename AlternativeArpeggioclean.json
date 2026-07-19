@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "613E8C0A1EF5E40017B1973E",
+  "Name": "Alternative Arpeggio clean",
+  "Version": "1.0",
+  "Description": "Suitable for alternative music.Very effected sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.596571,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Deluxe57",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.662128,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.347728,
+        0.3,
+        0.325,
+        0.5,
+        0.372727
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.219141,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

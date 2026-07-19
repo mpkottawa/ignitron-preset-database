@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5408491539499A000F000000",
+  "Name": "Blues Lead BM",
+  "Version": "1.0",
+  "Description": "Blues lead smooth old-school driven",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.505272,
+        0.572031,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.608386,
+        0.670834
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.682661,
+        0.6,
+        0.4,
+        0.460013,
+        0.531024,
+        0.629443,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.597826,
+        0.5,
+        0.826087,
+        0.543478,
+        0.396739
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.118831,
+        0.228206,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.159697,
+        0.361601,
+        0.356172,
+        0.735987,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.661971,
+        0.510573,
+        0.508333,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

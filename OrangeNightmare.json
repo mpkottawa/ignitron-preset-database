@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52065B9297EA3A0022000000",
+  "Name": "Orange Nightmare",
+  "Version": "1.0",
+  "Description": "Overdriven Orange amp preset created for humbuckers. Disable OD pedal for milder overdrive. Enjoy!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.439419,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.707344,
+        0.002545,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.671872,
+        0.542073,
+        0.681571,
+        0.624472,
+        0.800029,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.780952,
+        0.180952,
+        0.914286,
+        0.485714,
+        0.521645
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.227864,
+        0.397917,
+        0.270014,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.304393,
+        0.002634,
+        0.526161,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.202805,
+        0.29343,
+        0.296699,
+        0.500345,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

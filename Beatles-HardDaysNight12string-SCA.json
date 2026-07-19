@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59EBBD5E54FFD00197A170A2",
+  "Name": "Beatles - Hard Days Night 12string - SCA",
+  "Version": "1.0",
+  "Description": "Used on the intro/outro/solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.65,
+        0.45,
+        0.05,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.462982,
+        0.153626,
+        0.42169,
+        0.69479
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.070408,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.084821,
+        0.330357,
+        0.689732,
+        0.622768,
+        0.507016
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.135352,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

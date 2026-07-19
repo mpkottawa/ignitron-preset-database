@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54F0A8F9C33BB5001A000004",
+  "Name": "Esar (orAnge)",
+  "Version": "1.0",
+  "Description": "Blues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.381735,
+        0.180912,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.51753,
+        0.177374,
+        0.490082
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.713399,
+        0.6,
+        0.4,
+        0.221324,
+        0.643203,
+        0.627277,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.236882,
+        1,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.458806,
+        0.661264,
+        0.228963,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.094905,
+        0.153341,
+        0.627791,
+        0.714283,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.00918,
+        0.522636,
+        0.259828
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

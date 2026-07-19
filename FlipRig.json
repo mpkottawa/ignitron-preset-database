@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53DB3CE1D94A2F000F000002",
+  "Name": "Flip Rig",
+  "Version": "1.0",
+  "Description": "Legendary Flip Top with Muff & Wah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.257022,
+        0.35
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.33748,
+        0.891621
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.716837,
+        0.887755,
+        0.821428,
+        0.561225,
+        0.627551
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.938477,
+        0.617923,
+        0.690732
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.448103,
+        0.71977,
+        0.4,
+        0.818459,
+        0
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.56954,
+        0.568298,
+        0.684297,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.685572
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

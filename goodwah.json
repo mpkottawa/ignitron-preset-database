@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5494C577670B91001D000000",
+  "Name": "good wah",
+  "Version": "1.0",
+  "Description": "simple clean wah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.325172,
+        0.328037,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.96841,
+        0.20056,
+        0.230902,
+        0.819261
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.270655,
+        0.520788,
+        0.4,
+        0.935802,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.734119,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.170507,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.270624,
+        0.627277,
+        0.4,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

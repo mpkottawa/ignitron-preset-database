@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5431DEBAE97A0A000F000004",
+  "Name": "special k wah",
+  "Version": "1.0",
+  "Description": "Abisal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.486724,
+        0.207515,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.806065,
+        0.679163
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.094055,
+        0.895833,
+        0.38402,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.237894,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.593673,
+        0.839583,
+        0.778578,
+        0.639158,
+        0.565043,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.604762,
+        0.547619,
+        0.538096,
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.124142,
+        0.167215,
+        0.185417,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F6BA0BED3B7B001A000000",
+  "Name": "Polyphia",
+  "Version": "1.0",
+  "Description": "Based on Polyphia's tone for the Inspire EP. This tone is loud, and works best when you dial back the volume slider. ial ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.326352,
+        0.6175,
+        1,
+        0.679167
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.605833,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.491667,
+        0.639583,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.772917,
+        0.526685,
+        0.691667,
+        0.670833,
+        0.7,
+        0.708333
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.417625,
+        0.83618,
+        0.706522,
+        0.822788,
+        0.486607
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.23328,
+        0.580072,
+        0.52539,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.420313,
+        0.211328,
+        0.708049,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

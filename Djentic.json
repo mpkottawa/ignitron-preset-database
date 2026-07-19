@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53CA84DC28735D0019000000",
+  "Name": "Djentic！",
+  "Version": "1.0",
+  "Description": "For Djentlmen",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.851584,
+        0.250641
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.847825,
+        0.009872,
+        0
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.397142,
+        0.003295,
+        0.4
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.261666,
+        0.798228,
+        0.48117,
+        1,
+        0.806617,
+        0.516537,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.498425,
+        0.723621,
+        0.46714,
+        0.220899,
+        0.734008,
+        0.862161,
+        0.35874
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.039529,
+        1,
+        0.00746,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

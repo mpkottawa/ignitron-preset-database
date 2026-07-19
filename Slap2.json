@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54BA3983EDEB470013000000",
+  "Name": "Slap 2",
+  "Version": "1.0",
+  "Description": "Ampeg slap 2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.208512,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.6875,
+        0.807763,
+        0.512673,
+        0,
+        0.867049
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.309127,
+        0.5
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0,
+        0,
+        0.07578,
+        0.660385,
+        0.446143,
+        0.921061
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.167245,
+        0.163876,
+        0.685879,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.369565,
+        0.679348,
+        0.853261,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

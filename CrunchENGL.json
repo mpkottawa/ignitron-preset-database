@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5117A2FECBF810000C000000",
+  "Name": "Crunch ENGL",
+  "Version": "1.0",
+  "Description": "Crunch ENGL",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.017448,
+        0.7804,
+        0.35
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.315524
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.244516,
+        0.326172,
+        0.239895,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.518016,
+        0.770389,
+        0.676139,
+        0.39467,
+        0.809374,
+        0.442096
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.642857,
+        0.589286,
+        0.5,
+        0.5,
+        0.580357
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.691964
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.737142
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

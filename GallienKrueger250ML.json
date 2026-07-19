@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "579FEB8EAB9FF10E00824556",
+  "Name": "Gallien Krueger 250ML",
+  "Version": "1.0",
+  "Description": "Gallien Krueger 250ML-01",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.678081,
+        0.481467,
+        0.183876,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.475419,
+        0.48,
+        0.4,
+        0.454473
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.896566,
+        0.550274,
+        0.563084,
+        1,
+        0.775982,
+        0.466266,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.220218,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.110602,
+        0.16929,
+        1,
+        0.333415,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

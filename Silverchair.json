@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "c47d48e2-1744-4447-8b7e-af0773140e45",
+  "Name": "Silverchair",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1162,
+        0.0606,
+        0.0
+      ]
+    },
+    {
+      "Name": "BBEOpticalComp",
+      "IsOn": false,
+      "Parameters": [
+        0.5662,
+        0.1934,
+        0.0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.4428,
+        0.5,
+        0.6591
+      ]
+    },
+    {
+      "Name": "BE101",
+      "IsOn": true,
+      "Parameters": [
+        0.4462,
+        0.5531,
+        0.5726,
+        0.2792,
+        0.6273
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4541,
+        0.6999,
+        0.5962,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.2617,
+        0.1337,
+        0.4073,
+        0.4094,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": true,
+      "Parameters": [
+        0.2557,
+        0.3643,
+        0.7964,
+        0.6849,
+        0.3195,
+        1.0,
+        0.6,
+        0.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

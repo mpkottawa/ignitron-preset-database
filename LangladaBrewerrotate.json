@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539DFB31141E85000F000004",
+  "Name": "Langlada Brewer rotate",
+  "Version": "1.0",
+  "Description": "Vintage rotary with bass amp for vintage guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.488522,
+        0.605442,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.816326,
+        0.880102,
+        0.760204,
+        0.938776
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.366853,
+        0.361372,
+        0.439694,
+        0
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.505859,
+        0.950807,
+        0.047412
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.660965,
+        0.48541,
+        0.924774
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.248468,
+        0.407584,
+        0.75586,
+        0
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.7,
+        0.665625,
+        0.6,
+        0.49082,
+        0.649077,
+        0.654688
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

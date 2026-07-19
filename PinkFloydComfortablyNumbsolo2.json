@@ -1,0 +1,82 @@
+{
+    "PresetNumber": 127,
+    "UUID": "1c86e276-c8af-47a2-abb9-9fb5255c72de",
+    "Name": "Pink Floyd - Comfortably Numb (solo 2)",
+    "Version": "0.7",
+    "Description": "David Gilmour",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.2999,
+                0.3776
+            ]
+        },
+        {
+            "Name": "LA2AComp",
+            "IsOn": false,
+            "Parameters": [
+                0,
+                0.7126,
+                0.7248
+            ]
+        },
+        {
+            "Name": "ProCoRat",
+            "IsOn": true,
+            "Parameters": [
+                0.5525,
+                0.689,
+                0.6621
+            ]
+        },
+        {
+            "Name": "OverDrivenLuxVerb",
+            "IsOn": true,
+            "Parameters": [
+                0.8664,
+                0.8625,
+                0.5632,
+                0.7429,
+                0.6303
+            ]
+        },
+        {
+            "Name": "Flanger",
+            "IsOn": true,
+            "Parameters": [
+                0.2504,
+                0.1801,
+                0.153
+            ]
+        },
+        {
+            "Name": "DelayRe201",
+            "IsOn": true,
+            "Parameters": [
+                0.2674,
+                0.3033,
+                0,
+                0.6924,
+                0
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.2857,
+                0.4084,
+                0.2895,
+                0.3883,
+                0.5821,
+                0.65,
+                0.2
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

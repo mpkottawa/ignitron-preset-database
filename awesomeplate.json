@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "537B97E7460D13000A000000",
+  "Name": "awesomeplate",
+  "Version": "1.0",
+  "Description": "death metal, prog",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.842773,
+        0.829834
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.310146,
+        0.473487,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.162946,
+        0.736364,
+        1,
+        0.741369,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.393662,
+        0.576263,
+        1,
+        0.588419,
+        0.829932,
+        0.285686,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.790909,
+        0.381819,
+        0.931818,
+        0.772728,
+        0.431818
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.63,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

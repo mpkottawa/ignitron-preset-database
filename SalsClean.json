@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5340D73AA937AD001A000000",
+  "Name": "Sal's Clean",
+  "Version": "1.0",
+  "Description": "Fender Supersonic, Blackface and Mesa Lonestar inspired ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.325172,
+        0.328037,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.858134,
+        0.669154,
+        0.475447,
+        0.569805,
+        0.773457
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.10179,
+        0.617188,
+        0.947971,
+        1
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.352493,
+        0.314693,
+        0.219765,
+        0.728999
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.734119,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.334584,
+        0.373914,
+        0.11461,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.15482,
+        0.5,
+        0.761354,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

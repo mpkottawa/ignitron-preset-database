@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "536A816C0160CD001C000002",
+  "Name": "Blackface Trem NW",
+  "Version": "1.0",
+  "Description": "Crispy clean with trem",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.45323,
+        0.639456
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.991211,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.716599,
+        0.918086,
+        0.609022,
+        0.517578,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.062999,
+        0.280837,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.631888,
+        0.632583,
+        0.716013
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.429467,
+        0.757812,
+        0.05086,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

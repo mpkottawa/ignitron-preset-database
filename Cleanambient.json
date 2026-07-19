@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54343C7EFB82250014000002",
+  "Name": "Clean ambient",
+  "Version": "1.0",
+  "Description": "Ambient clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.952243,
+        0.848315,
+        0.46276,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.654248,
+        0.881347,
+        0.764063,
+        0.497393,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.61237,
+        0.555797,
+        0.609519,
+        0.819771,
+        0.642061
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.742305,
+        0.250605,
+        0.773887,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.306726,
+        0.356935,
+        0.251782,
+        0.845583,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.978528,
+        0.422784,
+        0.916017,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

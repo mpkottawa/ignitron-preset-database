@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A33ED661AEE2000A000004",
+  "Name": "Dual Rec",
+  "Version": "1.0",
+  "Description": "Good ol' American High Gain. Metal, Djent, Rock. The Attack EQ is pretty key",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.816667,
+        0.833177
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.41247
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.657528,
+        0.6,
+        0.6,
+        0.753573,
+        0.7,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.261865,
+        0.223238,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.70374,
+        0.658868,
+        0.629783,
+        0.590852,
+        0.613844,
+        0.20625,
+        0.5125
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.510137,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

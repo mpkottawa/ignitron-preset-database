@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57FAC59D682EF4000F7F9656",
+  "Name": "Mikel Swamped",
+  "Version": "1.0",
+  "Description": "Bogner and a metal pedal....sweet sounds and rockin tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.778906,
+        0.45,
+        0.40237,
+        0.549643,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.519701,
+        0.351298,
+        0.673377,
+        0.458361,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.248606,
+        0.266992,
+        0.576124,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.340762,
+        0.480469,
+        0.347317,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56E89E1F9C77DE0E00263F81",
+  "Name": "Double Bass",
+  "Version": "1.0",
+  "Description": "Live double bass set",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.578125,
+        0.638021,
+        0.715825,
+        0.238129,
+        0.236112,
+        0.732029,
+        0.384272
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.694885,
+        0.329975,
+        0.161017
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.704532,
+        0.329205
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.239703,
+        0.228264,
+        0,
+        0.23067,
+        0
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.645441,
+        0.022696,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

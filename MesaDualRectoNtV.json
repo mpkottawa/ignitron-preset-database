@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BE0051A212B2000F000002",
+  "Name": "Mesa Dual Recto NtV",
+  "Version": "1.0",
+  "Description": "NtV",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.712468,
+        0.288672
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.31289,
+        0.716407,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.875,
+        0.914453,
+        0.679387,
+        0.316922,
+        0.994922,
+        0.496485,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

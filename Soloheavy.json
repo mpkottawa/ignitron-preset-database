@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5577FEE575C2D5001A000007",
+  "Name": "Solo heavy",
+  "Version": "1.0",
+  "Description": "Con stompboard",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.377138,
+        0.36892,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.916346,
+        0.262556,
+        0.77442,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.545888,
+        0.664935,
+        0.55801,
+        0.479221,
+        0.509091
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.998476,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.865493,
+        0.6,
+        0.519014,
+        0.353169,
+        0.578521,
+        0.489578,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.196127,
+        0.605688,
+        0.311089,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.292548,
+        0.300603,
+        0.352298,
+        0.739006,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+    "PresetNumber": 127,
+    "UUID": "c0e59519-676a-4651-a40f-c0ed8b71544f",
+    "Name": "Eagles-Take It Easy",
+    "Version": "0.7",
+    "Description": "1-Clean",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.1201,
+                0.3314,
+                1
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                0.4038,
+                0.9991
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": true,
+            "Parameters": [
+                0.5591
+            ]
+        },
+        {
+            "Name": "FlatAcoustic",
+            "IsOn": true,
+            "Parameters": [
+                0.6688,
+                0.4462,
+                0.5584,
+                0.7154,
+                0.539
+            ]
+        },
+        {
+            "Name": "Tremolo",
+            "IsOn": false,
+            "Parameters": [
+                0.4541,
+                0.6999,
+                0.5962
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.156,
+                0.2331,
+                0.4905,
+                0.6068,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.5691,
+                0.3371,
+                0.8238,
+                0.6937,
+                0.7678,
+                0.3277,
+                0.3,
+                1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

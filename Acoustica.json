@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E828423C5DF70013000000",
+  "Name": "Acoustica",
+  "Version": "1.0",
+  "Description": "Acoustic tone for finger-style ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.492144,
+        0.65
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.660776,
+        0.699399,
+        0.087658
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.454404,
+        0.6,
+        0.6,
+        0.7,
+        0.004
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.515785,
+        0.529274,
+        0.847656,
+        0.870662,
+        0.347722,
+        0.692281,
+        0.708994
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.142345,
+        0.2,
+        0.7,
+        0.616662
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.418495,
+        0.636877,
+        0.960144,
+        0.3,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

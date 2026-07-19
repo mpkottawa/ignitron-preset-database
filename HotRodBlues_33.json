@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "60157D0938AFE00016A3C2BD",
+  "Name": "Hot Rod Blues",
+  "Version": "1.0",
+  "Description": "Dynamic blues tone driven by screamer",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.334307,
+        0.326653,
+        0.676234
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.396231,
+        0.683797,
+        0.70071,
+        0.107421,
+        0.879154,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.712068,
+        0.605688,
+        0.311089,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.947917,
+        0.749346,
+        0.524108,
+        0.447917,
+        0.293194
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.25813,
+        0.407387,
+        0.128277,
+        0.340131,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.330686,
+        0.466892,
+        0.265467,
+        0.357401
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

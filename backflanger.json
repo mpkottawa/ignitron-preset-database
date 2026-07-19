@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C630F4A4A391000C000003",
+  "Name": "back & flanger",
+  "Version": "1.0",
+  "Description": "back&flanger",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.400153,
+        0.828679,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.690809,
+        1,
+        0.016633,
+        0.641406,
+        0.612979,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.734524,
+        0.535714,
+        0.486905,
+        0.7125,
+        0.513393
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.039769,
+        0.691095,
+        0.361564
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0,
+        0.458694,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.138096,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

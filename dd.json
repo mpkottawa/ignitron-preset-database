@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "61B862437FD96D00179A2843",
+  "Name": "dd",
+  "Version": "1.0",
+  "Description": "dd",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.617638,
+        0.418165,
+        0.58695,
+        0.54859,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.866753,
+        0.883331,
+        0.889175
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.358307,
+        0.691237,
+        0.670361,
+        0.318041,
+        0.643299,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.283505,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.250869,
+        0.234484,
+        0.593628,
+        0.894045,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.328608,
+        0.590206,
+        0.300258,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56BB1BF540BC510E008C0C87",
+  "Name": "For acoustic",
+  "Version": "1.0",
+  "Description": "Wet and lush preset for an acoustic guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.076063,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.465093
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.513733,
+        0.63838,
+        0.498155,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.364386,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.502386,
+        0.499075,
+        0.502916,
+        0.499178
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.229709,
+        0.396506,
+        0.402356,
+        0.600328,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.250273,
+        0.357552,
+        0.675008,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

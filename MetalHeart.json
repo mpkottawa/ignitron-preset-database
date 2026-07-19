@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5585FC47C1A30D0F00AA1886",
+  "Name": "Metal Heart",
+  "Version": "1.0",
+  "Description": "Metal heart is a 80/90's powertone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.523336,
+        0.678728,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        0.695766,
+        0.137288,
+        0.01999,
+        1,
+        0.884863,
+        0.567652
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.47737,
+        0.6,
+        0.504997
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.597742,
+        0.578845,
+        0.166016,
+        0.882118,
+        0.888672,
+        0.775297,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.752585,
+        0.306123,
+        0.372449,
+        0.882016,
+        0.943878
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.500478,
+        0.305391,
+        0.308465,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.161099,
+        0.626953,
+        0.159671,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

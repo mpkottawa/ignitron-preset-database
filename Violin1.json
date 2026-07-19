@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "62842F1F28002D0015C7A58B",
+  "Name": "Violin 1",
+  "Version": "1.0",
+  "Description": "Violin ambient tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.138272,
+        0.0499,
+        0.832001,
+        0.571605,
+        0.317284
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.396231,
+        0.37393,
+        0.540471,
+        0.357212,
+        0.743751,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.164999,
+        0.293827,
+        0.412346,
+        0.577778
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.400118,
+        0.232188,
+        0.018525,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.234377,
+        0.605688,
+        0.311089,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

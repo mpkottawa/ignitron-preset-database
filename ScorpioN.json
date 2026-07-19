@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53C7CF2E392725000E000002",
+  "Name": "ScorpioN",
+  "Version": "1.0",
+  "Description": "Scorpion always somewhere tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.268466,
+        0.143319,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        0.333838,
+        0.221245,
+        0.25848
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.240793,
+        1,
+        1,
+        0.081502,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.531251,
+        0.391582,
+        0.323341,
+        0.563775,
+        0.758929
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.529207,
+        0,
+        0.432189,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.840665,
+        0.439853,
+        0.40586,
+        0.830055
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

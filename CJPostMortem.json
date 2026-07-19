@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FB3BEE371C800011D2E14E",
+  "Name": "CJ Post Mortem",
+  "Version": "1.0",
+  "Description": "Hard rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.588584,
+        0.616995,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.12943,
+        0.173346,
+        0.482195,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.509157,
+        0.653125,
+        0.531641,
+        0.387485,
+        0.892519,
+        0.697656,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.770233,
+        0.447916,
+        0.572619,
+        0.446726,
+        0.499918
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.405939,
+        0.508662,
+        0.844504,
+        0.376936,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

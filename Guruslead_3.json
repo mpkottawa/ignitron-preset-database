@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F46C56C40AA6001A000002",
+  "Name": "Gurus lead",
+  "Version": "1.0",
+  "Description": "Hoà guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.368836,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.645159,
+        0.500613,
+        0.469069,
+        1
+      ]
+    },
+    {
+      "Name": "LeadChannel",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.757713,
+        0.6,
+        0.390036,
+        0.607051,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.340152,
+        0.416691,
+        0.500348,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

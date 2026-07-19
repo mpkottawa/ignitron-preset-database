@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57A9D6C96C2E080E00390353",
+  "Name": "SVT",
+  "Version": "1.0",
+  "Description": "SVT",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.382637,
+        0.85
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        1,
+        0,
+        0.7,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.31,
+        0.737226,
+        0.528577,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

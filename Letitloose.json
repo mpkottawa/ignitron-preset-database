@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "559C9180C3DD9B170182A49E",
+  "Name": "Let it loose",
+  "Version": "1.0",
+  "Description": "Exile",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.747322,
+        0.59596
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.479918,
+        0.362264,
+        0.719465,
+        0.774781,
+        0
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.841455,
+        0.858617,
+        0.869323
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.596682,
+        0.587345,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.349793,
+        0.117428,
+        0.595601,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.352046,
+        0.628906,
+        0.724717,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

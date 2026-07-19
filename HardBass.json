@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "554F6598A1F3ED0013000000",
+  "Name": "Hard Bass",
+  "Version": "1.0",
+  "Description": "Bass SFX",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.782809,
+        0.476928,
+        0.5
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.31,
+        0.193293,
+        0.180026,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.666631,
+        0.570232,
+        0.479667
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.285551,
+        0.477096,
+        0.623558
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.32027,
+        0.701777,
+        0.710347,
+        0.274051,
+        0.912039,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.762755,
+        0.576531,
+        0.487245,
+        0,
+        0.313776
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5287E7A0A8C31F0015000001",
+  "Name": "TOADIES",
+  "Version": "1.0",
+  "Description": "Classic Marshall 70's rock tone with overdrive and reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.194081,
+        0.442707,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.735352,
+        0.636418,
+        0.288918,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.73413,
+        0.6,
+        0.02517,
+        0.574788,
+        0.692188,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.562071,
+        0.534943,
+        0.472037,
+        0.395941,
+        0.54797
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.231798,
+        0.215168,
+        0.095801,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.263555,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

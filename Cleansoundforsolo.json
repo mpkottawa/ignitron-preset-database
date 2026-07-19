@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55529991AD763D001A000008",
+  "Name": "Clean sound for solo",
+  "Version": "1.0",
+  "Description": "A clean sound good for solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.872313,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.297969,
+        0.538685,
+        0.601953,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.720982,
+        0.5,
+        0.5,
+        0.34375,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.192018,
+        0.578516,
+        0.591416,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.224777,
+        0.509375,
+        0.470228,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

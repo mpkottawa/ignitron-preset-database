@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5419CC45B2729E0013000002",
+  "Name": "Ibanez Clean",
+  "Version": "1.0",
+  "Description": "Clean tone for super strats like RG's Ibanez,Jackson,etc.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.650432,
+        0.868515,
+        0.6,
+        0.53125,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.480772,
+        0,
+        0.65
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.277084,
+        0.359599,
+        0.333188,
+        0.690612,
+        0.528116,
+        0.499618,
+        0.222315
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.570156
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.534577,
+        0.204167,
+        0.834149,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.647917,
+        0.358333,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.212582,
+        0.398523,
+        0.890306,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FD3FED879A5D0011000002",
+  "Name": "peace tone",
+  "Version": "1.0",
+  "Description": "clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.830785,
+        1,
+        0.509371,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512828,
+        0.368344,
+        0.604707,
+        0.706169,
+        0.453409
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.214831,
+        0.431706,
+        0.419922,
+        0.229985
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.101776,
+        0.139899,
+        0.054688,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.656514,
+        0.637557,
+        0.656249,
+        0.7
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.506624,
+        0.44375,
+        0.498437,
+        0.624141,
+        0.749494,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

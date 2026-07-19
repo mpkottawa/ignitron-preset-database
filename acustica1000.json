@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B347695A77D80011000002",
+  "Name": "acustica 1000",
+  "Version": "1.0",
+  "Description": "abhey",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AttackEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.762135
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.543584
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.754165,
+        0.14568,
+        0.270712,
+        0.383505,
+        1,
+        0.003
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.332144,
+        0.530219,
+        0.060417
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.348907,
+        0.517218,
+        0.276412,
+        0.810416,
+        0.5,
+        0.481674,
+        0.489158
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.240204,
+        0.165011,
+        0.652083,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

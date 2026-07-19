@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D42D500657C2A00169FF597",
+  "Name": "Acústica",
+  "Version": "1.0",
+  "Description": "Acústica Variax",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.394848,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.69375,
+        0.708242,
+        0.598528,
+        1,
+        0.853125,
+        1,
+        0.669318
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.661142,
+        0.658541,
+        0.4567,
+        0.598413,
+        0.562004
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.26004,
+        0.233333,
+        0.665914,
+        0.694034,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.378125,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.65,
+        0.45,
+        0.05,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.205857,
+        0.5,
+        0,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

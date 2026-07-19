@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D9F149F0763D0014000002",
+  "Name": "Round Mound",
+  "Version": "1.0",
+  "Description": "700RB with a bit of EQ at the front end and an HPF and LA Comp limiting on the backend, this preset allows for a big, round tone with a good mid definition without being overly edgy. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.751787
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.566666,
+        0.67619,
+        0.514288,
+        0.54762,
+        0.514284
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.863268,
+        0.6,
+        0.483333,
+        0.4,
+        0.735417,
+        0.71875
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.566368,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.906251,
+        0.20833
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.56,
+        0.199653,
+        0.070433,
+        1,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

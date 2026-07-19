@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C899B17BE5740010000000",
+  "Name": "MESA RECTIFIER - GAIN",
+  "Version": "1.0",
+  "Description": "---TPC---",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.426445,
+        0.476718,
+        0.571171,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.572972,
+        0,
+        0.729569,
+        0.596638,
+        1,
+        0.469507,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.315806,
+        0.322757,
+        0.522171,
+        0.826006,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.828124,
+        0.412946,
+        0.395089,
+        1,
+        0.558034
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.732142,
+        0.111607,
+        0.15625,
+        1,
+        0.741072
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

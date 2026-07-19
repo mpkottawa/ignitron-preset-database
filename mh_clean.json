@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F1347E0E3A1F0012000000",
+  "Name": "mh_clean",
+  "Version": "1.0",
+  "Description": "clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.213954,
+        0.462804,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.271463,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.661905,
+        0.361905,
+        0.233334,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.064584,
+        0.48839,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.095183,
+        0.438843,
+        0.074254,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

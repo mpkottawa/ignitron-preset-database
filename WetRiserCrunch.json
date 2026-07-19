@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5190AD4BD412D3000A000004",
+  "Name": "Wet Riser Crunch",
+  "Version": "1.0",
+  "Description": "Plexiglas ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.764359,
+        0.161262,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.095895,
+        0.254175,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.547288,
+        0.555823,
+        0.79726,
+        0.811821,
+        0.635449
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.344701,
+        0.171753,
+        0.502923,
+        0.481088,
+        0.563879
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.064022,
+        0.215168,
+        0.691797,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

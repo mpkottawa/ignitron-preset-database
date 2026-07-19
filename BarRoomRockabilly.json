@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E3597E8014980017000004",
+  "Name": "Bar Room Rockabilly",
+  "Version": "1.0",
+  "Description": "Nice short delay for that rockabilly fun",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.116667,
+        0.154167,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.719141,
+        0.701544
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.6,
+        0.4,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.541169,
+        0.359375,
+        0.410025,
+        0.410715,
+        0.591517
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.259163,
+        0.119762,
+        0.509906,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.242671,
+        0.628906,
+        0.33392,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

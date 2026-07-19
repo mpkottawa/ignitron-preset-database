@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B95AD0795AE5000E000002",
+  "Name": "AC/DC LIKE CRUNCH",
+  "Version": "1.0",
+  "Description": "Better with bridge pickup, 6-7/10 volume level.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.246683,
+        0.2,
+        0.071872,
+        0.8
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.830078
+      ]
+    },
+    {
+      "Name": "CrunchChannel",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.617844,
+        0.5,
+        0.5,
+        0.5,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.767857,
+        0.642857,
+        0.75,
+        0.813683,
+        0.322971
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.058657,
+        0.179928,
+        0.416923,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.282683,
+        0.427389,
+        0.275302,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

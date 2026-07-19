@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51EAF06728F5E70012000000",
+  "Name": "Bass-o-matic",
+  "Version": "1.0",
+  "Description": "Funktified",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.485071,
+        0.49722,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.489805,
+        0.478891,
+        0.48625,
+        0.48054,
+        0
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.31,
+        0.6,
+        0.6,
+        0.486117,
+        0.494553,
+        0.4
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.492212,
+        0.493394,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.51221,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.475986,
+        0.48,
+        0.488301,
+        0.471268
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.492962,
+        0.497753,
+        0.511034,
+        0.511224,
+        0.508233,
+        0.502331
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

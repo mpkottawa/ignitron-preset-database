@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CDB50ABAF45CC0014B81FFC",
+  "Name": "Pour some sugar on me",
+  "Version": "1.0",
+  "Description": "Def Leppard pour some sugar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.096096,
+        0.2353,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.383674,
+        0.256408,
+        0.509822,
+        0.835937,
+        0.677329,
+        0.620657
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0,
+        1,
+        0.320018,
+        0.570364,
+        0.553898,
+        0.900431
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.474722,
+        1,
+        0.428569,
+        0.696433,
+        0.492365,
+        0.453085,
+        0.497477
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.16146,
+        0.757176
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.54082,
+        0.619497,
+        0,
+        0.414062
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.513872,
+        0.549416
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

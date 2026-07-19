@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F7547B665F5BA00165005C4",
+  "Name": "I Destroy Silence",
+  "Version": "1.0",
+  "Description": "Shmutty balls",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.045333,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.58913,
+        0.583696,
+        0.661965,
+        0.723913,
+        0.613189
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.749493,
+        0.614667,
+        0.816509
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.566342,
+        0.63069,
+        0.648769,
+        0.401089,
+        0.804883,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.606249,
+        0.55,
+        0.758117,
+        0.602355,
+        0.690792,
+        0.4375,
+        0.617071
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.265494,
+        0.259536,
+        0.437636,
+        0.7
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.417254,
+        0.415493,
+        0.668053,
+        0.584506,
+        0,
+        0.417254,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

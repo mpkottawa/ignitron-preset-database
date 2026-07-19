@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56E62B27C1087C0E00A8180F",
+  "Name": "Crazy Train",
+  "Version": "1.0",
+  "Description": "Randy Rhoads Crazy Train",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.697786,
+        0.690099,
+        0.69721,
+        0.7,
+        0.73549,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.501855,
+        0.489497,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.484694,
+        0.767424,
+        0.610109,
+        0.800403,
+        0.614737
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.023878,
+        0.535323,
+        0.70286,
+        0.3
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.000194,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.178249,
+        0.149916,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

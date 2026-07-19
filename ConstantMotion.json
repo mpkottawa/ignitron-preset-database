@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "551FDBD95E09E40010000000",
+  "Name": "Constant Motion",
+  "Version": "1.0",
+  "Description": "John Petrucci ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.80605,
+        0.822428,
+        0.858458,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.097364,
+        0.071541,
+        0.084896,
+        0.064674,
+        0.10554,
+        0.052917,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.53125,
+        0.565104,
+        0.492188,
+        0.559055,
+        0.523438,
+        0.5,
+        0.580729
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.507812,
+        0.443637,
+        0.284909,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

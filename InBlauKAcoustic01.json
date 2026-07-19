@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "555E6D7C25B6570013000000",
+  "Name": "InBlauK Acoustic 01",
+  "Version": "1.0",
+  "Description": "Preset for acoustic guitar, lead acoustics, hard strumming and riffs. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.175,
+        0.52091,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.726004,
+        0.386246
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.496875,
+        0.452783,
+        0.440625,
+        0.48125,
+        0.631069,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.454555,
+        0,
+        0.171811,
+        0.4875,
+        0.5,
+        0.4875,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.590625
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.271175,
+        0.34481,
+        0.443007,
+        0.066509,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.63125,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

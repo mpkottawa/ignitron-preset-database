@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55F56E26D5A9820F0098DF05",
+  "Name": "Guana Light",
+  "Version": "1.0",
+  "Description": "Som limpo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.824583,
+        0.43651,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.865249,
+        0.926251,
+        0.29632
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.232581,
+        0.252638,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.162043,
+        0.203394,
+        0.470703,
+        0.897572
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.854167,
+        0.341863,
+        0.813963,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.396484,
+        0.234114,
+        0.414062,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.529149,
+        0.566963,
+        0.495535,
+        0.339286,
+        0.318911
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

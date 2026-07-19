@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "532CC92FA76CD80011000002",
+  "Name": "Toyo-CSTM CLNC",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.050738,
+        0.045792,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.854183,
+        0.496269,
+        0.751672,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.248384,
+        0.353012,
+        0.645785
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.407857,
+        0.364129,
+        0.132311,
+        0.817569,
+        0.650243,
+        0.822908
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.555084,
+        0.249662,
+        0.466797,
+        0.528211,
+        0.466797,
+        0.388106,
+        0.596008
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.301794,
+        0.350234,
+        0.417347,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

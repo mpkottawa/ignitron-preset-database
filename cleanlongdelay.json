@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52AC9F8A0A839C000B000004",
+  "Name": "clean long delay",
+  "Version": "1.0",
+  "Description": "clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.279598,
+        0.637324,
+        0.945423,
+        1
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.53249,
+        0.4,
+        0.875133,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.849246,
+        0.705844,
+        0.425649,
+        0.485633,
+        0.486607
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.446265,
+        0.252059,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.305656,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

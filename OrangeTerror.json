@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "537A25B5C9C7E50012000002",
+  "Name": "Orange Terror!",
+  "Version": "1.0",
+  "Description": "Modern metal sound!!!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.65
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.29964,
+        1,
+        0.528069
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.242805,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.545622,
+        0.679375,
+        0.831819,
+        0.772857,
+        0.900836,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.25669,
+        0.471306,
+        0.841197,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.684933,
+        0.81162,
+        0.509749,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

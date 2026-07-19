@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CA0959620CF60010000000",
+  "Name": "5150_rhythm2_SG",
+  "Version": "1.0",
+  "Description": "5150_rhythm_sample",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.440419,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.343979,
+        0.638335,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.409663,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.503223,
+        0.544643,
+        0.489118,
+        0.526015,
+        0.486607
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.441156,
+        0.63014,
+        0.699219,
+        0.796784,
+        0.595773,
+        0.810353
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.693069,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

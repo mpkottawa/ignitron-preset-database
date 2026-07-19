@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5627BD42C3C6A70E0060AFCF",
+  "Name": "ISOS - Clean DI",
+  "Version": "1.0",
+  "Description": "In Search of Sight Clean Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.750173,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.097972,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.162433,
+        1,
+        1,
+        0.525,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.707254,
+        0.406736,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.382507,
+        0.626953,
+        0.540234,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

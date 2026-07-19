@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "557944C05CEF01001100000A",
+  "Name": "Tremonti",
+  "Version": "1.0",
+  "Description": "Based on the guitar tone from 'Flying Monkeys' off Tremonti's 'Cauterize' album. I use SD Alnico II humbuckers; if you're using a hotter pickup you may need to adjust the gain and eq accordingly.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.596128,
+        0.7,
+        0.942708,
+        0.274242,
+        0.695833,
+        0.784755,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.501272,
+        0.575064,
+        0.798982,
+        0.36671,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.085686,
+        0.065077,
+        0.446478,
+        0.34,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.262208,
+        0.018229,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.07216,
+        0.626953,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

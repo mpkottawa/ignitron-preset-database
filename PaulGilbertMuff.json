@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "551ED7C0EE8A81001A000001",
+  "Name": "Paul Gilbert Muff",
+  "Version": "1.0",
+  "Description": "Paul Gilbert Muff by Gonzalo Carreiras",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.002557,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.795918,
+        0.785714,
+        0.647959,
+        0.69898
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.424294,
+        0.961952,
+        0.826674,
+        0.7,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.313387
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.277104,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58DA400C9EEEF90010B97B9E",
+  "Name": "AMJ Blackface Clean",
+  "Version": "1.0",
+  "Description": "Clean B'face ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1875,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.608203,
+        0.6,
+        0.348047
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.812754,
+        0.726875,
+        0.690625,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.330053,
+        0.200376,
+        0.665914,
+        0.570329,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.692785,
+        0.566963,
+        0.495535,
+        0.553572,
+        0.282547
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

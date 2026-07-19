@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "546F5B9C6E12FB0014000002",
+  "Name": "dist2",
+  "Version": "1.0",
+  "Description": "dist2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.140921,
+        0.338705,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.326531,
+        0.410713,
+        0.344048,
+        0.685714,
+        0.589286
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.736814,
+        0.647805,
+        0.541474,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.842156,
+        0.368635,
+        0.5642,
+        0.703415,
+        0.444493,
+        0.50408,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.006254,
+        0.6,
+        0.108737,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527EEB862AE9E5001B000002",
+  "Name": "rectal",
+  "Version": "1.0",
+  "Description": "Pure clean & sweet AC 30 Top Boost",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.217739,
+        0.5,
+        0.992188,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.881641,
+        0.705144,
+        0.809618,
+        0.135547,
+        0.691406,
+        0.591797,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721131,
+        0.84375,
+        0.826191,
+        0.721428,
+        0.455357
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.349609,
+        0.362414,
+        0.4
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.377394,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

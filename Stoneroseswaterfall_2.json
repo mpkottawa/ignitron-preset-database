@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58F23EB3B8AFBF02A2941179",
+  "Name": "Stone roses/waterfall",
+  "Version": "1.0",
+  "Description": "335/bridge pickup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.474235,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.104909,
+        1,
+        0.613765,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.321689,
+        0.234998,
+        0.244827,
+        0.395896
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.076612,
+        0.6,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.493885,
+        0.506716,
+        0.75
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.042367,
+        0.117821,
+        0.487696,
+        0.498577,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.14922,
+        0.274176,
+        0.440271,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54BA38E9EDEB470017000002",
+  "Name": "Ampeg B15",
+  "Version": "1.0",
+  "Description": "Ampeg",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.425547,
+        0.85
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.624128,
+        0.6625,
+        0.624409,
+        0.512214,
+        0,
+        0.279189
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.419993,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.705668,
+        0.515527,
+        0.10326,
+        0.621997,
+        0.318128
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

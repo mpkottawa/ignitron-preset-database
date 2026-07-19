@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54CAAF23C27A230015000003",
+  "Name": "Andrea4",
+  "Version": "1.0",
+  "Description": "Ritm4",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.914982,
+        0.523209,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.754758,
+        0.607045,
+        0.633661,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.431316,
+        0.709343,
+        0.771626,
+        0.685937,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.632491,
+        0.735245,
+        0.701107,
+        0.382837,
+        0.704007,
+        0.743749,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.871204,
+        0.32683,
+        0.367134,
+        0.631929,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

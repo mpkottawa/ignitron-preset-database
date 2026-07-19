@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BD10D0077E26001C000002",
+  "Name": "5153 Death Metal",
+  "Version": "1.0",
+  "Description": "Frank's Death Metal (As seen on my youtube)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.012278,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.32381,
+        0,
+        0.590476,
+        0.661905,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.328626,
+        0.154167,
+        0.336921,
+        0.399414,
+        1,
+        0.508552,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.409524,
+        0.5,
+        0.2,
+        0.614286,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.676038,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.735417,
+        0,
+        0.55058,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.998669,
+        0,
+        0.26087,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

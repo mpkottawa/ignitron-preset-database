@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "545625A5AFE3DF0015000010",
+  "Name": "Around The World",
+  "Version": "1.0",
+  "Description": "Limp Bizkit",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.853055,
+        0.41777,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.823594,
+        0.501367,
+        1,
+        1,
+        0.866211,
+        0.809822,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.618182,
+        0.759091,
+        0.602272,
+        0.75,
+        0.336364
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.471325,
+        0.191675,
+        0.665914,
+        0.399391,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.37662,
+        0.718865,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

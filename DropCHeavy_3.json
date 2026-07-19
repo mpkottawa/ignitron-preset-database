@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54289A00CDBBBE0010000000",
+  "Name": "Drop C Heavy",
+  "Version": "1.0",
+  "Description": "Metal Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.450084,
+        0.20652,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.389712,
+        0.617188,
+        0.947971,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.859848,
+        0.6,
+        0.25,
+        0.6,
+        0.7,
+        0.917516,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.248409,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.338575,
+        0.43242,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.117631,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.855857,
+        0.014071,
+        0.189236,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

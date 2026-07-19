@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E4EE3CA99706000F000004",
+  "Name": "Scale the Summit",
+  "Version": "1.0",
+  "Description": "Clean Scale Summit",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.334307,
+        0.326653,
+        0.676234,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.34548,
+        0.786253,
+        0.42901,
+        0.481431,
+        0.860938,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.638393,
+        0.428571,
+        0.388393,
+        0.607143,
+        0.589286
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.143094,
+        1,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.269859,
+        0.052829,
+        0.493492,
+        0.584884,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "535EDF2FDBE2F0000A000000",
+  "Name": "Guitar rhythm",
+  "Version": "1.0",
+  "Description": "Steel prj",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.855358,
+        0.376803,
+        0
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.579577,
+        0.6,
+        0.761064,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.565493,
+        0.6,
+        0.690857,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

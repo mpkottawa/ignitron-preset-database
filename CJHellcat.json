@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FB28C53EC0A50011945083",
+  "Name": "CJ Hellcat",
+  "Version": "1.0",
+  "Description": "Trad rock/blues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.395099
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.900884
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.604226,
+        0.48,
+        0.4,
+        0.94248
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.31775,
+        0.557303,
+        0.284167
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.835317,
+        0.762153,
+        0.728401,
+        0.960444,
+        0.598437,
+        0.514295
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.227893,
+        0.583583
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.502344,
+        0.533594,
+        0.195142,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

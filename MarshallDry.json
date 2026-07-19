@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "684242FC8B4F4E7ACB00F6F1",
+  "Name": "Marshall Dry",
+  "Version": "1.0",
+  "Description": "Marshall Tone Dry",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.261433,
+        0.351086,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.658678,
+        0.57955,
+        0.292838
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.851562,
+        0.4
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.6,
+        0.724374,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.339698,
+        0.664165,
+        0.748343,
+        0.72326,
+        0.575892
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.586619,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.165286,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

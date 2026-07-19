@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C1D15479A9CC0016000002",
+  "Name": "Bias TH50",
+  "Version": "1.0",
+  "Description": "Amp by Onedge. trying to get this sound into my iPhone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.244059,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.833008,
+        0.902403
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.604899,
+        0.299148,
+        0.315018,
+        0
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.64486,
+        0.850235,
+        0.467774,
+        0.781714,
+        0.816194,
+        0.827695
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.501948,
+        0.504464,
+        0.582589,
+        0.558036,
+        0.651786
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57A379EDACB88F0E001D60CB",
+  "Name": "5150 Shredz",
+  "Version": "1.0",
+  "Description": "RHM Jam patch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.598765,
+        0.600396
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.275446,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.627067,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.359374,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.491422,
+        1,
+        0.221913,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.273849,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.256813,
+        0.626953,
+        0.702734,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

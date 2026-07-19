@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "569A97FD7CF9C90E00F83D98",
+  "Name": "Atmo",
+  "Version": "1.0",
+  "Description": "Ppp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.536474,
+        0.526209,
+        0.528078,
+        0.455752,
+        0.707098,
+        0.5
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.340337,
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.343459,
+        0.374066,
+        0.866329
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.675127,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.890738,
+        0.6,
+        0.656009,
+        0.696245,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.433854,
+        0.78203,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

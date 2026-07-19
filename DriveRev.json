@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CE0E15C5754CD0014C372C3",
+  "Name": "Drive Rev",
+  "Version": "1.0",
+  "Description": "Green box stack with gainy AC 30",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.822547,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.504629,
+        0.428571,
+        0.576191,
+        0.7002,
+        0.583624
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.648825,
+        0.740212,
+        0.566667,
+        0,
+        0.481878,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.231529,
+        0.367316,
+        0.19841,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

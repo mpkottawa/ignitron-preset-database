@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D46FC6895128000C000000",
+  "Name": "IR CLEAN",
+  "Version": "1.0",
+  "Description": "clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.872972,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.89662,
+        0.787955,
+        0.241473,
+        0.50652,
+        0.731459
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.526786,
+        0.473512,
+        0.465477,
+        0.654464,
+        0.9375
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.766109,
+        0.54774,
+        0.116079,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.0625,
+        0.816139,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.33125,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

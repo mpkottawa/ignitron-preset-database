@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56BB32D62210AC0E008E58E0",
+  "Name": "soloSaumitra",
+  "Version": "1.0",
+  "Description": "Solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.707462,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.712435
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.625989,
+        0.688129,
+        0.675001,
+        0.622848,
+        0.641765,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.375398,
+        0.208333,
+        0.677563,
+        0.273237,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

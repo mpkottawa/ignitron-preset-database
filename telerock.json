@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527E51AD2AE9E50017000000",
+  "Name": "tele rock",
+  "Version": "1.0",
+  "Description": "A telecaster crunch plexi preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.342857,
+        0.733333,
+        0.480952,
+        0.3,
+        0.82381
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.330837,
+        0.6,
+        1,
+        0.352372,
+        0.525225,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.114193,
+        0.380885,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

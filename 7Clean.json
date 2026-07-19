@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5229C03706B577000D000000",
+  "Name": "7% Clean",
+  "Version": "1.0",
+  "Description": "General Clean Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.353521,
+        0.660403,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.271976,
+        0.016248,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.390155,
+        0.56948,
+        0.60065,
+        0,
+        0.577516
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.054337,
+        0.097579,
+        0.118774,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.325072,
+        0.2,
+        0.667764,
+        0.818662
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.093674,
+        0.479161,
+        0.071768,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

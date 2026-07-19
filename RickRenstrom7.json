@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539494B76298020019000002",
+  "Name": "Rick Renstrom7",
+  "Version": "1.0",
+  "Description": "orange lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.342857,
+        0.204762,
+        0.761905,
+        0.771429,
+        0.6
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.38191,
+        0.657477,
+        0.556519,
+        0.666101,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.684553,
+        0.78125,
+        0.472917,
+        0.508333,
+        0.867297,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.231274,
+        0.264667,
+        0.652083,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

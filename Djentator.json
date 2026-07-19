@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52ACEEC70A839C0009000001",
+  "Name": "Djentator",
+  "Version": "1.0",
+  "Description": "Tight but with plenty of oomph!!!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.425066,
+        0.517578,
+        0.35
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.351484,
+        0.330905
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.516616,
+        0.808035,
+        0.781251,
+        0.428572,
+        0.736607
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.751596,
+        0.609592,
+        0.171031
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.716267,
+        0.937465,
+        0.4679,
+        0.600297,
+        0.569782,
+        0.555078
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.808036,
+        0.669643,
+        0.705358,
+        0.455357,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.595508,
+        0.088823,
+        0.85759,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

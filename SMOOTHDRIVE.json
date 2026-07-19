@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CED8538DD086000D000000",
+  "Name": "SMOOTH DRIVE",
+  "Version": "1.0",
+  "Description": "SMOOTH DRIVE",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.703842,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.729588,
+        0.470128,
+        0.270995
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.643191,
+        0.588189,
+        0.447538,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.804562,
+        0.935268,
+        0.779018,
+        0.53125,
+        0.508929
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.247344,
+        0.104345,
+        0.363511,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.208572,
+        0.269997,
+        0.068969,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

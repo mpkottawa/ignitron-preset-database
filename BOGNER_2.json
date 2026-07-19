@@ -1,0 +1,76 @@
+{
+  "PresetNumber": 127,
+  "UUID": "596630275BC35201F51F9255",
+  "Name": "BOGNER",
+  "Version": "1.0",
+  "Description": "BOGNER Heavy F#",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.678046,
+        0.794844
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.755816,
+        0.338201,
+        0.664337,
+        0.332789,
+        0.862811,
+        0
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.27657,
+        0.765783,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.625064
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.838759,
+        0.854074,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.909971,
+        1,
+        0.023502
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

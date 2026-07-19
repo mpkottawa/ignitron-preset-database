@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C6DCF71AEE8E000B000004",
+  "Name": "Drive rythm",
+  "Version": "1.0",
+  "Description": "by Armman De Hero",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.147044,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.495282,
+        0.156338,
+        0.157273,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.525704,
+        0.628169,
+        0.334155,
+        0.744361,
+        0.7,
+        0.526366,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.285211,
+        0.528697,
+        0.145695,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.492785,
+        0.571508,
+        0.668262,
+        0.530845,
+        0.450729
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "584DDD02825DCE016C96AE78",
+  "Name": "JM (PhD Z Route 66 Amp)",
+  "Version": "1.0",
+  "Description": "Another attempt at a John Mayer sound with an awesome Dr Z Amp. Same as the other preset I made but this amp I feel has better touch response and clean lyrical tone while giving a little edge just with high gain w/o drive pedals..Adjust levels accordingly to your setup.  Hope you like it.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.629764,
+        0.261589,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.750391,
+        0.655834,
+        0.25,
+        0.642969,
+        0.228634
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.604592,
+        0.71212,
+        0.522729,
+        0.655995,
+        0.601541
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.376087,
+        0.118359,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.740852,
+        1,
+        0.020792,
+        1,
+        0.748213,
+        0.543023,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.335851,
+        0.216961,
+        0.669887,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

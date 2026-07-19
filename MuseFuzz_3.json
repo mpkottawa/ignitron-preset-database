@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A5301CE5EE2F200132C7521",
+  "Name": "Muse Fuzz",
+  "Version": "1.0",
+  "Description": "The Bill Show ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.163796,
+        0
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.714789,
+        0.866064
+      ]
+    },
+    {
+      "Name": "Hiwatt103",
+      "IsOn": true,
+      "Parameters": [
+        0.238139,
+        0.6,
+        0.413028,
+        0.4,
+        0.7,
+        0.64,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.308282,
+        0.007042,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.377394,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

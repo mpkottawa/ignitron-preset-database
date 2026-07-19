@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B88DAF0875550011000000",
+  "Name": "AC DELAY",
+  "Version": "1.0",
+  "Description": "AC30 with a quick delay and clean tone....nice hollow sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.576933,
+        0.304721,
+        0.889157,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.241375,
+        0.78122,
+        0.299282,
+        0.323718,
+        0.944493,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.519701,
+        0.462662,
+        0.518832,
+        0.458361,
+        0.750243
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.466188,
+        0.404688,
+        0.393867,
+        0.512431,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.340762,
+        0.480469,
+        0.347317,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

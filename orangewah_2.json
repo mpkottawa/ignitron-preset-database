@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53BE765B4D3705001B000000",
+  "Name": "orange wah",
+  "Version": "1.0",
+  "Description": "Light crunch orange DL",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.494321,
+        0.264051
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.324369
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.820312,
+        0.730582,
+        0.584507,
+        0.744864,
+        0.345367,
+        0.943524,
+        0.74432
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.530986,
+        0.431335,
+        0.832393,
+        0.271127,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.289567,
+        0,
+        0.5,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

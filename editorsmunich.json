@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540376F387F3B30011000000",
+  "Name": "editors munich",
+  "Version": "1.0",
+  "Description": "as close to the sound of the editor's song munich as i could get. i only use the tremolo for the solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.492802,
+        0.491334,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.377551,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.40342,
+        0.754687,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.728588
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0.109375,
+        0.551172,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.816233,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.26514,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

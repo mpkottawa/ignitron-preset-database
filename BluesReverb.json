@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55BFE1AB1D76D5BF00038DB8",
+  "Name": "Blues Reverb",
+  "Version": "1.0",
+  "Description": "A Twin Reverb like sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.265356,
+        0.730883,
+        0.770833
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.756853,
+        0.923664,
+        0.5
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.777344,
+        0.877604,
+        0.331611,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.46463,
+        0.375274,
+        0.93099,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

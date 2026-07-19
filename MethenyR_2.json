@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5401DB5F2D11890009000000",
+  "Name": "Metheny R",
+  "Version": "1.0",
+  "Description": "Pat Metheny Jazz Tone. Best with a hollowbody on neck PU & tone rolled off about 50%",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.608203,
+        0.6,
+        0.348047
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.604899,
+        0.299148,
+        0.315018,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.884189,
+        0.361649,
+        0.878242,
+        0.762891,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.511688,
+        0.648269,
+        0.5,
+        0.413636,
+        0.545455
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.087033,
+        0.566549,
+        0.289469,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

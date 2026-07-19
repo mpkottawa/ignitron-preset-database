@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B31DB75A77D80011000000",
+  "Name": "GuruS breakup",
+  "Version": "1.0",
+  "Description": "This channel offers a nice breakup. Ideal for blues!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": false,
+      "Parameters": [
+        0.711876
+      ]
+    },
+    {
+      "Name": "SexyChannel",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.829201,
+        0.683149,
+        0.6,
+        0.446121,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.827289,
+        0.237896,
+        0.149396,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.14557,
+        0.996094,
+        0.856873,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

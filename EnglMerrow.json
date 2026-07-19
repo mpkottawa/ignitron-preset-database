@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E13FDE444551000C000002",
+  "Name": "Engl Merrow",
+  "Version": "1.0",
+  "Description": "Labrek preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.24125,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.597916,
+        0.510416,
+        0.6,
+        0.427083,
+        0.503157,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.555811,
+        0.498458,
+        0.575015,
+        1,
+        0.878222,
+        0.656682,
+        0.683334
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.144963,
+        0.28641,
+        0.68178,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.145924,
+        0.5,
+        0.254065,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

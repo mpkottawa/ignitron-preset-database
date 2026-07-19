@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5339C9239295F1000F000000",
+  "Name": "orange wah",
+  "Version": "1.0",
+  "Description": "djent rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.042969,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.471163,
+        0.878906,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.820312,
+        0.827413,
+        1,
+        0.618104,
+        0.193034,
+        0.943524,
+        0.64925
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.7,
+        0.439063,
+        0.6,
+        0.638672,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        0.560156,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.289567,
+        0,
+        0.5,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

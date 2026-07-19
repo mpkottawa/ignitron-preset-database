@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E72A763E9FB2000D000000",
+  "Name": "Elec > Bass: Grit",
+  "Version": "1.0",
+  "Description": "Gritty",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.584821,
+        0.5,
+        0.3125,
+        0.125,
+        0.625
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": true,
+      "Parameters": [
+        0.197266,
+        0.585938,
+        1
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.895743,
+        0.7239,
+        0.571332
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.402326,
+        0.333565,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.281154,
+        0.6,
+        0.4,
+        0.6,
+        0.398648
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.333168,
+        0.130894,
+        0.369141,
+        0.123574,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

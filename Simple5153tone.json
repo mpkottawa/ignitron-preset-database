@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D8695092BC4E0019000000",
+  "Name": "Simple 5153 tone",
+  "Version": "1.0",
+  "Description": "NG-5153-EQ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.814583,
+        0.890541,
+        0.35
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.408333,
+        0.7,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.695238,
+        0.690476,
+        0.633333,
+        0.814286,
+        0.628571
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.593729,
+        0.360875,
+        0.22417,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.120178,
+        0.130963,
+        0.191667,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.372323,
+        0.501592,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E5E8588A2696000F000002",
+  "Name": "bass ibanez rb885",
+  "Version": "1.0",
+  "Description": "Inhalath bass preset for Flookat",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.428029,
+        0.501507,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0,
+        0.6,
+        0.6,
+        0.672778,
+        0.4
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.7,
+        0.294974,
+        0.6,
+        0.4,
+        0.28125,
+        0.80625
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.5,
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.181189,
+        0.484159,
+        0.103185,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

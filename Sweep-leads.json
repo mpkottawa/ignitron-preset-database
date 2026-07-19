@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AB037553EA4B70013B1F513",
+  "Name": "Sweep-leads",
+  "Version": "1.0",
+  "Description": "For those looking for the perfect shreddy lead tone. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.91137,
+        0.4
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.323022,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.532541,
+        0.797979,
+        0.802289
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.799565,
+        0.375088,
+        0.499655,
+        0.355571,
+        1,
+        0.603652
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.161875,
+        0.407454,
+        0.402417,
+        0.275089,
+        0.232237,
+        0.333026,
+        0.601097
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.55369,
+        0.15649,
+        0.202966,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5221A353F91C740013000004",
+  "Name": "GK Funk",
+  "Version": "1.0",
+  "Description": "subdued funk.  example here -> http://soundcloud.com/bluesman845/gk-funk-jamup-preset/s-EXb27",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.71723,
+        0.500164
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.160736,
+        0.002203,
+        0.5
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.41,
+        0.6,
+        0.6,
+        0.035308,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.582958,
+        0.565611,
+        0.6,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        1,
+        0.063636,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.429349,
+        0.481176,
+        0.543677,
+        0.13061,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

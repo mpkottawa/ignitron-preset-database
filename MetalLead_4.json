@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5305867ADBE7770012000004",
+  "Name": "Metal Lead",
+  "Version": "1.0",
+  "Description": "hard",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.447087,
+        0.221415,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.707678,
+        0.241123
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.027315,
+        0.338147,
+        0.429568
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.704063,
+        0.773534,
+        0.504551,
+        0.701442,
+        0.529814,
+        0.771532,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.566964,
+        0.495536,
+        0.772321,
+        0.700893,
+        0.401786
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.096745,
+        0.235248,
+        0.210385,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.33867,
+        0.47461,
+        0.445436,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

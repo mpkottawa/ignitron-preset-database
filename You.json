@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A4129922A135D00D097D859",
+  "Name": "You",
+  "Version": "1.0",
+  "Description": "Scooter You",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.00506,
+        0.110917,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.271521,
+        0.113406,
+        0.56155,
+        0.782667
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.784729,
+        0.615474,
+        0.453125
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.587198,
+        0.8,
+        0.64048,
+        0.543572,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.550454,
+        0.545238,
+        0.633929,
+        0.584822,
+        0.602975
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.212386,
+        0.15837,
+        0.571613,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.220165,
+        0.391088,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

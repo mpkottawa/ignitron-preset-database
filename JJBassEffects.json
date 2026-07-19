@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D3A7FCB480F20013000004",
+  "Name": "JJ Bass Effects",
+  "Version": "1.0",
+  "Description": "My Own Setup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.446077,
+        0.561747,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.003086,
+        0.715592,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.588597,
+        0.223798,
+        0.763827,
+        0.654895
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.9,
+        0.7,
+        0.586364,
+        0.663636,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.368576,
+        0.600034,
+        0.648609,
+        0.7
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.339019,
+        1,
+        1,
+        0.87116,
+        0
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": false,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.6,
+        0.4,
+        0.4,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

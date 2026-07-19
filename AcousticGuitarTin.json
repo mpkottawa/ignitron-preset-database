@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BA4BA6004430A0012525CBA",
+  "Name": "Acoustic Guitar Tin",
+  "Version": "1.0",
+  "Description": "NosckireNahilam",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.186458,
+        0.491024,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.827475,
+        0.483087
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.495939,
+        0.501521,
+        0.833333,
+        0
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.063404,
+        0.112475,
+        0.439882,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.75574,
+        0.753189,
+        0.651786,
+        0.672194,
+        0.53785
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.222449,
+        0.307334,
+        0.528777,
+        0.373605
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.860513,
+        0.83096,
+        0.50072,
+        0.463657,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

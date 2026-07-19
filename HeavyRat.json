@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CEDD878DD0860016000004",
+  "Name": "Heavy Rat",
+  "Version": "1.0",
+  "Description": "Heavy sound with Rat overdrive.Suitable for metal solos",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.872313,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.985955,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": false,
+      "Parameters": [
+        0.7,
+        0.457859,
+        0.4,
+        0.6,
+        0.436914,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.493304,
+        0.5,
+        0.513393,
+        0.339285,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.330574,
+        0.508203,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.273362,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

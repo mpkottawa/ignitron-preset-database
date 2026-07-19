@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "589C9E2A7BDEE200103DF915",
+  "Name": "Medium gain",
+  "Version": "1.0",
+  "Description": "Ruff",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.351438,
+        0.749001,
+        0.510178,
+        0.554707,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.476529,
+        1,
+        0.604691,
+        0.859375
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.571564,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.549725,
+        1,
+        0,
+        0.434997,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.574224,
+        0.200734,
+        1,
+        0.463955,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.312231,
+        0.645833,
+        0.197597,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

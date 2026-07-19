@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AC75CCFDAFC7B00133AFDFF",
+  "Name": "Rectifier Solo",
+  "Version": "1.0",
+  "Description": "Gg",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.617381,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.617053,
+        0.454708
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.791667,
+        0.387316,
+        0.298421,
+        0.731726,
+        0.718331,
+        0.765201,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.758055,
+        0.51763,
+        0.496479,
+        0.456671,
+        0.534314
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.340144,
+        0.570124,
+        0.150227,
+        0.690678,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.495752,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

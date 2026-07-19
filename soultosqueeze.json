@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52438CC78C7432000F000004",
+  "Name": "soul to squeeze",
+  "Version": "1.0",
+  "Description": "some twangy chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.042077,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.494718,
+        0.639029
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.769155,
+        0.144877,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.748427,
+        0.703824,
+        0.816126,
+        0.650044,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.507678,
+        0.48796,
+        0.465259,
+        0.639366,
+        0.407277
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.091134,
+        0.235614,
+        0.665914,
+        0.360018,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.213237,
+        0.628906,
+        1,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

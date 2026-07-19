@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "535F2600DBE2F00017000000",
+  "Name": "Wahsup Flip?",
+  "Version": "1.0",
+  "Description": "B15 Auto Wah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.352965,
+        0.518444,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.518182,
+        0.627273,
+        0.690909,
+        0.418182,
+        0.654545
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.324677,
+        0.81359,
+        0.502526,
+        0.812763,
+        0
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.667488,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.37597,
+        0.787807,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.595698,
+        0.732143,
+        0.758928,
+        0.65625,
+        0.535714
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.5315,
+        0.595052,
+        0.701858,
+        0.465884,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

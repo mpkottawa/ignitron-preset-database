@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5652DCEEF7899B0E007A7C3D",
+  "Name": "Mesa rock",
+  "Version": "1.0",
+  "Description": "Mesa",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.716856,
+        0.0875,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.4625,
+        0.648844,
+        0.407769,
+        0.4,
+        0.740098,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.624352,
+        0.603627,
+        0.5,
+        0.437824,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.830744,
+        0.709617
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.468912,
+        0.365285,
+        0.365285,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

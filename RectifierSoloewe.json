@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "588410350C96870010899302",
+  "Name": "Rectifier Solo ewe",
+  "Version": "1.0",
+  "Description": "Wewness",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.692764,
+        0.4625,
+        0.196579
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.791143,
+        0.156831,
+        0.6441,
+        0.63844,
+        0.496159,
+        0.5025,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.299993,
+        0.259185,
+        0.471988,
+        0.28511,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.35419,
+        0.489077,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

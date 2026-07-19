@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CC64F9E80ACE000B000003",
+  "Name": "Funk Talker A",
+  "Version": "1.0",
+  "Description": "dirty envelope filter, bright",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": true,
+      "Parameters": [
+        0.743164,
+        0.655244,
+        1
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.33,
+        0.4,
+        0.6,
+        0.876366,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.498908,
+        0.279365,
+        1
+      ]
+    },
+    {
+      "Name": "SuperBassman",
+      "IsOn": true,
+      "Parameters": [
+        0.922852,
+        0.147486,
+        0.782617,
+        0.519141,
+        0.551653,
+        0.378367,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.324778,
+        0.094875,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

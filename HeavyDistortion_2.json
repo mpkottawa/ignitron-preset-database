@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B86927167BE50013000006",
+  "Name": "Heavy Distortion",
+  "Version": "1.0",
+  "Description": "connect your analogue pedal with this preset and you'll get a very heavy distortion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.465619,
+        0.903775
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.866666,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": false,
+      "Parameters": [
+        0.483333,
+        0.740552,
+        0.882429,
+        0.077083,
+        0.441666,
+        0.485417,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.396539,
+        0.794835,
+        0.296165,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.838095,
+        0.647619,
+        0.625974,
+        0.681521,
+        0.653274
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.19208,
+        0.222914,
+        0.496287,
+        0.207578,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

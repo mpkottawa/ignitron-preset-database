@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56D325580E6F470E001C4312",
+  "Name": "Great Bass",
+  "Version": "1.0",
+  "Description": "Great Bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.144282,
+        0.564031
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.4,
+        0.6,
+        0.113985
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.377394,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

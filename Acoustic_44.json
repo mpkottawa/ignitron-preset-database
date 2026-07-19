@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59BF498F89C3900011D11BE7",
+  "Name": "Acoustic",
+  "Version": "1.0",
+  "Description": "Oleg Selivanov clean acoustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.250652,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.334307,
+        0.326653,
+        0.676234
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.398184,
+        0.496907,
+        0.497938,
+        0.502062,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.296875,
+        0.5,
+        0.569576,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.364114,
+        0.474438,
+        0.311089,
+        0.7
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.729689,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

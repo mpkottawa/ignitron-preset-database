@@ -1,0 +1,84 @@
+{
+  "BPM": 120.0,
+  "Checksum": "CA",
+  "Description": "",
+  "Icon": "icon.png",
+  "Name": "I stay away AIC",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "bias.noisegate",
+      "Parameters": [
+        0.0999,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Compressor",
+      "Parameters": [
+        1.0,
+        0.3572
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "ProCoRat",
+      "Parameters": [
+        0.2148,
+        0.5952,
+        1.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "YJM100",
+      "Parameters": [
+        0.4336,
+        0.5,
+        0.763,
+        0.6231,
+        0.61
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "ChorusAnalog",
+      "Parameters": [
+        0.7613,
+        0.2797,
+        0.7458,
+        0.5678
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "DelayMono",
+      "Parameters": [
+        0.1917,
+        0.237,
+        0.5186,
+        0.6,
+        1.0
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "bias.reverb",
+      "Parameters": [
+        0.1309,
+        0.2393,
+        0.5,
+        0.4964,
+        0.3393,
+        0.6394,
+        0.7,
+        0.0
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "30b57aee-abfa-4437-9239-30dbed1fc4f5",
+  "Version": "0.7"
+}

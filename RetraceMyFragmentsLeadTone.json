@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52970F7EF0C1600011000000",
+  "Name": "Retrace My Fragments Lead Tone",
+  "Version": "1.0",
+  "Description": "Mesa Lead Tone full of mids, unleash your Guitar Hero.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.713281
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.662956,
+        0.658647
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.345072,
+        0.450605,
+        0.677981
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.674609,
+        0.736135,
+        0.836189,
+        0.83696,
+        0.594531,
+        0.732813,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.589286,
+        0.544643,
+        0.607143,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.326769,
+        0.251909,
+        0.347891,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.322266,
+        0.460782,
+        0.445412,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

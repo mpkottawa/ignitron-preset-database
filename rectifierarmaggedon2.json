@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "520D6FDD4ECA420015000000",
+  "Name": "rectifier armaggedon 2",
+  "Version": "1.0",
+  "Description": "extreme tight metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.822928,
+        1,
+        0.575697
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.728087,
+        0.796431,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.35
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.342822,
+        1,
+        1,
+        0.320012,
+        0.491058,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.821313,
+        0.726478,
+        0.745917,
+        0.269767,
+        0.322612,
+        0.362177,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D7AB5C37A052001B000000",
+  "Name": "DB - Med Gain",
+  "Version": "1.0",
+  "Description": "Marshall",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.616211,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.238839,
+        0.502231,
+        0.504465,
+        0.25,
+        0.529017
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.499878,
+        0.497844,
+        0.488532,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.797083,
+        0.597998,
+        0.728005,
+        0.925784,
+        0.721094,
+        0.71911,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.167606,
+        0.100586,
+        0.760014,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.139308,
+        0.541992,
+        0.16431,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

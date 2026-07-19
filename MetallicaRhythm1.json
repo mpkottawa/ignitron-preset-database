@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56453FFEC3B3E50E00EAB0C4",
+  "Name": "Metallica Rhythm 1",
+  "Version": "1.0",
+  "Description": "James Hetfield rhythm tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.647286,
+        0.717891,
+        0.338446,
+        0.618042,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.250152,
+        0.460912,
+        0.276121,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.649964,
+        0.287545,
+        0.192773,
+        0,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

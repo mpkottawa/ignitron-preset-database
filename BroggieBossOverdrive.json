@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55B93D6CC814E00F00ECD093",
+  "Name": "Broggie Boss Overdrive",
+  "Version": "1.0",
+  "Description": "Recreated the simple sound my guitar buddy had when we used to record back in the 80s. Boss overdrive. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.419222,
+        0.905921
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.8,
+        0.6,
+        0.6,
+        0.529397
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.436493,
+        0.720968,
+        0.444999,
+        0.393475,
+        0.717853
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.254905,
+        0.148367
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.179496,
+        0.35788,
+        0.232053,
+        0.730409,
+        1
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.43338,
+        0.628906,
+        0.148202,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

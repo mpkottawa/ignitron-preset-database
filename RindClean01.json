@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5593E117FA61240F003DEFFA",
+  "Name": "RindClean01",
+  "Version": "1.0",
+  "Description": "RindClean01",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.867487,
+        0.972258
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.305274,
+        0.069607,
+        0.245456,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.852715,
+        0.828236,
+        0.396947,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.533198,
+        0.367657,
+        0.785378,
+        0.738748,
+        0.272166
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.29375,
+        0.2,
+        0.351665,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

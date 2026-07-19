@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F494ADEF53560010000000",
+  "Name": "Rb 101 Sunday morning",
+  "Version": "1.0",
+  "Description": "good drive. OD - Bogner (1) - RVB  - DLY",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.493304,
+        0.776785,
+        0.470982,
+        0.352678,
+        0.441964
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.358874,
+        0.411075,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.387134,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.585331,
+        0.439328,
+        0.481471,
+        0.835003,
+        1,
+        0.795703,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.678982,
+        0.278276,
+        0.334218,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.659716,
+        0.519115,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

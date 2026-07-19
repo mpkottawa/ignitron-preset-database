@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E820A3E2081AB001681E308",
+  "Name": "U2 - All I Want Is You",
+  "Version": "1.0",
+  "Description": "add tube drive for solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.86598,
+        0.659797,
+        0.24452
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.669009,
+        0.409448,
+        0.588747,
+        0.004933,
+        0.780336,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.439712,
+        0.207392,
+        0.363503,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.437325,
+        0.880683,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.391131,
+        0.492782,
+        0.532668,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.204082,
+        0.413265,
+        0.693878,
+        0.734694,
+        0.854131
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

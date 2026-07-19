@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59E4A1419396970083232A75",
+  "Name": "Hollow",
+  "Version": "1.0",
+  "Description": "Worship melancolic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.351478,
+        0.294389,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.924479,
+        0.818834,
+        0.931814
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.568857,
+        0.660832,
+        0.381241,
+        0.192314,
+        0.573692,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.544743,
+        0.832101,
+        0.666323,
+        0.355553,
+        0.722569
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.660378,
+        0.473497,
+        0.686048,
+        0.901862
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.678764,
+        0.919712,
+        0.656172,
+        0.246355,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.719062,
+        0.487374,
+        0.539483,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

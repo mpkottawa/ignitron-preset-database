@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55E1995F72F75F8B00EEC337",
+  "Name": "Blessed be your Name",
+  "Version": "1.0",
+  "Description": "Blessed be your Name",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.872313,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.634961,
+        0.510677,
+        0.398789,
+        0.328821,
+        0.589919,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.437819,
+        0.398219,
+        0.5,
+        0.34375,
+        0.535623
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.280611,
+        0.6,
+        0.825633,
+        0.613668,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.72895,
+        0.509375,
+        0.470228,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

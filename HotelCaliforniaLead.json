@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "551D62B48286380016000006",
+  "Name": "Hotel California Lead",
+  "Version": "1.0",
+  "Description": "Hotel California Wah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.758294,
+        0.6,
+        0.622381,
+        0.691506,
+        0.426632,
+        0.777291,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.527922,
+        0.621997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.310037,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.309039,
+        0.5,
+        0.006209,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

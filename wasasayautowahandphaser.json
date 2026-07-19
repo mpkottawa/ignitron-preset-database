@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F6FF8FC292450012000002",
+  "Name": "wasa say autowah and phaser",
+  "Version": "1.0",
+  "Description": "funky autowah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.946148,
+        0.72426
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.946093,
+        0.4,
+        0.459881,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.629547,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.440347,
+        0.418834,
+        0.553085,
+        0.444449,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.246206,
+        0.255092,
+        0.474591,
+        0.505497,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.455915,
+        0.506869,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.505455,
+        0.524554,
+        0.591518,
+        0.540179,
+        0.622768
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

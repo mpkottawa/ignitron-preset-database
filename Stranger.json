@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5436DC21F64C34001000000B",
+  "Name": "Stranger",
+  "Version": "1.0",
+  "Description": "Gorky Park",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        0.355422,
+        0.6,
+        0.55593,
+        0.55169,
+        0.488964,
+        0.927734
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.64059,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.770233,
+        0.447916,
+        0.572619,
+        0.446726,
+        0.399918
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.466814,
+        0.38341,
+        0.383953,
+        0.481231
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.099609,
+        0.253501,
+        0.665914,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.228332,
+        0.326452,
+        0.209245,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

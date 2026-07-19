@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527AB5723B80AF0014000000",
+  "Name": "MA - Heavy Metal",
+  "Version": "1.0",
+  "Description": "modern metal preset for Heavy chunky riffage",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.213752,
+        0.133789,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.803609,
+        0.000366,
+        0.197052,
+        0.817763,
+        0.311681
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.537421,
+        0.732785,
+        0.225226,
+        0.736796,
+        0.492889,
+        0.691406,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.668996,
+        0.414434,
+        0,
+        0.644941,
+        0.503869
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.665249,
+        0.418009,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.043672,
+        0.061278,
+        0.053198,
+        0.7
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.860653,
+        0.388968,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

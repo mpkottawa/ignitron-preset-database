@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C3273455DD4C0017000006",
+  "Name": "sludge",
+  "Version": "1.0",
+  "Description": "ola war amp w/low gain maxed out",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.6,
+        0.601564,
+        0.7,
+        0.834165,
+        1,
+        0.028416
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.611328,
+        0.706366,
+        0.613281,
+        0.304131,
+        0.724632,
+        0.658203,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.273301,
+        0.019336,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        1,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.61034,
+        0.660394,
+        0.268632,
+        0,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "588F796D9EA1D20010C372CB",
+  "Name": "P2",
+  "Version": "1.0",
+  "Description": "Song",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1875,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.319571,
+        0.12935
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.227057,
+        0.132734,
+        0.803125,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.69375,
+        0.293877,
+        0.665625,
+        0.7
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.128125,
+        0.151931,
+        0.418121
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.692785,
+        0.566963,
+        0.495535,
+        0.553572,
+        0.282547
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

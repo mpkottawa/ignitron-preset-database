@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "564F21434B7C2B0E00D08FAD",
+  "Name": "Queen High - Dry",
+  "Version": "1.0",
+  "Description": "My Brian May emulation adapted for EMG 85",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.450084,
+        0.20652,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.111366,
+        0.698492,
+        0.693592,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.447306,
+        1,
+        0.348944,
+        0.692413,
+        0.570193,
+        0.786027,
+        0.661488,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.384812,
+        0.708826,
+        0.47034,
+        0.588526,
+        0.592257,
+        0.709681,
+        0.321485
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.082031,
+        0.262164,
+        0.201316
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.176878,
+        0.738428,
+        0.107522,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.129897,
+        0.208666,
+        0,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

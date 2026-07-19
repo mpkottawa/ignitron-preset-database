@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "569A983306BE880E00D89B19",
+  "Name": "Insanity chorusy lead",
+  "Version": "1.0",
+  "Description": "P",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.566185,
+        0.332482,
+        0.853334,
+        0.7,
+        0.793797,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.536474,
+        0.526209,
+        0.528078,
+        0.455752,
+        0.623436,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.136438,
+        0.830671,
+        0.811202,
+        0.44419,
+        0.907635
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.343459,
+        0.125723,
+        0.866329
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.456154,
+        0.185589,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.196538,
+        0.800628,
+        0.094706,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

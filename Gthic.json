@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54E32740A362E90015000000",
+  "Name": "Gøthic",
+  "Version": "1.0",
+  "Description": "(Please ignore, just merging sounds from two devices)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.297917,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.519047,
+        0.461905,
+        0.176192,
+        0.5,
+        0.533333
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.749827,
+        1,
+        0.503837,
+        0.519474,
+        0.495496,
+        0.448811
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.5,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.157887,
+        0.497354,
+        0.500016,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

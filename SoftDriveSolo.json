@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "577D25D35816A90E00D98438",
+  "Name": "Soft Drive Solo",
+  "Version": "1.0",
+  "Description": "Fender style",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.154634,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.109903,
+        0.103112,
+        0.492571,
+        0.527943
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.436224,
+        0.790816,
+        0.676021,
+        0.734694,
+        0.660714
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.440994,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.657001,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.377552,
+        0.596939,
+        0.721938,
+        0.681122,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.187563,
+        0.270971,
+        0.604576,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

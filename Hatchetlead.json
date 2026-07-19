@@ -1,0 +1,91 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E06DA9804D1B800165F646D",
+  "Name": "Hatchet lead",
+  "Version": "1.0",
+  "Description": "Peavey tone lead ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        0.495086,
+        0.00183,
+        0.614808,
+        0.623555,
+        0.000222,
+        0.337239
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.59615,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.148127,
+        0.830989,
+        0.468008,
+        0.526831,
+        0.540615,
+        0.49375,
+        0.48878
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.191326,
+        0.816014,
+        0.729424,
+        0,
+        0.500714
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.61901,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.68127,
+        0.515778,
+        0.820313,
+        0.392988,
+        0.498101,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.355209,
+        0.111979,
+        0.640422,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

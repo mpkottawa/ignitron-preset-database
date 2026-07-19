@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A8A59AE821AF009A000000",
+  "Name": "Flaming Fireball Of Doom!",
+  "Version": "1.0",
+  "Description": "Death, doom and destruction awaits...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.150025,
+        0.467527,
+        0.676342,
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.607193,
+        0.608675,
+        0.274147,
+        0.627726,
+        0.618945,
+        0.754398
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.512644,
+        0.916848,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.681122,
+        0.44898,
+        0.846939,
+        0.346301,
+        0.418367
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.071566,
+        0.281641,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.018945,
+        0.284486,
+        0.198592
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.093534,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

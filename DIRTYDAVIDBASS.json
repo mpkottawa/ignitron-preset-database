@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59D2CD7F40F98100116D02B8",
+  "Name": "DIRTY DAVID BASS",
+  "Version": "1.0",
+  "Description": "DIRTY DAVID BASS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.41819,
+        0.519508,
+        0.540179,
+        0.575892
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.583639,
+        0.463262,
+        0.459375,
+        0.650781,
+        0.348065
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.075546,
+        0.866589,
+        0.025404
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.099609,
+        0.253501,
+        0.665914,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.116667,
+        0.154167,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E087B348AAE90011000000",
+  "Name": "Pure Heaven",
+  "Version": "1.0",
+  "Description": "clean sound that works best with neck pickup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.73125,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.3125,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.337407,
+        0.834342,
+        0.727083,
+        0.725833,
+        0.852738,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.328196,
+        0.740659,
+        0.593146,
+        0.625,
+        0.726864,
+        0.675,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.307465,
+        0.411121,
+        0.275974,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52817CE2DEB6310019000001",
+  "Name": "Dirty Strat Lead",
+  "Version": "1.0",
+  "Description": "Dirty Strat for solos",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.739889,
+        0.599857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.665733,
+        0.898097,
+        0.873439,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.576701,
+        0.591461,
+        0.424937,
+        0.393779,
+        0.829839,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.654167,
+        0.633928,
+        0.629762,
+        0.757143,
+        0.511161
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.433037,
+        0.454625,
+        0.382145,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.330939,
+        0.208333,
+        0.68175,
+        0.359158,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

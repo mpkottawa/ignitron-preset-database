@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5585B1AD1259BE0F0030F61A",
+  "Name": "U2 2",
+  "Version": "1.0",
+  "Description": "TBS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.066583,
+        0.693935,
+        0.349911,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.367396,
+        0.799139,
+        0.667004,
+        0.31527,
+        0.653125,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.260113,
+        1,
+        1,
+        0.472866,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.451892,
+        0.372275,
+        0.51875,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.245042,
+        0.610168,
+        0.267937,
+        0.4
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.580289,
+        0.591917,
+        0.238483,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

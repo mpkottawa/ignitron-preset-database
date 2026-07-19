@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "69F76398EF74B78717FD5485",
+  "Name": "GRACIAS DIOS 130bpm",
+  "Version": "1.0",
+  "Description": "130 bpm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.158683,
+        0.349748,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.505276,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.024813,
+        0.502234,
+        0.601673
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.960432,
+        0.504016,
+        0.370665,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.645728,
+        0.665775,
+        0.255111,
+        0.616787,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.707151,
+        0.412695,
+        0.578603,
+        0.615279,
+        0.487419
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.330053,
+        0.951507,
+        0.653423,
+        0.472166,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

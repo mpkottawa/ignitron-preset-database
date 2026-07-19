@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "556E08B2CD1EE40011000006",
+  "Name": "Black metal marduk",
+  "Version": "1.0",
+  "Description": "ESP VIPER CAM ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.370986,
+        0.223906,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.638482,
+        1,
+        0.721745,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.882812,
+        0.266797,
+        1,
+        0.85625,
+        0.877751,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.615936,
+        0.564934,
+        0.893155,
+        0.964286,
+        0.674108
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.163281,
+        0.662329,
+        0.168511,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.32749,
+        0.568583,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.159636,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

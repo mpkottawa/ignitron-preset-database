@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "520EC19564A1820019000000",
+  "Name": "LOCKED OUT H DISTOR",
+  "Version": "1.0",
+  "Description": "ricarteaga",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.511855,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.901694,
+        0.486367
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.680682,
+        0.6,
+        0.419952,
+        0.326599,
+        0.6,
+        0.467833
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.051704,
+        0.064885,
+        0.638554,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.345995,
+        0.170231,
+        0.502161,
+        0.483079
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.555804,
+        0.622768,
+        0.5,
+        0.332589,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

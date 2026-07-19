@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5849B6DFFC84980010EA8F3D",
+  "Name": "Ty Tabor",
+  "Version": "1.0",
+  "Description": "Ty Tabor amp setting from Orange Commercial",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.336666,
+        0.478709,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.822917,
+        0.799046
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.804865,
+        0.947256,
+        0.558541,
+        1,
+        0.779089
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.172861,
+        0.776872,
+        0.881706,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.694555,
+        0.7,
+        0.4,
+        0.547917,
+        0.697656,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.487649,
+        0.428746,
+        0.250634,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.257031,
+        0.6,
+        0.727226,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

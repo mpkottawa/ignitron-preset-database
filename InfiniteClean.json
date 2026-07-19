@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "578BE02DC57A090E00995DA8",
+  "Name": "Infinite Clean",
+  "Version": "1.0",
+  "Description": "Infinite",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.60563,
+        0.058666,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.757228,
+        0.6,
+        0.6,
+        0.63,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.865471,
+        0.638392,
+        0.410714,
+        0.772321,
+        0.297541
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.179015,
+        0.868546,
+        0.269379,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.75,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

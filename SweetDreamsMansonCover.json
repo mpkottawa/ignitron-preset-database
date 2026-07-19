@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "538EE551AFDD1C0012000000",
+  "Name": "Sweet Dreams Manson Cover",
+  "Version": "1.0",
+  "Description": "All FX used in the Marilyn Manson version",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.688284,
+        0.78695,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.530145,
+        0.996037,
+        0.643481,
+        0.761311,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.502239,
+        0.523955,
+        0.891145
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.758743,
+        0.6,
+        0.660937,
+        0.1,
+        0.843536
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.46875,
+        0.482143,
+        0.553571,
+        0.401786,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.521227,
+        0.156913,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.364097,
+        0.220842,
+        0.636203,
+        0.502233,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

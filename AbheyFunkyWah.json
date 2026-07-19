@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531CE5BE4F6D54000B000002",
+  "Name": "Abhey  Funky Wah",
+  "Version": "1.0",
+  "Description": "OD+auto Wah+tweed Bassman",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.352965,
+        0.518444,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.429774,
+        0.440412,
+        0.390523
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.208723,
+        1,
+        0.364462,
+        0.979949,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.8,
+        0.6,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.318755,
+        0.239914,
+        0.304993,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.595698,
+        0.732143,
+        0.758928,
+        0.65625,
+        0.535714
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

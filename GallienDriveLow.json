@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54BA394B6340630018000004",
+  "Name": "Gallien Drive Low",
+  "Version": "1.0",
+  "Description": "Dark Jazz tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.425547,
+        0.85
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.624128,
+        1,
+        0.206808,
+        0.650632,
+        0.1125,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.342155,
+        0.775354,
+        0.649794,
+        0.813385,
+        0.853125,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.705668,
+        0.515527,
+        0.10326,
+        0.621997,
+        0.318128
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.711957
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

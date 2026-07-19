@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54013C258EC334000B000002",
+  "Name": "Salv 2",
+  "Version": "1.0",
+  "Description": "Hillsong salvation is here",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.292722,
+        0.359353
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.258173,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.018428,
+        0.18077,
+        0.792809,
+        0.713513,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.211957,
+        0.353261,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.636019,
+        0.674195,
+        1,
+        0.545535,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.477083,
+        0.4,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

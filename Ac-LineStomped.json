@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "554F654BE6D4FB000F000003",
+  "Name": "Ac-Line Stomped",
+  "Version": "1.0",
+  "Description": "Acoustic Guitars",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.286363,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.647462,
+        0.25912,
+        0.636595,
+        0.506221,
+        0.493474,
+        0.698481,
+        0.359111
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.609233,
+        0,
+        0.575018
+      ]
+    },
+    {
+      "Name": "Tremolator",
+      "IsOn": false,
+      "Parameters": [
+        0.809724,
+        0.361679,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.828906,
+        0.004,
+        0.844588,
+        0.6,
+        0.372656,
+        0.802612,
+        0.004
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.194237,
+        0.169132,
+        0,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.521161,
+        0.5,
+        0.488508
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

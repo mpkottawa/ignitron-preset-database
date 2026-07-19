@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5397342A7EB51C0012000002",
+  "Name": "Zeppelin live",
+  "Version": "1.0",
+  "Description": "Song remains the same remastered tone use judicious use of volume control ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.44331
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.940141,
+        0.035211,
+        0.70136,
+        0.919419,
+        0.812676,
+        0.836268
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.721831,
+        0.171127
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.158405,
+        0.001761,
+        0.47993,
+        0.8
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.146588,
+        0.571737,
+        0.589788,
+        0.12676,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

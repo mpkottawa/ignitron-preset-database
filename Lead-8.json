@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5290AE5D11BE040013000000",
+  "Name": "Lead (-8)",
+  "Version": "1.0",
+  "Description": "Messa lead octave down style",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.38946,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.499305,
+        0.484764
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.779687,
+        0.905126,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.689748,
+        0.6,
+        0.317969,
+        0.733216,
+        0.761614,
+        0.935547,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.671974,
+        0.442208,
+        0.657468,
+        0.458361,
+        0.432062
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.411255,
+        0.446435,
+        0.332453,
+        0.626231,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.16486,
+        0.48306,
+        0.451684,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

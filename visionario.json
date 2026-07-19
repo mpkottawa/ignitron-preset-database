@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CC22AC075AFA60014AF71B4",
+  "Name": "visionario",
+  "Version": "1.0",
+  "Description": "Auto, dela y, and a fuzz for solos, a particular funk style, ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.143536,
+        0.39512,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.691527,
+        0.403391
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.326156,
+        0.595428,
+        0.291965,
+        0.023438,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.600775,
+        0.5,
+        0.620155,
+        0.704134,
+        0.546512
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.161098,
+        0.139748,
+        0.414426,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.478369,
+        0.507022,
+        0.600289,
+        0.775466
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.051357,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

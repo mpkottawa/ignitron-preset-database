@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5579A25C1171EA0010000011",
+  "Name": "Clean Comp",
+  "Version": "1.0",
+  "Description": "Roggio Clean Comp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.113554,
+        0.779135,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.611948,
+        0.805072
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.635156,
+        0.5,
+        0.636719,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.70026,
+        0.63,
+        0.6,
+        0.679427,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.318891,
+        0.347135,
+        0.628385,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.286198,
+        0.33156,
+        0.608397,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.093693,
+        0.626953,
+        0.159671,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

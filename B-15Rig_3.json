@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57F5233EF0C4C9000F3D75B2",
+  "Name": "B-15 Rig",
+  "Version": "1.0",
+  "Description": "Testing out a basic rig",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.553125,
+        0.559145,
+        0.36397,
+        0.6
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.66,
+        0.6,
+        0.6,
+        0.660156,
+        0.680763,
+        0.4
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.387072,
+        0.6,
+        0.593598,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.334468,
+        0.628906,
+        0.329197,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

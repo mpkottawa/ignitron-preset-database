@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "585E6E87B578E00010AC5F42",
+  "Name": "Raw Black Metal",
+  "Version": "1.0",
+  "Description": "Raw black metal preset for extreme metal fans .Suitable for early Satyricon, Burzum and more",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.677779,
+        0.446402,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "LaneyGH50",
+      "IsOn": true,
+      "Parameters": [
+        0.690117,
+        0.402493,
+        0.166568,
+        1,
+        0.284135,
+        0.830729,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.598562,
+        0.301697,
+        0.469939,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.353256,
+        0.076875,
+        0.109766,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.671875,
+        0.099775,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

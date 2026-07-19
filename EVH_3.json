@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5574C5321DABE30010000000",
+  "Name": "EVH",
+  "Version": "1.0",
+  "Description": "Rom EVH",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.135931,
+        0.25008,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.779814,
+        0.781233,
+        0.710205,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.797083,
+        0.597998,
+        0.728005,
+        0.902346,
+        0.930796,
+        0.860292,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.564732,
+        0.484374,
+        0.513393,
+        0.525511,
+        0.733736
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.05492,
+        0.343495,
+        0.685923
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.309657,
+        0.315115,
+        0.057362,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.078115,
+        0.541992,
+        0.16431,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

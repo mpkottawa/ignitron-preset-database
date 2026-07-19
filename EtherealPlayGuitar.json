@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52749B0059B4CF001C000000",
+  "Name": "Ethereal Play Guitar",
+  "Version": "1.0",
+  "Description": "Ethereal - Power Metal Band - Paraguay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.392322,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.639063,
+        0.512248,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.530078,
+        0.523828,
+        0.536523,
+        0.473437,
+        0.541992,
+        0.525781,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.793402,
+        0.517857,
+        0.606777,
+        0.565301,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.048086,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

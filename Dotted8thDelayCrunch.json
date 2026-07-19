@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DB4709A3885CA0016BC6B05",
+  "Name": "Dotted 8th Delay Crunch",
+  "Version": "1.0",
+  "Description": "Dinamic crunch tone with dotted 8 delay for very percussive rhythms ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.65
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.742008,
+        0.762204
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.364413,
+        0.357487,
+        0.591434,
+        0.521377,
+        0.604742,
+        0.467491,
+        0.389362
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.221435,
+        0.263901,
+        0.251719,
+        0.481181,
+        0.277104,
+        0.004
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.447644,
+        0.599477
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.80625,
+        0.8
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.514444,
+        0.759866,
+        0.460696
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

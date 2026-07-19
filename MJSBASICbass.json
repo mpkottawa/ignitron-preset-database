@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52978AFCD9B0120018000002",
+  "Name": "MJS BASIC bass",
+  "Version": "1.0",
+  "Description": "Clean bass sound for everyday jamming",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.612783,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.794969
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.593471,
+        0.770392,
+        0.760535,
+        0.7555,
+        0,
+        0.699288
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        0,
+        0.406487,
+        0.725271,
+        0.239772,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.565471,
+        0.447483,
+        0.587987,
+        0.728977,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.414864,
+        0.78922,
+        0.572553
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.125,
+        0.444036,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

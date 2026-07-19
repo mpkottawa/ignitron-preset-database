@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54E5C3BC389E220015000000",
+  "Name": "Mr.Emy 🎸",
+  "Version": "1.0",
+  "Description": "Heavy Metal Lead patch with boosted mid-range. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.296837,
+        0.001295,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.594688,
+        0.814889,
+        0.497396
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.353255,
+        0.774445,
+        0.147136,
+        0.851447,
+        0.719617
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.886364,
+        0.995455,
+        1,
+        0.613636,
+        0.522971
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.399067,
+        0.304162,
+        0.504754,
+        0.7
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.193282,
+        0.902255,
+        0.719103,
+        0.647531,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.704809,
+        0.556038,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "50FA98768DB4D50013000000",
+  "Name": "Radar Love Lauter",
+  "Version": "1.0",
+  "Description": "Golden Earring",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.770397,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.502248,
+        0.638944,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.141176
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.7,
+        0.4,
+        0.6,
+        0.479166,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.764831,
+        0.47619,
+        0.657144,
+        0.29256,
+        0.596131
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.141617,
+        0.207173,
+        0.173924,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.409998,
+        0.866084,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

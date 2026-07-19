@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FF5D6409F4940012000002",
+  "Name": "Toyo - Fuz&Flg",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.095986,
+        0.102428,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.854599,
+        0.799819
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.850415,
+        0.858374,
+        0.693827,
+        0.074921,
+        0.840138,
+        0.467185,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.536259,
+        0.561904,
+        0.389882,
+        0.515477,
+        0.515625
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.329848,
+        0.529428,
+        0.586266
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.2917,
+        0.588319,
+        0.408248,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

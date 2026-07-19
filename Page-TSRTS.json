@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B2D16044D8B80015000000",
+  "Name": "Page - TSRTS",
+  "Version": "1.0",
+  "Description": "Les Paul middle pickup. Bridge volume full, neck volume on 4.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.026367,
+        0.752527,
+        0.547684
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.894531,
+        0.598403,
+        0.502958,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.502649,
+        0.400206,
+        0.750473,
+        0.61102,
+        0.596511,
+        0.741397
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.226088,
+        0.498633,
+        0.500447,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.182523,
+        0.252788,
+        0,
+        0.555808,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

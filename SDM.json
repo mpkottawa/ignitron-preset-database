@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6489778716903A076BD5AAE7",
+  "Name": "SDM",
+  "Version": "1.0",
+  "Description": "Swedish chainsaw",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.592411,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.619189,
+        0.688891,
+        0.884136,
+        0.307749,
+        0.484149,
+        0.84994
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.647813,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.499375,
+        0.579881,
+        0.750794,
+        0.476261,
+        0.610235,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.305061,
+        0.71653,
+        0.75748,
+        0.566357,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.207691,
+        0.368278,
+        0.689736,
+        0.75,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.094141,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

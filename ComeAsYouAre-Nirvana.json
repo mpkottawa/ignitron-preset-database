@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5a52a150-af15-4e8a-b1ae-2321355a154f",
+  "Name": "Come As You Are - Nirvana",
+  "Version": "0.7",
+  "Description": "1-Clean",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.1383,
+        0.2246,
+        0.0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.435,
+        0.6476
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.0,
+        0.5,
+        0.62
+      ]
+    },
+    {
+      "Name": "ADClean",
+      "IsOn": true,
+      "Parameters": [
+        0.8701,
+        1.0,
+        0.642,
+        0.4873,
+        0.5631
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": true,
+      "Parameters": [
+        0.3558,
+        0.0
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.3787,
+        0.4257,
+        0.4198,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": true,
+      "Parameters": [
+        0.3357,
+        0.6438,
+        0.5208,
+        0.2813,
+        0.4695,
+        0.4555,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

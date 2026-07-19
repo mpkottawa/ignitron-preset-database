@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A4127C7B685480013B5872E",
+  "Name": "lola piezo",
+  "Version": "1.0",
+  "Description": "The Kinks Lola for piezo H6",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.624709,
+        0.763924,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.374635,
+        0.195899,
+        0.417288,
+        0.782667
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.466736,
+        0.735212,
+        0.155077,
+        0.476137
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.845833,
+        0.434344,
+        0.425924,
+        0.585578,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.505812,
+        0.531845,
+        0.616071,
+        0.5625,
+        0.674404
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.316193,
+        0.179614,
+        0.638642,
+        0.715531,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.585905,
+        0.538033,
+        0.786235,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

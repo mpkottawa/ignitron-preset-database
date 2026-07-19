@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56E862828A23430E0074AD07",
+  "Name": "MainMiki",
+  "Version": "1.0",
+  "Description": "MainMiki",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.425899,
+        0.645586,
+        0.460804,
+        0.332958,
+        1
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.305902,
+        0.795001,
+        0.9125
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.248956,
+        1,
+        0.781137,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.403274,
+        0.8
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.124443,
+        0.031202,
+        0.142904,
+        0.0375,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.759861,
+        0.6375,
+        0.431827,
+        0.946108,
+        0.585646,
+        0.229831,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

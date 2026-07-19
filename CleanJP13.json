@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5336DF84CFD4430019000005",
+  "Name": "Clean JP13",
+  "Version": "1.0",
+  "Description": "A clean sound suitable for soft music style.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.87546,
+        0.653906,
+        0.589453,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.684011,
+        0.342806
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.773913,
+        0.324879,
+        0.482813,
+        0.436469,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.410714,
+        0.379464,
+        0.491071,
+        0.482142,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.182548,
+        0.6,
+        0.341115,
+        0.623106,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.306235,
+        0.391215,
+        0.530775,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

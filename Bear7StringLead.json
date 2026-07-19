@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530F88EECDE618000F000000",
+  "Name": "Bear 7 String Lead",
+  "Version": "1.0",
+  "Description": "Leads",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.322225,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.8147
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.885567,
+        0.565478,
+        0.519061,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.370551,
+        0.581514,
+        0.7,
+        0.7,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.358117,
+        0.525,
+        0.770454,
+        0.621997,
+        0.525
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.259151,
+        0.36025,
+        0.013476,
+        0.343559,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.759829,
+        0.394904,
+        0.422426,
+        0.242537,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

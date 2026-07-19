@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5239FAEBE4807D001A000000",
+  "Name": "MQ66 Clean comp 2C",
+  "Version": "1.0",
+  "Description": "Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.831216,
+        0.711894,
+        0.753694,
+        0.6
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.375143,
+        0.474069,
+        0.6,
+        0.787282,
+        0.4,
+        0.4,
+        0.40399
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.495535,
+        0.484375,
+        0.441964,
+        0.504464,
+        0.424107
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.86091,
+        0.09032,
+        0.393749,
+        0.777397
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.496911,
+        0.778072
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.055962,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.32869,
+        0.488888,
+        0.191601,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5290A959EA00610011000000",
+  "Name": "4D Crunch Scarico",
+  "Version": "1.0",
+  "Description": "Vasco-Ligabue",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.35
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.315524
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.468541,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.699219,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.617661,
+        0.63,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.366071,
+        0.593749
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.488932,
+        1,
+        0.468511,
+        0.207937,
+        0,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

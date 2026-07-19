@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BD94C6077E260019000007",
+  "Name": "q-tron - verb",
+  "Version": "1.0",
+  "Description": "j harp ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.210848,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.576069,
+        0.777577,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.722204,
+        1,
+        0.71731
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.827925,
+        0.634184,
+        0.762251,
+        0.63,
+        0
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.66,
+        0.4,
+        0.6,
+        0.674619,
+        0.733777,
+        0.4
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.292514,
+        0.30923,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.649984,
+        0.369096,
+        0.262246,
+        0.746858,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

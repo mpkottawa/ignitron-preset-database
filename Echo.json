@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "612112DE3BC73C001728EEB8",
+  "Name": "Echo",
+  "Version": "1.0",
+  "Description": "Echo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.61171,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.632665,
+        0.543448,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.392624,
+        0.005433,
+        0.942014,
+        0.2472,
+        0.616919,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.51998,
+        0.377106,
+        0.927083,
+        0.623255,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.264376,
+        0.399881,
+        0.373078,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.485194,
+        0.2,
+        0.272114,
+        0.666528
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

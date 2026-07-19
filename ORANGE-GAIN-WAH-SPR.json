@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530A5723EA63FF0015000000",
+  "Name": "ORANGE - GAIN - WAH - SPR",
+  "Version": "1.0",
+  "Description": "---TPC---",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.178163,
+        1,
+        1,
+        0.552462,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.714094,
+        0.582027,
+        0.62207,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.816406,
+        0.658789,
+        0.6,
+        0.88125,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.767857,
+        0,
+        0,
+        0.930804,
+        0.674107
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.758929,
+        0.272321,
+        0.272321,
+        0.941964,
+        0.736607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.320025,
+        0.324854,
+        0.491432,
+        0.821869,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56388150807BAE0E00B2E7AE",
+  "Name": "1D Solo Whammy",
+  "Version": "1.0",
+  "Description": "Solo Whammy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.325781,
+        0.6,
+        0.4,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.845884,
+        0.449998,
+        0.322821,
+        0.254661,
+        0.906784,
+        0.211955
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.578468,
+        0.56671,
+        0.448052,
+        0.513636,
+        0.820658
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.326901,
+        0,
+        0.93903,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.507817,
+        0.69694
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

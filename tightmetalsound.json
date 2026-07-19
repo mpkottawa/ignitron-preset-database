@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "522F234E47C561000E000002",
+  "Name": "tight metal sound",
+  "Version": "1.0",
+  "Description": "just trying to clone the sound from my 6505, the tone is big on mid and high freq, so it's not a mid scooped metal tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.647887,
+        0.489716
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.619171,
+        0.5,
+        0.331477
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.761374,
+        0.513984,
+        0.827595,
+        0.577082,
+        0.733636,
+        0.783561,
+        1
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.533926,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.628392,
+        0.830995,
+        0.725969,
+        0.723812,
+        0.622742,
+        0.948847,
+        0.59331
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

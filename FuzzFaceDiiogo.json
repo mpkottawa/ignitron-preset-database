@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "590102C3DDDD6203AFB0ABA1",
+  "Name": "Fuzz Face Diiogo",
+  "Version": "1.0",
+  "Description": "Fuzzy Delayed Tone For Ibanez gio 150",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.561306
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.686942,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.510589,
+        0.65,
+        0.655425,
+        0,
+        0.904395,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.393729,
+        0.464194,
+        0.537013,
+        0.590179,
+        0.575819
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.448725,
+        0.279021,
+        0.163549,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

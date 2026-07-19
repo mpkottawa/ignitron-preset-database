@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "557B7855E40D7D0013000000",
+  "Name": "Sylosis Empyreal",
+  "Version": "1.0",
+  "Description": "My Sylosis Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.454062,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.75,
+        0.278521
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.829225,
+        0.985916,
+        0.501818
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.399531,
+        0.915619,
+        0.403169,
+        0.698945,
+        0.501274,
+        0.702103,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.693178,
+        0.329849,
+        0.252366,
+        0.580986,
+        0.647115,
+        0.600672,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.675246,
+        0.446813,
+        0.653527,
+        0.600805
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.596831,
+        0.948944
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

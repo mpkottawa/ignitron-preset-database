@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "596630735BC35201F51F9256",
+  "Name": "Loomis",
+  "Version": "1.0",
+  "Description": "Loomis F#",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.838074
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.585865,
+        0.589284,
+        0.25,
+        0.641927,
+        0.580525,
+        0.844293,
+        1
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.269033,
+        0.930177,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.759868,
+        0.396153
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.838759,
+        0.854074,
+        0
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.449635,
+        0.177591,
+        0.820065
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

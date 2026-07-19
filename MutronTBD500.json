@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E8B9EC2DE001500164DD72B",
+  "Name": "Mutron TBD 500",
+  "Version": "1.0",
+  "Description": "Aluminum ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.519534,
+        0.307415
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.31,
+        0.228272,
+        0.977187,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.480667,
+        0.6,
+        0.671631,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.527922,
+        0.621997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.090127,
+        0.297247,
+        0.510417,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

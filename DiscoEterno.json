@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58DFD923EE61530010EE53D4",
+  "Name": "Disco Eterno",
+  "Version": "1.0",
+  "Description": "Soda Stereo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.594267,
+        0.976108
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.148649,
+        0.090364,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.571137,
+        0.403238,
+        0.287424,
+        0.714546,
+        0.790947,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.727557,
+        0.494082,
+        0.168359,
+        0.330729
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.160085,
+        0.133148,
+        0.374739,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.252695,
+        0.142801,
+        0.497505,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.137826,
+        0.5,
+        0.14387,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

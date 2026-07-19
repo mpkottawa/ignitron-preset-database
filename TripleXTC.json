@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5305F92AC15F0E0013000007",
+  "Name": "Triple XTC",
+  "Version": "1.0",
+  "Description": "modern metal with a lot of pick attack and good harmonics",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.833334,
+        0.816667
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.133334,
+        0.495237,
+        0.861905,
+        0.604761,
+        0.685715
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.441667,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.88125,
+        0.702635,
+        0.436846,
+        0.097917,
+        0.604803,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.190937,
+        0.5,
+        0.207127,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.381574,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

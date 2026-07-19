@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521C13B50CB2820012000000",
+  "Name": "Acoustic Recording King",
+  "Version": "1.0",
+  "Description": "RecoKin",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.808036,
+        0.825893,
+        0.616071,
+        0.34375
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.312623,
+        0.141212,
+        0.850885,
+        0.610487
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.667222,
+        0.453613,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B31D8201EF04001B000002",
+  "Name": "GuruS crunch",
+  "Version": "1.0",
+  "Description": "A nice crunch offering a very marshally brown sound, perfect for rocking out!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": false,
+      "Parameters": [
+        0.796875
+      ]
+    },
+    {
+      "Name": "CrunchChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.899896,
+        0.875457,
+        0.824219,
+        0.782594,
+        0.396484,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.30644,
+        0.048828,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.193834,
+        0.144967,
+        0.433392,
+        0.533335,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.113623,
+        0.553286,
+        0.723506,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

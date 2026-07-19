@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "555AA79994A9BD0015000006",
+  "Name": "Metaphysical being",
+  "Version": "1.0",
+  "Description": "Rectangle's signature clean tone ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.623644,
+        0.169327,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.561973,
+        0.628131,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.450504,
+        0.08238,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.052083,
+        0.317559,
+        0.781216
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.220313,
+        0.6,
+        0.4,
+        0.4,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

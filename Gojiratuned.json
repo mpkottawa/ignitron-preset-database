@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "568527B492EE760E005A451B",
+  "Name": "Gojira tuned",
+  "Version": "1.0",
+  "Description": "Drop D",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.719141,
+        0.625956,
+        0.619141,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.754297,
+        0.23888,
+        0.796942,
+        0.911953,
+        0.921875
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.535611,
+        0.408117,
+        0.562014,
+        0.902006,
+        0.858968
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.202694,
+        0.328695,
+        0.399671,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.432417,
+        0.409374,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

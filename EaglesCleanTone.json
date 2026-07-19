@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59F5DBF08849A50011C901AF",
+  "Name": "Eagles Clean Tone",
+  "Version": "1.0",
+  "Description": "Eagles Country Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.635658,
+        0.273043,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.680085,
+        0.85
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.282363,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.562766,
+        0.398933,
+        0.963966,
+        0.847366,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.965466,
+        0.861255,
+        0.812532,
+        0.902424
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.133935,
+        0.030007,
+        0.175191,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.626302,
+        0.312886,
+        0.450765,
+        0.836458
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

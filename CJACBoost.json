@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C7FDBFDC8F6001B000002",
+  "Name": "CJ AC Boost",
+  "Version": "1.0",
+  "Description": "Clean sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.490625,
+        0.823664,
+        0.515994,
+        0.541406
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.392272,
+        0.644023,
+        0.429175,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.675104,
+        0.673919,
+        0.793056,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.6821,
+        0.714999,
+        0.687577,
+        0.549449,
+        0.418473,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.659224,
+        1,
+        0.569696,
+        0.923521,
+        0.794771,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.343941,
+        0.160659,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

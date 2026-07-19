@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F732B968DDD40009000000",
+  "Name": "Reece Clean Short",
+  "Version": "1.0",
+  "Description": "Clean short",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.039503,
+        0.522041,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.884205,
+        0.830308
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.719403
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.771149,
+        0.754859,
+        0.358801,
+        0.760693,
+        0.650405,
+        0.706499,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.344253,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

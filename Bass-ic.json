@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "538A483EA6FB4E0018000000",
+  "Name": "Bass-ic",
+  "Version": "1.0",
+  "Description": "simple bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.711477,
+        0.395651,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.888424,
+        0.763399
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.717188,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.67942,
+        0.702387,
+        0.575309,
+        0.640534,
+        0.486779
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.177573,
+        0.582301,
+        0.076122,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.278776,
+        0.258754,
+        0.408725,
+        0.958933,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C08271C2D5CE80013A06B80",
+  "Name": "Blackface TM",
+  "Version": "1.0",
+  "Description": "Drive and boost tube overdrive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.436582,
+        0.489464,
+        0
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0,
+        0.399104,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.484115,
+        0.662949,
+        0.4,
+        0.840083
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.755366,
+        0.5,
+        0.507341
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.359672,
+        0.608287,
+        0.398308,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

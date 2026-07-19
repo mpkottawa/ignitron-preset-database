@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "545AF63CD4E696000F000007",
+  "Name": "Wekufe SOLO",
+  "Version": "1.0",
+  "Description": "limpio solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.81608,
+        0.400018,
+        0.6,
+        0.2,
+        0.7,
+        0.553619,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.075,
+        0.401107,
+        0.551172,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.201087,
+        0.86413,
+        0.641304,
+        0.597826,
+        0.36413
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.080968,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.6625,
+        0.6,
+        0.266676
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.778113
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

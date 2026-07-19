@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "604E44CA3157FA0016DFA5F9",
+  "Name": "Echoes key",
+  "Version": "1.0",
+  "Description": "Keyboard sound Pink floyd echoes",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.234569,
+        0.067604,
+        0
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.34349,
+        0.531965,
+        0.37474
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.459914,
+        0.894719,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.71849,
+        0.700356,
+        0.498438,
+        0.611719,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.750906,
+        0.664087,
+        0.566146,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.716564,
+        0.472396,
+        0.29401,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.799997,
+        0.638021
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "588CA62FCF500602D42BC047",
+  "Name": "Plini Handmade Cities",
+  "Version": "1.0",
+  "Description": "I use this tone to play Every Piece Matters & Cascade dial the delay to your liking ;)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.839096,
+        0.495766,
+        0.842448,
+        1
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.821354,
+        0.234391,
+        0.6,
+        0.659948,
+        0.501562,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.627226,
+        0.683969,
+        0.571246,
+        0.5,
+        0.339694
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.215657,
+        0.113127,
+        0.309697,
+        0.637082,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.396354,
+        0.533167,
+        0.19525,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

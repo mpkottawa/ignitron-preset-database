@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54AB8E79EEE2EB001A000000",
+  "Name": "MUSE 1.0",
+  "Version": "1.0",
+  "Description": "Early MUSE sound. \"Bizarre Music Festival\" era. MUST play with an ACTUAL fuzz and/or overdrive pedal to get full effect. I'm running my guitar through a ZVEX Fuzz Factory before going into my iPad. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.75306,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.684123,
+        0.739752,
+        0.6
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.580899,
+        1,
+        1,
+        0.714755,
+        0.677562,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.020482,
+        0.053796,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.515306,
+        0.882952,
+        0.862245,
+        0.839695,
+        0.509566
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.216447,
+        0.471474,
+        0.408514,
+        0.34,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

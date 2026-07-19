@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55CE0000EEE60E0F00714525",
+  "Name": "Dist rock",
+  "Version": "1.0",
+  "Description": "Dist rock Seb ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.001,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.254168,
+        0.263442,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.511458,
+        0.627603,
+        0.536458,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.870143,
+        0.431771,
+        0,
+        0.796354,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.383337,
+        0.439935,
+        0.552922,
+        0.669724,
+        0.618425
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.142996,
+        0.069335,
+        0.347731,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.14888,
+        0.541016,
+        0.365234,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

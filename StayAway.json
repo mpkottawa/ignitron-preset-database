@@ -1,0 +1,87 @@
+{
+  "BPM": 120.0,
+  "Checksum": "CA",
+  "Description": "",
+  "Icon": "icon.png",
+  "Name": "Stay Away",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "bias.noisegate",
+      "Parameters": [
+        0.3558,
+        0.0025,
+        1.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Compressor",
+      "Parameters": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "DistortionTS9",
+      "Parameters": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Bogner",
+      "Parameters": [
+        0.2791,
+        0.5535,
+        0.782,
+        0.6909,
+        1.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "GuitarEQ6",
+      "Parameters": [
+        1.0,
+        0.7226,
+        0.5,
+        1.0,
+        1.0,
+        0.7445,
+        0.5721
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "DelayEchoFilt",
+      "Parameters": [
+        0.2921,
+        0.2577,
+        0.6976,
+        0.4638,
+        0.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "bias.reverb",
+      "Parameters": [
+        0.4167,
+        0.2393,
+        0.5,
+        0.4964,
+        0.3393,
+        0.6394,
+        0.7,
+        1.0
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "3460f91a-3bba-4d5b-915b-cde0d26afb52",
+  "Version": "0.7"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "545E29ED910D3F000F000008",
+  "Name": "Hysteria",
+  "Version": "1.0",
+  "Description": "Phil Collen sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.664476,
+        0.741877,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.454082,
+        0.65051,
+        0.744898,
+        0.859694,
+        0.288265
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.911194,
+        0.63,
+        0.6,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.214648,
+        0.264206,
+        0.349263
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.621612,
+        0.561396,
+        0.414062,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.232581,
+        0.252638,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

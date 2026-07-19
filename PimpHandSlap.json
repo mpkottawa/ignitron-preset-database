@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54828DAF4BE309001D000002",
+  "Name": "Pimp Hand Slap",
+  "Version": "1.0",
+  "Description": "Funk Slap Groove Attack",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.632493,
+        0.79771
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.825716
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.565471,
+        0.447483,
+        0.587987,
+        0.728977,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.414864,
+        0.78922,
+        0.572553
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.125,
+        0.444036,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.66764,
+        0.553781,
+        0.489643,
+        0.17075,
+        0.974182,
+        0,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

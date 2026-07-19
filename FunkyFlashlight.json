@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52224029878E7F0012000004",
+  "Name": "Funky Flashlight",
+  "Version": "1.0",
+  "Description": "bootsy style funk. sound clip here -> http://soundcloud.com/bluesman845/flashlight-preset/s-NgKQn",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.245833,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.514583,
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": true,
+      "Parameters": [
+        0.275,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.41,
+        0.4,
+        0.4,
+        0.138523,
+        0.798749,
+        0.4
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0,
+        0.62374,
+        0.620833,
+        0.672917,
+        0.261197
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.040706,
+        0.494759,
+        0.6,
+        0.392513,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.157887,
+        0.497354,
+        0.377394,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

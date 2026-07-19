@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53EA3A376D759C000A000002",
+  "Name": "Reflections",
+  "Version": "1.0",
+  "Description": "Tone based off their first album",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.8,
+        0.8,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.839436,
+        0.5,
+        0.837674
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.7,
+        0.500309,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.649485,
+        0.5,
+        0.731959,
+        0.948454,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.265494,
+        0.259536,
+        0.437636,
+        0.7
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.417254,
+        0.415493,
+        0.668053,
+        0.584506,
+        0,
+        0.417254,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

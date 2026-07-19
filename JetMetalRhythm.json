@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "552F7ABE3EC8E00019000002",
+  "Name": "Jet Metal Rhythm",
+  "Version": "1.0",
+  "Description": "Chunky Rhytm stack",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.007855,
+        0.489741,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.501589,
+        0.707096
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.671984,
+        0.303668,
+        0.124551,
+        0.647161,
+        0.456015,
+        0.194011
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.699072,
+        0.438749,
+        0.650037,
+        0.315522,
+        0.430485
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.892822,
+        0.018426,
+        0.105314,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.395078,
+        0.449909,
+        0.119883,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

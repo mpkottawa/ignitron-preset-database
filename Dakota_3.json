@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "651736CA08816B6D680096AC",
+  "Name": "Dakota",
+  "Version": "1.0",
+  "Description": "Stereophonics",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.215487,
+        0.456783,
+        0.150243,
+        0.8
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.772917,
+        0.6,
+        0.79375
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": false,
+      "Parameters": [
+        0.831989,
+        0.6,
+        0.7,
+        0.1,
+        0.868966
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

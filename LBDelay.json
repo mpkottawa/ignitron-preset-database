@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "570752168DE53C0E000044C8",
+  "Name": "LB Delay",
+  "Version": "1.0",
+  "Description": "Limp Bizkit My Way delayed clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.169922,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.512623,
+        0.5,
+        0.497432,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.543218,
+        0.834102,
+        0.686344,
+        0.74802,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.23328,
+        0.580072,
+        0.52539,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.442836,
+        0.664201,
+        0.675865,
+        0.63622,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.395456,
+        0.37907,
+        0.470417,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

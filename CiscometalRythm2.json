@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "563765BBDB2B960E0084470F",
+  "Name": "Ciscometal Rythm 2",
+  "Version": "1.0",
+  "Description": "Tight modern metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.504948
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.63302,
+        0.74579,
+        0.458372,
+        0.128881,
+        0.516468,
+        0.790321,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.680206,
+        0.142827,
+        0.300084,
+        0.360631,
+        0.285225,
+        0,
+        0.634717
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.075773,
+        0.24524,
+        0.750669,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.080418,
+        0.492645,
+        0.718964,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

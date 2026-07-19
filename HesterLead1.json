@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51B7F1C465FF71000E000000",
+  "Name": "Hester Lead 1",
+  "Version": "1.0",
+  "Description": "Jeff Hester Lead Tone for metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.095768,
+        0.370281,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.22512,
+        0.481465,
+        0.484593,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.414835,
+        0.691368,
+        0.338867,
+        0.84755,
+        0.414066,
+        0.811864,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.779017,
+        0.484375,
+        0.770089,
+        0.725446,
+        0.569196
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.179614,
+        0.194762,
+        0.32687,
+        0.499996
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.279105,
+        0.223641,
+        0.233821,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.272119,
+        0.489109,
+        0.255424,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

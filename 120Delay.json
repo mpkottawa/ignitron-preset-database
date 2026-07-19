@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5621F0AFB4EC7E0F0038C484",
+  "Name": "120 Delay",
+  "Version": "1.0",
+  "Description": "Roland 120 Delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.4,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.464726,
+        0.493405,
+        0.494569,
+        0.511748
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.511637,
+        0.171894,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0.8,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.3,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

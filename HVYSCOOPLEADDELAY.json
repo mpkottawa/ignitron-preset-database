@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59CC493362DC5C02710585C9",
+  "Name": "HVY SCOOP LEAD DELAY",
+  "Version": "1.0",
+  "Description": "Delay lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.625899,
+        0.049392,
+        0.5
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.289438,
+        0.517638,
+        0.502675,
+        0.480769,
+        0.850787,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.502197,
+        0.503381,
+        0.483776
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.51087,
+        0.891304,
+        0.842391,
+        0.788044,
+        0.358696
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.596286,
+        0.759176,
+        0.262522,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.09201,
+        0.245368,
+        0.054688,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

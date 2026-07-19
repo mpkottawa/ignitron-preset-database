@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F61006ED3B7B0019000000",
+  "Name": "Dr Z - Griz",
+  "Version": "1.0",
+  "Description": "Dr Z Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.73738,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.471337,
+        0.652652,
+        0.852798
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.131828,
+        1,
+        0.386319,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.15595,
+        0.6,
+        0.771895
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.377394,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

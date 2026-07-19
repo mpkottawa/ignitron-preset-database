@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55F46818EC84790F008FF38E",
+  "Name": "CLEAN CHORUS",
+  "Version": "1.0",
+  "Description": "CHORUS ale",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.427599
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.549296,
+        0.6,
+        1,
+        0.63,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.513005,
+        0.175261,
+        0.589226,
+        0.419329
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.254137,
+        0.562565,
+        0.542738,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.604167,
+        0.670711,
+        0.652344,
+        0.457253,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

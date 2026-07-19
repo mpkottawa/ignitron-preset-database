@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5466F76A704B7D000E000006",
+  "Name": "bt2 angel",
+  "Version": "1.0",
+  "Description": "mana angel de Amor settings ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.028787,
+        0.128042,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.611571,
+        0.767119
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.706154,
+        0.343052,
+        0.307117,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.69185,
+        0.419779,
+        0.592111,
+        0.571065,
+        0.567339,
+        0.863813,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.612882,
+        0.576083,
+        0.44816,
+        0.342776,
+        0.404639
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.06265,
+        0.761885,
+        0.5,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

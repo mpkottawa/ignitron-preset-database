@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "577E80F21879650E00E95738",
+  "Name": "Het Dirty",
+  "Version": "1.0",
+  "Description": "Hetfield dirty",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.396376,
+        0.519012,
+        0.08803,
+        0.592073,
+        0.588789,
+        0.498917,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.426413,
+        0.546829,
+        0.422768,
+        0.361824,
+        0.499788,
+        0.60625,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.434145,
+        0.499549,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.215043,
+        0.11325,
+        0.117281,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.665487,
+        0.165487,
+        0.083738,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.050193,
+        0.157168,
+        0.348639,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

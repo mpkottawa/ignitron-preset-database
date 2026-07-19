@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54C97CF965E6B1001B000002",
+  "Name": "JM (Route 66 Amp)",
+  "Version": "1.0",
+  "Description": "Route66",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.485913,
+        0.501757,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.516345,
+        0.58612,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.796247,
+        1,
+        0.053453,
+        0.038719,
+        1,
+        0.585426
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.005969,
+        1,
+        0.310775,
+        0.592224,
+        0.999496,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.767857,
+        0.754464,
+        0.321429,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.292798,
+        0.220723,
+        0.738155,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.465262,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

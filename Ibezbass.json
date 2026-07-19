@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5313F69FBF9AFA001A000002",
+  "Name": "Ibáñez bass",
+  "Version": "1.0",
+  "Description": "versátil",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.908303,
+        0.898343,
+        0.910543,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.622917,
+        0.638392,
+        0.417709,
+        0.598661,
+        0.178571
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": false,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.4,
+        0.4,
+        0.6,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.664351,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.510538,
+        0.588525,
+        0.377394,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

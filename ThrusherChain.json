@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F8C7CBB07B30001B000000",
+  "Name": "Thrusher Chain",
+  "Version": "1.0",
+  "Description": "My 1st Parch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.293849,
+        0.526682,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.1259,
+        0.660409,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.514538,
+        0.706598
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.577785,
+        0.7,
+        0.597526,
+        0.262964,
+        0.604797,
+        0.800228,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.280876,
+        0.019,
+        0.145269,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.629697,
+        0.491141,
+        0.448974,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.339286,
+        0.794643,
+        0.352679,
+        0.633929,
+        0.450893
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

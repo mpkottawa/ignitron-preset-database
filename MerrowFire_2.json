@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DAD865712438000B000000",
+  "Name": "Merrow Fire",
+  "Version": "1.0",
+  "Description": "Rabenaas",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.289475,
+        0.294922,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.482699,
+        0.398468,
+        0.604607
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.737109,
+        0.605469,
+        0.261719,
+        0.519531,
+        0.742188,
+        0.839844
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.517428,
+        0.38539,
+        0.648377,
+        0.462906,
+        0.54797
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.064022,
+        0.215168,
+        0.691797,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.352951,
+        0.46875,
+        0.365234,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

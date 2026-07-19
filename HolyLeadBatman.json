@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52938767C7D562000B000000",
+  "Name": "Holy Lead Batman",
+  "Version": "1.0",
+  "Description": "Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.36594,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.589575,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.672484,
+        0.797983,
+        1,
+        0.4875,
+        1,
+        0.682663,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.757143,
+        0.457142,
+        0.790476,
+        0.657143,
+        0.533333
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.161306,
+        0.18203,
+        0,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.0625,
+        0.06875,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

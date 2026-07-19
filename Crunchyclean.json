@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "594FFA207DB86E008A57CCC7",
+  "Name": "Crunchy clean",
+  "Version": "1.0",
+  "Description": "Crunchy clean tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.721583,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.10179,
+        0.87196,
+        0.526405
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.936153,
+        0.780003,
+        0.935802,
+        0.7745
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.424461,
+        1,
+        0.054529,
+        0.822356,
+        0.316824
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.320255,
+        0.292656,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.590448,
+        0.747355,
+        0.863281,
+        0.4
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.31,
+        0.486653,
+        0.500217,
+        0.4,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

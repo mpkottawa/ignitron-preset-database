@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B18F584E72C80010000000",
+  "Name": "Acustic Dream",
+  "Version": "1.0",
+  "Description": "7 string to acoustic. No meter what gtr you use it sound amazing with the middle pickups. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.35517,
+        0.880282
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.278521,
+        0.6,
+        0.367958
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.189898,
+        0.398584,
+        0.114437,
+        1,
+        0.004
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.244501,
+        0.234459,
+        0.419412,
+        0.247147,
+        0.492958,
+        0,
+        0.559859
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.701031,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.485916,
+        0.274756,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.479701,
+        0,
+        0,
+        0.550301
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

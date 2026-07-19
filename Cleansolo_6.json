@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "545E29D1F628D20015000002",
+  "Name": "Clean solo",
+  "Version": "1.0",
+  "Description": "Country Lead ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.575748,
+        0.892985,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.306354,
+        0.799917
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148649,
+        0.207552,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.750925,
+        0.513281,
+        0.764063,
+        0.876927,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.922991,
+        0.94807,
+        0.860992,
+        0.600383,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.168359,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.104523,
+        0.012115,
+        0,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

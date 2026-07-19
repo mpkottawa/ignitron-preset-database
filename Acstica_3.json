@@ -1,0 +1,92 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5ABCD60DC9E165001311291A",
+  "Name": "Acústica",
+  "Version": "1.0",
+  "Description": "Variax acústica ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.234375,
+        0.5,
+        0.473528,
+        0.616289,
+        0.62539,
+        0.5,
+        0.535148
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.902196,
+        0.398249,
+        0.459453,
+        0.898932,
+        0.823784
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.26004,
+        0.179021,
+        0.665914,
+        0.500879,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.318529,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.378125,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.65,
+        0.45,
+        0.05,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.594709,
+        0.386209,
+        0.149486,
+        0.824014,
+        0.821875,
+        0,
+        0.300028
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

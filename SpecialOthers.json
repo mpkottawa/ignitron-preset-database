@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B2CC9004DB5A80013A30873",
+  "Name": "Special Others",
+  "Version": "1.0",
+  "Description": "スペアザ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AcousticReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.430985,
+        0.418006,
+        0.321483
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.521098,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.5,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.586872
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609091,
+        0.357143,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.618943,
+        0.47375,
+        0.4574,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

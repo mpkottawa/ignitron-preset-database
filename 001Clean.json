@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5490AA241299CF001C000000",
+  "Name": "001 Clean",
+  "Version": "1.0",
+  "Description": "Clean tone for Fender Japan '62 / neck, center",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.078835,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.17395,
+        0.602577,
+        0.887058,
+        0
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.472396,
+        0.484487,
+        0.34275
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.823692,
+        0.830521,
+        0.449693,
+        0.427355,
+        1
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.096745,
+        0.3381,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.08553,
+        0.361589,
+        0.262688,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.107272,
+        0.340776,
+        0.36295,
+        0.152329,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

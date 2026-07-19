@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B68F9A9149090013000000",
+  "Name": "KoRn early 00's",
+  "Version": "1.0",
+  "Description": "Late 90s era and early 00 era",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.692603,
+        0.500507,
+        0.79583,
+        0.49502,
+        0.514986,
+        0.812989,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.663746,
+        0.718751,
+        0.618156,
+        0.232143,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.309059,
+        0.59631,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.449365,
+        0.3343,
+        0.134339,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.346521,
+        0.949837,
+        0.739409,
+        0.320028,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

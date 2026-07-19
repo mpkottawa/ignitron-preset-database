@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DE9F451FB5E60011000000",
+  "Name": "Super Crunch",
+  "Version": "1.0",
+  "Description": "Crunchy Brittish Style",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.293042,
+        0.729484,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.747241,
+        0.5,
+        0.695703
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.811517,
+        0.512955,
+        0.292512,
+        0.367518,
+        0.273961,
+        0.149846
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.119829,
+        0.480392
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.284212,
+        0.545313,
+        0.685496,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.148649,
+        0.207552,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.537013,
+        0.590179,
+        0.280654
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

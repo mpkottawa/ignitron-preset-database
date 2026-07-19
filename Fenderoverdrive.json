@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F2A5F28F2031001B000000",
+  "Name": "Fender over drive",
+  "Version": "1.0",
+  "Description": "Overdrive for fender American 2012",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.291091,
+        0.59536,
+        0.521484,
+        0.187284,
+        0.533539,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.563697,
+        0.566535,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.540156,
+        0.4216,
+        0.646875,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.835938,
+        0.3329,
+        0.027344,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.100205,
+        0.225987,
+        0.543829,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

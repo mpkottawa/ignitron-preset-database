@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "528547E530AADF0020000002",
+  "Name": "dirty lead",
+  "Version": "1.0",
+  "Description": "para repre",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.505549,
+        0.8,
+        0.724603,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.575,
+        0.6,
+        0.4,
+        0.525,
+        1,
+        0.602082,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.514286,
+        0.533333,
+        0.709523,
+        0.52381,
+        0.433333
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.302936,
+        0.689453,
+        0.639155,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

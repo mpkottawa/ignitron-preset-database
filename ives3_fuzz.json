@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C346BD3E078970014B68CAF",
+  "Name": "ives3_fuzz",
+  "Version": "1.0",
+  "Description": "for Ken/Leo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.534813,
+        0.55622,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.845974
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.819912,
+        0.65,
+        0.45,
+        0.661683,
+        0.68125,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.385363,
+        0.308222,
+        0.79025,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.535355,
+        0.482042,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B719A986B373F0013BCFFF0",
+  "Name": "真的爱你—Solo",
+  "Version": "1.0",
+  "Description": "真的爱你",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.280513,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.412488,
+        0.514519,
+        0.644102
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.113325,
+        0.91875,
+        0.90625,
+        0.68125,
+        0.689236,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.865471,
+        0.638392,
+        0.410714,
+        0.65625,
+        0.575892
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.435667,
+        0.310016,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.299595,
+        0.632053,
+        0.144381,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

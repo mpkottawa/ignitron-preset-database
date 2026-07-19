@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5747AC482A3E560E001E3BCE",
+  "Name": "Jeff Bec",
+  "Version": "1.0",
+  "Description": "Modification of another preset. I used a a Jeff Beck signature strat utilizing the bridge pickup. The interface used was an apogee jam.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.640506,
+        0.402657,
+        0.743119
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.287891,
+        0.415136,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.760877,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.674011,
+        0.72393,
+        0.348921,
+        0.143662,
+        0.468011,
+        0.520173,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.194934,
+        0.164479,
+        0.665914,
+        0.87491,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.238589,
+        0.605654,
+        0.373228,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D94D34F77E3E001B000002",
+  "Name": "METAL7 forSpeaker IMMSF",
+  "Version": "1.0",
+  "Description": "emg81",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.661106,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.684308,
+        0.436398,
+        0.487725,
+        0.262606,
+        0.826565,
+        0.746864
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.516701,
+        0.624349,
+        0.358373,
+        0.076172,
+        0.639422,
+        0.73111,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.505588,
+        0,
+        0.275152,
+        0.388089,
+        0.345181,
+        0.418107,
+        0.615235
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.100362,
+        0.817522,
+        0,
+        0.93952
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.196185,
+        0.376824,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

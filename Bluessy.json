@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540F076A59707C0015000000",
+  "Name": "Bluessy",
+  "Version": "1.0",
+  "Description": "Smooth and warm blues sound for Gibson",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.055245,
+        0.491528,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.493924
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.271302,
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.165066,
+        0.5,
+        0.793026
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.823646,
+        0.63,
+        0.009897,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.723262
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.250598,
+        0.244206,
+        0.33189,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E6E36B46BBEF40016931D93",
+  "Name": "Nebula",
+  "Version": "1.0",
+  "Description": "Black Duo, Chorus, Delay, Reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.09375,
+        0.126146,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.207031,
+        0.397135
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.853906,
+        0.829219,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.288542,
+        0.201302,
+        0.7,
+        0.738617
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.245847,
+        0.299219,
+        0.306605,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A2727D7AF2BC2001326ABA3",
+  "Name": "Clean done",
+  "Version": "1.0",
+  "Description": "Bill’s Clean Channel ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.235447,
+        0.584666,
+        0.714012,
+        0.792101,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.533198,
+        0.431239,
+        0.198617,
+        0.512663,
+        0.471301
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.074579,
+        0.244327,
+        0.218338,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.753457,
+        0.717631,
+        0.520408,
+        0.349634,
+        0.564579
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.296094,
+        0,
+        0.497573,
+        1,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

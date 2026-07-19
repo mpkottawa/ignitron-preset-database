@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5EEE4EB09502D60016A05328",
+  "Name": "Hysterical",
+  "Version": "1.0",
+  "Description": "I’m in deep yeah eah...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.007874
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.78502,
+        0.915762,
+        0.690561
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.06877,
+        0.112611,
+        0.532674
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.547552,
+        0.68037,
+        0.530412,
+        0.765711,
+        0.389583,
+        0.225861,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.295377,
+        0.277134,
+        0.286516,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.326455,
+        0.172219,
+        0.62915,
+        0.551446
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.641491,
+        0.416469,
+        0.778803,
+        0.553967,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

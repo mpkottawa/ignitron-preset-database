@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "563B5C3742A5EA0E0003A992",
+  "Name": "Acoustic",
+  "Version": "1.0",
+  "Description": "Ed ed",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.333171,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.56016,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.566096,
+        0.396512,
+        0.479413,
+        0.497718,
+        0.684281,
+        0.5038,
+        0.66945
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.274603,
+        0.414844,
+        0.534584,
+        0.565533,
+        0.640592,
+        0.001
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.524519,
+        0.087858,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.188729,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241875,
+        0.00625,
+        0.301492,
+        0.149314,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

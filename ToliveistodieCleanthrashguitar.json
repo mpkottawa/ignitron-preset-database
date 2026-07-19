@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540977F0A957250014000000",
+  "Name": "To live is to die (Clean \"thrash\" guitar)",
+  "Version": "1.0",
+  "Description": "Clean sound ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.070803,
+        0.449776,
+        0
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.759596,
+        0.834976,
+        0.8,
+        0.03342
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.177088,
+        0.667284,
+        0.947971,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.138444,
+        0.698343,
+        0.676216,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.3753,
+        0.526657,
+        0.547011,
+        0.588337
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.14709,
+        0.500744,
+        0.231807,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.734119,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

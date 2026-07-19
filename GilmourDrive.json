@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54D7459872E2050013000008",
+  "Name": "Gilmour Drive",
+  "Version": "1.0",
+  "Description": "Very nice and vintage sound of David Gilmour for Stratocaster type guitars. .",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.523903
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.599207,
+        0.556339
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.339627,
+        0.563935,
+        0.426083,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.027302,
+        0.747065,
+        0.48376,
+        0.629717,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.503125,
+        0.417588,
+        0.223262,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609091,
+        0.357143,
+        0.5,
+        0.445455,
+        0.55
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.128317,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

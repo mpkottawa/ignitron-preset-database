@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59B99728B362F800274BE233",
+  "Name": "Temples of Syringe",
+  "Version": "1.0",
+  "Description": "Rush",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.833203,
+        0.5375,
+        0.482422
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.259023,
+        0.266268,
+        0.238981,
+        0.59275
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.226874,
+        0.253501,
+        0.665914,
+        0.443135,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.6,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.469847,
+        0.5,
+        0.5,
+        0.540703,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.218345,
+        0.822183,
+        0.450704,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

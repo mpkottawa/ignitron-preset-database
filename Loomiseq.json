@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5503ACBD61799C0014000000",
+  "Name": "Loomis eq",
+  "Version": "1.0",
+  "Description": "Metal core chuggeriffic!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.840068,
+        0.773596,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.649373,
+        0.358124,
+        0.35
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.881566,
+        0.143928
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.699935,
+        0.613021,
+        0.25,
+        0.6,
+        0.7,
+        0.850685,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.617389,
+        0.216948,
+        0.387652,
+        0.652507,
+        0.855461,
+        0.693805,
+        0.864384
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

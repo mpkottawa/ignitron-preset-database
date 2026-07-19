@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5231A12891D0A60019000000",
+  "Name": "Recto Metal 1",
+  "Version": "1.0",
+  "Description": "my recto variation",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.787924,
+        0.575786,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.650208,
+        0.196087,
+        0.648331,
+        0.334163,
+        0.633891,
+        0.662512,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.19407,
+        0.235314,
+        0.50307,
+        0.48744
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.344701,
+        0.171753,
+        0.502923,
+        0.481088,
+        0.563879
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.398101,
+        0.162109,
+        0.347784,
+        0.63385,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.183594,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

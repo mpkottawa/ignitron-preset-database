@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59A72C498B83290089A45175",
+  "Name": "Cliff button",
+  "Version": "1.0",
+  "Description": "Use the wah and tube screamer for Orion and turn up the big muff or EQ for pulling teeth ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.390501,
+        0.22734,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        0.497368
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.602314,
+        1
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.540777,
+        0.209851,
+        0.683463
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.759516,
+        1,
+        1,
+        0.769896,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.426885,
+        1,
+        0.806687,
+        0.794583
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.630267,
+        0.724679,
+        0.736442,
+        0.803821,
+        0.824464,
+        0.738776
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

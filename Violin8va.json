@@ -1,0 +1,73 @@
+{
+  "PresetNumber": 127,
+  "UUID": "548828DE804EFA001A000001",
+  "Name": "Violin + 8va",
+  "Version": "1.0",
+  "Description": "Solo + octave",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.446463,
+        0.662073,
+        0.4718,
+        0.261591,
+        0.624362
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.453682,
+        0.128861,
+        0.481421,
+        0.532052,
+        0
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.66193,
+        1,
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

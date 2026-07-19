@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52EDDAD14939C10011000007",
+  "Name": "Frank's Progressive Metal Rhythm",
+  "Version": "1.0",
+  "Description": "As seen on youtube. Needs Low Pass Filter",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.616687,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        1,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.495287,
+        0.473326,
+        0.796752,
+        0.592036,
+        0.84375,
+        0.746915
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0,
+        0.26875,
+        0.196983,
+        0.2125,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.825,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.214286,
+        0.6,
+        0.461904
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.420313,
+        0.211328,
+        0.708049,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

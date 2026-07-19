@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5344CAD62CD8630009000000",
+  "Name": "Powerslave",
+  "Version": "1.0",
+  "Description": "Iron Maiden",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.690688,
+        0.604917,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.238839,
+        0.502231,
+        0.504465,
+        0.25,
+        0.529017
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.17039,
+        0.512923,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.499878,
+        0.497844,
+        0.488532,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.797083,
+        0.597998,
+        0.728005,
+        0.925784,
+        0.721094,
+        0.71911,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.354467,
+        0.253501,
+        0.665914,
+        0.969368,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.034816,
+        0.541992,
+        0.16431,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

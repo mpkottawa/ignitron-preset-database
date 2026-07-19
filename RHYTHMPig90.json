@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52FE6EC6ED982B0017000000",
+  "Name": "RHYTHM Pig90",
+  "Version": "1.0",
+  "Description": "5150 distorsion for P90s",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.833333,
+        0.5,
+        0.136684
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5625,
+        0.3,
+        0.7,
+        0.7,
+        0.7025,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.343333,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.550544,
+        0.561904,
+        0.578572,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.451433,
+        0.576953,
+        0.077734,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

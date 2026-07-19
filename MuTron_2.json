@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E0A17A4F75EF000E000000",
+  "Name": "MuTron",
+  "Version": "1.0",
+  "Description": "simple mutton preset for jew's harp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.210848,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.576069,
+        0.777577,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.34,
+        1
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.66,
+        0.489409,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.625,
+        0.69767,
+        1,
+        0.41754,
+        0.379167
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.909077,
+        0.79303
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

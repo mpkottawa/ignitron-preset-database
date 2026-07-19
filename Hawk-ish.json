@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5749B3C4E229C40E00AACF54",
+  "Name": "Hawk-ish",
+  "Version": "1.0",
+  "Description": "Hawkwind-esque rhythm guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.809645,
+        0.662437,
+        0.5,
+        0.819797,
+        0.748731
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "MiniVibe",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

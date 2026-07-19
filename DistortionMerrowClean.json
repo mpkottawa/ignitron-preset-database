@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55E3B88420D8A00F004C2907",
+  "Name": "Distortion Merrow Clean",
+  "Version": "1.0",
+  "Description": "Merrow amp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.260928,
+        0.091351,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.281327,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.790816,
+        0.506361,
+        0.515176,
+        0.551059,
+        0.463648
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.295242,
+        0.427101,
+        0.264009,
+        0.535807,
+        0.597396,
+        0.743228,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.865604,
+        0.411567,
+        0.261629,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

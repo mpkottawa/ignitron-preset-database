@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BC40C9EADC940018000002",
+  "Name": "Raining Colors",
+  "Version": "1.0",
+  "Description": "fuzz octave bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.811512,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.932317,
+        0.742642,
+        0.958054
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.906218,
+        0.6,
+        0.4,
+        0.8395,
+        0.943729
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.684381,
+        0.923383,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

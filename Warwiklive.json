@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54F694DF499AF80011000004",
+  "Name": "Warwik live",
+  "Version": "1.0",
+  "Description": "Warwick",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.001572,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.517205,
+        0.804158,
+        0.717388,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.26621,
+        0.645251,
+        0.739681,
+        0.711674,
+        0.294177,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.397265
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.23755,
+        0.387598,
+        0.399079
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.57453,
+        0.173034,
+        0.630449,
+        0.2164,
+        0.731288,
+        0.633245
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.106641,
+        0.605688,
+        0.311089,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

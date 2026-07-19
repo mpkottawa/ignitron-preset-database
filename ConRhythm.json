@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56592E3F4C4CC70E008E829E",
+  "Name": "[Con] Rhythm",
+  "Version": "1.0",
+  "Description": "Super tight and gainy. By Jason Constantine",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.361,
+        0.262863,
+        0.360502,
+        0.7,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.390367,
+        0.495581,
+        0.666769,
+        0.571997,
+        0.373205
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.119732,
+        0.281927,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.148379,
+        0.581976,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

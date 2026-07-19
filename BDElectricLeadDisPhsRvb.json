@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5210F8E10D27160011000000",
+  "Name": "BD Electric Lead Dis/Phs/Rvb",
+  "Version": "1.0",
+  "Description": "Electric Distortion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.087091,
+        0.248135,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.403152,
+        0.705745
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.484437,
+        0.663232,
+        0.314161,
+        0.740887,
+        1,
+        0.417107,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.922018,
+        0.67113,
+        0.402976,
+        0.835119,
+        0.55349
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.026243,
+        0.150535,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.331771,
+        0.12471,
+        0.665914,
+        0.1188,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.172619,
+        0.689409,
+        0.126105,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

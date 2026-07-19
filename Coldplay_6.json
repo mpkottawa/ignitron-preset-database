@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "657F1E7B0216025FCA4AC433",
+  "Name": "Coldplay",
+  "Version": "1.0",
+  "Description": "Smooth delay ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.463633,
+        0.30913
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.803209,
+        0.611721,
+        0.356171,
+        0.663975,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.53853,
+        0.560598,
+        0.828725,
+        0.522661,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.381189,
+        0.2,
+        0.685955,
+        0.489254
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.634345,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.548698,
+        0.52254,
+        0.594548,
+        0.437502,
+        0.578979
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

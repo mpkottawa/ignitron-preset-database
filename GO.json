@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5389B0B92DE82E0013000000",
+  "Name": "GO!!!",
+  "Version": "1.0",
+  "Description": "flow",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.499052,
+        0.470485,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.562102,
+        0.905954,
+        0.756966,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.858127,
+        0.6,
+        0.903381,
+        0.927068,
+        0.453388,
+        0.931484,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.287244,
+        0.599594,
+        0.446769,
+        0.480432,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.068794,
+        0.038532,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.539194,
+        0.370713,
+        0.41588,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.165286,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

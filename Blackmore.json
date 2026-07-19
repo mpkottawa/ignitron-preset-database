@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F46A880F862E0011000000",
+  "Name": "Blackmore",
+  "Version": "1.0",
+  "Description": "Richie Blackmore Machine Head Era Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.497996,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.497442,
+        0.500964,
+        0.301661,
+        0.561098,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.510204,
+        0.568878,
+        0.563776,
+        0.34949,
+        0.477041
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.226088,
+        0.15607,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.09871,
+        0.095674,
+        0.356909,
+        0.555808,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

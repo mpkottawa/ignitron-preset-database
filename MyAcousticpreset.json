@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5874AD5E7482C8019E8D0C1C",
+  "Name": "My Acoustic preset",
+  "Version": "1.0",
+  "Description": "This tone has been made on an Ibanez guitar with the tone selector at the second position (neck humbucker+middle single coil) . Hope you like the acoustic texture. If possible keep the same combination of pickup selector for maximum accuracy and resemblance. You can add effects like delay,chorus,etc. as you like it.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.59507,
+        0.654929,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.338542,
+        0.533084,
+        1,
+        0.653646,
+        1,
+        0.005
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.340909,
+        0.613636,
+        0.395455,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.268803,
+        0.486539,
+        0.626387,
+        0.94401,
+        0.5,
+        0.734418,
+        0.71875
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.47559,
+        0.662108,
+        0.817708
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.354947,
+        0.154766,
+        0.441565,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.310294,
+        0.382061,
+        0.466051,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

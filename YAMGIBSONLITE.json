@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540604B6370A7B0016000002",
+  "Name": "YAM GIBSON LITE",
+  "Version": "1.0",
+  "Description": "fender for",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.882778,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.901636,
+        0.952559,
+        0.126365,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.480549,
+        0.529337,
+        0.509885,
+        0.628509,
+        0.669005
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.143484,
+        0.156275,
+        0.224511,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.33008,
+        0.827511,
+        0.276368,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

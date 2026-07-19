@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "545738A2549939001200000E",
+  "Name": "Breathe",
+  "Version": "1.0",
+  "Description": "David Gilmore Tone Pink Floyd",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.44202,
+        0.442506,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.832918,
+        0.514445,
+        0.693136,
+        0.69242,
+        0.53301,
+        0.89716
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.904297,
+        0.279341,
+        0.619141,
+        0.689844,
+        0.533879,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.611905,
+        0.370996,
+        0.516883,
+        0.597403,
+        0.441775
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.56111,
+        0.341634,
+        0.11639,
+        0.748992,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C1EFEF0B18B8001C000000",
+  "Name": "Skuska 4",
+  "Version": "1.0",
+  "Description": "Dynamic blues tone driven by screamer",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.36553,
+        1,
+        0.363411
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": false,
+      "Parameters": [
+        0.773474,
+        1,
+        0.4,
+        0.787759,
+        0.89641,
+        0.690039
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.438578,
+        0.605688,
+        0.311089,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.464691,
+        0.59375,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

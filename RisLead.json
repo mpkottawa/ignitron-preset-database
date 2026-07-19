@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5950DCFFD54A47025F7EA5C3",
+  "Name": "Ris Lead",
+  "Version": "1.0",
+  "Description": "Eto po lead patch hehe",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.432236,
+        0.65
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.281309,
+        0.62724,
+        0.782613
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.703265,
+        0.364247,
+        0.648619,
+        0.580072,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.521034,
+        0.547187,
+        0.560798,
+        0.5897
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.501948,
+        0.573359,
+        0.559885,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

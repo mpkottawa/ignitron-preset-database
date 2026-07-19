@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "550D15942A93F20013000000",
+  "Name": "Alice Chance 2",
+  "Version": "1.0",
+  "Description": "We die Young based on!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.742117,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.257882,
+        0.698242,
+        0.803399,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.6,
+        0.3,
+        0.7,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.255979,
+        0.488908,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.4875,
+        0,
+        0.870083,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.722693,
+        0.304223,
+        0.107903,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

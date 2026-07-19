@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FCA9122DECCA001C000000",
+  "Name": "2C Acustica Mezzanotte",
+  "Version": "1.0",
+  "Description": "Acustica 1/2 notte",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.181641,
+        0.751525
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.602679,
+        0.633929,
+        0.549106,
+        0.553572,
+        0.531981
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.60477,
+        0.577654,
+        1,
+        0.912109
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.524319,
+        0,
+        0.354223,
+        0.616797,
+        0.444828
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.486503,
+        0.50983,
+        0.294235,
+        0.208263,
+        0.388316,
+        0.494175,
+        0.508486
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.681607,
+        0.139831
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D785CB2CDFDF700169F4943",
+  "Name": "Glassy Chorus",
+  "Version": "1.0",
+  "Description": "MarkS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.11572,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.769822,
+        0.2,
+        0.559219,
+        0.393952
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.284375,
+        0.43938,
+        0.604728,
+        1
+      ]
+    },
+    {
+      "Name": "SexyChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.8375,
+        0.779953,
+        0.753124,
+        0.604697,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.839541,
+        0.755618,
+        0.529299,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.801166
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

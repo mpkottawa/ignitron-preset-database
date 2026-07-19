@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AC63C889A59560013C32E01",
+  "Name": "taka",
+  "Version": "1.0",
+  "Description": "test",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.443395,
+        0.519714,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.826335,
+        1,
+        0.742132,
+        0.561967,
+        0.877233,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.44462,
+        0.49665,
+        0.655126,
+        0.680485,
+        0.399872
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.313564,
+        0.319313,
+        0.210937,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.117093,
+        0.599957,
+        0.17052,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.281202,
+        0.186979,
+        0.363857,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

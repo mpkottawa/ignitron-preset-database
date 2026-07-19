@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A824114B8BCD0001372BE99",
+  "Name": "My Disgrace",
+  "Version": "1.0",
+  "Description": "Flanger with light overdrive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.517489,
+        0.553502,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.300703,
+        0.442885
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.690311,
+        0.640428,
+        0.495093,
+        0.536393,
+        0.517829,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.324786,
+        0.629589,
+        0.650037,
+        0.741586,
+        0.563137
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.458546,
+        0.261,
+        0.344124
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.240495,
+        0.610962,
+        0.289542,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

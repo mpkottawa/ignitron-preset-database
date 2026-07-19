@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DB75129885EC50016C637F5",
+  "Name": "Lead",
+  "Version": "1.0",
+  "Description": "3",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.344266,
+        0.208511,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.00651,
+        0.368703,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.403448,
+        0.656675,
+        0.353462,
+        0.652078,
+        0.604806,
+        0.65068,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.623699,
+        0.695441,
+        0.350292,
+        0.704769,
+        0.340478,
+        0.594792,
+        0.389323
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.479365,
+        0.358958,
+        0.354987,
+        0.343696
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.855857,
+        0.014071,
+        0.189236,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.332593,
+        0.175,
+        0.28125,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

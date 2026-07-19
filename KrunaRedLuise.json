@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "567D05C1A894F40E00B20F3A",
+  "Name": "Kruna Red Luise",
+  "Version": "1.0",
+  "Description": "Djent 8string Kruna line",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.521058,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.643286,
+        0.825183,
+        0.684632,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.847036,
+        0.654447,
+        0.773338,
+        0.277045,
+        0.7,
+        0.65625,
+        0.509557,
+        0.521875
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.811839,
+        0.153646,
+        0.184334,
+        0.588253,
+        0.683063,
+        0.518018,
+        0.541012
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.254056,
+        0.5,
+        0.135364,
+        0.7
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.404411,
+        0.622414,
+        0.607555,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

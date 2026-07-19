@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59D980CB8AFDB5006F964143",
+  "Name": "Plink",
+  "Version": "1.0",
+  "Description": "For corresponding bias amp. Not intended for use with stock amp.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.700825,
+        0.71875
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.227737,
+        0.102417,
+        0.231328,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.315194,
+        0.564933,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.7,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.721383,
+        1,
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.644278,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.293965,
+        0.351945,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

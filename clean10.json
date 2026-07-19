@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55805243A2F85C0F00DFC005",
+  "Name": "clean10",
+  "Version": "1.0",
+  "Description": "immsf",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.096875,
+        0.151411,
+        0.35
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.422333,
+        0.712109,
+        0.723047,
+        0.762891,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.508444,
+        0.18073,
+        0.676961,
+        0.855832,
+        1,
+        0.860272,
+        0.488632
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.34975,
+        0.305996,
+        0.267168,
+        0.658303
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.237283,
+        0.281263,
+        1,
+        0.085758,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.604899,
+        0.299148,
+        0.315018,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

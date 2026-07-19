@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5ECFCD498A52CB001615F1B0",
+  "Name": "Foo Fighters",
+  "Version": "1.0",
+  "Description": "Pretender Dave’s Rythym",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.205159,
+        0.017347,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.266633,
+        0.078061,
+        0.85743
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.579459,
+        0.508272,
+        0.52414,
+        0.556308,
+        0.53976,
+        0.434947,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.3947,
+        0.60935,
+        0.615425,
+        0.143775,
+        0.54455
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.122266,
+        1,
+        0.159671,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

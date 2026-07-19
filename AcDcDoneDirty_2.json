@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53FB82D3A82476000D000000",
+  "Name": "AcDc Done Dirty",
+  "Version": "1.0",
+  "Description": "T",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.891406,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.232581,
+        0.252638,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.6,
+        0.41875,
+        0.797656,
+        0.291406,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.097656,
+        0.221661,
+        0.125724,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.529149,
+        0.566963,
+        0.674107,
+        0.732144,
+        0.394804
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

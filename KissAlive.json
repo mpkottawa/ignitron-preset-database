@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "587EEFC99274A90010E67295",
+  "Name": "Kiss Alive!",
+  "Version": "1.0",
+  "Description": "The guitar tone of Kiss Alive! Plug in a Gibson for maximum fun.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.7875,
+        0.595063,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.796122,
+        0,
+        1,
+        0.648663,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.541451,
+        0.5,
+        0.417098
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.502996,
+        0.3044,
+        0.83125,
+        0.275,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.204225,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.407179,
+        0.81368,
+        0.475662,
+        0.507256,
+        0.296618,
+        0.588077,
+        0.550867
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5224AFF7E8A5090018000002",
+  "Name": "chloe",
+  "Version": "1.0",
+  "Description": "yairi - boost - acoustic - delay(off) - RVB ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.75,
+        0.620664
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.190715,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.504297
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.395902,
+        0.321699,
+        0.838778,
+        0.589548,
+        1
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": true,
+      "Parameters": [
+        0.067383,
+        0.472957,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.367024,
+        0.275311,
+        0.604373,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.266237,
+        0.608398,
+        0.754437,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

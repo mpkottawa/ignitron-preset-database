@@ -1,0 +1,84 @@
+{
+    "PresetNumber": 127,
+    "UUID": "1a29d1ee-31c5-4ffe-b550-6fd0b8301a80",
+    "Name": "Zakk Wylde - No More Tears Rhythm",
+    "Version": "0.7",
+    "Description": "",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.0625,
+                0,
+                1
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": false,
+            "Parameters": [
+                0.4298,
+                0.7127
+            ]
+        },
+        {
+            "Name": "Overdrive",
+            "IsOn": true,
+            "Parameters": [
+                0.4308,
+                0.7342,
+                0.5637
+            ]
+        },
+        {
+            "Name": "BE101",
+            "IsOn": true,
+            "Parameters": [
+                0.6889,
+                0.9274,
+                0.3939,
+                0.7644,
+                0.6932
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": true,
+            "Parameters": [
+                0.4746,
+                0.2797,
+                0.3843,
+                0.814
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.2006,
+                0.1586,
+                0.5119,
+                0.2,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": false,
+            "Parameters": [
+                0.1564,
+                0.6438,
+                0.727,
+                0.1753,
+                0.4695,
+                0.431,
+                0.6,
+                1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

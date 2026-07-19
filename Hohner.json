@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A11A69011383000CF72C4AB",
+  "Name": "Hohner",
+  "Version": "1.0",
+  "Description": "Hohneristic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.119797,
+        0.129123,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.795367,
+        0.664045,
+        0.568375,
+        0.646855,
+        0.691362
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.342144,
+        0.6,
+        0.4,
+        0.421969,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.136456,
+        0.16906,
+        0.837692,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.88125,
+        0.852608,
+        0.466778,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.522412,
+        0.331625,
+        0.171875,
+        0.8
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.383262,
+        0.329815,
+        0.345825,
+        0.528847
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

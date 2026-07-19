@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57EA928B04C49F0F006849ED",
+  "Name": "5153 live",
+  "Version": "1.0",
+  "Description": "Krimson Le Diables warmup tones",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.020046,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.432517,
+        0.005993,
+        0.4
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.782421,
+        0.501676,
+        0.526252,
+        0.578976,
+        0.539881,
+        0.609813,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.803125,
+        0,
+        0.246202,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.182858,
+        0.265456,
+        0.451355,
+        0.634264,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.698916,
+        0.391038,
+        0.8,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.013964,
+        0.6,
+        0.5,
+        0.059999,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

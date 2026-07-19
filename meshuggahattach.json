@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53431FBC9424A50010000002",
+  "Name": "meshuggah attach",
+  "Version": "1.0",
+  "Description": "meshuggah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.943582,
+        0.5,
+        0.65
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.786028,
+        0.211308,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.452823,
+        0.701101,
+        0.548707
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.842131,
+        0.878872,
+        0.555759,
+        0.471368,
+        0.7,
+        0.559101,
+        0.678946,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.657441,
+        0.595387,
+        0.657144,
+        0.703571,
+        0.591518
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.801943,
+        0.651037,
+        0.77484,
+        0.697543,
+        0.5,
+        0.776137,
+        0.515701
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.357683,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

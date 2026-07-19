@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5345A5B82CD8630014000008",
+  "Name": "Hard Rock/Metal Solo",
+  "Version": "1.0",
+  "Description": "Lead with Orange Amp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.411036,
+        0.48,
+        0.695691,
+        0.318846
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.741544,
+        0.60235,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.681864,
+        0.520584,
+        0.488737,
+        0.5183,
+        0.641016,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.493304,
+        0.647321,
+        0.709822,
+        0.375,
+        0.598214
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.086146,
+        0.690833,
+        0.35
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.171961,
+        0.163223,
+        0.465132,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

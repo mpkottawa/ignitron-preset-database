@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54FCCAE3B8AA910012000004",
+  "Name": "MUSE 1.1",
+  "Version": "1.0",
+  "Description": "I'm the dude that actually takes the time to jam these tones out. You're very welcome, but still, thank you to the people ensuring that these tones are saved and duplicated.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.20652,
+        0
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.745627,
+        0.829194,
+        0.644233
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        1,
+        0.462066,
+        1,
+        0.909517,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.813658,
+        0.125964,
+        0.096916,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.533794,
+        0.63913,
+        0.536484,
+        1
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.582301,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.855857,
+        0.014071,
+        0.189236,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

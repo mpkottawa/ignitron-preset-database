@@ -1,0 +1,72 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5418B0A32FC797001600000C",
+  "Name": "Hot AC30 + TREMOLO",
+  "Version": "1.0",
+  "Description": "This is an \"Hot\" variation of my \"AC30 + TREMOLO\" preset. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.533594,
+        0.395508,
+        0.642578,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.571428,
+        0.636161,
+        0.587054,
+        0.424107,
+        0.602679
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.265805,
+        0.33464,
+        0,
+        0.621163,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.300656,
+        0.378516,
+        0.409571,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

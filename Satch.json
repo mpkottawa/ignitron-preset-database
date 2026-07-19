@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52FC53CAAE5A90000A000000",
+  "Name": "Satch",
+  "Version": "1.0",
+  "Description": "Great for jamming along with songs like Always with me, always with you and Satch boogie",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.758894
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.519221,
+        0.750959,
+        0.746214,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.564719,
+        0.606301,
+        0.7,
+        0.96812,
+        0.916391,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.738839,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.25628,
+        0.172173,
+        0.748407
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.446652,
+        0.703855,
+        0.356634,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.224748,
+        0.118772,
+        0.263796,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

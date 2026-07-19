@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58E578AE4A00EF04579B89FB",
+  "Name": "Cihan oktav",
+  "Version": "1.0",
+  "Description": "Oktav",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.513095,
+        0.50661,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.122598,
+        1,
+        0.221698
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.750277,
+        0.660557,
+        0.227831,
+        0.203964,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.452253,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.413947,
+        0.368692,
+        0.48613,
+        0.118924,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.720059,
+        0.459725,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

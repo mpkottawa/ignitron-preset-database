@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54144AE5D3923F0011000002",
+  "Name": "gilber test",
+  "Version": "1.0",
+  "Description": "sonido par el tema I Cannot tell a lie",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.011118,
+        0.65
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.901677,
+        0.565445,
+        0.697889
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.41162,
+        0.221314
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.979492,
+        0.882589,
+        0.866576,
+        0.584637,
+        0.663148,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.87918,
+        0.9375,
+        0.736606,
+        0.301338,
+        0.477678
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.205536,
+        0.294246,
+        0.422212,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.312568,
+        0.592491,
+        0.392959,
+        0.236227,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

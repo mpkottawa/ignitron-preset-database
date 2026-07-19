@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "551C5C150E83620016000000",
+  "Name": "BassThunder",
+  "Version": "1.0",
+  "Description": "A strong punk rock sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.528275,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.337968,
+        0.54015,
+        0.498437,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.657625,
+        0.462983
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.979167,
+        0.371525,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.08653,
+        0.418688,
+        0.6,
+        0.707,
+        0.4
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.772473,
+        0.617447,
+        0.378294,
+        0.7
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.320833,
+        0.330469,
+        0.3,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "588CB8789D1CD20010FE6EC5",
+  "Name": "Kirby Clean Two",
+  "Version": "1.0",
+  "Description": "Clean full tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.628743
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.825182,
+        0.673515,
+        0.3,
+        0.764453,
+        0.504444,
+        0.710312,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.135601,
+        0.260171,
+        0.063125,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.215043,
+        0.11325,
+        0.117281,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.665487,
+        0.165487,
+        0.083738,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.134293,
+        0.157168,
+        0.348639,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5331D2BE36A8B00013000000",
+  "Name": "Alx Plexi",
+  "Version": "1.0",
+  "Description": "vintage crunch plexi tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.895774
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.669028,
+        0.357812,
+        0.706191,
+        0.453889,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.620536,
+        0.598214,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.846342,
+        0.171035
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.375391,
+        0.160546,
+        0.362271,
+        0.616629,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148047,
+        0.116105,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A41286CB685480013B58732",
+  "Name": "funky rhythm",
+  "Version": "1.0",
+  "Description": "Basic funk",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.579803,
+        0.57885,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.587226,
+        0.803564,
+        0.154275,
+        0.616728
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.010518,
+        0.143383,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.670408,
+        1,
+        0.6,
+        0.507042,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.653133,
+        0.585416,
+        0.65625,
+        0.65625,
+        0.56726
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.120826,
+        0.105124,
+        0.153956,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.194652,
+        0.628906,
+        0.264895,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

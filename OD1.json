@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "534292AD9424A5001B000000",
+  "Name": "OD1",
+  "Version": "1.0",
+  "Description": "Light Plexi OD by Lee Abraham",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.18054,
+        0.215732,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.746094,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.264877,
+        0.4,
+        0.335085,
+        0.638865,
+        0.610325,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.219741,
+        0.548619,
+        0.524554,
+        0.330966,
+        0.710957
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.079102,
+        0.263517,
+        0.272301,
+        0.631256,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.047852,
+        0.043945,
+        0.462305,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

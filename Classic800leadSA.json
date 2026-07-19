@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B774398EF9620019000000",
+  "Name": "Classic 800 lead SA",
+  "Version": "1.0",
+  "Description": "Classic Marshall 800 lead - Marc C.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.491211,
+        0.498498,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.13083,
+        0.2,
+        0.439567,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.245024,
+        0.484983,
+        0.55487,
+        0.407224,
+        0.486607
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.531447,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.665391,
+        0.28413,
+        0.623312,
+        0.691577,
+        0.486132,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.080044,
+        0.19405,
+        0.732126,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.146344,
+        0.541016,
+        0.203125,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

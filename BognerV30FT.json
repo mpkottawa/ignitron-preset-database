@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56B246C800E0B10E00BF1DBE",
+  "Name": "Bogner V30 FT",
+  "Version": "1.0",
+  "Description": "Francisco Tomás",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.151745,
+        0.349414,
+        0.499421,
+        0.549102
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.548506,
+        0.598633,
+        0.563476,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.792057,
+        0.747188,
+        0.500988,
+        0.421289,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.200444,
+        0.148228,
+        0.299805,
+        0.744576,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.197656,
+        0.179228,
+        0.301183,
+        0.58526,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.195898,
+        0.30039,
+        0.447975,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

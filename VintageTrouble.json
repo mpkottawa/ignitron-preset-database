@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51DC13B73F088B000D000001",
+  "Name": "Vintage Trouble",
+  "Version": "1.0",
+  "Description": "Nalle Colt guitar tone. Just add a Les Paul!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.439419,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.337891,
+        0.659849
+      ]
+    },
+    {
+      "Name": "Deluxe57",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.853125,
+        0.892504,
+        0.63746
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.833333,
+        0.838095,
+        0.914286,
+        0.485714,
+        0.521645
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.231739,
+        0.221716,
+        0.484928,
+        0.62443
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.240176,
+        0.289567,
+        0.32319,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.30656,
+        0.155831,
+        0.296699,
+        0.53805,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

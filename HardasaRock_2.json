@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5EC07DAECD05740016E54125",
+  "Name": "Hard as a Rock!",
+  "Version": "1.0",
+  "Description": "Good ol fashioned Rock Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.330851,
+        0.53203,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.369833,
+        0.500736,
+        0.583923,
+        0.440722,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.291069,
+        0.330544,
+        0.78995
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.640929,
+        0.643438
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.785723,
+        0.172862,
+        0.374949,
+        0.706869,
+        0.654316,
+        0.769684
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.185426,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.113455,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

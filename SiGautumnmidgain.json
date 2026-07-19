@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52FB14C13E7BBA0015000004",
+  "Name": "SiG autumn mid gain",
+  "Version": "1.0",
+  "Description": "Matsuo Basho Lives!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.799706,
+        0.808473
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.277273,
+        0.5,
+        0.931818,
+        0.581818,
+        0.836364
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.30101,
+        0.799864,
+        0.70971,
+        0.685305,
+        0.775346,
+        0.404051,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0.197436,
+        0.531806,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.294528,
+        1,
+        0.625253,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

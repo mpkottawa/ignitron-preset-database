@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "520C7E5E5A25E50019000002",
+  "Name": "钢铁橘子",
+  "Version": "1.0",
+  "Description": "金属主奏",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.25,
+        0.25,
+        0.6,
+        0.663477
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.634091,
+        0.825151,
+        0.433773,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.493304,
+        0.5,
+        0.741072,
+        0.290178,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.330574,
+        0.516992,
+        0.394411,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.209152,
+        0.28422,
+        0.470228,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.323531
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

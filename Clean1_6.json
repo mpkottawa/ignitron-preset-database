@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E2FBA00AC425000D000002",
+  "Name": "Clean1",
+  "Version": "1.0",
+  "Description": "Black dúo Clean chorus ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.485913,
+        0.501757,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.311809,
+        0.553076,
+        0.323514,
+        0.503775
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.683083
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.655809,
+        0.601678,
+        1
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": true,
+      "Parameters": [
+        0.221331,
+        0.325659,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.174363,
+        0.440387,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.39693,
+        0.496442,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

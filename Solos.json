@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55063B4B6FB5E4001100000F",
+  "Name": "Solos",
+  "Version": "1.0",
+  "Description": "Distorsión para solos",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.4,
+        0.6,
+        0.797777,
+        0.855602
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.327811,
+        0.219281,
+        0.671287,
+        0.567466,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.61483,
+        0.428571,
+        0.568831,
+        0.73951,
+        0.486607
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.560001,
+        0.48,
+        0.4,
+        0.697391
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.290577,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.692572
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

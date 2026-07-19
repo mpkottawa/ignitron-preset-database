@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "620A961059D29B0017E7669A",
+  "Name": "Ramble Tamble",
+  "Version": "1.0",
+  "Description": "C.C.R. Ramble Tamble for Fender",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AcousticReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.397049,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.085603,
+        0.485074,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.632197,
+        0.599407,
+        0.961728,
+        1,
+        0.708519,
+        0.243699,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.555307,
+        1,
+        0.657144,
+        0.764872,
+        0.596131
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.111864,
+        0.517261,
+        0.273924,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.193678,
+        0.866084,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

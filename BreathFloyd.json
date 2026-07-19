@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54FD07C7DCBA7C0010000002",
+  "Name": "Breath Floyd",
+  "Version": "1.0",
+  "Description": "Classic tone for Pink Floyd's classic. Just plug your strat ! Enjoy...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.357055,
+        0.668229,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.042077,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.561648,
+        0.585644
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": false,
+      "Parameters": [
+        0.610417,
+        0.667448,
+        0.755755,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.594192,
+        0.750715,
+        0.827504,
+        0.546892,
+        0.711038
+      ]
+    },
+    {
+      "Name": "Tremolator",
+      "IsOn": false,
+      "Parameters": [
+        0.25309,
+        0.661819,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.139311,
+        0.113281,
+        0.604716,
+        0.611336,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

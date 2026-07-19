@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FCA97B2DECCA0010000000",
+  "Name": "3A Clean ENGL",
+  "Version": "1.0",
+  "Description": "Clean base",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.459375,
+        0.48,
+        0.8031,
+        1
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.6,
+        0.4,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.70777,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.611607,
+        0.616072,
+        0.5,
+        0.5,
+        0.535715
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.710292,
+        0.487681,
+        0.395797,
+        0.444515,
+        0.900071,
+        0.31022,
+        0.545803
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.235637,
+        0.701334
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

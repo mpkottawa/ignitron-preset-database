@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52729E98BFDCE80017000000",
+  "Name": "SIMON",
+  "Version": "1.0",
+  "Description": "rhythmic U2-ish tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.464844,
+        0.292186,
+        0.369922,
+        0.450054
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.685432,
+        0.489973,
+        0.308167,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.839583,
+        0.49375,
+        0.414824
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.528906,
+        0.558203,
+        0.6,
+        0.489076,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.837454,
+        0.33125,
+        0.829166,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.683036,
+        0.5625,
+        0.5
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.424219,
+        0.366248,
+        0.592331,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

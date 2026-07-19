@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56C0337FE45D1F0E002E3261",
+  "Name": "ian riff",
+  "Version": "1.0",
+  "Description": "a",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.642893,
+        0.344377,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.314121,
+        0.587891,
+        0.633503,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.810318,
+        0.395358,
+        0.30975,
+        0.82845,
+        0.456464,
+        0.570779,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.07233,
+        0.22914,
+        0.667943,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.320898,
+        0.106055,
+        0.520898,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

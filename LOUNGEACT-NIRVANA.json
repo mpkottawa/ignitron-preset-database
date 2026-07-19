@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "7d035a8c-4acb-40a2-8b50-c4915b04e1a2",
+  "Name": "LOUNGE ACT - NIRVANA",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.0953,
+        0.2423,
+        0.0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.8762,
+        0.9563,
+        0.4776,
+        0.6023
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": false,
+      "Parameters": [
+        1.0,
+        0.3443,
+        1.0
+      ]
+    },
+    {
+      "Name": "FlatAcoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.6688,
+        0.6744,
+        1.0,
+        0.2846,
+        0.8438
+      ]
+    },
+    {
+      "Name": "GuitarEQ6",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5358,
+        0.574,
+        0.6346
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.8703,
+        0.0791,
+        0.0529,
+        0.3,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": true,
+      "Parameters": [
+        0.1979,
+        0.0417,
+        0.2895,
+        0.3883,
+        0.5821,
+        0.65,
+        0.2,
+        1.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

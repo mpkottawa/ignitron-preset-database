@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55D548EBBBC33B06012D6AB5",
+  "Name": "Distor",
+  "Version": "1.0",
+  "Description": "Ey",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.280817,
+        0.144893,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.523653,
+        0.365716
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.62474,
+        0.561979,
+        0.61901,
+        0.6,
+        0.5,
+        0.803238,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.094531,
+        0.215957,
+        0.586438,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.388333,
+        0.437609,
+        0.528337,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.255801,
+        0.20695,
+        0.233921,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

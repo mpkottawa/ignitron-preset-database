@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "579F03859DDEE80E00CFC477",
+  "Name": "Acoustic image 2",
+  "Version": "1.0",
+  "Description": "Acustic image 2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.833215,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.399479,
+        0.518052,
+        0.480557,
+        0.803722,
+        0.609736,
+        0.001
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.254789,
+        0.498795,
+        0.384885
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.337966,
+        0.8911,
+        0.802544,
+        0.385815,
+        0.237226,
+        0.46875,
+        0.627841
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.430302,
+        0.6,
+        0.456384,
+        0.249108,
+        1
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.56,
+        0.735871,
+        0.790361,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "523D94DF9EE4BD0011000000",
+  "Name": "eg deep purple",
+  "Version": "1.0",
+  "Description": "joe satriani style",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.857487,
+        0.633897,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.662819,
+        0.221844,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.661905,
+        0.51645,
+        0.533334,
+        0.52013,
+        0.495536
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.589906,
+        0.457081,
+        0.591584,
+        0.850139,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.231894,
+        0.71699,
+        0.373359,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.335749,
+        0.626953,
+        0.400614,
+        0.4
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

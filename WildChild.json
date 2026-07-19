@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CB62A388F4F60019000000",
+  "Name": "Wild Child",
+  "Version": "1.0",
+  "Description": "Gojira tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.830078,
+        0.797736
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.824545,
+        0.021444,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.146528,
+        0.616666,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.841342,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.550307,
+        0.475191,
+        0.3,
+        0.7,
+        0.823047,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.253658,
+        0.473728,
+        0.614083,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

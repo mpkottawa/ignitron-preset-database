@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E55AF977A985000D000002",
+  "Name": "dis 4-4",
+  "Version": "1.0",
+  "Description": "Rock tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.536312
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.512882,
+        0.887662,
+        0.862013,
+        0.594724,
+        0.486607
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.295641,
+        0.816692,
+        0.640906,
+        0.573719,
+        0.557565,
+        0.834286,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.477113,
+        0.677452,
+        0.6939,
+        0.673539,
+        0.470999,
+        0.501761,
+        0.489437
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.15869,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.19791,
+        0.340262,
+        0,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

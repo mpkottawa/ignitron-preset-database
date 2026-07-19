@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CCFF8FFFEF1F0013000000",
+  "Name": "AC Empty Space",
+  "Version": "1.0",
+  "Description": "Ambient lead. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.664476,
+        0.741877,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.696884
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.586467,
+        1,
+        0.536406,
+        0.779797,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.404762,
+        0.342857,
+        0.614286,
+        0.185714,
+        0.594357
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.596429,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.395711,
+        0.464817,
+        0.148246,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.783264,
+        0.859547,
+        0.591553,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

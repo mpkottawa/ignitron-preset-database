@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54CD488CE101EA001C000002",
+  "Name": "Kings of leon",
+  "Version": "1.0",
+  "Description": "Lipi",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.757701,
+        0.6,
+        0.648096,
+        1,
+        0.868749,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.376191,
+        0.47619,
+        0.657143,
+        0.409524,
+        0.838097
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.632757,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.185618,
+        0.681828,
+        0.334629,
+        0.586034
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.789583,
+        0.589583,
+        0.722917,
+        0.3,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5351307A94807D0013000000",
+  "Name": "This Is Amazing Grace",
+  "Version": "1.0",
+  "Description": "by Phil Wickham ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.338082,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.671522,
+        0.436024,
+        0.625939
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.625352,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.61338,
+        0.65,
+        0.45,
+        0.05,
+        0.536268,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.679274
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609091,
+        0.67987,
+        0.809091,
+        0.645455,
+        0.668182
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.800282,
+        0,
+        0.655793,
+        0.4,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

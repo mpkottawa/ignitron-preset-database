@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58E130FDB67DFB01600610F9",
+  "Name": "DB ROCK BOGNR Lead",
+  "Version": "1.0",
+  "Description": "stepped it up with a metal zone distortion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.495257,
+        0.491528,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.171875,
+        0.599544,
+        0.442547,
+        0.662109,
+        0.34753,
+        0.570312,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        0.604883,
+        0.604883,
+        0.487794,
+        0.483206,
+        0.6,
+        0.356834
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": false,
+      "Parameters": [
+        0.800094,
+        0.652148,
+        0.549023,
+        0.6,
+        0.702148,
+        0.59975,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.297349,
+        0.244206,
+        0.582622,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

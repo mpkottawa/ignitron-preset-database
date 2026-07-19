@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A67A36CA7D0E000C000000",
+  "Name": "Dark Roasted Lead ☕️",
+  "Version": "1.0",
+  "Description": "Warm expressive lead with lots of flavor.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.314199,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.883393,
+        0.547123,
+        0.630396,
+        0.331484,
+        0.611378,
+        0.502305,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.523312,
+        0.537946,
+        0.604911,
+        0.475447,
+        0.466518
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.00293,
+        0.105469,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.147263,
+        0.504837,
+        0.26221,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0.484224,
+        0.477254,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.31653
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

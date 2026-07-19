@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5932FC94A6A9120010CC8D7F",
+  "Name": "Orange",
+  "Version": "1.0",
+  "Description": "OR 30 with tube screamer",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.702452
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.393057,
+        0.506249,
+        0.593749,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.776954,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.733333,
+        0.7,
+        0.4,
+        0.6,
+        0.68125,
+        1
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.574999,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.19375,
+        0.04375,
+        0.7,
+        0.635417
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.23125,
+        0.839882,
+        0.585106,
+        0.175623,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

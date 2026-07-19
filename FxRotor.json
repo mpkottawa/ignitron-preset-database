@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "549E2C31ED2BDB0013000001",
+  "Name": "Fx Rotor",
+  "Version": "1.0",
+  "Description": "Etheria",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.823917
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.322774,
+        0.523472,
+        0.6
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.4,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.688894,
+        0.474373,
+        0.662609,
+        0.558036,
+        0.703463
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.400005,
+        0.94104,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.068787,
+        0.107913,
+        0.34,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

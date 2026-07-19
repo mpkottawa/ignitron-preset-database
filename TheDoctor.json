@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5663B076DA0DE60E009A4949",
+  "Name": "The Doctor",
+  "Version": "1.0",
+  "Description": "Dynamic and Dirty.  Play hard for that \"wet\" driven sound, cut back the volume for cl",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.607586,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.708333
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.711404,
+        0.366915,
+        0.98816
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.318911,
+        0.293785,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.406827,
+        0.404136,
+        0.486131,
+        0.272834,
+        0.352559,
+        0.925,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.504762,
+        0.549741,
+        0.4544,
+        0.546169,
+        0.556419
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.526735,
+        0.614286,
+        0.534877,
+        0.501345,
+        0.638263
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

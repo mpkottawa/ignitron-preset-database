@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B213C2397B400001371596F",
+  "Name": "Nile Rogers L6 strat",
+  "Version": "1.0",
+  "Description": "  NILE R STRAT situ Line 6 port",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.985709,
+        0.296158,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.314161,
+        0.48,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.566915,
+        0.49413,
+        0.800582,
+        0.318548,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.484887,
+        0.219083,
+        0.396697,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.711795,
+        0.820428,
+        0.609544,
+        0.383221,
+        0.394771
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.367171,
+        0.137682,
+        1,
+        0.41217,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

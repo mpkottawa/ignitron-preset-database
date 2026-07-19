@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54627289267C440015000002",
+  "Name": "Godge Crunch Lead",
+  "Version": "1.0",
+  "Description": "Crunchy lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.9125,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.58984,
+        0.766964,
+        0.670265,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.580625,
+        0.436992,
+        0.499583,
+        0,
+        1,
+        0.564616
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.15717,
+        0.678584,
+        0.469916,
+        0.204074,
+        0.52062
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.294175,
+        0.253483,
+        0.187701,
+        0.725344,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.521514,
+        0.772003,
+        0.161561,
+        0.442766,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

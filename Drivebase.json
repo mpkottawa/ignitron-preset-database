@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5214FB595947520017000002",
+  "Name": "Drive base",
+  "Version": "1.0",
+  "Description": "Drive from Brazil. I use in my church.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.221618,
+        0.167209,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.911233,
+        0.173828,
+        0.140433
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.600511,
+        0.424359,
+        0.549255,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.941406,
+        0.208724
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.439063,
+        0.8,
+        0.6,
+        0.6,
+        0.36117
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721126,
+        0.447916,
+        0.572619,
+        0.821726,
+        0.499918
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.560097,
+        0.213141,
+        0.296474,
+        0.441279,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

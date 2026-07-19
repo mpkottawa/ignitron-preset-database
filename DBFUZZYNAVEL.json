@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54BD9AD95F1B990014000000",
+  "Name": "DB FUZZY NAVEL",
+  "Version": "1.0",
+  "Description": "Fuzzy Orange tone with wah wah.  great for neck pickup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.491211,
+        0.498498,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.14707,
+        0.484766,
+        0.484961,
+        0.741947,
+        0
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.348633,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.644839,
+        0.537691,
+        0.657617,
+        0.658904,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.337662,
+        0.662013,
+        0.490179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.318116,
+        0.327819,
+        0.508526,
+        0.58907,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

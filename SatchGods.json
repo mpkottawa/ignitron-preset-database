@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54B6BCEB6D09F5001B000004",
+  "Name": "Satch God's",
+  "Version": "1.0",
+  "Description": "Joe Satriani sound based on God is Crying play.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.155473,
+        0.757552,
+        0.43019,
+        0.900537,
+        0
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.850816,
+        0.660187,
+        1
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.910415,
+        1,
+        0.4,
+        0.483782,
+        0.696955,
+        0.787239,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.510081,
+        0.289433,
+        0.83629,
+        0.493572,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.17782,
+        1,
+        0.161128,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

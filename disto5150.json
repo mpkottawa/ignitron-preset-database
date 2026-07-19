@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53433650646868001C000000",
+  "Name": "disto 5150",
+  "Version": "1.0",
+  "Description": "manu",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.52119,
+        0.528198,
+        0
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.281477,
+        0.134419,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.058517,
+        0.707836,
+        0.853258,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.666919,
+        0.709011,
+        0.423507,
+        0.475417,
+        0.741585,
+        0.51602,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.600991,
+        0.662351,
+        0.45015,
+        0.569049,
+        0.482143
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.548433,
+        0.524643,
+        0.595276,
+        0.494908,
+        0.551182,
+        0.501648,
+        0.62182
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

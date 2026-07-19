@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B1C1D39711FF40013CB5060",
+  "Name": "Death of a Dream",
+  "Version": "1.0",
+  "Description": "My live rig, JamUp style.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.004965,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.009783,
+        0.735157,
+        0.215953
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.291437,
+        0.905931,
+        0.743757
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.719763,
+        0.830137,
+        0.866141,
+        0.886421,
+        0.193993,
+        0.710367,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.555107,
+        0.670537,
+        0.703396,
+        0.5,
+        0.5,
+        0.691017,
+        0.299278
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.507762,
+        0.180848,
+        0.838153,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.311815,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

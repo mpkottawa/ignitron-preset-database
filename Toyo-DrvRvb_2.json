@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FF5D75C88E2A0012000000",
+  "Name": "Toyo - Drv&Rvb",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.099851,
+        0.100833,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.697348,
+        0.788597,
+        0.747264,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.703893,
+        0.456448,
+        0.861881,
+        0.857972,
+        0.481392,
+        0.796729
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.555804,
+        0.564732,
+        0.600446,
+        0.5,
+        0.660714
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.177148,
+        0.414293,
+        0.802969
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.486782,
+        0.402928,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.284995,
+        0.39391,
+        0.162106,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

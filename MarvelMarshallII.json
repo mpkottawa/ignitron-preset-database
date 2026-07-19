@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C471B4B480B0012000001",
+  "Name": "Marvel Marshall II",
+  "Version": "1.0",
+  "Description": "Marvel Marshall's meaner bigger brother. This time with added gain, miss and trebles, prepare to soar on the wings of your solo :D",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.073749
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.675,
+        0.507899,
+        0.978703
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.684142,
+        0.480445,
+        0.473432,
+        0.6,
+        0.517969,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.593078,
+        0.737501,
+        0.724229,
+        0.936414,
+        0.829465,
+        0.339633,
+        0.62228
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.165286,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

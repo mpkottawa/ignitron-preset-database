@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5586513BF918630F005BF4AE",
+  "Name": "Jerry Sound",
+  "Version": "1.0",
+  "Description": "Jerry Garcia MuTron sound ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.542054,
+        0.193918,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.673118,
+        0.333556
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.557108,
+        1,
+        0.915121,
+        0.276435,
+        1
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.33,
+        0.6,
+        0.4,
+        0.541376,
+        0.606398,
+        0.4
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.326386,
+        0.334904,
+        0.38239,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.581778,
+        0.8207,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

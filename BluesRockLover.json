@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56D648E06F51290E001626C2",
+  "Name": "Blues Rock Lover",
+  "Version": "1.0",
+  "Description": "Use it with Seymour Duncan Pearly Gates in the neck position and Gibson Burstbucker in the bridge position in your Les Paul",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.455021,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.530614,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.482461,
+        0.489382,
+        1,
+        0.503125,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0.520619,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.124221,
+        0.0531,
+        0.428776,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.50782,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.409337,
+        0.496513,
+        0.273634,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

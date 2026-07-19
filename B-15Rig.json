@@ -1,0 +1,81 @@
+{
+  "BPM": 120.0,
+  "Checksum": "33",
+  "Description": "Standard B-15 Rig",
+  "Icon": "icon.png",
+  "Name": "B-15 Rig",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "Noisegate",
+      "Parameters": [
+        0.522,
+        0,
+        0.5
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "LA2AComp",
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Octave",
+      "Parameters": [
+        0,
+        0.8518,
+        0.278
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Sansamp",
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "BassBigMuff",
+      "Parameters": [
+        1,
+        0.9005,
+        0.5812
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "B15",
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "DelayRe201",
+      "Parameters": [
+        0.0586,
+        0.1578,
+        0,
+        0.698,
+        1
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "56A27BF80BD6410E00E85279",
+  "Version": "0.7"
+}

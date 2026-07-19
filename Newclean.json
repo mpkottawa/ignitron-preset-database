@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BA4714078A5F20012146B97",
+  "Name": "New clean",
+  "Version": "1.0",
+  "Description": "Chris Cleans",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.485512,
+        0.645833,
+        0.197597,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.351438,
+        0.749001,
+        0.530939,
+        0.554707,
+        0.551903
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.402234,
+        1,
+        0.85573
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.658277,
+        0.662631,
+        0.506341,
+        0.589495,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.039715,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.22172,
+        1,
+        1,
+        0.516587,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,92 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CF751127C6EC0001457B8E9",
+  "Name": "Metallica Rhythm",
+  "Version": "1.0",
+  "Description": "Turn down the gain if it's too powerful.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.101563,
+        0.5,
+        0.848274
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.364978,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.505467,
+        0.516945,
+        0.528996,
+        1,
+        0.529549,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.405156,
+        0.838542,
+        0,
+        0.156907,
+        0.033854,
+        0.5,
+        0.322917
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.773992,
+        0.815105,
+        0.32567,
+        0.671612
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        0.936792,
+        0.103968,
+        0.386497,
+        0.535905,
+        0.747108,
+        0.736733
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

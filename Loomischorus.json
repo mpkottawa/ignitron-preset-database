@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52FE1C7F315916000C000002",
+  "Name": "Loomis chorus",
+  "Version": "1.0",
+  "Description": "Loomis Chorus Nts",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.791528,
+        0.847916,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.710599,
+        0.81639,
+        0.526712,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.538095,
+        0.728572,
+        0.538095,
+        0.52381,
+        0.719047
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.541549,
+        0.748904,
+        0.665054
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.518529,
+        0.4582,
+        0.6,
+        0.437363,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.577573,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.711221,
+        0.711447,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

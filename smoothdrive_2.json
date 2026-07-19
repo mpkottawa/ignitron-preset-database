@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DBE6DC4A98190010000000",
+  "Name": "smooth drive",
+  "Version": "1.0",
+  "Description": "smooth",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.193447,
+        0.167209,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.62954,
+        0.614234,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.837197,
+        0.648809,
+        0.411905,
+        0.578423,
+        0.682954
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.579058,
+        0.374545,
+        0.348805,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

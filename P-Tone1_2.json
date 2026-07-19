@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56579A13BEE8350E00C26E73",
+  "Name": "P-Tone 1",
+  "Version": "1.0",
+  "Description": "HayslettShare1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.284839,
+        1,
+        1,
+        0.475607,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.716146,
+        0.000869,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.507447,
+        0.25,
+        0.592391,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.862072,
+        0.85651,
+        0.379126,
+        0.656606,
+        0.784375,
+        0.84028,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.173794,
+        0.19405,
+        0.732126,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

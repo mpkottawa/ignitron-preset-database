@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56A253290BD6410E00E8526B",
+  "Name": "Lead",
+  "Version": "1.0",
+  "Description": "Lead dangdut",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.290126,
+        0.265321,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.475,
+        0.6,
+        0.692732,
+        0.6,
+        0.577105,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.159966,
+        0.213104,
+        0.425578,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.161297,
+        0.208052,
+        0,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.763623,
+        0.723353,
+        0.777292,
+        0.435061
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.244319,
+        0.275,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

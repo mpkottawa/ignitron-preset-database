@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5509F7DE1AF0E50019000001",
+  "Name": "CV Tinker",
+  "Version": "1.0",
+  "Description": "Just a basic metal fiddling.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.240625,
+        0.25121,
+        0.35
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.850798,
+        0.5125,
+        0.261892,
+        0.68125,
+        0.7125,
+        0.69625,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.569863,
+        0.321749,
+        0.510745,
+        0.481249,
+        0.487221,
+        0.571129,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.442782,
+        0.451875,
+        0.511381,
+        0.959375
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.525,
+        0.441284,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

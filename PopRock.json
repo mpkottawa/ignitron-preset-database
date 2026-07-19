@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D785F5CCDFDF700169F495E",
+  "Name": "Pop Rock",
+  "Version": "1.0",
+  "Description": "MarkS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.089756,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.336231,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.4375,
+        1,
+        0,
+        0.613412,
+        0.630053
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.229211,
+        0.820408,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.116486,
+        0.48125,
+        0.223205,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": false,
+      "Parameters": [
+        0.403125,
+        0.075,
+        0.156876,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

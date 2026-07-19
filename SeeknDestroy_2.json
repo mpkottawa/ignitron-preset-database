@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5426CC54B3BED20010000004",
+  "Name": "Seek n Destroy",
+  "Version": "1.0",
+  "Description": "Seek n destroy tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.629324,
+        0.564006,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.664062,
+        0.740814
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.781748,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.149581,
+        0.382421,
+        0.8
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.805564,
+        0.629297,
+        0.178617,
+        0.924609,
+        0.680468,
+        0.829453,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.430892,
+        0,
+        0.625475,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.933901,
+        0.906758,
+        0.918769,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

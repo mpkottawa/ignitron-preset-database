@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52720A570E38D8000D000000",
+  "Name": "BA - Transcendence",
+  "Version": "1.0",
+  "Description": "Brandon Adams Rock/metal lead tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.312221,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.617038
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.807154,
+        0.900796,
+        0.517953,
+        0.581974,
+        0.75668,
+        0.501071,
+        0.441727,
+        0.352249
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.745536,
+        0.631606,
+        0.526786,
+        0.736607,
+        0.665179
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.33354,
+        0.669722,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.201352,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

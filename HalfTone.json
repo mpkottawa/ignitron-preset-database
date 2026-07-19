@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5261E37F77A267000C000000",
+  "Name": "Half Tone",
+  "Version": "1.0",
+  "Description": "frStoratocaster",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.53125,
+        0.881899,
+        0.584821,
+        0.678652,
+        0.855032
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.35,
+        0.340952,
+        0.621094,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.609766,
+        0.309637,
+        0.384375,
+        0.652734
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.019531,
+        0.371094,
+        0.365234,
+        0.7
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.540062,
+        0.554587,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.417109,
+        0.375391,
+        0.394922,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

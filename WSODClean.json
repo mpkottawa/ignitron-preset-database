@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54020E6D039B420010000000",
+  "Name": "WSOD Clean",
+  "Version": "1.0",
+  "Description": "live Sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.253906,
+        0.585216,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.521621,
+        0.5,
+        0.644531,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.800004,
+        0.521875,
+        0.603906,
+        0.563282,
+        0.639453,
+        0.655746,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.779372,
+        0.293047
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.728516,
+        0.588672,
+        0.330078,
+        0.535881,
+        0.520516,
+        0.472874
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.65462,
+        0.6,
+        0.408594,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.188426,
+        0.6,
+        0.235547,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

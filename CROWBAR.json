@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53C700D406C278000C000000",
+  "Name": "CROWBAR",
+  "Version": "1.0",
+  "Description": "Heavy!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.664476,
+        0.741877,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.510943,
+        0.7375,
+        0.620833,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.879504,
+        0.854167,
+        0.445833,
+        0.5207,
+        0.8125,
+        0.571834,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.652959,
+        0.671725,
+        0.771725,
+        0.667858,
+        0.442721
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.232581,
+        0.252638,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.396484,
+        0.234114,
+        0.414062,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

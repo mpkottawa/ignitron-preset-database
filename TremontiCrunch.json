@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5574C35E5044800014000000",
+  "Name": "Tremonti Crunch",
+  "Version": "1.0",
+  "Description": "Tremonti Crunch Rom",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.037327,
+        0.397125,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.28183,
+        0.285535,
+        0.558801,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.15361,
+        0.2,
+        0.212864,
+        0.166275
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.277919,
+        0.748193,
+        0.520454,
+        0.723339,
+        0.301242,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.522321,
+        0.455357,
+        0.446429,
+        0.808035,
+        0.714286
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0.8,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

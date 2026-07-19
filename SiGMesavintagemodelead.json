@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52FB15733E7BBA000F000001",
+  "Name": "SiG Mesa vintage mode lead",
+  "Version": "1.0",
+  "Description": "Mohu Mohu",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.056821,
+        0.56715,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.388469,
+        0.538732,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.531818,
+        0.263636,
+        0.818182,
+        0.668182,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.851614,
+        0.494454,
+        0.497301,
+        0.41831,
+        0.7,
+        0.698944,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.413534,
+        0.443947,
+        0.193648,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.248132,
+        0.605688,
+        0.311089,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

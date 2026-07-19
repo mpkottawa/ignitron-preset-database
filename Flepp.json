@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E200E46DFE51B00167FDB93",
+  "Name": "Flepp",
+  "Version": "1.0",
+  "Description": "Blues solist",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.746512,
+        0.163988,
+        0.639584
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.684169
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.717211,
+        0.504761,
+        0.511905,
+        0.487798,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.16198,
+        0.529524,
+        0.660168,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.198444,
+        0.626953,
+        0.161082,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

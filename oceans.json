@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5391A29A1261AA000A000002",
+  "Name": "oceans",
+  "Version": "1.0",
+  "Description": "sdm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.519665,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.486569,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.670525,
+        0.721111,
+        1,
+        0.378288,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.539402,
+        0.145635,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.711584,
+        0.322699,
+        0.53609,
+        0.319975,
+        0.284638
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.403018,
+        0.078877,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.710642,
+        0.883927,
+        0.495535,
+        0.553572,
+        0.251297
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

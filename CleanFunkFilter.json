@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "522426653FAFFF000C000003",
+  "Name": "Clean Funk Filter",
+  "Version": "1.0",
+  "Description": "Clean Matchless 30 with Q-Tron. Adjust Gain on Q-Tron for desired FX.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.98086,
+        0.305982,
+        0.819141,
+        0.031641,
+        0.86337
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.31,
+        0.4,
+        0.4,
+        1,
+        0.466797,
+        0.4
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.363672,
+        0.688803,
+        0.241797,
+        0.771875
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.264895,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.760276,
+        0.643452,
+        0.513393,
+        0.294643,
+        0.460118
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.579803,
+        0.57885,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.097656,
+        0.253501,
+        0.665914,
+        0.905611,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

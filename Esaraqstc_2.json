@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "558DC56C3B23950F00D33924",
+  "Name": "Esar aqstc",
+  "Version": "1.0",
+  "Description": "Fender",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.123049,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.699466
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.634166,
+        0.6,
+        0.565144,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.763351,
+        0.577165,
+        0.46493,
+        0.65625,
+        0.404463
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": false,
+      "Parameters": [
+        0.490237,
+        1,
+        0.565021,
+        0.603556,
+        0
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.858017,
+        0.619341,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.431535,
+        0.553629,
+        0.541781,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

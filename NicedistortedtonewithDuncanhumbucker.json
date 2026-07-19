@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "589F3A208BBA120225C9C18E",
+  "Name": "Nice distorted tone with Duncan humbucker",
+  "Version": "1.0",
+  "Description": "Hard rock with slight delay ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.762054,
+        0.541672,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.442688,
+        0.493292,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.311352,
+        0.248589,
+        0.44375,
+        0.632754,
+        0.534433,
+        0.457319,
+        0.497653
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.330315,
+        1,
+        0.6,
+        0.240946,
+        0.982634,
+        0.31875
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.062195,
+        0.146715,
+        0.696875,
+        0.43821,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.245833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.542562,
+        0.508733,
+        1,
+        0.998678
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

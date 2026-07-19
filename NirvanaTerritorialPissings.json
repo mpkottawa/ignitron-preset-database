@@ -1,0 +1,84 @@
+{
+  "BPM": 120.0,
+  "Checksum": "CA",
+  "Description": "",
+  "Icon": "icon.png",
+  "Name": "Nirvana Territorial Pissings",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "bias.noisegate",
+      "Parameters": [
+        0.1201,
+        0.3314,
+        1.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Compressor",
+      "Parameters": [
+        0.3335,
+        0.9991
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "DistortionTS9",
+      "Parameters": [
+        0.4819,
+        1.0,
+        0.4719
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "YJM100",
+      "Parameters": [
+        0.6378,
+        1.0,
+        0.2441,
+        0.2598,
+        0.8504
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "ChorusAnalog",
+      "Parameters": [
+        0.3771,
+        0.5678,
+        0.2161,
+        0.25
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "DelayMono",
+      "Parameters": [
+        0.156,
+        0.2331,
+        0.4905,
+        0.6068,
+        1.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "bias.reverb",
+      "Parameters": [
+        0.1428,
+        0.2447,
+        0.1275,
+        0.0,
+        0.3103,
+        0.2372,
+        0.3,
+        1.0
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "6b7455fe-a8d6-4d01-9a20-c6b98e90ab9f",
+  "Version": "0.7"
+}

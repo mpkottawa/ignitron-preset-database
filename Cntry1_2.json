@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58BC4B2EB24A770010AA619A",
+  "Name": "Cntry 1",
+  "Version": "1.0",
+  "Description": "Basic chicken Picken' Rig",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.116667,
+        0.154167,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.719141,
+        0.701544
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.583639,
+        0.463262,
+        0.459375,
+        0.650781,
+        0.348065
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.55065,
+        0.540179,
+        0.575892
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.099609,
+        0.253501,
+        0.665914,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.242671,
+        0.628906,
+        0.33392,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

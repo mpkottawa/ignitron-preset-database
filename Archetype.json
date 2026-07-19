@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F5D1E0B70651C0016EB23FA",
+  "Name": "Archetype",
+  "Version": "1.0",
+  "Description": "Fear Factory \"Archetype\"",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.056948,
+        0.710122,
+        0.7,
+        0.477311,
+        0.215917,
+        0.768096
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.684851,
+        0,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.703696,
+        0.293568,
+        0.908296,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

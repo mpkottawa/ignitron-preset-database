@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D9F2C4937059001C000004",
+  "Name": "Toyo: Wah 170114",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.029167,
+        0.027083,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.796793,
+        0.698045,
+        0.796858
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.660417,
+        0.773891,
+        0.746054,
+        0.947003,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.797918,
+        0.674458
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.661619,
+        0.7375,
+        0.760018,
+        0.326213,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.15,
+        0.308675,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

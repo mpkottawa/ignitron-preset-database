@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BC4A0817D4A740012B9AD72",
+  "Name": "空军建军节",
+  "Version": "1.0",
+  "Description": "向阳花",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.28776,
+        0.323551,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.514519,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.29375,
+        0.303608,
+        0.827151,
+        0.788778,
+        1,
+        0.1625,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.375433,
+        0.738754,
+        0.749135,
+        0.769896,
+        0.541522
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.337083,
+        0.449293,
+        0.215553,
+        0.60861,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.29694,
+        0.23965,
+        0.271881,
+        0.417379
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.256191,
+        0.514866,
+        0.504613,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

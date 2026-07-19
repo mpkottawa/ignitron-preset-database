@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "603EC7800C981000160DD95B",
+  "Name": "Sting Bass 1",
+  "Version": "1.0",
+  "Description": "Preset to use on Bass for The Police or Sting songs",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.526234,
+        0.48677
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.503516,
+        0.002127,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.529782,
+        0.586282,
+        0.819495,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.6,
+        0.51875
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.763172,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "554ABE3099E6E3000F000000",
+  "Name": "DETHKLOK",
+  "Version": "1.0",
+  "Description": "Brendon small metalocalypse ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.882055,
+        0.418518,
+        0.580402
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.760417,
+        0.321818,
+        0.174542,
+        0.194044,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.842773,
+        0.829834
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.162946,
+        0.463541,
+        0.879464,
+        0.741369,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.731544,
+        0.433594,
+        0.572725,
+        0.507813,
+        0.528646,
+        0.546875,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.169125,
+        0.109867,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

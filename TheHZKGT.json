@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54CD4654DAF47D001300000E",
+  "Name": "The? 「HZKGT」",
+  "Version": "1.0",
+  "Description": "Hzkgt",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.534208,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.726193,
+        0.812655,
+        0.378168
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.427031,
+        0.58337,
+        0.196173,
+        0.795329,
+        0.7,
+        0.760532
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.565104,
+        0.167596,
+        0.57464,
+        0.53874,
+        0.639129,
+        0.505341,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.208778,
+        0.204009,
+        0.151919,
+        0.095864,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.107422,
+        0.125945,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59AC10B4D6E281024B7E0DAB",
+  "Name": "U2 Delay 360",
+  "Version": "1.0",
+  "Description": "Pop u2 kind ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.498168,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.160865,
+        0.808334,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.474988,
+        0.4875,
+        0.491797,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.684375,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.570378,
+        0.544009,
+        0.837807
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.506874,
+        0.439638,
+        0.48125,
+        0.3
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.161159,
+        1,
+        0.482104,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

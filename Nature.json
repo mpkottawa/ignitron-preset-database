@@ -1,0 +1,74 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CC64D588F4F60011000002",
+  "Name": "Nature",
+  "Version": "1.0",
+  "Description": "deep fuzz",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.252212,
+        0.257318,
+        0.789163
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.932317,
+        1,
+        0.958054
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.579861,
+        0.220138,
+        0.24668,
+        0.8395,
+        0.943729
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.989258
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.324778,
+        0.094875,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58ED956128AAEE0010CEB3E6",
+  "Name": "Classic 60's OD",
+  "Version": "1.0",
+  "Description": "BMYD",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.08658,
+        0.095777,
+        0,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.372605,
+        0.187652,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.64311,
+        0.792286,
+        0.786991,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.758676,
+        0.591265,
+        0.579511,
+        0.486158,
+        0.332931,
+        0.983573
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.501907,
+        0.578327,
+        0.528531,
+        0.475041,
+        0.500853
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.132726,
+        0.322386,
+        0.530109,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

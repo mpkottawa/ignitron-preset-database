@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DA8F9F058AE9D0016032CFD",
+  "Name": "SG No Brain 3",
+  "Version": "1.0",
+  "Description": "No Brain hxc",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.429374,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.594138,
+        0.71638,
+        0.386103,
+        0.620078,
+        0.725698,
+        0.610143,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.701836,
+        0.550493,
+        0.344781,
+        0.56442,
+        0.264875,
+        0.481511,
+        0.455062
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": false,
+      "Parameters": [
+        0.262871,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.855857,
+        0.014071,
+        0.189236,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.117631,
+        0.5,
+        0.5,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

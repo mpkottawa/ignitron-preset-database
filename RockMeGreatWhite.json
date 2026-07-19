@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52AFA79ECB97A30010000000",
+  "Name": "Rock Me (Great White)",
+  "Version": "1.0",
+  "Description": "blues Sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.477346,
+        0.504133,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.417201,
+        0.608134,
+        0.563493,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.578972,
+        0.908366
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.716255,
+        0.79375,
+        0.3,
+        0.6,
+        0.753484,
+        0.808974,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.52108,
+        0.879464,
+        0.84375,
+        0.254465,
+        0.383929
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.251563,
+        0.265234,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

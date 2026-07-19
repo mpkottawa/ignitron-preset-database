@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5705F5E9886FC10E00BD097D",
+  "Name": "Triple Rec Rythym",
+  "Version": "1.0",
+  "Description": "Straight up Mesa balls to the wall metal, with pedals to  use at your disposal for lead work.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.844307,
+        0.7,
+        0.597526,
+        0.395833,
+        0.695833,
+        0.893688,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.062768,
+        0.6873,
+        0.025772,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

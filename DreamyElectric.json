@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "532FC7B030EF0D001C000002",
+  "Name": "Dreamy Electric",
+  "Version": "1.0",
+  "Description": "The Pedal Board You Need",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.851216
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.332793,
+        0.206592,
+        0.273037,
+        0.310886
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.428841,
+        0.598346,
+        0.418537,
+        0.476414,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.495079,
+        0.616211,
+        0.504986,
+        0.4
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.662599,
+        0.536198,
+        0.660501,
+        0.420715,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

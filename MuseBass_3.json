@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55277128375098001D000001",
+  "Name": "Muse Bass",
+  "Version": "1.0",
+  "Description": "Hysteria Bass with lead guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.174312,
+        0.485938,
+        0.747136,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.356765,
+        0.82526,
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.411198,
+        0.681035,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.589844,
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

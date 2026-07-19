@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E336380CC190F0016F3D535",
+  "Name": "Jamie’s Dirty PUP",
+  "Version": "1.0",
+  "Description": "Pond Life Groove Split Coil Output",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.675076,
+        1,
+        0.508176,
+        0,
+        0.107539,
+        0.757812
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.374083,
+        0.759643
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.639079,
+        1,
+        0,
+        0.57906,
+        0.105431,
+        0.474599
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.558036,
+        0.40625,
+        0.375,
+        0.513393,
+        0.392857
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.491885,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.696888,
+        0.198894,
+        1,
+        0.4973
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

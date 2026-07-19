@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55E4FA646206B10F00CBC63C",
+  "Name": "Work in progress",
+  "Version": "1.0",
+  "Description": "Ambient",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.462675,
+        0.300708,
+        0.611746,
+        0.3
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.378049,
+        0.72012,
+        0.629118,
+        0.497448,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.375322,
+        0.325229,
+        0.336034,
+        0.34,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.212274,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.479849,
+        0.479896,
+        0.726916,
+        0.466196,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.294083,
+        0.497675
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

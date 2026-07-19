@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59D9803A7C3D600011CA3183",
+  "Name": "Metalica: Black Album",
+  "Version": "1.0",
+  "Description": "For corresponding bias amp. Not intended for use with stock amp.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.14125,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.7,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.468858,
+        0.227586,
+        0.196552,
+        0.922586,
+        0.524961
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.762069,
+        1,
+        0.934256,
+        1,
+        0.201551
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.558621,
+        0.653979,
+        0.839936,
+        0.300715,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

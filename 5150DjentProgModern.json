@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55B545B01468880F000FD54C",
+  "Name": "5150 Djent/Prog/Modern",
+  "Version": "1.0",
+  "Description": "Change the settings and chain to fit your setup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.009814,
+        0.020635,
+        0.65
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.251562,
+        0.550672,
+        0.653651
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.162946,
+        0.463541,
+        0.879464,
+        0.741369,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.729199,
+        1,
+        0.670257,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.242096,
+        0.414923,
+        0.763309,
+        0.85546,
+        0.736691,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.679235,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

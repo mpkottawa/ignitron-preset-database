@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55936E696A0BC20F00732DC5",
+  "Name": "Salero",
+  "Version": "1.0",
+  "Description": "Metal Core",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.182841,
+        0.171722,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.496875,
+        0.503125,
+        0.799115,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.498299,
+        0.653288,
+        1,
+        0.501036,
+        0.499836,
+        0.697103,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.312158,
+        0.522752,
+        0.651206,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.369143,
+        0.497335,
+        0.612066,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

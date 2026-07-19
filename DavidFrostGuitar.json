@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D5A395895128000F000000",
+  "Name": "David Frost Guitar",
+  "Version": "1.0",
+  "Description": "my sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.511625,
+        0.582935,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.536259,
+        0.561904,
+        0.345239,
+        0.430656,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.501998,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.506435,
+        0,
+        1,
+        0.484663
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0,
+        1,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.285822,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.391961,
+        0.489723,
+        0.470847,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

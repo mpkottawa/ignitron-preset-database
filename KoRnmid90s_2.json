@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B68F669149090017000004",
+  "Name": "KoRn mid 90's",
+  "Version": "1.0",
+  "Description": "Early era main tone.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.817187,
+        0.284869,
+        0.830012,
+        0.745253,
+        0.330043,
+        0.644854,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.533913,
+        0.036893,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.054297,
+        0.389373,
+        0.056085,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.348214,
+        0.491071,
+        1,
+        0.834822,
+        0.5625
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.029499,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

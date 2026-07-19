@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5395EE08C61C0E001A000000",
+  "Name": "AC30 Rhythm Classic NW",
+  "Version": "1.0",
+  "Description": "Classic AC30 Sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.235181,
+        0.624023,
+        0.316308,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.783981,
+        0.738432,
+        0.507439,
+        0.371047,
+        0.710913,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.867817,
+        0.234155,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.198899,
+        0.366973,
+        0.677503,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.202152,
+        0.628906,
+        0.449485,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

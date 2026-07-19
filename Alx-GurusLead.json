@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A6B6EF274BE80018000000",
+  "Name": "Alx - Gurus Lead",
+  "Version": "1.0",
+  "Description": "Great EVH Brown Sound tone, used on My demo video http://youtu.be/aD-2PT16wzE",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.382985,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": false,
+      "Parameters": [
+        0.449844
+      ]
+    },
+    {
+      "Name": "LeadChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.897461,
+        1,
+        0.743238,
+        0.714759,
+        0.7,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.42921,
+        0.585459,
+        0.788266,
+        0.459184,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.690908,
+        0.167129
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.219727,
+        0.198294,
+        0.146484,
+        0.624816,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.259375,
+        0.156836,
+        0.160547,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

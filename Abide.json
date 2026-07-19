@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5238904B516BDB001B000000",
+  "Name": "Abide",
+  "Version": "1.0",
+  "Description": "tone for the @ExpWorshipBand song, \"Abide\"",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.715302,
+        0.571875,
+        0.213759,
+        0.002825,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.576815,
+        0.535714,
+        0.526786,
+        0.65625,
+        0.404463
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.699609,
+        0.6,
+        0.553125,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.349793,
+        0.69917,
+        0.595601,
+        0.48527,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.352046,
+        0.628906,
+        0.724717,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D8A74AF77E3E000D000000",
+  "Name": "ENGL fireball 100",
+  "Version": "1.0",
+  "Description": "with delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.588091,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.457394,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.664075,
+        0.53169
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.266452,
+        0.652642,
+        0.65
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.723783,
+        0.899648,
+        0.675704,
+        0.386491,
+        1,
+        0.647535
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.751761,
+        0.825898,
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

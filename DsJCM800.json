@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521D5FBAE3FB20001A000004",
+  "Name": "D's JCM 800",
+  "Version": "1.0",
+  "Description": "warmer version of JVM Orange",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.595047,
+        0.488976,
+        0.704052,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.727856,
+        0.669447,
+        0.448342,
+        0.689844,
+        0.581146,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.572018,
+        0.676487,
+        0.640476,
+        0.648661,
+        0.437499
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.361492,
+        0.2,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.116411,
+        0.0841,
+        0.665914,
+        0.503249,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.16024,
+        0.628906,
+        0.170237,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

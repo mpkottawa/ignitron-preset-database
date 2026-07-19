@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52113252C050CD0013000000",
+  "Name": "clean octave hi",
+  "Version": "1.0",
+  "Description": "bd tones",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.138344,
+        0.747632
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.326576,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.48896,
+        0.832195,
+        0.4,
+        0.7,
+        0.495833,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0.805469,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.433914,
+        1,
+        0.037579,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.609524
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55D7E5806730AB0F00AF50AB",
+  "Name": "ICB Main",
+  "Version": "1.0",
+  "Description": "My patch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.043034,
+        0.494049,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.604167,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.65599,
+        0.6,
+        0,
+        0.499375,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.820421,
+        0.536198,
+        0.586051,
+        0.7,
+        0.613372,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.301202,
+        0.426192,
+        0.204948,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

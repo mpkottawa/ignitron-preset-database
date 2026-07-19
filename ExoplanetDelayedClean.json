@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54A3A3BDE99D140014000000",
+  "Name": "Exoplanet Delayed Clean",
+  "Version": "1.0",
+  "Description": "Emulates a distinct guitar tone heard throughout the three Exoplanet tracks from The Contortionist. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.580913,
+        0.096183,
+        0.4
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.325,
+        0.811253,
+        0.523586
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.63,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.475,
+        0.427833,
+        0.6,
+        0.58125,
+        0.5,
+        0.6125,
+        0.633687
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.49375,
+        0.337778,
+        0.493874,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.493621,
+        0.533099,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

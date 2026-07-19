@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5484EDFF311808001F000006",
+  "Name": "Mirlos",
+  "Version": "1.0",
+  "Description": "Latino",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.76875,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.466871,
+        0.616389,
+        0.377992,
+        0.306122,
+        0.547831
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.432381,
+        0.46066
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.534999,
+        0.325971,
+        0.491777,
+        0.456051,
+        0.314568
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.33615,
+        0.289104,
+        0.342731
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.982432,
+        0.4,
+        0.138547,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

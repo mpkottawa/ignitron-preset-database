@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539BE3B34B480B000A000000",
+  "Name": "Beautiful Clean",
+  "Version": "1.0",
+  "Description": "All-purpose crystal clear clean tone using the Match 30. Hit the TS for warm fuzz and sustain. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.835416,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.604167,
+        0.633333,
+        0.55625,
+        1
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.685417,
+        0.3375,
+        0.916667,
+        1,
+        0.677083
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.608332,
+        0.499999,
+        0.28382,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.498494,
+        0.306612,
+        0.572619,
+        0.831522,
+        0.489049
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.22926,
+        0.628906,
+        0.373228,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

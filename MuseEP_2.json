@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C5765DE46B0A60014EED54E",
+  "Name": "Muse EP",
+  "Version": "1.0",
+  "Description": "A lead inspired on Polyphia's Muse EP",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.044119,
+        0.20652,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.369281,
+        0.726563,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        1,
+        0.7,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.377295,
+        0.396913,
+        0.548545,
+        0.592357,
+        0.539206,
+        0.19401,
+        0.523024
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.14095,
+        0.108516,
+        0.135623,
+        0.401015,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.040364,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.319338,
+        0.561069,
+        0.782443,
+        0.591603,
+        0.408397
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

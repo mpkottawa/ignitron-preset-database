@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F2C34E5B05450009000000",
+  "Name": "Horton Rock",
+  "Version": "1.0",
+  "Description": "Bassman+spring rev+echo - Power Rockabilly ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.384766,
+        0.394538,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.608203,
+        0.6,
+        0.348047
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.604899,
+        0.299148,
+        0.315018,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.701208,
+        0.656244,
+        0.402436,
+        0.803125,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609091,
+        0.357143,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.519154,
+        0.465383,
+        0.665914,
+        0.258297,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

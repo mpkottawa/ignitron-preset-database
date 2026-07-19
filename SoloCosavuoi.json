@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5290B0BD6B8C400013000000",
+  "Name": "Solo Cosa vuoi",
+  "Version": "1.0",
+  "Description": "Solo Cosa vuoi da me",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.325781,
+        0.6,
+        0.4,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.636308,
+        0.265102,
+        0.322821,
+        0.280052,
+        0.964076,
+        0.217814
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.578468,
+        0.418751,
+        0.448052,
+        0.513636,
+        0.698132
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.326901,
+        0,
+        0.93903,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.142578,
+        0.66569
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

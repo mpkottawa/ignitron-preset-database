@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B755E88EF9620009000000",
+  "Name": "shimmer clean SA",
+  "Version": "1.0",
+  "Description": "clean with modulation - Marc C.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.459375,
+        0.701544
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.215119,
+        0.237827,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.330236,
+        0.513281,
+        0.764063,
+        0.55,
+        0.547945
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.476437,
+        0.428571,
+        0.537013,
+        0.590179,
+        0.36994
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.191796,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.351551,
+        0.141619,
+        0.802146,
+        0.818367,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "536EF3051430480009000000",
+  "Name": "orange muff",
+  "Version": "1.0",
+  "Description": "another powered bass set",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.283083,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.588504,
+        0.471568
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.608398,
+        0.364585,
+        0.311057,
+        0.594727,
+        0.589844,
+        0.645818,
+        0.47168
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.364504,
+        0.487305,
+        0.492599
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.492593,
+        0.702539,
+        0.4,
+        0.653711,
+        0.746875
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.823661,
+        0.564732,
+        0.504464,
+        0.72991,
+        0.676339
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.141593,
+        0.47385,
+        0.152745,
+        0.315613,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

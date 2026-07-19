@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59873A53A6E07F00E8C8E341",
+  "Name": "Mesa boogie dual",
+  "Version": "1.0",
+  "Description": "Mesa boogie dual rectifier Using ESP M-17 guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.492848,
+        0.221293,
+        0.263089,
+        0.509169
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.65548,
+        0.676705,
+        0.802671,
+        0.118685,
+        0.82519,
+        0.522894,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.699241
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.916209,
+        0.755126
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.495223
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.814945,
+        0.308967,
+        0.35
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.515464,
+        0.631719,
+        0.653117,
+        0.803804,
+        0.690722
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

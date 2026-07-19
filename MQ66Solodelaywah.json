@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5239F8BDE4807D000B000002",
+  "Name": "MQ66 Solo delay/wah",
+  "Version": "1.0",
+  "Description": "Solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.113283,
+        1,
+        0.495711,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.632259,
+        1,
+        0.770736
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.69659,
+        0.602543,
+        0.369085,
+        0.473154,
+        0.491327,
+        0.709652,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.024684,
+        0.014185,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.438176,
+        0.504139,
+        0.541936,
+        0.526462,
+        0.558036
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.080631,
+        0.480792,
+        0.235932,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.067304,
+        0.230431,
+        0.166296,
+        0.943892,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

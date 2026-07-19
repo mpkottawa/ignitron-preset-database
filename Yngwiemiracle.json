@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "60B9377AA71E62001617B334",
+  "Name": "Yngwie miracle",
+  "Version": "1.0",
+  "Description": "Miracle of life ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.505686,
+        0.596723,
+        0.870436
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.230256,
+        0.026042,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.979684,
+        0.393783,
+        0.355811
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.711394,
+        0.607579,
+        0.42487,
+        0.410796,
+        0.832168
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.143791,
+        0.16501,
+        0.575416
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.873605,
+        0.527779,
+        0.669789,
+        1,
+        0.929687,
+        0.955729,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.226192,
+        0.277201,
+        0.361718,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

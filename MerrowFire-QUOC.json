@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B8F98E6E60FE000C000000",
+  "Name": "Merrow Fire-QUOC",
+  "Version": "1.0",
+  "Description": "QUOC",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.237788,
+        0.373047,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.949219,
+        0.943359
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.010742,
+        0.846523,
+        0.647331,
+        0.711342,
+        1,
+        0.76148
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.804762,
+        0.540178,
+        0.441072,
+        0.140625,
+        0.590923
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.473992,
+        0.779681,
+        0.737809,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.011719,
+        0.626953,
+        0.159671,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

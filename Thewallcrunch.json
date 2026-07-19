@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E76174B33236600166D8591",
+  "Name": "The wall crunch",
+  "Version": "1.0",
+  "Description": "The wall crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.734115
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.434183,
+        0.81797,
+        0.49638,
+        0.770008,
+        0.838542
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.328902,
+        0.037033,
+        0.961858,
+        0.977083,
+        0.49971,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.302486,
+        0.217718,
+        0.671287,
+        0.556126,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.16064,
+        0.382139,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

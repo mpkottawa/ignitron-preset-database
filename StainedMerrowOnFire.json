@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54EABA1167329A0019000006",
+  "Name": "StainedMerrowOnFire",
+  "Version": "1.0",
+  "Description": "Loud and metallic. Tune the first filter for your guitar and blow your speakers.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.451257,
+        0.409492,
+        0,
+        0.79743,
+        0.244792,
+        1,
+        0.824144
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.05511
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.84375,
+        0.621921,
+        0.6,
+        0.397218,
+        0.832812,
+        0.651818
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.592568,
+        0.143347,
+        0.704598,
+        0.661012,
+        0.77403
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.585826,
+        0.653646,
+        0,
+        0.625,
+        0.649774,
+        0.63179,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.192587,
+        0.341909,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

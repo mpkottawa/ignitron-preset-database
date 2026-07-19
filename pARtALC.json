@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5388F0941862F2000C000000",
+  "Name": "pARtALC",
+  "Version": "1.0",
+  "Description": "messa mod spring reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.740498,
+        0.61647,
+        0.154373,
+        0.7
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.200271,
+        1,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.618946,
+        0.031496,
+        0.253558,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.66,
+        0.4,
+        0.6,
+        0.736273,
+        0.741628,
+        0.6
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.450026,
+        0.415156,
+        0.588281,
+        0.451563,
+        1
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

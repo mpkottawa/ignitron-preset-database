@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A903720EEE480018000000",
+  "Name": "Rectifier Modern",
+  "Version": "1.0",
+  "Description": "Mesa Boogie Dual Rectifier: channel 2 - modern",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.351187,
+        0.493569,
+        0.386874,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.562737,
+        0.573219
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.002687,
+        0.061006,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.647991,
+        0.384104,
+        0.713902,
+        0.20134,
+        0.69272,
+        0.836219,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.043599,
+        0.191148,
+        0.233713,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.325712,
+        0.150591,
+        0.20764,
+        0.48519
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.146267,
+        0.00255,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

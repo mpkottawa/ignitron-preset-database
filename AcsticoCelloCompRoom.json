@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55ABF14FBB89400F00756C6C",
+  "Name": "Acústico Cello CompRoom",
+  "Version": "1.0",
+  "Description": "Acústico eléctrico cello preste, kínder of noisy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.498614,
+        0.509726,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.386461,
+        0.85
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.111979,
+        0.280497,
+        0.437544
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.002,
+        0.7,
+        0.6,
+        0.4,
+        0.6,
+        0.002
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.443878,
+        0.453952,
+        0.604545,
+        0.526312,
+        0.647959
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.397011,
+        0.105966,
+        0.671287,
+        0.818367,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.039011,
+        0.199219,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

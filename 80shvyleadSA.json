@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B774FF3EB790000F000002",
+  "Name": "80s hvy lead SA",
+  "Version": "1.0",
+  "Description": "80s heavy, lead - Marc C.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.491211,
+        0.498498,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.161148,
+        0.2,
+        0.586432,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.405739,
+        0.337662,
+        0.608442,
+        0.447402,
+        0.566964
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.498438,
+        0.588671,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.080044,
+        0.19405,
+        0.732126,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.163922,
+        0.541016,
+        0.06071,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58ED952328AAEE0010CEB3E5",
+  "Name": "SRV Blues",
+  "Version": "1.0",
+  "Description": "BMYD",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.489796,
+        0.803818,
+        0.520408,
+        0.839325,
+        0.494924
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.765625,
+        0.832031,
+        0.714012,
+        0.492173,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.533198,
+        0.431239,
+        0.198617,
+        0.512663,
+        0.471301
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.194414,
+        0.057821,
+        0.508629,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.296094,
+        0,
+        0.497573,
+        1,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DB31EC427F7E001C000002",
+  "Name": "LoFi",
+  "Version": "1.0",
+  "Description": "Zombie Live Preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.501953,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.309829,
+        0.593013,
+        0.223576
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.743595,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.101252,
+        0.232905,
+        0.502361,
+        0.166051,
+        0.47225,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.566964,
+        0.651786,
+        0.486607,
+        0.678571
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.165179,
+        0.325893,
+        0.566964,
+        0.464285,
+        0.665178
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.102679,
+        0.266639,
+        0.618344,
+        0.685389
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

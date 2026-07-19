@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "651736B02EBE38F2B19103CD",
+  "Name": "Oasis - Definitely Maybe",
+  "Version": "1.0",
+  "Description": "Oasis ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.186523,
+        0.001088,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.75125,
+        0.858835,
+        0.347826
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.202565,
+        0.543826,
+        1,
+        0.204276,
+        0.415324
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.63,
+        1
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.605542
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

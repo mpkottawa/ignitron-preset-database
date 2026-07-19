@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59EAB01FC4692300B7D88E9A",
+  "Name": "Angels We Have Heard",
+  "Version": "1.0",
+  "Description": "Christmas ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.516353,
+        0.00891,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.309702,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.636719,
+        0.198227,
+        0.516667
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.303673,
+        0.359935,
+        0.469825,
+        0.660677
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.758855,
+        0.441417,
+        0.6,
+        0.395573,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.027987,
+        0.23225,
+        0.003263,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.070988,
+        0.386602,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

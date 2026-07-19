@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E2614910AFAE7001663E204",
+  "Name": "No Brain Rhyt HP",
+  "Version": "1.0",
+  "Description": "No Brain Rhythmique ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.497803,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.412365,
+        0.388391,
+        0.494836,
+        0.695828,
+        0.725698,
+        0.70063,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.578202,
+        0.649718,
+        0.40307,
+        0.627575,
+        0.326308,
+        0.561801,
+        0.386719
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.479365,
+        0.358958,
+        0.354987,
+        0.343696
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.855857,
+        0.014071,
+        0.189236,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.332593,
+        0.175,
+        0.28125,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D7861EECDFDF700169F4973",
+  "Name": "Drive Psy",
+  "Version": "1.0",
+  "Description": "MarkS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.637422,
+        0.522,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.358732,
+        0,
+        0.934745,
+        0.856251,
+        0
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.584375,
+        0.627741,
+        0.380445,
+        0.223321,
+        1
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.66,
+        0.4,
+        0.6,
+        0.77626,
+        0.591266,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.801166
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

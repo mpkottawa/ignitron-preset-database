@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FF5D7DB20EB10018000002",
+  "Name": "Toyo - w/z Wah",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.101199,
+        0.097672,
+        0.5
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.719277,
+        0.6,
+        0.263856,
+        0.921474,
+        0.900294,
+        0.85174,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.703125
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.369408,
+        0.857908,
+        0.808695,
+        0.421059,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.590348,
+        0.638652,
+        0.669702,
+        0.37535
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.486782,
+        0.402928,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.319991,
+        0.693254,
+        0.805357,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

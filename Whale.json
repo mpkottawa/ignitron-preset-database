@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AC86DF69244D60013922629",
+  "Name": "Whale",
+  "Version": "1.0",
+  "Description": "Nazzp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.391531,
+        0.58428,
+        0.545049,
+        0.387685,
+        0.583045
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.44117,
+        0.45,
+        0.490614,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.080911,
+        0,
+        1,
+        0.151918
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.368597,
+        0.48655,
+        0.382767,
+        0.531441,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.320833,
+        0.40625,
+        0.494106,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

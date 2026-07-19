@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "590BDE4F9D538203EA4BA9C8",
+  "Name": "Chester rhythm",
+  "Version": "1.0",
+  "Description": "Iridescent rhythm tone for Chester ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.65
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.798224
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.837147,
+        0.71875,
+        0.817183,
+        0.921875,
+        0.313232,
+        0.560643
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.690658,
+        0.6125,
+        0.764028,
+        0.554552,
+        0.74375,
+        0.584375,
+        0.59554
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.528125,
+        0.639446,
+        0.84375,
+        0.713416
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.022745,
+        0.471941,
+        0.154307,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.157451,
+        0.144366,
+        0.854078,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54AB450CE54910001200000C",
+  "Name": "Start",
+  "Version": "1.0",
+  "Description": "Strumming",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.001302,
+        0.35
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.64254,
+        0.6,
+        0.4,
+        0.772874,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.452743,
+        0.095052,
+        0.327648,
+        0.706211
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.677109,
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.798039,
+        0.670573,
+        0.596946,
+        0.600635,
+        0.759828,
+        0.632215,
+        0.344802
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.554687,
+        0.6,
+        0.3,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

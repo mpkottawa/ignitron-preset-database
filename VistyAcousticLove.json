@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52499CF66A90E6001C000000",
+  "Name": "Visty Acoustic Love",
+  "Version": "1.0",
+  "Description": "Acoustic with a cool ambient",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.81666,
+        0.735002,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.423692,
+        0.824205
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.758594,
+        0.503688,
+        0.819335,
+        0.79529,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.520089,
+        0.51116,
+        0.758929,
+        0.738839,
+        0.520089
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.268004,
+        0.629488,
+        0.757632
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.369222,
+        0.654639,
+        0.787756,
+        0.569282,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.462612,
+        0.583008,
+        0.38844,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

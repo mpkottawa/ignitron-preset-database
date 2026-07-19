@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B08C15C920A5F0013D299DD",
+  "Name": "节奏",
+  "Version": "1.0",
+  "Description": "3C",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.826647,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.4001,
+        0.638944,
+        0.995949
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.172494,
+        0.107794,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.847917,
+        0.440231,
+        0.929167,
+        0.700041,
+        0.81844,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.480498,
+        0.483333,
+        0.524321,
+        0.576057,
+        0.410489
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.141617,
+        0.062853,
+        0.357257,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.14671,
+        0.866084,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53AA3C5F0D4B6E0009000000",
+  "Name": "Jaco sound",
+  "Version": "1.0",
+  "Description": "Jaco",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.418264,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.543365,
+        1,
+        0.384811,
+        0.57,
+        0.700001
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.186398,
+        0.048473,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2115,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.796565,
+        0.071197
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.674107,
+        0.825893,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D15C3FB8D175000F000005",
+  "Name": "Dream",
+  "Version": "1.0",
+  "Description": "mj backup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.941593,
+        0.66291,
+        0.540815
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.658371,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.617813,
+        1,
+        0.921824,
+        1,
+        0.867589
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.861607,
+        0.598214,
+        0.819197,
+        0.917411,
+        0.174107
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.788086,
+        0.642578,
+        0.744064,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.194005,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

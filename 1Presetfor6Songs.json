@@ -1,0 +1,82 @@
+{
+    "PresetNumber": 127,
+    "UUID": "4351296e-2105-4a3c-a81d-bcfa0c66b02f",
+    "Name": " 1 Preset for 6 Songs \ud83d\udd0a\ud83d\udd0a\ud83d\udd0a",
+    "Version": "0.7",
+    "Description": "My Best shot at David Gilmours Comfortably Numb Solo",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0,
+                0.0163
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                0.6422,
+                0.2866
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": true,
+            "Parameters": [
+                0.3704,
+                0.4099,
+                0.6498
+            ]
+        },
+        {
+            "Name": "YJM100",
+            "IsOn": true,
+            "Parameters": [
+                0.6039,
+                0.6225,
+                0.3831,
+                0.6231,
+                0.61
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": false,
+            "Parameters": [
+                0.1838,
+                0.1539,
+                0.7458,
+                0.7364
+            ]
+        },
+        {
+            "Name": "DelayRe201",
+            "IsOn": true,
+            "Parameters": [
+                0.3245,
+                0.2301,
+                0.5109,
+                0.4476,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.2747,
+                0.3518,
+                0.2788,
+                0.351,
+                0.6076,
+                0.6224,
+                0.3
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

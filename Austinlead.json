@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D20D40221AAB001B000000",
+  "Name": "Austin lead",
+  "Version": "1.0",
+  "Description": "lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.678363,
+        0.428553,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.738895
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.841287,
+        0.6,
+        0.47298,
+        0.7,
+        0.816667,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.518615,
+        0.52316,
+        0.645887,
+        0.685633,
+        0.511607
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.271484,
+        0,
+        1,
+        0.515858
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.197026,
+        0.392972,
+        0.457897,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.760836,
+        0.6,
+        0.5,
+        0.5,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

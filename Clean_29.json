@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F3FBA3C554671001658A554",
+  "Name": "Clean",
+  "Version": "1.0",
+  "Description": "Classic Funk/Jazz clean tone.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.325156,
+        0.380057,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.433984,
+        0.427427,
+        0,
+        0.237175
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.836893,
+        0.534375,
+        0.6,
+        0.455424,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.532597,
+        0.683631,
+        0.65625,
+        0.696429,
+        0.367666
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.360791,
+        0.982439,
+        0.4,
+        0.8127
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.378309,
+        0.082103,
+        0.117937,
+        0.602792,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.264895,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

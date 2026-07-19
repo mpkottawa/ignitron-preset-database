@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531C495F9A13C50019000000",
+  "Name": "cutting",
+  "Version": "1.0",
+  "Description": "cutting",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.56059,
+        0.040612,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.226945,
+        0.514569,
+        0.6533,
+        0.489648
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.61083,
+        0.49707,
+        0.704488,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.261316,
+        0.658829,
+        0.804905,
+        0.391167,
+        0.573219,
+        0.645576
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.774554,
+        0.709822,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.328711,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "537FC53A735AC80015000002",
+  "Name": "CL2",
+  "Version": "1.0",
+  "Description": "Back up",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.200195,
+        0.197885,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.702994,
+        0.498904,
+        0.630195,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.8,
+        0.6,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.521973,
+        0.442207,
+        0.630195,
+        0.533361,
+        0.566152
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.66,
+        0.4,
+        0.4,
+        0.295607,
+        0.797504,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.296373,
+        0.500977,
+        0.302734,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

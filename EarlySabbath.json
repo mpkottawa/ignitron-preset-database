@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5234717AC2C3260015000000",
+  "Name": "Early Sabbath",
+  "Version": "1.0",
+  "Description": "Black Sabbath through Humbuckers",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.826647,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.423668,
+        0.656431,
+        0.802196,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.172494,
+        0.107794,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "LaneyGH50",
+      "IsOn": true,
+      "Parameters": [
+        0.786265,
+        0.384041,
+        0.601562,
+        0.751953,
+        0.562407,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.39884,
+        0.394967,
+        0.390616,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.755307,
+        0.37619,
+        0.766667,
+        0.240179,
+        0.372321
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.141617,
+        0.062853,
+        0.357257,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

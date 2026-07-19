@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "657F20F93EDF903ADE4BC37B",
+  "Name": "Chicago Blues",
+  "Version": "1.0",
+  "Description": "Chi",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.182161,
+        0.866824,
+        0.707735
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.134375,
+        0.221354,
+        0.655922,
+        0
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": false,
+      "Parameters": [
+        0.080278,
+        0.643013,
+        0.826915,
+        0.6,
+        0.97271,
+        0.80955
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.569911,
+        0.731959,
+        0.531296,
+        0.612344,
+        0.685061
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.254158,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.119063,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.583041,
+        0.15328,
+        0.671287,
+        0.234206,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

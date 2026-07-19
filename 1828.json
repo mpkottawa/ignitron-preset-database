@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52147B76CC73EC0013000002",
+  "Name": "1828",
+  "Version": "1.0",
+  "Description": "relive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.500501,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.581249,
+        0.579046,
+        0.582859,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.379166,
+        0.575927,
+        0.577565,
+        0.581195
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.177083,
+        0.883331,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.28125,
+        0.879166,
+        0.075,
+        0.7
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.577482,
+        0.578598,
+        0.578249,
+        0.378872,
+        0.879901,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.08125,
+        0.182771,
+        0.883332,
+        0.427662,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

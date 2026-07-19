@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "598C3D1B9EDF620032D3205D",
+  "Name": "Acustic godin trémolo",
+  "Version": "1.0",
+  "Description": "Acustic godin multiac nylon trémolo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.406155,
+        0.551673,
+        0.4,
+        0.771264
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.341668,
+        0.402262,
+        0.829962
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.824159,
+        0.002,
+        0.415442,
+        0.6,
+        0,
+        0.791457,
+        0.002
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.580569,
+        0.419174,
+        0.490638,
+        0.700866,
+        0.618425
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.339478,
+        0.365228,
+        0.496477,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.572446,
+        0.837306,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

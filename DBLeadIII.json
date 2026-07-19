@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C2254D0177370031000004",
+  "Name": "DB Lead III",
+  "Version": "1.0",
+  "Description": "5150 III Lead tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.503674,
+        0.197309
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.37793,
+        0.568206,
+        0.600586,
+        0.682617,
+        0.5,
+        0.720703,
+        0.402344
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.619035,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.696445,
+        0.507031,
+        0.582812,
+        0.598437,
+        0.700547,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.357143,
+        0.660714,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.252382,
+        0.326111,
+        0.574973,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B55232B2EABA00013078548",
+  "Name": "Guitarra 2",
+  "Version": "1.0",
+  "Description": "Guitarra 2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.070312,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.166842,
+        0.059896,
+        0.9375
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.6,
+        0.513507,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.77682,
+        0.357007,
+        0.72877,
+        0.273782,
+        0.490754
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.672627,
+        0.598654,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.190263,
+        0.202233,
+        0.691993,
+        0.296567
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

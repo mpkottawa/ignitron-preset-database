@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E733D0B319EB000B000000",
+  "Name": "Jeff Loomis Solo",
+  "Version": "1.0",
+  "Description": "Jeff Loomis Solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.719727,
+        0.655081,
+        0.664865
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.404953,
+        0.862246,
+        0.142535,
+        0.323435,
+        0.755205,
+        1,
+        0.33228,
+        0.816387
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.989258,
+        0.5,
+        0.574219,
+        0.478421,
+        0.545898,
+        0.53092,
+        0.639253
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.680309,
+        0.276344,
+        0.243332,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.606153,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.091276,
+        0.2,
+        0.138017,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

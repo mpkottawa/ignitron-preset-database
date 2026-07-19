@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531A755787D53A0010000004",
+  "Name": "simple AC chime",
+  "Version": "1.0",
+  "Description": "ac30 pure and simple",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.494616,
+        0.402344,
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.4125,
+        0.516186,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.922874,
+        0.825277,
+        0.45,
+        0.059262,
+        0.499754,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.75,
+        0.459821,
+        0.736607,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.154297,
+        0.149985,
+        0.665914,
+        0.444022,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.087882,
+        0.143529,
+        0.244032,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

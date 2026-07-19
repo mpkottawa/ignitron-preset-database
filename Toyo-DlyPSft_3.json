@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5435BA0FDACA96001200000B",
+  "Name": "Toyo -Dly/P•Sft",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.5,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.077844,
+        0.047741,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.854599,
+        0.502974
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.850415,
+        0.858374,
+        0.693827,
+        0.074921,
+        0.840138,
+        0.467185,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.536259,
+        0.6767,
+        0.619474,
+        0.515477,
+        0.450408
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.597219,
+        0.398348,
+        0.634239,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.255459,
+        0.674989,
+        0.312054,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

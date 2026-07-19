@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53326E2236A8B00013000004",
+  "Name": "Ev Metal Rythem",
+  "Version": "1.0",
+  "Description": "Tight Metalcore",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.635456,
+        0.281725
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.508141,
+        0.659024,
+        0.621684,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.624145,
+        0.6,
+        0.683062,
+        0.663288,
+        0.635674,
+        0.693762,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.71875,
+        0.338541,
+        0.752232,
+        0.665476,
+        0.832589
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.29665,
+        0.32365,
+        0.124181,
+        0.058557,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.273574,
+        0.276037,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

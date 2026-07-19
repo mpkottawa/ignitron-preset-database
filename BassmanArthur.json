@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5866D34000320A00104FA0B5",
+  "Name": "Bassman Arthur",
+  "Version": "1.0",
+  "Description": "Mayoral clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.371344,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.4,
+        0.49273,
+        0.6,
+        0.48807,
+        0.600015
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.517219
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.207704,
+        0.32683,
+        0.671287,
+        0.534435,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.27458,
+        0.944155,
+        0.818188
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.127344,
+        0.757812,
+        0.2875,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "524726378F44350009000002",
+  "Name": "Bogner filtration",
+  "Version": "1.0",
+  "Description": "cool driven sound with some delay and filter",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.185476,
+        0.615263,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.56,
+        0.4,
+        0.6,
+        0.5,
+        0.29525,
+        0.6
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": false,
+      "Parameters": [
+        0.104706,
+        0.490286,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.725601,
+        0.405304,
+        0.3,
+        0.553125,
+        0.5,
+        0.514453,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.123437,
+        0.178125,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

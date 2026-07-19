@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "50651B0E677AD80012000000",
+  "Name": "Rod Acustic",
+  "Version": "1.0",
+  "Description": "Acustico",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.378442
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.4,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.545998,
+        0.509091,
+        0.808009,
+        1,
+        0.472971
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.162883,
+        0.649138,
+        0.195803,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.5,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.116117,
+        1,
+        1,
+        1,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E13F1ABEABF20013000000",
+  "Name": "Clean Eric",
+  "Version": "1.0",
+  "Description": "Labrek preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.816766,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.233381,
+        0.945426,
+        0.6
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.625005,
+        0.319918,
+        0.605128,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.461905,
+        0.357143,
+        0.857143,
+        0.933333,
+        0.485714
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.570026,
+        0.349482,
+        0.175787,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.141041,
+        0.5,
+        0.254065,
+        0.3
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.624131,
+        0.011779,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

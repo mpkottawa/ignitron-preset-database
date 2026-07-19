@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E6085CF0D3E6A0016074B95",
+  "Name": "Eppdoom",
+  "Version": "1.0",
+  "Description": "Doom",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.502712,
+        0.931868,
+        0.5
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.61875,
+        0.010131,
+        0.64385
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.598948,
+        1,
+        1,
+        0.48937,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.516185,
+        0.434496,
+        0.665991,
+        0.629059,
+        0.507224
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.013664,
+        0.157127,
+        0.281391,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.572148,
+        0.286616,
+        0.08125,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

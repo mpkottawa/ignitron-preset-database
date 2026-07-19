@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "549E44CBD968190010000005",
+  "Name": "Atmel Rithm EVH",
+  "Version": "1.0",
+  "Description": "My metal sound with passive pickups crunchlab  an liquifire for 7 string",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.007569,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.671435,
+        0.710554,
+        0.486652,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.626042,
+        0.400531,
+        0.35
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.375162,
+        0.53529,
+        0.733088,
+        0.609057,
+        0.827629,
+        0.509084,
+        0.753906
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.802783,
+        0.747529
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.731748,
+        0.71052,
+        0.665641,
+        0.587086,
+        0.624638,
+        0.640629,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.301366,
+        0.348653,
+        0.395154,
+        0.37935,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52023DDFFAC6750012000000",
+  "Name": "AmPEINg",
+  "Version": "1.0",
+  "Description": "For crispain's SDGR 406",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.684538,
+        0.860645
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.322266,
+        0.188725,
+        0.308595,
+        0.055653
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.889288,
+        0.742208,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.745535,
+        0.750298,
+        0.944642,
+        0.232143
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.054038,
+        0.606683,
+        0.620348
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.648226,
+        0.744716,
+        0.353551,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

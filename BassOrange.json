@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5689690601A13E0E00F74AC2",
+  "Name": "Bass Orange",
+  "Version": "1.0",
+  "Description": "Ktulkx djent bass ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.280026,
+        0.852274,
+        0.63597,
+        1
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.494725,
+        0.193386,
+        0.759824,
+        0.801365,
+        0.877076,
+        0.665457
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        1,
+        0,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.9,
+        0.6,
+        0.4,
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.712738,
+        0.789034,
+        0.315644,
+        0.576542,
+        0.561097
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

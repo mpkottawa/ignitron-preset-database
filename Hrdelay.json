@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54D2527B3E50510017000008",
+  "Name": "Hrdelay",
+  "Version": "1.0",
+  "Description": "Paradigmed metal mesa",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.707182,
+        0.511349,
+        0.553511,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.70306,
+        0.8081,
+        0.437125,
+        0.586461,
+        0.108927,
+        0.68933,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.568877,
+        0.470704,
+        0.429006,
+        0.768031,
+        0.723498
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.252237,
+        0.278134,
+        0.383031,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.353485,
+        0.465821,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

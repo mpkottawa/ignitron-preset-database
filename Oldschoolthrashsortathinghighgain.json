@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5622D2763124EA0F00B8473D",
+  "Name": "Old school thrash sorta thing, high gain",
+  "Version": "1.0",
+  "Description": "Crunchy heavy ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.833359,
+        0.24125,
+        0
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.25,
+        0.25,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.566146,
+        0.199688,
+        0.181201,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.7,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.485805,
+        0.461411,
+        0.669742,
+        0.854166,
+        0.878222,
+        0.732854,
+        0.583529
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.41145,
+        0.429735,
+        0.192206,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.118439,
+        0.203489,
+        0.475191,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

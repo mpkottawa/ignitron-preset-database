@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5584A084205EE80F00CF6DFE",
+  "Name": "Smoot",
+  "Version": "1.0",
+  "Description": "clean ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.491211,
+        0.498498,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.328158,
+        0.695132,
+        0.632423,
+        0.870262
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.588775,
+        0.605519,
+        0.822727,
+        0.641965,
+        0.258928
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.937534,
+        0.221292,
+        0.415371,
+        1
+      ]
+    },
+    {
+      "Name": "Hiwatt103",
+      "IsOn": true,
+      "Parameters": [
+        0.404167,
+        0.816797,
+        0.470866,
+        0.459969,
+        0.7,
+        0.898806,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.1978,
+        0.243835,
+        0.508526,
+        0.301457,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.246094,
+        0.323319,
+        0.499307,
+        0.569295
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

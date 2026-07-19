@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DE561A3A3F63300169DC62F",
+  "Name": "Tool 7empest Distort",
+  "Version": "1.0",
+  "Description": "Tool - 7empest Riff",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.450084,
+        0.20652,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.294148,
+        0.617188,
+        0.947971
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.657619,
+        0.245036,
+        0.873724,
+        1,
+        0.831029,
+        0.303552,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.248409,
+        0.5,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.125221,
+        0.6,
+        0.6,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.092312,
+        0.54021,
+        0.403385,
+        0.6
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.114859,
+        0,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

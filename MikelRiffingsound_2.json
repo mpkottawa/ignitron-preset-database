@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57FAC055682EF4000F7F964E",
+  "Name": "Mikel Riffing sound!",
+  "Version": "1.0",
+  "Description": "Great low end frequencies good highs, and great drive! enjoy :) ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.47187,
+        0.480183,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.257313,
+        1,
+        0.949992,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.893294,
+        0.313049,
+        0.615273,
+        0,
+        0.538363,
+        0.777996,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.612882,
+        0.252273,
+        0.238636,
+        0.585633,
+        0.502516
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.271484,
+        0,
+        1,
+        0.515858
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.09201,
+        0.245368,
+        0.054688,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.166667,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

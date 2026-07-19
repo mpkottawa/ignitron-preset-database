@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5574C509FAB48A001B000006",
+  "Name": "Acoustic",
+  "Version": "1.0",
+  "Description": "Rom",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.507017,
+        0.545802,
+        0.586514,
+        0.642494,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.825529,
+        0.602152,
+        0.85785,
+        0.335905,
+        0.800482,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.374941,
+        0.471951,
+        0.675171,
+        0.888021,
+        0.768244,
+        0.572001,
+        0.657552
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.802377,
+        0.493005,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.189802,
+        0.5,
+        0.5,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

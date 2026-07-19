@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DD7820F4A16D0009000002",
+  "Name": "Black Duo Clean",
+  "Version": "1.0",
+  "Description": "Fender Twin Reverb with Uni-Vibe and Spring Reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "UniVibe",
+      "IsOn": true,
+      "Parameters": [
+        0.20875,
+        0.6,
+        0.17766,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.575873,
+        0.287853
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.646875,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.796673,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.44092,
+        0.391237,
+        0.505518,
+        0.700402,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.503095,
+        0.509375,
+        0.473467,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.01368,
+        0.289256,
+        0.386443
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

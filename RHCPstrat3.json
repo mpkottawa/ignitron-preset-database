@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BD9FF33800C9000123E9D8F",
+  "Name": "RHCP strat3",
+  "Version": "1.0",
+  "Description": "LIPI RHCP ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.485002,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.126554,
+        0.6,
+        0.017655
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.591141,
+        0.421632
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0,
+        0,
+        0.325,
+        0.722888,
+        0.360528,
+        0.44375
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.258538,
+        0.2,
+        0.482697,
+        0.562783
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.318084,
+        0.238893,
+        0.416619,
+        0.567302,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53AE988DA1529E001C000000",
+  "Name": "METAL RHYTHM RIFF IMMSF",
+  "Version": "1.0",
+  "Description": "metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.436398,
+        0.079167,
+        0.428102,
+        0.826565,
+        0.651711
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.40342,
+        0.645833,
+        0.661414,
+        0.576398,
+        0.74375,
+        0.702724,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.363277,
+        0.48913,
+        0.24146,
+        0.659744,
+        0.568129
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.182333,
+        0.817522,
+        0,
+        0.833503
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

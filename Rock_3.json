@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "61598177DD120F001731AF64",
+  "Name": "Rock",
+  "Version": "1.0",
+  "Description": "Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.134787,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.578125,
+        0.185821,
+        0.698821,
+        0.25,
+        0.553125,
+        0.873581
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.05625,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.618164,
+        0.05,
+        0.605666,
+        0.775314,
+        0.622459,
+        0.731946,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.499576,
+        0,
+        0,
+        0.500972,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.490625,
+        0.409375,
+        0.402007,
+        0.501275,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

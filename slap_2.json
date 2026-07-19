@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59A0DE6954F0F1013250F987",
+  "Name": "slap",
+  "Version": "1.0",
+  "Description": "ppp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.644486,
+        0.746475,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.508929,
+        0.727679,
+        0.549107,
+        0,
+        0.504464
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.058594
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.605,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.514063
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0.27,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

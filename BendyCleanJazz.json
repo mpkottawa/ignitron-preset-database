@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53FE251C094C4E001C000002",
+  "Name": "Bendy Clean Jazz",
+  "Version": "1.0",
+  "Description": "A clean warm jazz tone with a little reverb. Remember to roll off the volume and tone for best results",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.302742,
+        0.8,
+        0.345276,
+        0.708082,
+        0.369704
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.085622,
+        0.217333,
+        0.076987,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.676191,
+        0.75238,
+        0.695239,
+        0.542857,
+        0.371429
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": false,
+      "Parameters": [
+        0.25,
+        0.2,
+        0.6,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

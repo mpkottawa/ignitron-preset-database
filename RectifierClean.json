@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A9035F0EEE48001A000000",
+  "Name": "Rectifier Clean",
+  "Version": "1.0",
+  "Description": "Mesa Boogie Dual Rectifier: channel 1 - clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.685985,
+        0.929127
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.002687,
+        0.039119,
+        0.5
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.39754,
+        0.936884,
+        0.718161,
+        0.275887,
+        0.887335
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.111095,
+        0.330748,
+        0.368879,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.766997,
+        0.483087,
+        0.718449
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.301283,
+        0.2,
+        0.517637,
+        0.686794
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.708856,
+        0.22685,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

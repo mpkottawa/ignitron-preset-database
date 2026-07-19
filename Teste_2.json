@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "62F26005978FD300155060D5",
+  "Name": "Teste",
+  "Version": "1.0",
+  "Description": "Rock setup based on 5150",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.568304,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.370187,
+        0.368,
+        0.760472,
+        0.584466,
+        0.7,
+        0.816201,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.362667,
+        0.266667,
+        0.511659,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.175805,
+        0.333926,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.269511,
+        0.199295,
+        0.342699,
+        0.737273,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.271866,
+        0.36599,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

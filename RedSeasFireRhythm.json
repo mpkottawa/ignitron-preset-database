@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "536B8BE9EE68C40010000002",
+  "Name": "Red Seas Fire Rhythm",
+  "Version": "1.0",
+  "Description": "RSF rhythm style sound, now with saved bias amp I hope.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.54063,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.69643,
+        0.766602,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.930903,
+        0.2,
+        0.221585,
+        0.8
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.757553,
+        0.48252,
+        0.360211,
+        0.593237,
+        0.571786,
+        0.634392
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0,
+        0.933604,
+        0.165178
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.647386,
+        0.4,
+        0.746329,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.745705,
+        0.467385,
+        0.510205,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

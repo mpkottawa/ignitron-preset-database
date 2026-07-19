@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59FDDB59F9DD130011CF29E0",
+  "Name": "Psicodélico2B",
+  "Version": "1.0",
+  "Description": "Bank2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.32966,
+        0.350301,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.680989,
+        0.909368,
+        0.657478
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.616316,
+        0.628169,
+        0.397263,
+        0.356678,
+        0.676473,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.682499,
+        0.451725,
+        0.480099,
+        0.650841,
+        0.666447
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.347786,
+        0.342122,
+        0.572051,
+        0.737751
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.669927,
+        1,
+        0.888574,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.421053,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

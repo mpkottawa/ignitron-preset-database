@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C644E8D23110000E000003",
+  "Name": "Train of Atlas Bass",
+  "Version": "1.0",
+  "Description": "crunchy bass tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.662967,
+        0.52306,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.258015,
+        0.361328
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.370547,
+        0.627946,
+        0.804967
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.808806,
+        0.263881,
+        0.103765
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.582422,
+        0.46852,
+        0.558334,
+        0.517969,
+        0.623828
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.186391,
+        0.313091,
+        0.652105,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.52122,
+        0.193109,
+        0.647447,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

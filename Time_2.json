@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E7F6989759100016000000",
+  "Name": "Time",
+  "Version": "1.0",
+  "Description": "Pink Floyd  all pedals are set up experiment for all different tones",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.469384,
+        0.523079,
+        0.494584
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.155813,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.352964,
+        0.998823,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

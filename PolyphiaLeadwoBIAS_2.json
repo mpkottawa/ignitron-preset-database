@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54175AB2794B4C0014000000",
+  "Name": "Polyphia Lead w/o BIAS",
+  "Version": "1.0",
+  "Description": "Download the Polyphia amp in BIAS.  ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.695979,
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.841121
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.828227,
+        0.005526,
+        0.4
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.341538,
+        0.741329,
+        0.384749,
+        0.894137,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.168157,
+        0.07001,
+        0.277038,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0,
+        0.59375,
+        0.839286,
+        0.262755
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

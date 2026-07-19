@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55355D4477C008001C000002",
+  "Name": "Red Hot Chili Peppers",
+  "Version": "1.0",
+  "Description": "Under The Bridge",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.214954,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.547566,
+        0.78216,
+        0.453574,
+        0.527991,
+        0.46344,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0,
+        0.564286,
+        0.554464,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.094111,
+        0,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.708256,
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

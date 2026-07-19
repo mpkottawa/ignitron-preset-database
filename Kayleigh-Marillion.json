@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "621A23F142508500178DD552",
+  "Name": "Kayleigh-Marillion",
+  "Version": "1.0",
+  "Description": "Humbucker o single coil suena genial ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.199219,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.429642,
+        0.413707
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.173692,
+        0.676042,
+        0.45,
+        0.137703,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.709499,
+        0.561099,
+        0.726636,
+        0.914536
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.230268,
+        0.665909,
+        0.671287,
+        0.568714,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.196285,
+        0.748718,
+        0.797366,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

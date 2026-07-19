@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DD7190FA7F2750016D3CDE1",
+  "Name": "Violin Original",
+  "Version": "1.0",
+  "Description": "Acoustic violin 2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.632291,
+        0.476999,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.990028,
+        0.86241,
+        0.181986,
+        0.192022,
+        0.5,
+        0.505208,
+        0.275623
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.184084,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.215721,
+        0.002,
+        1,
+        0.693578,
+        0.371771,
+        0.873036,
+        0.002
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.090149,
+        0.655161,
+        0.775545
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.271449,
+        0.499572,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.310583,
+        0.166528,
+        0.786254,
+        0.482015,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

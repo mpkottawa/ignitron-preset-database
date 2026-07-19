@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "63A307D0A25A700015E1297F",
+  "Name": "Dry Clean",
+  "Version": "1.0",
+  "Description": "Clean Bluesy tone. Recommended to be used with middle pickup and tone knobs turned high",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.570652,
+        0,
+        0.020509,
+        0.786531,
+        0.830856
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        1,
+        0.242374,
+        0.71393
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.622058,
+        0.262015,
+        0.593778,
+        1,
+        0.875145,
+        1,
+        0.449259
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.503353,
+        0.100058,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

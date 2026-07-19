@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5258D2E04EEFE9000B000000",
+  "Name": "U2 delay",
+  "Version": "1.0",
+  "Description": "dotted 8th",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.570378,
+        0.544009,
+        0.837807,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.425675,
+        0.803599,
+        0.661305,
+        0.343455,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.544643,
+        0.625,
+        0.772322,
+        0.78125,
+        0.660714
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.707526,
+        0.6,
+        0.251067,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.058401,
+        0.117559,
+        0.050626,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

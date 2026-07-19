@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51DC5747EE426F0019000000",
+  "Name": "Reale Dist Delay Solo",
+  "Version": "1.0",
+  "Description": "Preset with a long delay for neoclassic solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.485047,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.693794,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.230014,
+        0.303058,
+        0.488737,
+        0.5183,
+        0.641016,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.493304,
+        0.5,
+        0.513393,
+        0.339285,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.394051,
+        0.656851,
+        1,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.00918,
+        0.522636,
+        0.259828
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

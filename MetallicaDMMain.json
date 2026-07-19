@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5645406395B8600E002261FB",
+  "Name": "Metallica DM Main",
+  "Version": "1.0",
+  "Description": "Metallica Death Magnetic Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.628743
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.515174,
+        0.673515,
+        0.3,
+        0.764453,
+        0.726102,
+        0.633838,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.135601,
+        0.260171,
+        0.063125,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.215043,
+        0.11325,
+        0.117281,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.665487,
+        0.165487,
+        0.083738,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.050193,
+        0.157168,
+        0.348639,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

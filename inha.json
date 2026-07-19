@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C5F793817D040010000000",
+  "Name": "inha",
+  "Version": "1.0",
+  "Description": "inhalath-blackouts-higain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.428029,
+        0.501507,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.328571,
+        0.485714,
+        0.619047,
+        0.852381,
+        0.697862
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.804574,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.648901,
+        0.319409,
+        0.63677,
+        0.620231,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.181189,
+        0.484159,
+        0.103185,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "615980E15E525F00173FF57C",
+  "Name": "Metalcore",
+  "Version": "1.0",
+  "Description": "Metalcore",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.102264,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.6125,
+        0.16432,
+        0.729234,
+        0.25,
+        0.553125,
+        0.66875
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.040625,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.517211,
+        0.540226,
+        0.151351,
+        0.530827,
+        0.526398,
+        0.669702,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.499576,
+        0,
+        0,
+        0.600448,
+        0.54712
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.50625,
+        0.427584,
+        0.413072,
+        0.500748,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

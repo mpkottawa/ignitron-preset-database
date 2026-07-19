@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F157C30E3A1F000E000002",
+  "Name": "Metal Lead LZP",
+  "Version": "1.0",
+  "Description": "Great for expressive and piercing leads. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.642251,
+        0.617695,
+        0.560938
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.806025,
+        0.166423,
+        0.532203,
+        0.754351,
+        0.498482,
+        0.794049,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.291315,
+        0.17502,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.353669,
+        0.60491,
+        0.397322,
+        0.470983,
+        0.667411
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0,
+        0.492578,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.493995,
+        0.518234,
+        0.150882,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

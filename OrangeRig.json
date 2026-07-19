@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56A27CE40BD6410E00E8527A",
+  "Name": "Orange Rig",
+  "Version": "1.0",
+  "Description": "Standard Orange Rig",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.545614,
+        0.271809,
+        0.760535,
+        0.7555,
+        0,
+        0.699288
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.703623,
+        0.2,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.192197,
+        0.087668,
+        0.158246,
+        0.685313,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C2EDFD94BC720012000002",
+  "Name": "White Deluxe Modulation",
+  "Version": "1.0",
+  "Description": "Clean Amp + Modulation FX",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.537939
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.126724,
+        0.588867,
+        0.768359,
+        0
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        0.828025,
+        0.6,
+        0.25,
+        0.25,
+        0.6,
+        0.738672
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.870963,
+        0.695846,
+        0.6,
+        0.63,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.302083,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.399242,
+        0.532121,
+        0.75,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

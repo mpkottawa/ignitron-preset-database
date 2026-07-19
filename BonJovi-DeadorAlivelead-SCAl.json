@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A01CF3AB9278301AE38EB51",
+  "Name": "Bon Jovi - Dead or Alive lead - SCAl",
+  "Version": "1.0",
+  "Description": "Used with Strat pos 1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.150076,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.812031,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.359745,
+        0.641225,
+        0.826105
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.692473,
+        0.6,
+        0.615499,
+        0.777083,
+        0.655729,
+        0.842781,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.521973,
+        0.614285,
+        0.613945,
+        0.608888,
+        0.484759
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0.122302,
+        0.551172,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

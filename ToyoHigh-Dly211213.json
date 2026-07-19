@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B4D770A64F2B000B000001",
+  "Name": "Toyo: High-Dly 211213",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.029167,
+        0.027083,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.700341,
+        0.596326,
+        0.852887
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.802754
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.845832,
+        0.60427,
+        0.497198,
+        0.404948,
+        0.796129,
+        0.802084,
+        0.352083,
+        0.598354
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.642809,
+        0.526452,
+        0.133333,
+        0.604658,
+        0.627443,
+        0.500276,
+        0.554167
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.356757,
+        0.299454,
+        0.322742,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.301687,
+        0.840167,
+        0.408248,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

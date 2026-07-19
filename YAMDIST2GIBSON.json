@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53C2CBC9D49ED90013000000",
+  "Name": "YAMDIST2 GIBSON",
+  "Version": "1.0",
+  "Description": "dist",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.681641,
+        0.352144,
+        0.564829
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.083984,
+        0.919438,
+        0.706445,
+        1,
+        0.97851
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.611607,
+        0.524554,
+        0.664651
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.099609,
+        0.253501,
+        0.665914,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.557242,
+        0.628906,
+        0.405209,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

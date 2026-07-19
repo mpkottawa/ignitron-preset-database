@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54965451EED10F001E000009",
+  "Name": "Swamp Rock",
+  "Version": "1.0",
+  "Description": "Credence Sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.482111,
+        0.570883
+      ]
+    },
+    {
+      "Name": "Deluxe57",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.650502,
+        0.766887,
+        0.5
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.075521,
+        0.00013,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.108928,
+        0.080648,
+        0.093744,
+        0.63,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.701703,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.635693,
+        0.690567,
+        0.79253,
+        0.540179,
+        0.759755
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

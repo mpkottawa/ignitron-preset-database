@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "49b31721-25b8-454b-8a0f-1e9a47b96a70",
+  "Name": "ac/dc highway to h",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.5455,
+        0.5695
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.5528,
+        0.4543,
+        0.5871,
+        0.6441
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.4374,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "Name": "SwitchAxeLead",
+      "IsOn": true,
+      "Parameters": [
+        0.8959,
+        0.6792,
+        0.3795,
+        0.9133,
+        1.0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4541,
+        0.6999,
+        0.5962
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.3818,
+        0.3983,
+        0.7363,
+        0.6,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": true,
+      "Parameters": [
+        0.3846,
+        0.3713,
+        0.3459,
+        0.3885,
+        0.5821,
+        0.65,
+        0.2
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

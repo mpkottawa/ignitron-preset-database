@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539B5E7EBED393001A000002",
+  "Name": "Rock 1",
+  "Version": "1.0",
+  "Description": "Suono per un bel Rock melodico",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.589612,
+        0.47508,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.754088,
+        0.400922,
+        0.4,
+        0.914583
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.885509,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.802077,
+        0.346019,
+        0.814427
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.509909,
+        0.37288,
+        0.321536,
+        0.624172,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

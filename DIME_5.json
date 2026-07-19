@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526BC4BDD1A6910017000000",
+  "Name": "DIME",
+  "Version": "1.0",
+  "Description": "Classic Pantera sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.740014,
+        0.621039,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.921145,
+        0.022973,
+        0.509371,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.438824,
+        0.646765,
+        0.615273,
+        0,
+        0.650281,
+        0.690703,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.612882,
+        0.252273,
+        0.238636,
+        0.585633,
+        0.502516
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.271484,
+        0,
+        1,
+        0.515858
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.431099,
+        0.259293,
+        0,
+        0.231217,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.433624,
+        0.296623,
+        0.45275,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

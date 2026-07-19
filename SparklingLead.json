@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BCB5B1EA5545A00121F5871",
+  "Name": "Sparkling Lead",
+  "Version": "1.0",
+  "Description": "Very nice and versatile. Works well with both bridge and neck pickups. Can be used as a very bright rhythm as well!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.079391,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.651164
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.4,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.151571,
+        0.2375,
+        0.848277,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.810881
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.743449,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.396268,
+        0.37005,
+        0.278779,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

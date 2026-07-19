@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D67EC7B59FAC001B000002",
+  "Name": "bogner ton delay",
+  "Version": "1.0",
+  "Description": "fat bogner with delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.482425,
+        0.351824,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.440429,
+        0.16286,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.866599,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.865309,
+        0.703664,
+        0.190845,
+        0.923755,
+        0.568475,
+        0.573265,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.772727,
+        0.613636,
+        0.5,
+        0.627273,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.265203,
+        0.054883,
+        0.187454,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.231874,
+        0.287283,
+        0.339789,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539E25CF06111C0014000000",
+  "Name": "RelicsPF's High Hopes",
+  "Version": "1.0",
+  "Description": "Pink Floyd HIgh Hopes first solo tone. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.506057,
+        0.999218,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.308175,
+        0.483642
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.59775,
+        0.477685,
+        0.775456,
+        0.361719,
+        0.95226,
+        0.005
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.465001,
+        0.456632,
+        0.573856,
+        0.666199,
+        0.427516
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.491317,
+        0,
+        0.163086,
+        0.46943
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.113321,
+        0.162232,
+        0.416052,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.163963,
+        0.45301,
+        0.644031,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

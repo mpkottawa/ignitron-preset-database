@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54343CD27AD69C0014000002",
+  "Name": "Lead 2",
+  "Version": "1.0",
+  "Description": "Lead tone based on the amazing AJ lead 800 by Al Joseph in BiAs",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LIVE.NoiseGate",
+      "IsOn": true,
+      "Parameters": [
+        0.565104,
+        0.575868,
+        0.830537,
+        1
+      ]
+    },
+    {
+      "Name": "LIVE.Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.682574,
+        0.500664,
+        0.831316,
+        0.443542,
+        0.739323
+      ]
+    },
+    {
+      "Name": "LIVE.Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.144531,
+        0.656942,
+        0.853906
+      ]
+    },
+    {
+      "Name": "LIVE.TS9",
+      "IsOn": true,
+      "Parameters": [
+        0.428125,
+        0.296875,
+        0.6
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.604238,
+        0.395808,
+        0.658639,
+        0.532267,
+        0.64874,
+        0.596156
+      ]
+    },
+    {
+      "Name": "LIVE.Delay",
+      "IsOn": true,
+      "Parameters": [
+        0.546697,
+        0.396079,
+        0.557399,
+        0.48508,
+        1
+      ]
+    },
+    {
+      "Name": "LIVE.DigitalReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.716362,
+        0.6,
+        0.771371,
+        0.55
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A0DA1023077C0010000000",
+  "Name": "Bullet clean",
+  "Version": "1.0",
+  "Description": "Bullet clean ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.234346,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.702253
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.639695,
+        0.8,
+        0.80195
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.538637,
+        0.475,
+        0.775,
+        0.478815,
+        0.525
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.08871,
+        0.6,
+        0.5,
+        0.089864,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.165677,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.105012,
+        0.255879,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

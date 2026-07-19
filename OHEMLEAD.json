@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5432D6CD680D140014000002",
+  "Name": "OHEM LEAD",
+  "Version": "1.0",
+  "Description": "Leads",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.161178,
+        0.933594,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.719388,
+        0.443452,
+        0.700893,
+        0.581611,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.710312,
+        0.551172,
+        0.54416,
+        0.649513,
+        0.831836,
+        0.813281,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.157545,
+        0.184971,
+        0.36768,
+        0.240081,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.253675,
+        0.5,
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.511634,
+        0.683657,
+        0.836207,
+        0.379947,
+        0.324854,
+        0.530267,
+        0.567544
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

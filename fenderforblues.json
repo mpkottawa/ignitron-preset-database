@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52AB430AF675AE000A000000",
+  "Name": "fender for blues",
+  "Version": "1.0",
+  "Description": "fender",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.360113,
+        1,
+        0.397667,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.437197,
+        0.946062,
+        1,
+        0.223003,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.735086,
+        0.305725
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.723661,
+        0.533482,
+        0.680804,
+        0.5,
+        0.462054
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.144336,
+        0.496127,
+        0.322672,
+        0.052953,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.364064,
+        0.257422,
+        0.552697,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

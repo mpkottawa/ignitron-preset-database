@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A8A081E821AF0074000000",
+  "Name": "Progressive Metal Dream",
+  "Version": "1.0",
+  "Description": "Super tight, loud and djenty!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.904202,
+        0.262593,
+        0.166255
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.712842,
+        0.860742,
+        0.462522,
+        0.543359,
+        0.672743,
+        0.785878,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.512644,
+        0.916848,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.67602,
+        0.339286,
+        0.737245,
+        0.382016,
+        0.451531
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.071566,
+        0.281641,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.018945,
+        0.344056,
+        0.198592
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.127018,
+        0.757812,
+        0.093534,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

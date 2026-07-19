@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55BF8DC93D33052100573284",
+  "Name": "Bass",
+  "Version": "1.0",
+  "Description": "Nice bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.497672,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.56,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0,
+        0.5,
+        1,
+        0.501767,
+        0.40386,
+        0.854167
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.474555,
+        0.609415,
+        0.746819,
+        0.874046,
+        0.589059
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.499114,
+        0.202926
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.642,
+        0.735864,
+        0.467448,
+        0.4
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": false,
+      "Parameters": [
+        0.279712,
+        0.68264,
+        0.699575
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

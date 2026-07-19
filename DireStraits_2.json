@@ -1,0 +1,81 @@
+{
+  "BPM": 120.0,
+  "Checksum": "CA",
+  "Description": "VN Dist ",
+  "Icon": "icon.png",
+  "Name": " Dire Straits",
+  "Pedals": [
+    {
+      "IsOn": false,
+      "Name": "bias.noisegate",
+      "Parameters": [
+        0.2182,
+        0.0649,
+        0.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "LA2AComp",
+      "Parameters": [
+        0.0,
+        0.7126,
+        0.7248
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Booster",
+      "Parameters": [
+        0.767
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "ADClean",
+      "Parameters": [
+        0.7428,
+        0.5704,
+        0.3746,
+        0.3412,
+        1.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Flanger",
+      "Parameters": [
+        0.4839,
+        0.4942,
+        0.6852
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "VintageDelay",
+      "Parameters": [
+        0.664,
+        0.1889,
+        0.345,
+        1.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "bias.reverb",
+      "Parameters": [
+        0.2857,
+        0.4084,
+        0.2895,
+        0.3883,
+        0.5821,
+        0.65,
+        0.2,
+        1.0
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "36900152-1edf-45ea-97e1-9c0d0d5c76c8",
+  "Version": "0.7"
+}

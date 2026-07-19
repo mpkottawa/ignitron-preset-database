@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AB43842FD74D900134F3D35",
+  "Name": "Derek Leka lead VI",
+  "Version": "1.0",
+  "Description": "Lead sound good for Rock or heavy metal, volume knob sensitive ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.853055,
+        0.41777,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.014818,
+        0.658934,
+        0.619468
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.719694,
+        0.272399,
+        0.187189,
+        0.883996,
+        0.828186,
+        0.935352,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.460822,
+        0.170259,
+        0.521054,
+        0.430203,
+        0.336364
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.062007,
+        0,
+        0.027652,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.471325,
+        0.191675,
+        0.665914,
+        0.399391,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.37662,
+        0.718865,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

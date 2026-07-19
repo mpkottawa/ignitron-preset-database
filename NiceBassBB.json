@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "64A7BC5EFF1689783CB5B294",
+  "Name": "Nice Bass BB",
+  "Version": "1.0",
+  "Description": "Simple clean tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.486732,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.49703,
+        0.0365,
+        0.906864,
+        0.492315
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.431689,
+        0.395066,
+        0.511758,
+        0.627909,
+        0.644703
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.425647,
+        0.499699,
+        1,
+        0.446765
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.7,
+        0.626124,
+        0.659523,
+        0.230965,
+        0.749588,
+        0.807168
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.024721,
+        0.50364,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.136718,
+        0.6,
+        0.896719,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

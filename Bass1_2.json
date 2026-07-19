@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "579B867BB072DC0E0025503B",
+  "Name": "Bass 1",
+  "Version": "1.0",
+  "Description": "Pop bass 3",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.360085,
+        0.53991,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1,
+        0.424604,
+        0.526205,
+        0.9375,
+        0.370476
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.464332,
+        0.204427,
+        1,
+        0.77871,
+        0,
+        0.923797
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.25026,
+        0.264583,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6554E246CEF0A6C5660ADE9F",
+  "Name": "DNA Vox Drv Slo",
+  "Version": "1.0",
+  "Description": "Vox AC-30 Twin Top Boost 2x12 1961+ Tube Screamer",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.384049,
+        0.515257,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.623438,
+        0.5,
+        0.643568
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.535159,
+        0.606641,
+        0.688378,
+        0.394702,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.121647,
+        0.104766,
+        1,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.261099,
+        0.098947,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.788983,
+        0.786819,
+        0.734905,
+        0.449972,
+        0.664442
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

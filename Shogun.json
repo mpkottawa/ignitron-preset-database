@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540A69E35EA39E0011000000",
+  "Name": "Shogun",
+  "Version": "1.0",
+  "Description": "Trivium tone for shogun",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.519221,
+        0.750959,
+        0.746214,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.817972,
+        0.3,
+        0.560416,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.25628,
+        0.172173,
+        0.748407
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.446652,
+        0.703855,
+        0.356634,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.224748,
+        0.118772,
+        0.263796,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

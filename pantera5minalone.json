@@ -1,0 +1,84 @@
+{
+    "PresetNumber": 127,
+    "UUID": "e170dfe3-a98d-47e7-8f95-d4c260bf6708",
+    "Name": "pantera 5 min alone",
+    "Version": "0.7",
+    "Description": "Classic Pantera sound",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.5079,
+                0.5261,
+                1
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                0.2653,
+                1
+            ]
+        },
+        {
+            "Name": "SABdriver",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                1,
+                1,
+                1
+            ]
+        },
+        {
+            "Name": "BE101",
+            "IsOn": true,
+            "Parameters": [
+                0.526,
+                1,
+                0.1558,
+                1,
+                1
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": false,
+            "Parameters": [
+                0.2715,
+                0.3861,
+                0.5994,
+                0.5159
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.2932,
+                0,
+                0.5147,
+                0.3,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.3692,
+                0.3714,
+                0.5964,
+                0.3607,
+                0.6429,
+                0.3393,
+                0.4
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

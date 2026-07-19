@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A9FC5D94840FF0013E501D8",
+  "Name": "Plexiglas Steel",
+  "Version": "1.0",
+  "Description": "Aa",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.296543,
+        0.25248,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.662941,
+        0.586823,
+        0.477819
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.517216,
+        0.352107,
+        0.623748,
+        0.733284,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.537181,
+        0.614744
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.438258,
+        0.349758,
+        0.42408,
+        0.21008,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.487632,
+        0.757812,
+        0.413364,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

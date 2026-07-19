@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59808270600A9F0010835D84",
+  "Name": "Río cultura",
+  "Version": "1.0",
+  "Description": "Caleb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.790484,
+        0.339078,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.398044,
+        0.324919,
+        0.404367
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.49273,
+        0.6,
+        0.48807,
+        0.751861
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.508557,
+        0.593965,
+        0.232734,
+        0.246812,
+        0.191947
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.207704,
+        0.32683,
+        0.671287,
+        0.534435,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.610611,
+        0.703074,
+        0.166664,
+        0.476327,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

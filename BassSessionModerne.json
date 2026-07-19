@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "546D898210F9760013000000",
+  "Name": "Bass Session Moderne",
+  "Version": "1.0",
+  "Description": "A clear Studio preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.84286,
+        0.464213
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.33,
+        0.4,
+        0.4,
+        0.529772,
+        0.824062,
+        0.6
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.974562,
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0.7,
+        0.4,
+        0.6,
+        0.4,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.847495,
+        0.552003
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

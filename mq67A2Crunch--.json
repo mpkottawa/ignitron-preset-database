@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "524547F2843EEC0010000000",
+  "Name": "mq67 A2 Crunch --",
+  "Version": "1.0",
+  "Description": "Fireball Crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.247832,
+        0.6,
+        0.4,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.014185,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.473569,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.392756,
+        0.427695,
+        0.616905,
+        0.368147,
+        0.761193,
+        0.371542
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.514069,
+        0.660389,
+        0.658008,
+        0.374676,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.002362,
+        0.6,
+        0.092969,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.067304,
+        0,
+        0.166296,
+        0.943892,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

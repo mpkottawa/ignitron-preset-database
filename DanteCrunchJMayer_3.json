@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "536289CBB3F240000A000002",
+  "Name": "Dante Crunch J Mayer",
+  "Version": "1.0",
+  "Description": "John Mayer Dirty Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.363941,
+        0.5,
+        0.910676,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.667139,
+        0.20103,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.474474,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.239854,
+        0.63,
+        0.6,
+        0.999512,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.742062,
+        0.399553,
+        0.277922,
+        0.57289,
+        0.502232
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.096245,
+        0.453613,
+        0.072994,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

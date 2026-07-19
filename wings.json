@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D5008DE7864350016C869D2",
+  "Name": "wings",
+  "Version": "1.0",
+  "Description": "little wing intro ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.036275,
+        0.021335,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.161796,
+        0.241834,
+        0.540707
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.761666,
+        0.789564,
+        0.726151,
+        0.704966,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.578881,
+        0.456743,
+        0.619593,
+        0.665394,
+        0.548345
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": true,
+      "Parameters": [
+        0.003728,
+        0.119185,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.1368,
+        0.102448,
+        0.967541,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.018078,
+        0.731797,
+        0.293761,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

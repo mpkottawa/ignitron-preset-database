@@ -1,0 +1,83 @@
+{
+    "PresetNumber": 127,
+    "UUID": "ec71c448-1269-408e-9326-143f9a93bf2f",
+    "Name": "Language I Delay",
+    "Version": "0.7",
+    "Description": "1-Clean",
+    "Icon": "icon.png",
+    "BPM": 132,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.1435,
+                0.1678,
+                1
+            ]
+        },
+        {
+            "Name": "BlueComp",
+            "IsOn": true,
+            "Parameters": [
+                0.5533,
+                0.5897,
+                0.4931,
+                0.6842
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": true,
+            "Parameters": [
+                0.7371
+            ]
+        },
+        {
+            "Name": "Twin",
+            "IsOn": true,
+            "Parameters": [
+                0.6134,
+                0.5923,
+                0.3788,
+                0.4708,
+                0.4388
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": true,
+            "Parameters": [
+                0.1695,
+                0.5678,
+                0.2161,
+                0.25
+            ]
+        },
+        {
+            "Name": "DelayRe201",
+            "IsOn": true,
+            "Parameters": [
+                0.2137,
+                0.4718,
+                0.1815,
+                0.4838,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.8625,
+                0.3027,
+                0.5786,
+                0.7791,
+                0.6249,
+                0.6767,
+                0.5
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

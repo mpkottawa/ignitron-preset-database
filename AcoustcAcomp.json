@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F6E6F5D6D0FC001B000009",
+  "Name": "Acoustc Acomp",
+  "Version": "1.0",
+  "Description": "Pure clean & sweet AC 30 Top Boost",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.5036,
+        0.475034,
+        0.499334,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.500926,
+        0.836854,
+        0.49954,
+        0.170147,
+        0.498528,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.814881,
+        0.70982,
+        0.611905,
+        0.663393,
+        0.808036
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.469983,
+        0.82368,
+        0.473759,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.173308,
+        0.098178,
+        0.173901,
+        0.91378,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B3431CA63722D0013F3A3ED",
+  "Name": "Peavey limpia",
+  "Version": "1.0",
+  "Description": "Chiquita ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.573159,
+        0.81991,
+        0.0984,
+        0.61646,
+        0.875318
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.434183,
+        0.81797,
+        0.450249,
+        0.808176,
+        0.705285
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.691146,
+        0.717739,
+        0.4,
+        0.84349
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.302486,
+        0.264593,
+        0.671287,
+        0.541042,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.448545,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.865081,
+        0.595638,
+        0.127415,
+        0.430859,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

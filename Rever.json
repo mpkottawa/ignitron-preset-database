@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DAC4D36495FDC0016CD71FE",
+  "Name": "Rever",
+  "Version": "1.0",
+  "Description": "Jatva",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.872313,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.395674,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.641448,
+        0.505469,
+        0.375513,
+        0.407833,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.081425,
+        0.320611,
+        0.482188,
+        0.514668,
+        0.636951
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.402344,
+        0.5,
+        0.277125,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

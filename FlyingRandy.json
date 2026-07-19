@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F2C0DBF01729001B000000",
+  "Name": "Flying Randy",
+  "Version": "1.0",
+  "Description": "Hi Gain Rectifier+Tube Driver",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.414325,
+        0.431131,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.358508,
+        0.46246,
+        0.67739
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.151918,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.383458,
+        0.711328,
+        0.6,
+        0.377734,
+        0.7,
+        0.707422,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.653734,
+        0.375,
+        0.446428,
+        0.723214,
+        0.558036
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.269277,
+        0.279688,
+        0.304993,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.261719,
+        0.61286,
+        0.162328,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

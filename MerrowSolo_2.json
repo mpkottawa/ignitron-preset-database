@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5462007A267C440014000002",
+  "Name": "Merrow Solo",
+  "Version": "1.0",
+  "Description": "Solo w/Merrow amp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.255947,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.833333,
+        0.830729
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.460652,
+        0.563223,
+        0.518255,
+        0.597049,
+        0.710417,
+        0.563602
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.742133,
+        0.635204,
+        0.563776,
+        0.680166,
+        0.35491
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.274186,
+        0.238232,
+        0.20111,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.074219,
+        0.528169,
+        0.147077,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A6D7F100F7BA60013FFFC24",
+  "Name": "Delay",
+  "Version": "1.0",
+  "Description": "Delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.145313,
+        0.7,
+        0.924365
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.701564,
+        0.555475,
+        0.716642,
+        0.540179,
+        0.746811
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.419995,
+        0.509911,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.282605,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.535563,
+        0.769727,
+        0.516685,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

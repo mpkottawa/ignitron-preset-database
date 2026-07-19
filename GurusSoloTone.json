@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A57D3AE07B980018000002",
+  "Name": "Gurus Solo Tone",
+  "Version": "1.0",
+  "Description": "Telecaster bridge",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.475267,
+        0.442707,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.581421,
+        0.6,
+        0.6,
+        1,
+        0.351172
+      ]
+    },
+    {
+      "Name": "LeadChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.721484,
+        0.610878,
+        0.6,
+        0.505469,
+        0.638004,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.517428,
+        0.441512,
+        0.663683,
+        0.666988,
+        0.445929
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.543128,
+        0.198158,
+        0.375099,
+        0.594922
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.213307,
+        0.215168,
+        0.691797,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D18666B0326C500161DFDB1",
+  "Name": "CLEAN",
+  "Version": "1.0",
+  "Description": "METALLICA",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.266153,
+        0.597148
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.129261,
+        0.513281,
+        0.764063,
+        0.55,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.503223,
+        0.555043,
+        0.86162,
+        0.60065,
+        0.730916
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.408771,
+        0.5,
+        0.168359,
+        0.590179
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.223819,
+        0.512712,
+        0.652344,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

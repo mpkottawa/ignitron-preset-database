@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C9654C05E8910013000000",
+  "Name": "DB Dream EZ Bass",
+  "Version": "1.0",
+  "Description": "Orange AD200 to die for",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.388086,
+        0.649414
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.37793,
+        0.568206,
+        0.600586,
+        0.682617,
+        0.5,
+        0.720703,
+        0.402344
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.374414,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.4,
+        0.6,
+        0.548282
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

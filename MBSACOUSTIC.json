@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B2E4F93ADB33A00133241FF",
+  "Name": "MBS ACOUSTIC",
+  "Version": "1.0",
+  "Description": "MBS ACOUSTIC ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.187574,
+        0.43637,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.198176,
+        0.181331
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.453012,
+        0.5,
+        0.453844,
+        0.485827,
+        0.577388,
+        0.5,
+        0.498008
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.32495,
+        0.004,
+        1,
+        0.332276,
+        0.4,
+        0.6,
+        0.004
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.704298,
+        0.718825,
+        0.7764
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

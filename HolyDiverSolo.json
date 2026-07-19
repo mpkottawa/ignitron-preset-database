@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "525357471A6015001B000000",
+  "Name": "Holy Diver Solo",
+  "Version": "1.0",
+  "Description": "Close approximation of Vivian Campbell's tone on Holy Diver using only the amp and effects that are included in the free version of JamUp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.856836,
+        0.626953,
+        0.601562,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.778906,
+        0.45,
+        0.326198,
+        0.678608,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.546487,
+        0.494155,
+        0.637663,
+        0.297647,
+        0.513393
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.18702,
+        0.209801,
+        0.29935,
+        0.507227,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.340762,
+        0.480469,
+        0.127424,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

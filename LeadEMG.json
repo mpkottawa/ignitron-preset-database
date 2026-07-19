@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5574C56AFAB48A0013000002",
+  "Name": "Lead EMG",
+  "Version": "1.0",
+  "Description": "Rom",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.065104,
+        0.397125,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.537608,
+        0.715662,
+        0.711632,
+        1
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.049351,
+        0.553276
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.734464,
+        0.785302,
+        0.18659,
+        0.775897,
+        0.760381,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.124166,
+        0.249963,
+        0.274737,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.53125,
+        0.526786,
+        0.544643,
+        0.686862,
+        0.714286
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.90625,
+        0.91033
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

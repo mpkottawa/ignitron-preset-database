@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "360d6b62-fe15-435c-9d34-46538cbf25bb",
+  "Name": "Paul Pedal Platform",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.3169,
+        0.3042,
+        0.0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.7821,
+        0.0
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": false,
+      "Parameters": [
+        0.8354,
+        0.6773,
+        0.8296
+      ]
+    },
+    {
+      "Name": "94MatchDCV2",
+      "IsOn": true,
+      "Parameters": [
+        0.9,
+        0.3538,
+        0.4156,
+        0.6068,
+        0.5327
+      ]
+    },
+    {
+      "Name": "GuitarEQ6",
+      "IsOn": true,
+      "Parameters": [
+        0.1649,
+        0.5,
+        0.2203,
+        0.5,
+        0.5,
+        0.7454,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.1404,
+        0.1748,
+        0.3183,
+        0.2052,
+        0.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": false,
+      "Parameters": [
+        0.5032,
+        0.2393,
+        0.6438,
+        0.4964,
+        0.3393,
+        0.6394,
+        0.7,
+        1.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

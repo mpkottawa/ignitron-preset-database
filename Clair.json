@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BFD888FDAF72A0013B4A2C1",
+  "Name": "Clair",
+  "Version": "1.0",
+  "Description": "Lev clair",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.291447,
+        0.303167,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.676534,
+        0.428571,
+        0.576191,
+        0.408836,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.459375,
+        0.65,
+        0.58542,
+        0.595926,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.166667,
+        0.120833,
+        0.521875,
+        0.648799,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.113285,
+        0.68125,
+        0.28125,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.453378,
+        0.140814,
+        0.7,
+        0.596875
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

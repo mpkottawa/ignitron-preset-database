@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58F9C5EAABAE590011DC116B",
+  "Name": "CJ Rehab",
+  "Version": "1.0",
+  "Description": "Traditional Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.394764,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.476129,
+        0.59429,
+        0.530204,
+        0.500933
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.500367,
+        0.627447,
+        0.568812,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.251075,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.895706,
+        0.950336,
+        0.858434,
+        0.528238,
+        0.616039,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.455369
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.000909,
+        0.167882,
+        0.376775,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

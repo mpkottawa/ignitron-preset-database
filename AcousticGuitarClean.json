@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5210CF1E0D2716000C000000",
+  "Name": "Acoustic Guitar Clean",
+  "Version": "1.0",
+  "Description": "Acoustic Guitar patch.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.484096,
+        0.766133,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.695312,
+        0.591183
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.120151,
+        0.237907,
+        0.810152,
+        0.742188,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.482143,
+        0.665179,
+        0.383928,
+        0.540179,
+        0.706952
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": false,
+      "Parameters": [
+        0.826146,
+        0.057261,
+        0.486391,
+        0.336581,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.264895,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

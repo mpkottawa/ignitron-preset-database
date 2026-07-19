@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "529B62C60A4BC10015000000",
+  "Name": "Shima-Z Plexi 01",
+  "Version": "1.0",
+  "Description": "Hard Backing",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.005748,
+        0.02089,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.678759,
+        0.758865
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.747887,
+        0.828985,
+        1,
+        0.330489,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.770233,
+        0.447916,
+        0.572619,
+        0.446726,
+        0.499918
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.11068,
+        0.14624,
+        0.339515,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.115049,
+        0.330935,
+        0.290097,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

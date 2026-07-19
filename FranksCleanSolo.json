@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52EDDAFD6148290009000002",
+  "Name": "Frank's Clean Solo",
+  "Version": "1.0",
+  "Description": "Overdriven clean tone for soloing",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.616687,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        1,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.520833,
+        0.325,
+        0.752087,
+        0.729167,
+        0.65,
+        0
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.825,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.237858,
+        0.435417,
+        0.244278,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.845833,
+        0.5,
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.290476,
+        0.5,
+        0.5,
+        0.152381,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

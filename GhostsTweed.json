@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F0F3C09840B20009000000",
+  "Name": "Ghosts Tweed",
+  "Version": "1.0",
+  "Description": "Ghosts of Days Gone By tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.471241
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.564881,
+        0.658482,
+        0.647322,
+        0.899554,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.21424,
+        0.996094,
+        0.678366,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.103841,
+        0.575586,
+        0.641862,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.445865,
+        0.235706,
+        0.460507,
+        0.554919
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.682141,
+        1,
+        0.754297,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

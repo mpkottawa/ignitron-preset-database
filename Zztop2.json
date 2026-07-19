@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D05184B8B954C001685360E",
+  "Name": "Zztop 2",
+  "Version": "1.0",
+  "Description": "Gongilbert zztop 2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.157027,
+        0.113564,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.795918,
+        0.785714,
+        0.647959,
+        0.69898
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.189007,
+        0.720323,
+        0.104331,
+        0.822807
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.788343,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.813631,
+        0.852106,
+        0.7,
+        1,
+        0.499509,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.275016,
+        0.605688,
+        0.311089,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.448509,
+        0.715038,
+        0.249848,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5277E3B7300D3B000A000000",
+  "Name": "Rodolfo Abrantes -Isaias 9",
+  "Version": "1.0",
+  "Description": "reverb e dly para um bom rock cristão estilo Rodolfo Abrantes  - ex-raimudos.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.306641,
+        0.03125,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.300029,
+        0.977678,
+        0.959822,
+        0.299107,
+        0.833034
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.714671,
+        0.292025,
+        0.276406,
+        0.63967,
+        0.778727,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.282597,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.673417,
+        0.196597,
+        0.595601,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.340327,
+        0.628906,
+        0.284586,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

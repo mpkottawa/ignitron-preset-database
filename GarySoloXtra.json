@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D9DCF3F8E647D0016979FA2",
+  "Name": "Gary Solo Xtra",
+  "Version": "1.0",
+  "Description": "Gary Moore lookalike sound with high sustain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.007838,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.85977,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.48,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.57534,
+        0.746649,
+        1,
+        0.397944,
+        0.991535,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.198913,
+        0.621433,
+        0.196112,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.833729,
+        0.626953,
+        0.577089,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

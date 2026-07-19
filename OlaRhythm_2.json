@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B4744EB00A0120013ABD11C",
+  "Name": "Ola Rhythm",
+  "Version": "1.0",
+  "Description": "Ola Rhythm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.661458,
+        0.6
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.560937,
+        0.523238,
+        0.456771,
+        0.425085,
+        0.72089,
+        0.527318,
+        0.473615,
+        0.527643
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.492177,
+        0.570703,
+        0.601572,
+        0.736734,
+        0.439086
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.32749,
+        0.797917,
+        0.385448,
+        0.378884,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.15677,
+        0.459375,
+        0.160539,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

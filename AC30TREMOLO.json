@@ -1,0 +1,72 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5418B0032FC797000D000004",
+  "Name": "AC30 + TREMOLO",
+  "Version": "1.0",
+  "Description": "This is not just one more AC30 preset. Try it with single coils. Perfect for a Telecaster. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.533594,
+        0.395508,
+        0.642578,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.571428,
+        0.636161,
+        0.587054,
+        0.424107,
+        0.602679
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.101953,
+        0.33464,
+        0,
+        0.621163,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.167594,
+        0.166602,
+        0.336329,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

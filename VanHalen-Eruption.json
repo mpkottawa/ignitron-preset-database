@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "528DA5724B5FD2001C000002",
+  "Name": "Van Halen - Eruption",
+  "Version": "1.0",
+  "Description": "Eruption lead guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.400857,
+        0.293814,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.304696,
+        1,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.169393,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.763161,
+        0.629627,
+        0.886603,
+        1,
+        0.309333,
+        0.992365,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.767857,
+        0.660714,
+        0.924107,
+        0.892857,
+        0.34375
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.744314,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.237133,
+        0.318873,
+        1,
+        0.225945,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

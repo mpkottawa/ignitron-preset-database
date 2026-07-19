@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56E42F35F97BFD0E00A2A336",
+  "Name": "Pat Line 6 tone",
+  "Version": "1.0",
+  "Description": "Lead with heavy effects",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.4899,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.498438,
+        0.501302,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.435417,
+        1,
+        0.471053,
+        0.474635,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.548177,
+        0.432292,
+        0.5,
+        0.567708,
+        0.591146,
+        0.5625,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.382812,
+        0.086719,
+        0.338021,
+        0.412884
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.274479,
+        0.38125,
+        0.278211,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0.5,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

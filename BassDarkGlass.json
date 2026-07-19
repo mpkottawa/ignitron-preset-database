@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "66FB28E0407B0356F3585584",
+  "Name": "Bass DarkGlass",
+  "Version": "1.0",
+  "Description": "DarkGlass tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.501304,
+        0.500548,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.175215,
+        0.754053
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.493773,
+        0.625641,
+        0.387546,
+        0.521245,
+        0.708006,
+        0.47102
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0,
+        1,
+        0.853566,
+        0.698271,
+        0.236204,
+        0.692937
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.191677,
+        0.420174,
+        0.203312
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.249764,
+        0.365466,
+        0.233552,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

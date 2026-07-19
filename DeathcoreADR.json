@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5497719E0B5619001300000C",
+  "Name": "Deathcore ADR",
+  "Version": "1.0",
+  "Description": "Basic heavy riffing",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.777446,
+        0.223682,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.252678,
+        0.803102,
+        0.99984,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.49974,
+        0.575261,
+        0.444532,
+        0.54004,
+        0.802864,
+        0.603542,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.071822,
+        0.580072,
+        0.52539,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.484766,
+        0.428126,
+        0.056641,
+        0.572166,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.919041,
+        0.259115,
+        0.5,
+        0.226661,
+        0.502028,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.213806,
+        0.6,
+        0.206929,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5320D459A05A18001C000000",
+  "Name": "TubeCleanEQ",
+  "Version": "1.0",
+  "Description": "GrantDuffey",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.536643,
+        0.775129
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.694308,
+        0.334891,
+        0.4
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.558302,
+        0.84134,
+        0.304416,
+        0.831332,
+        0.555664,
+        0.842797,
+        0.476155
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.63135,
+        0.591334,
+        0.858202,
+        0.622458,
+        0.28421,
+        0.708465
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.803471,
+        0.624944,
+        0.618349,
+        0.647325,
+        0.769487
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.672727,
+        0.890908,
+        0.75,
+        0.559091,
+        0.536364
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.254185,
+        0.551379,
+        0.230855,
+        0.75,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

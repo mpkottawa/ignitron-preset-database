@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FB4077371C800011D2E15C",
+  "Name": "CJ Tonal medicine",
+  "Version": "1.0",
+  "Description": "Hard rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.837073
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.611869,
+        0.640678,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.663419,
+        0.655081,
+        0.64543,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.612826,
+        0.50866,
+        0.488737,
+        0.705556,
+        0.465603,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.493304,
+        0.341837,
+        0.513393,
+        0.339285,
+        0.505102
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.395343,
+        0.371597,
+        0.38345,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

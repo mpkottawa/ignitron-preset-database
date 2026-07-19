@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "651737042EBE38F2B1910D0C",
+  "Name": "Nirvana Nevermind",
+  "Version": "1.0",
+  "Description": "as close to the sound as I can get from my research",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.100163,
+        0.004613,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.497004,
+        0.699492,
+        0.602605
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.668873,
+        0.503882,
+        0.570652,
+        0.733499,
+        0.359782
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.410074,
+        0.703947,
+        0.810565,
+        0.002732,
+        0.801231,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.200937,
+        0.497559,
+        0.051884,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.031583,
+        0.6,
+        0.6,
+        0.4,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

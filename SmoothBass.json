@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BE6CF5A6E1BD500130E2E43",
+  "Name": "Smooth Bass",
+  "Version": "1.0",
+  "Description": "Smooth, deep sound.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.57421,
+        0.573242,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.259155,
+        0.864583
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.318621,
+        0.591186,
+        0.328324,
+        0.638442,
+        0.084151,
+        0.639733
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.235032,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.869792,
+        0.789433,
+        0.148403,
+        0.704427,
+        0.616051,
+        1,
+        0.484375
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.706107,
+        0.482188,
+        0.467635,
+        0.506361,
+        0.596692
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

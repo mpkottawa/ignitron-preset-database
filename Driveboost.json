@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BCE7B30D8EF250012146DA7",
+  "Name": "Drive boost",
+  "Version": "1.0",
+  "Description": "Kro_4",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.536993,
+        0.65614,
+        0.605335
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.820049,
+        0.701801,
+        0.554064,
+        0.266066,
+        0.724783,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.640625,
+        0.609375,
+        0.602041,
+        0.319515,
+        0.505102
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.036368,
+        1,
+        0.140663,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.083008,
+        0.154696,
+        0.74048,
+        0.658629,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.845829,
+        0.481545
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

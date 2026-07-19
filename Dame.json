@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57C3A76A04C0F30F007798F0",
+  "Name": "Dame",
+  "Version": "1.0",
+  "Description": "Crunchy Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.799722,
+        0.8,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.775,
+        0.81875
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.686851,
+        0.707612,
+        0.811419,
+        0.5
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.83134,
+        0.840865,
+        0.75,
+        0.785811,
+        0.625,
+        0.784676,
+        0.7
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.822196,
+        0.510808,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.823068,
+        0.821493,
+        0.840292,
+        0.873553,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.170717,
+        0.466179,
+        0.491474,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

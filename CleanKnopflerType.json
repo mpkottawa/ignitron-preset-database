@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BF2AC5DA0CB8001B000003",
+  "Name": "Clean Knopfler Type",
+  "Version": "1.0",
+  "Description": "Trying to get to Knopfler...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.577928,
+        1,
+        0.458332,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.867425,
+        0.184679
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.404449,
+        0.660961,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.703516
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.725954,
+        0.689426,
+        0.337119,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

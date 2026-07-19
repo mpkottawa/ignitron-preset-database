@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5412394155AFAE003F000003",
+  "Name": "High-Gain Rhythm (5150)",
+  "Version": "1.0",
+  "Description": "High gain preset good for rhythm and lead ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.59636
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.495269,
+        0.6,
+        1,
+        0.147583,
+        0
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.630796,
+        0.79435,
+        0.904224,
+        1,
+        0.926056,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.721831,
+        0.269786
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.603496,
+        0.596288,
+        0.503073,
+        0.582346,
+        0.547764,
+        0.748239,
+        0.77993
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

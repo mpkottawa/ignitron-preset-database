@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59AA324A7DE86502EFA1B0E4",
+  "Name": "Lugo bass",
+  "Version": "1.0",
+  "Description": "Bass tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.751302,
+        0.474512
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.690375,
+        0.306924,
+        0.752877,
+        0.490639,
+        0.331593,
+        0.400471
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5,
+        1,
+        0.633303,
+        0.6,
+        0.525762,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

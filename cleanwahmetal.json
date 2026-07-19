@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57091DA03AFF5D0E0024898F",
+  "Name": "clean wah/metal",
+  "Version": "1.0",
+  "Description": "alternative rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.725,
+        0.3359,
+        0.35
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.607244,
+        0.684083,
+        0.709083,
+        0.758415,
+        0.57827
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.129029,
+        0.429162,
+        0.489209,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.39222,
+        0.426534,
+        0.3,
+        0.562569,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        0.913386
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

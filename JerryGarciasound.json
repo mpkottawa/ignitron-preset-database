@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55920DC2FA04FA0F00A03F01",
+  "Name": "Jerry Garcia sound",
+  "Version": "1.0",
+  "Description": "Jerry Garcia MuTron ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.461178,
+        0.429585,
+        0.557306,
+        0.756088,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.553464,
+        0.778906,
+        0.423031,
+        0.326198,
+        0.758073,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.638348,
+        0.108583,
+        0.578441,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.105617,
+        0.480469,
+        0.101536,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

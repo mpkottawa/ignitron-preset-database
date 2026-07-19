@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A97EFDA45C52000A000000",
+  "Name": "Fear Factory fabio",
+  "Version": "1.0",
+  "Description": "A# tuning MONSTER DISTORTION",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.558594,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.838867,
+        0.840379,
+        0.796875,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.494729,
+        1,
+        0.712585,
+        0.656876,
+        0.492478,
+        0.664734,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.695218,
+        0.583832,
+        0.894095,
+        0.165816,
+        0.742347
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.460901,
+        0.333902,
+        0.634702,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

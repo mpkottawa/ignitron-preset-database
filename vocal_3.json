@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53AF1D9E04C5C70014000000",
+  "Name": "vocal",
+  "Version": "1.0",
+  "Description": "for blue notes",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.3846,
+        0.564674
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.775134
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.537997,
+        0.25429,
+        0.318234
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.604899,
+        0.299148,
+        0.315018,
+        0
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": false,
+      "Parameters": [
+        0.780625,
+        0.6,
+        0.4,
+        0.6,
+        0.803516,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609091,
+        0.357143,
+        0.5,
+        0.5,
+        0.410715
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

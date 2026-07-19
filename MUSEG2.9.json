@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56A43278EC877B0E00181D5E",
+  "Name": "MUSE G2.9",
+  "Version": "1.0",
+  "Description": "From Knights to Handler. Used with ZVEX Fuzz Factory and a Strat.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.880722
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.29747,
+        0.789475,
+        0.600912
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.824742,
+        0.876289,
+        0.347284,
+        0.777549
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": false,
+      "Parameters": [
+        0.789231,
+        0.349567,
+        0.5
+      ]
+    },
+    {
+      "Name": "LeadChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.801452,
+        0.003336,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.249689,
+        0.472796,
+        0.276022,
+        0.468967,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.76246,
+        0.450458,
+        0.06581,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

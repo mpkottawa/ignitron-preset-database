@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "571B94D2F560530E003E550F",
+  "Name": "The Fall of Troy",
+  "Version": "1.0",
+  "Description": "This is a tone based off Thomas Erak's from the fall of Troy. Set bpm to 84 for FCPREMIX delay. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.680208,
+        0.685696,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.808667,
+        0.627725,
+        0.800753,
+        0.515207,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.623443,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.20447,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.295543,
+        0.494069,
+        0.851322,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.155351,
+        0.6,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A0AA0B56954DF0011D1619B",
+  "Name": "Hangry slap",
+  "Version": "1.0",
+  "Description": "Greedy gritty bass slap",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.390501,
+        0.22734,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.960242
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.602314,
+        1
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.540777,
+        0.209851,
+        0.712161
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.323155,
+        0.585242,
+        0.262087,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.426885,
+        1,
+        0.806687,
+        0.794583
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.711409,
+        0.644786,
+        0.888021,
+        0.736442,
+        0.834644,
+        0.733073,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

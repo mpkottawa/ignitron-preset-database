@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5866D38115D8BC001020691A",
+  "Name": "Orange Arthur",
+  "Version": "1.0",
+  "Description": "Mayoral orange tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        0.465836,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.561978,
+        0.517512,
+        0.467708,
+        0.674559,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.598958,
+        0.59375,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.654057
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.36135,
+        0.32683,
+        0.671287,
+        0.489079,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.478729,
+        0.291134,
+        0.597062,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

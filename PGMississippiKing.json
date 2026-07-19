@@ -1,0 +1,85 @@
+{
+    "PresetNumber": 127,
+    "UUID": "ea8d4705-1c5f-4d90-8cd4-7990405f5f4f",
+    "Name": "PG Mississippi King",
+    "Version": "0.7",
+    "Description": "",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": false,
+            "Parameters": [
+                0.1279,
+                0.3132,
+                0
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                1
+            ]
+        },
+        {
+            "Name": "Fuzz",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                1
+            ]
+        },
+        {
+            "Name": "Twin",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                0.3717,
+                0.4532,
+                0.5492,
+                0.8031
+            ]
+        },
+        {
+            "Name": "GuitarEQ6",
+            "IsOn": true,
+            "Parameters": [
+                0.4446,
+                0.3839,
+                0.4763,
+                0.5,
+                0.5264,
+                0.6201,
+                0.5501
+            ]
+        },
+        {
+            "Name": "DelayRe201",
+            "IsOn": true,
+            "Parameters": [
+                0.1042,
+                0.2186,
+                0.1031,
+                0.3237,
+                0
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.5228,
+                0.6438,
+                0.5208,
+                0.3909,
+                0.4695,
+                0.4555,
+                0.6
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

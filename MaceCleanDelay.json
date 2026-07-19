@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55475E4A94942A001300000A",
+  "Name": "Mace Clean Delay",
+  "Version": "1.0",
+  "Description": "Beautiful clean delay and natural reverb...perfect for single coil clean tones",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.234346,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.702253
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.47575,
+        0.6,
+        0.626773,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.538637,
+        0.665909,
+        0.634091,
+        0.728792,
+        0.525
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.794936,
+        0.547917,
+        0.641486,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.615773,
+        0.794792,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

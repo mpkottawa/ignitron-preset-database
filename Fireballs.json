@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54A2DCD50670890010000004",
+  "Name": "Fireballs",
+  "Version": "1.0",
+  "Description": "Fireballs for Eric ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.698049
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.484375,
+        0.934375,
+        0.709376,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.78125,
+        0.05625,
+        0.4
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.683463,
+        0.639531,
+        0.634375,
+        0.718004,
+        0.413286,
+        0.724585
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.353125,
+        0.425,
+        0.63125,
+        0.727326,
+        0.646876,
+        0.41875,
+        0.659375
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.2875,
+        0.212377,
+        0.4091,
+        0.32603,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.200305,
+        0.25941,
+        0.164248,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

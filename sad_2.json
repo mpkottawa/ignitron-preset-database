@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53093DFB24CDCC0017000004",
+  "Name": "sad",
+  "Version": "1.0",
+  "Description": "bass solo for a sad mood",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.920926,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.413653,
+        0.633333,
+        0.65
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.969018,
+        0.360673,
+        0.745807,
+        0.528761,
+        0.866706
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512449,
+        0.666666,
+        0.464286,
+        0.578275,
+        0.553274
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.650643,
+        0.681177
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.936716,
+        0.238733,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.371534,
+        0.066672,
+        0.854722,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

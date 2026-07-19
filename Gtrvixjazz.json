@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E2649653189820016835D58",
+  "Name": "Gtr vix jazz",
+  "Version": "1.0",
+  "Description": "Clean no amp. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.477564,
+        0.503234,
+        0.564465,
+        0.586241,
+        0.830219
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.55,
+        0.65,
+        0.45,
+        0.05,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.310142,
+        0.37058
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.454972,
+        0.284423,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.466073,
+        0.134691,
+        0.131808,
+        0.704335,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.319098,
+        0.330469,
+        0.128256,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

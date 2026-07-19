@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55EF9DF1F7060D0F0060D4F6",
+  "Name": "Blues",
+  "Version": "1.0",
+  "Description": "Guitar blues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.834375,
+        0.647135,
+        0.427083,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.801823,
+        0.700312,
+        0.704167,
+        0.901858,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.899491,
+        0.550891,
+        0.599237,
+        0.599237,
+        0.533079
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.297154,
+        0.299479,
+        0.25039,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.502604,
+        0.149218,
+        0.495573,
+        0.499555
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.350692,
+        0.49939,
+        0.351205,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

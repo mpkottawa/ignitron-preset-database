@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5694A5AC25A1190E0048AFB0",
+  "Name": "Audifonos",
+  "Version": "1.0",
+  "Description": "Good",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.792855,
+        0.309897
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.512654,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.809375,
+        0.646875,
+        0.671875,
+        0.24375,
+        0.7,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.536178,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.123586,
+        0.223124,
+        0.8125,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.09605,
+        0.5,
+        0.41875,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.461957,
+        0.342391,
+        0.309783,
+        0.336957,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

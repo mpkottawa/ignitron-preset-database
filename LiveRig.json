@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5786A92E8283E20E006A34A8",
+  "Name": "Live Rig",
+  "Version": "1.0",
+  "Description": "Basic rig for live use... with overdrive, chorus and booster pedals .",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.141336,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.767982,
+        0.507087,
+        0.147608
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.551987,
+        0,
+        0,
+        0.608083,
+        0.915935,
+        0.36,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.692631,
+        0.571247,
+        0.707379,
+        0.688295,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.726011
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54BA3994634063001D000002",
+  "Name": "Ampeg Growl passive Thumb",
+  "Version": "1.0",
+  "Description": "What it says",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.245833,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.393357,
+        0.326201
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.514583,
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.791424,
+        1,
+        0.857279
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0,
+        0,
+        0.160483,
+        0.495833,
+        0.11145,
+        0.881088
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.86413,
+        0.5,
+        0.76087,
+        0.592391,
+        0.26087
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.157887,
+        0.497354,
+        0.377394,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

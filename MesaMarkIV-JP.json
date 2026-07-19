@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B7BBBC12AFCDF00135DF88F",
+  "Name": "Mesa Mark IV - JP",
+  "Version": "1.0",
+  "Description": "Just a nice saturated distortion that holds up to chording ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.502756,
+        0.804532,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.456695,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.315784,
+        0.161082,
+        0.640181,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.329167,
+        0.770573,
+        0.522806,
+        0.742004,
+        0.547945
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

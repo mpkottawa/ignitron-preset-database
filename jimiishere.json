@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "554EA58F6F71DA001A000003",
+  "Name": "jimi is here",
+  "Version": "1.0",
+  "Description": "Hendrix - (experiment ) - I think I am getting closer to obtaining that jimi sound. Would welcome positive feedback",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.541244,
+        0.48,
+        0.159473,
+        0.839382
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.720305,
+        0.779166,
+        0.855379,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.34375,
+        0.5,
+        0.334821,
+        0.392857,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.076345,
+        0.527767,
+        0.052083
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.247964,
+        0.5,
+        0.998769,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.15233,
+        0.542446,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

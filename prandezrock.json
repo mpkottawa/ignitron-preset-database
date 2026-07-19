@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CB149C620CF60017000002",
+  "Name": "prandez rock",
+  "Version": "1.0",
+  "Description": "a fine mix of comp, chorus and flanger for my rickenprandez ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.299501,
+        0.590846
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.399617,
+        0.615639,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.452381,
+        0.717596,
+        0.6,
+        0.767248,
+        0.472207
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.821429,
+        0.5,
+        0.647321,
+        0.787946,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.259686,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.015631,
+        0.2,
+        0.638036,
+        0.8
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.692187,
+        0.109521,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

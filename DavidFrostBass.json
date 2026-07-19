@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D5A255CAE06D001C000000",
+  "Name": "David Frost Bass",
+  "Version": "1.0",
+  "Description": "Made for synth for and using bass lines but hopefully work for Bass Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.833333
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.182661,
+        0.65862
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.499495,
+        0.497745,
+        0.488795
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.505152,
+        0.305485,
+        0.329296,
+        0.754167,
+        0.715106,
+        0.57,
+        0.515387
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.148452,
+        0.157877,
+        0.825407,
+        0.480433
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.156842,
+        0.311913,
+        0.345372,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.178409,
+        0.5,
+        0.5,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

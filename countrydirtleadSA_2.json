@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53416CFCA3E249001B000000",
+  "Name": "country dirt lead SA",
+  "Version": "1.0",
+  "Description": "Very dirty country lead - Marc C.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.491211,
+        0.498498,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.284839,
+        1,
+        1,
+        0.475607,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.394531,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.348047,
+        0.6,
+        0.480859,
+        0.541406,
+        0.4
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.354442,
+        0.586203,
+        0.632983,
+        0.564258,
+        0.953125,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.080044,
+        0.19405,
+        0.732126,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.072125,
+        0.541016,
+        0.130859,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

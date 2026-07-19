@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59F01159893D8C00118D5D59",
+  "Name": "Organ",
+  "Version": "1.0",
+  "Description": "The perfect companion to the old rock style ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.891706,
+        0.393502,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.199479,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.646833,
+        0.754225,
+        0.862393,
+        0.890618
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.984803,
+        1,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.553256,
+        0.731035,
+        0.912255,
+        0.846201,
+        1
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.486761,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

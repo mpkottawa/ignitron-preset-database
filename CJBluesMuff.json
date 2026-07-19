@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C688B4B480B0017000004",
+  "Name": "CJ Blues Muff",
+  "Version": "1.0",
+  "Description": "Heavy Blues with the muff-stomp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.395099
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.604226,
+        0.48,
+        0.4,
+        0.94248
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.31775,
+        0.557303,
+        0.284167
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.835317,
+        0.762153,
+        0.728401,
+        0.960444,
+        0.598437,
+        0.514295
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.227893,
+        0.661708
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.502344,
+        0.533594,
+        0.195142,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

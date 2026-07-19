@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5288D800A06F020015000000",
+  "Name": "The Big Metal",
+  "Version": "1.0",
+  "Description": "Rolsted",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.665124,
+        0.339773,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.471759,
+        0.545461,
+        0.702602,
+        0.841896,
+        0.848313,
+        0.331487,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.820174,
+        0.717491,
+        0.604829,
+        0.618304,
+        0.587054
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.834617,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.196935,
+        0.399242,
+        0.532121,
+        0.3919,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

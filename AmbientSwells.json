@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F682BBD6D0FC000D000002",
+  "Name": "Ambient Swells",
+  "Version": "1.0",
+  "Description": "Ambient Swells",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.124899,
+        0.748689,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.570264,
+        0.37789,
+        0.684021
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.262526,
+        0.048828,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.395444,
+        0.48,
+        0.568066,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.860382,
+        0.400856,
+        0.036552,
+        0.535986,
+        1
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.645065,
+        1,
+        0.7,
+        0,
+        0.887457
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

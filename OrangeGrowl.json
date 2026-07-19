@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D1C2C8DD76A2001B000000",
+  "Name": "Orange Growl",
+  "Version": "1.0",
+  "Description": "Get ready to rock!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.698337,
+        0.504773,
+        0.30208,
+        0.296688,
+        0.399873,
+        0.495896
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.796636,
+        0.602595,
+        0.599177,
+        0.403909,
+        0.696132
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.274827,
+        0.800477
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.491885,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.696888,
+        0.198894,
+        1,
+        0.4973
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.600037,
+        1,
+        0.397842,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.697266,
+        0.297162
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

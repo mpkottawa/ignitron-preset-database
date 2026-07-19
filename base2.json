@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52796AABDFC1AE00B9000000",
+  "Name": "base 2",
+  "Version": "1.0",
+  "Description": "médio rifes",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.281871,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.848946,
+        0.625695,
+        0.695834,
+        0.720514,
+        0.7,
+        0.311909,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.308328,
+        0.843154,
+        0.653571,
+        0.437202,
+        0.499918
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.099609,
+        0.253501,
+        0.665914,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.249353,
+        0.266272,
+        0.203762,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

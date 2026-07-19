@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B590E369C0D480013124FA4",
+  "Name": "Clean",
+  "Version": "1.0",
+  "Description": "Clean and blues ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.2875,
+        0.470923,
+        0.210452
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.185686
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.734375,
+        0.625
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.610137,
+        0.340625,
+        0.34453,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.737517,
+        1,
+        0.559783,
+        0.220591,
+        0.743181
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.428125,
+        0.453963,
+        0.03125,
+        0.642338,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

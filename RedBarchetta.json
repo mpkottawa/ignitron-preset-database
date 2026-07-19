@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A63B0E77D05F600138ED8F5",
+  "Name": "Red Barchetta",
+  "Version": "1.0",
+  "Description": "Classic Rush tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.243904,
+        0.746134
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.810131,
+        0.770573,
+        0.522806,
+        0.469602,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.462431,
+        0.428571,
+        0.769849,
+        0.648528,
+        0.36926
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.132809,
+        0.671287,
+        0.60823,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

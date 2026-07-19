@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "520D712E6D6ACB001B000000",
+  "Name": "savage fast",
+  "Version": "1.0",
+  "Description": "fast metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.678447,
+        0.721484,
+        0.772581,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.702864,
+        0.786136
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.35
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.488846,
+        1,
+        0.786832,
+        0.539521,
+        0.843674,
+        0.553459,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.843248,
+        0.789486,
+        0.781138,
+        0.484031,
+        0.412221,
+        0.522667,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

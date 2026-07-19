@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5349635171FC8F0013000000",
+  "Name": "Standard",
+  "Version": "1.0",
+  "Description": "Basic Set-Up with lots of options live",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": false,
+      "Parameters": [
+        0.21695,
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.7,
+        0.4,
+        0.6,
+        0.4,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.298266,
+        0.378901,
+        0.38813,
+        0.504974,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.373194,
+        0.6,
+        0.314283,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

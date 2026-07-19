@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51EAF138805E1D0014000002",
+  "Name": "175 #1",
+  "Version": "1.0",
+  "Description": "Gibson 175 with plate reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.319346,
+        0.379464,
+        0.576191,
+        0.542857,
+        0.491071
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.270348,
+        1,
+        0.589697,
+        0.502413,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.3825,
+        0.431317
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.1551,
+        0.097509,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

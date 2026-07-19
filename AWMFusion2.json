@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55C7A7C190B4BB0F00090B9F",
+  "Name": "AWM Fusion 2",
+  "Version": "1.0",
+  "Description": "Another fusion tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.401376,
+        0.394037,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.576823,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.378296,
+        0.437285,
+        0.506436,
+        0.891406,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.517428,
+        0.38539,
+        0.648377,
+        0.462906,
+        0.54797
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.112115,
+        0.215168,
+        0.691797,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.185772,
+        0.4,
+        0.33004,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

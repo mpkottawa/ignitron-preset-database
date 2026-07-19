@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "569A980C06BE880E00D89B18",
+  "Name": "Snot",
+  "Version": "1.0",
+  "Description": "P",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.819198,
+        0.74147,
+        0.6,
+        0.488416,
+        0.7,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.609375,
+        0.497411,
+        0.502771,
+        0.499432,
+        0.455752,
+        0.511399,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.646875,
+        1,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.343459,
+        0.374066,
+        0.866329
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.196538,
+        0.419518,
+        0.3,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

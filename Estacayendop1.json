@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B9188DF5E2215001352BB9E",
+  "Name": "Esta cayendo p1",
+  "Version": "1.0",
+  "Description": "De pelos",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.663078
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.263707,
+        0.075392,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.66585,
+        0.329505,
+        0.433273,
+        0.50625
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": false,
+      "Parameters": [
+        0.40342,
+        0.7,
+        0.597526,
+        0.395833,
+        0.695833,
+        0.702724,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

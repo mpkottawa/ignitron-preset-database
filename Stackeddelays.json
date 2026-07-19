@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52EB3D0BEF71F6001A000000",
+  "Name": "Stacked delays",
+  "Version": "1.0",
+  "Description": "3 Ola delays switched to analog with a spring reverb to get that Post Rock washed out effect. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.472917
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.345833,
+        0.6,
+        0.6,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.516666,
+        0.6,
+        0.6,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.614583,
+        0.6,
+        0.6,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.9125,
+        0.542187,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.586467,
+        1,
+        0.536406,
+        0.779797,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

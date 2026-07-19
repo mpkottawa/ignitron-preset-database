@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53CD7FD4913D460010000002",
+  "Name": "Uneven Structure",
+  "Version": "1.0",
+  "Description": "Use with my Bias amp \"Engl\" for the best sound. the other preset is the wrong one",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.861234,
+        0.971873
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.851299,
+        0.191884
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.10614,
+        0.528816,
+        0.889877,
+        0.593533,
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.569718,
+        0.521168,
+        1,
+        0.151642,
+        0.804578,
+        0.3403
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.443662,
+        0.500001,
+        0.827464,
+        0.490218,
+        0.475916,
+        0.498633,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

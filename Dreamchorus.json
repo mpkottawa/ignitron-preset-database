@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "586D2802B86C370010499DE6",
+  "Name": "Dream chorus",
+  "Version": "1.0",
+  "Description": "Dream chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.350056,
+        0.363133,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.80102,
+        0.672294,
+        0.489677,
+        0.787171,
+        0.706107
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.805808,
+        0.883214,
+        0.713576,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.186827,
+        0.598659,
+        0.540986,
+        0.114065,
+        0.818523,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.744235,
+        0.025476,
+        0.84809,
+        0.861155
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.131732,
+        0.471593,
+        0.396354,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51ED2E8B2EB25F002C000000",
+  "Name": "Sheehan Drive",
+  "Version": "1.0",
+  "Description": "My version of Billy's tone. Use a P-bass and hang on tight!!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.463567,
+        0.793748,
+        0.848736,
+        0.597406
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.510357,
+        0.299305,
+        0.471493
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.80018,
+        0.08488,
+        0.297917,
+        0.30738,
+        0.494213,
+        0.75,
+        0.666813
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.023052,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.797915,
+        0.402641
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

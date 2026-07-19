@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53977EBE2DE8710011000000",
+  "Name": "Doga's Acoustic Gtr",
+  "Version": "1.0",
+  "Description": "\"Relics PF\" tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.506057,
+        0.999218,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.308175,
+        0.483642
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.614352,
+        0.125196,
+        0.685938,
+        0.361719,
+        0.893515,
+        0.005
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.465001,
+        0.147959,
+        0.293244,
+        0.666199,
+        0.427516
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.491317,
+        0,
+        0.163086,
+        0.46943
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.113321,
+        0.162232,
+        0.416052,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.220155,
+        0.45301,
+        0.644031,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

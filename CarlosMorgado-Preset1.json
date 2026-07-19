@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540CB0691A11040014000001",
+  "Name": "Carlos Morgado - Preset 1",
+  "Version": "1.0",
+  "Description": "Classic Rock sound and organic overdrive. Very versatile! Enjoy it!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.530322,
+        0.742296
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.696515,
+        0.5,
+        0.998921,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.705273,
+        0.236663,
+        0.45,
+        0.05,
+        0.540384,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.674107,
+        0.651298,
+        0.696104,
+        0.82427,
+        0.550243
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.303125,
+        0.299219,
+        0.199527,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.228649,
+        0.626953,
+        0.818638,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

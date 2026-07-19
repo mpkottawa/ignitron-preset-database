@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C346BB86B42290014ECA4BE",
+  "Name": "ives1_crunch",
+  "Version": "1.0",
+  "Description": "for Ken/Leo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.534813,
+        0.55622,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.127691,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.8025,
+        0.6,
+        0.4,
+        0.6,
+        0.7,
+        0.566547
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.37543,
+        0.372251,
+        0.43003,
+        0.158538,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.535355,
+        0.482042,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

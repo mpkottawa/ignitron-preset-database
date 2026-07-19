@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F3DF90426D000013000000",
+  "Name": "BX black venus",
+  "Version": "1.0",
+  "Description": "2 distortion for an heavy shred solo!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.180609,
+        0.258688,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.248965,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.850358,
+        0.53686,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.596264,
+        0.487275,
+        0.703521,
+        0.853169,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.153169,
+        0.179342,
+        0.194636,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.383654,
+        0.349468,
+        0.399655,
+        0.7
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.640895,
+        0.661998,
+        0.387484,
+        0.655465,
+        0.578968,
+        0.715807,
+        0.494719
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "555B96F179C5110019000006",
+  "Name": "Test 1",
+  "Version": "1.0",
+  "Description": "CoB kind",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.233138,
+        0.438994,
+        0.35
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.505371,
+        0.605631,
+        0.568868
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.707308,
+        0.495535,
+        0.747449,
+        0.65625,
+        0.524872
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.69414,
+        0.6,
+        0.693865,
+        0.847987,
+        0.647395,
+        0.477456,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.57866,
+        0.267276,
+        0.536636,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.057232,
+        0.196928,
+        0.25886,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

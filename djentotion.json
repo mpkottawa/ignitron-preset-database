@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5310BA1545CD870019000000",
+  "Name": "djentotion",
+  "Version": "1.0",
+  "Description": "\"trial&error\"my djent tone feat with bias",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.469742,
+        0.272854,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.535294,
+        1,
+        0.456628,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.106003,
+        0.360829,
+        0.572523,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.506878,
+        0.323088
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.651102,
+        0.580253,
+        0.300122,
+        0.382757,
+        0.311168,
+        0.614446
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.488951,
+        0,
+        0.260563,
+        0.369278,
+        0.638471,
+        0.5,
+        0.584507
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.53662,
+        0.332344,
+        0.698757,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

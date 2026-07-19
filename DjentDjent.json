@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "544C42DABA64220014000010",
+  "Name": "Djent Djent",
+  "Version": "1.0",
+  "Description": "Djent tone.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.172355,
+        0.691255,
+        0.296676,
+        0.457654,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.766232,
+        0.641442,
+        0,
+        0.483076,
+        0.833181,
+        0.49262,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.491529,
+        0.761408
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.505839,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.06875,
+        0.161063,
+        0.166976,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.178125,
+        0.428125,
+        0.309375,
+        0.534823,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.323834,
+        0.009268,
+        0,
+        0.443005,
+        0.406202
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

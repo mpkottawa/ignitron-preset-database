@@ -1,0 +1,75 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C0E3B1820D6470013075256",
+  "Name": "Blackface x2boost",
+  "Version": "1.0",
+  "Description": "Blackface SRV",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.004164,
+        0
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": false,
+      "Parameters": [
+        0.374824,
+        0.379618,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.780824,
+        0.5,
+        0.507341
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.359672,
+        0.608287,
+        0.398308,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

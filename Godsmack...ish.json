@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5332F19A8F8DAE0014000000",
+  "Name": "Godsmack...ish",
+  "Version": "1.0",
+  "Description": "tone created to cover Godsmack songs",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.433454,
+        0.210417,
+        0.35
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.560417,
+        0.44375
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.553364,
+        0.676646
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.760417,
+        0.5875,
+        0.425004,
+        0.622917,
+        0.729167,
+        0.697917
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.621973,
+        0.438094,
+        0.640477,
+        0.54018,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.787442,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

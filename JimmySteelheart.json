@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56D3BCE1C91D440E003E3F57",
+  "Name": "Jimmy Steelheart",
+  "Version": "1.0",
+  "Description": "Angrier Overdrive lml",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.415815
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.30102,
+        0.311224,
+        0.346939,
+        0.367347,
+        0.352041
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": false,
+      "Parameters": [
+        0.955078,
+        0.794581,
+        0.460196,
+        0.884241,
+        0.880244,
+        0.244783,
+        1
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        0.337557,
+        0.6625,
+        0.521526,
+        0.499519,
+        0.646875,
+        0.742578
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.067604,
+        0.598047,
+        0.639063
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.262761,
+        0.217602,
+        0.47923,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.804949,
+        0.880631,
+        0.755859,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

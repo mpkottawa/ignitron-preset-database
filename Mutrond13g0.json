@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B5FE8EBEFEB1000F000002",
+  "Name": "Mutron d13g0",
+  "Version": "1.0",
+  "Description": "Látigo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.642857,
+        0.55238,
+        0.428572,
+        0.304762,
+        0.780952
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.56,
+        1,
+        0.482832,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.297089,
+        0.177072,
+        0.652402,
+        0.227027,
+        0.835418,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.492274,
+        0.336172,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.06875,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.222605,
+        0.39083,
+        0,
+        0.374839,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

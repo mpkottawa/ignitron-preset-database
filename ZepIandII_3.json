@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D051869BE920E00167071B3",
+  "Name": "Zep I and II",
+  "Version": "1.0",
+  "Description": "Gongilbert zeppelin",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.505358,
+        0.497024,
+        0.499405,
+        0.502529,
+        0.603125
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.530791,
+        0.278276,
+        0.103593,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.654536,
+        0.341659,
+        0,
+        0.258056,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

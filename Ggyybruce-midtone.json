@@ -1,0 +1,86 @@
+{
+  "BPM": 120.0,
+  "Checksum": "33",
+  "Description": "midtone",
+  "Icon": "icon.png",
+  "Name": "Ggyybruce-mi d ton e",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "Noisegate",
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "LA2AComp",
+      "Parameters": [
+        0,
+        0.8416,
+        0.8724
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "GraphicalEQ7",
+      "Parameters": [
+        0.3571,
+        0.497,
+        0.7009,
+        0.518,
+        1
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "EvhKeith",
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.7,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "ChorusAnalog",
+      "Parameters": [
+        0.5,
+        0.0989,
+        1,
+        0.5122
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "DelayRe201",
+      "Parameters": [
+        0.2593,
+        0.3551,
+        0,
+        0.3484,
+        0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "RevbRoom",
+      "Parameters": [
+        0.7382,
+        0.4262,
+        0.4505,
+        0.1525,
+        0
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "5A0DABB90C46310124928B81",
+  "Version": "0.7"
+}

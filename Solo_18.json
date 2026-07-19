@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "607D8B1B0413050016F9B16D",
+  "Name": "Solo",
+  "Version": "1.0",
+  "Description": "Solo channel ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.472119,
+        0.606435,
+        0.571102,
+        0.433443,
+        0.594148
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.378601,
+        0.578318,
+        0.57272
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.877605,
+        0.788279,
+        0.626773,
+        0.267987,
+        0.650937,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.533659,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.289364,
+        0.14292,
+        0.629838,
+        0.838667,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "568160568CC5530E001EB85E",
+  "Name": "OVERDRIVER",
+  "Version": "1.0",
+  "Description": "Set live",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.343007,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.676803,
+        0.463062,
+        0.910123
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.40696,
+        0.234765,
+        0.637717,
+        0.323302,
+        0.877761,
+        0.608167,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.399235,
+        0.434629,
+        0.444579,
+        0.520357,
+        0.613982
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.379704,
+        0.251874,
+        0.560445,
+        0.61848,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.1399,
+        0.608884,
+        0.206967,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

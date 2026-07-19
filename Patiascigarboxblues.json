@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5934FF4541F2C60010E46727",
+  "Name": "Patias cigarbox blues",
+  "Version": "1.0",
+  "Description": "Cigarbox Blues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.078125,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.189315,
+        0.005105,
+        0.380895
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.396231,
+        0.705682,
+        0.540471,
+        0,
+        0.743751,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.645607,
+        0.448454,
+        0.159794,
+        0.310881,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.142474,
+        0.513645,
+        0.429682,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.004802,
+        0.735783,
+        0.00459,
+        0.029877,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.297546,
+        0.2,
+        0.266046,
+        0.728032
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

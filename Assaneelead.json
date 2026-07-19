@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BA42B6E78A5F20012146B1F",
+  "Name": "Assanee lead",
+  "Version": "1.0",
+  "Description": "อัสนีย์&วสันต์",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.349645,
+        0.711732,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.724436,
+        0.708367,
+        0.842457
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.315585,
+        0.261927
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.660518,
+        0.472431,
+        0.721976,
+        0.7,
+        0.113874,
+        0.660636,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.703046,
+        0.738579,
+        0.708122,
+        0.64477,
+        0.763959
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.676595,
+        0.579245,
+        0.798047,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.844941,
+        0.607221,
+        0.830532,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

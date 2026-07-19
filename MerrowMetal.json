@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5461E0E7267C440010000001",
+  "Name": "Merrow Metal",
+  "Version": "1.0",
+  "Description": "Good for rhythm. Check the EQ and Reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.255947,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.807456,
+        0.579677,
+        0.52783,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.55688,
+        0.577865,
+        0.6,
+        0.544531,
+        0.710417,
+        0.734791
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.655619,
+        0.742983,
+        0.595344,
+        0.63935,
+        0.35491
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.368572,
+        0.245935,
+        0.604391,
+        0.536678,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.074219,
+        0.528169,
+        0.147077,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526B60D58EE2C00009000002",
+  "Name": "orange heavy",
+  "Version": "1.0",
+  "Description": "took me awhile. but I finally got this amp sounding tight and heavy. I always knew it had potential :)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.513878,
+        0.190693,
+        0.458326,
+        0.681339,
+        0.672536,
+        0.792117
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.740352
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.493696,
+        0.637196,
+        0.611677,
+        0.23331,
+        0.8513,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.588518,
+        0.71831
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.455435,
+        0.607437,
+        0,
+        0.859154
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53E2F8C70AC4250012000000",
+  "Name": "Ambient lead",
+  "Version": "1.0",
+  "Description": "Perfect with a strat!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.400236,
+        0.621018,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.963598,
+        0.597778,
+        0.540202,
+        0.144263,
+        0.348651,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.507687,
+        0.489795,
+        0.494898,
+        0.609057,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.571322,
+        0.184252,
+        0.479881,
+        0.709088,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.334375,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.389714,
+        0.757812,
+        0.2875,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

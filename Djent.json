@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D785F121BF2620016A0F6B3",
+  "Name": "Djent",
+  "Version": "1.0",
+  "Description": "MarkS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.529291
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.556017,
+        0.915625,
+        1,
+        0.219421,
+        0.2,
+        0.896875,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.480263,
+        0.599087,
+        0.478313,
+        0.56904,
+        0.654827
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.309994,
+        0.816363,
+        0.199776,
+        0.075,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.339412,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

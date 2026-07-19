@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5391A28A173BA5000D000002",
+  "Name": "m.o.p.",
+  "Version": "1.0",
+  "Description": "sdm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.735797,
+        0.220646,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.834412,
+        0.164963,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.009766,
+        0.853245,
+        0.718106,
+        0.070254,
+        0.541646,
+        0.541199,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.415999,
+        0.125,
+        0.236607,
+        0.580356,
+        0.642858
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.248047,
+        0.535384
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

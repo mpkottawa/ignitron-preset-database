@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5371A229902E250009000000",
+  "Name": "Dee's Crunch",
+  "Version": "1.0",
+  "Description": "Nice Rhythm Crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.614926,
+        0.571093,
+        0.134774,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.658547,
+        0.627964,
+        0.217074,
+        0.801364
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.622619,
+        0.211047,
+        0.698352,
+        0.177976,
+        0.72397,
+        0.71261,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.207552,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.228516,
+        0.404294
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.022918,
+        0.097005,
+        0.6,
+        0.110359,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

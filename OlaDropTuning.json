@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56A7086177682B0E002CD172",
+  "Name": "Ola Drop Tuning",
+  "Version": "1.0",
+  "Description": "Nice deep drive in Drop-D tuning. Get ready to shake the walls.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.671878,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.33724,
+        0.644531,
+        0.276371
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.385714,
+        0.533333,
+        0.766666,
+        0.633333,
+        0.833333
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.998698,
+        0.376302,
+        0.685938
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.6,
+        0.3,
+        0.7,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.636132,
+        0.40051,
+        0.356234,
+        0.409669,
+        0.695929
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.132886,
+        0.5,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

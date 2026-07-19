@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A4128A52A135D00D097D84D",
+  "Name": "AC/DC",
+  "Version": "1.0",
+  "Description": "Basic ACDC H6",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.001963,
+        0.931868,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.75064,
+        0.097283,
+        0.528831
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.235749,
+        1,
+        1,
+        0.689327,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.412558,
+        0.434496,
+        0.665991,
+        0.629059,
+        0.507224
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.213734,
+        0.098443,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.013664,
+        0.157127,
+        0.281391,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

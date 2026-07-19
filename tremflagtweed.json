@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5391A2B70DA615001A000001",
+  "Name": "trem/flag tweed",
+  "Version": "1.0",
+  "Description": "sdm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.54958,
+        0.152344,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.174473,
+        0.682769
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.488483,
+        0.215373,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.147166,
+        0.173484,
+        0.78428,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.064143,
+        0.420462,
+        0.421925
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.591205,
+        0.223669
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.730096,
+        0.239898,
+        0.705318,
+        0.253745,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

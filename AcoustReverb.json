@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FB0FF803B0590018000002",
+  "Name": "Acoust + Reverb",
+  "Version": "1.0",
+  "Description": "Acoust + Reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.286527,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.328571,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.275468,
+        0.480682,
+        0.359056,
+        0.3
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.244749,
+        0.630916,
+        0.644226,
+        0
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.760417,
+        0.586396,
+        0.482143,
+        0.497405,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.098506,
+        0.606622,
+        0.226682,
+        0.363536,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.311057,
+        0.189525,
+        0.141522,
+        0.4,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

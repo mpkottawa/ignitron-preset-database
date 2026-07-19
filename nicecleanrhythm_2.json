@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59F5E2D25FA356001188AF34",
+  "Name": "nice clean rhythm",
+  "Version": "1.0",
+  "Description": "Robert Cray Sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.872313,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.354007,
+        0.48,
+        0.653378,
+        0.727604
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.838115,
+        0.518989,
+        0.58849,
+        0.337486,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.34375,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.529502,
+        0.578516,
+        0.591416,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.224777,
+        0.509375,
+        0.470228,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

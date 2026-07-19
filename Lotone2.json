@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "556264904A0DB30017000009",
+  "Name": "Lotone2",
+  "Version": "1.0",
+  "Description": "Balls",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.830184,
+        0.824823
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.015449,
+        0.304082,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.171225,
+        0.893093,
+        0.870543
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.683952,
+        0.532969,
+        0.611512,
+        0.750381,
+        0.420617,
+        0.384165
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.681384,
+        0.349706,
+        0.671358,
+        0.733329,
+        0.618706
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.33125,
+        0.69375,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

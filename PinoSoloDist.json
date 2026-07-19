@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55F54BDB83234C0F0066FED5",
+  "Name": "Pino Solo Dist",
+  "Version": "1.0",
+  "Description": "X soli",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.627344,
+        0.48,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.218255,
+        0.655237,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": false,
+      "Parameters": [
+        0.472928,
+        0.816146,
+        0.466406,
+        0.483854,
+        0.075192,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.083073,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.815104,
+        0.956788,
+        0.089397,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

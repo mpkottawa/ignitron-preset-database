@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51DABECC17CFD90009000002",
+  "Name": "tubalicious",
+  "Version": "1.0",
+  "Description": "this brings out the warm, deep bass from the Bass DI",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.160736,
+        0.002203,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.452078,
+        0.833333,
+        0.558333,
+        0.176432
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.016558,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.504049,
+        0.482345,
+        0.587593,
+        0.464107
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.31,
+        0.500305,
+        0.357579,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.815674,
+        0.35052
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

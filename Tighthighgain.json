@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C7750BAA9C76000C000000",
+  "Name": "Tight high gain",
+  "Version": "1.0",
+  "Description": "Sounds great on extended range and scale guitars.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.763837,
+        0.210416,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.850493,
+        0.368563
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.693842,
+        0.431087,
+        0.802859,
+        0.467593,
+        0.496746,
+        0.688776
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.595833,
+        0.65,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.331375,
+        0.469881
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.565439,
+        0.649706
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.483442,
+        0.211943,
+        0.194546,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

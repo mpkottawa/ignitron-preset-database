@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D8A1880B0CB30012000000",
+  "Name": "FT main",
+  "Version": "1.0",
+  "Description": "Fayeed Tan",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.131857,
+        0.131502,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.138341,
+        1,
+        0.895508,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.897457,
+        0.963264,
+        0.73801,
+        0.7,
+        0.714575,
+        0.815713,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.159799,
+        0.585371,
+        0.720703,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.18577,
+        0,
+        0.065944,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.462311,
+        0.067252,
+        0.073739,
+        0.882083,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.752586,
+        0.744897,
+        0.663265,
+        0.846301,
+        0.532526
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

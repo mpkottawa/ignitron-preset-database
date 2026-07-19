@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5376B1E3EA2DF80015000001",
+  "Name": "Sunday Reverb Chorus",
+  "Version": "1.0",
+  "Description": "Oh the Chorus!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.745536,
+        0.5,
+        0.631696,
+        0.761161,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.716841,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "SuperBassman",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6,
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.4,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

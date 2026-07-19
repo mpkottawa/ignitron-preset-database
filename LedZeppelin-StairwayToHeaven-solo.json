@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5696893DF4BAE40E0063A837",
+  "Name": "Led Zeppelin - Stairway To Heaven - solo",
+  "Version": "1.0",
+  "Description": "Cool tone for Stairway to Heaven solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.660344,
+        0.619549
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.572596,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.8,
+        0.6,
+        0.6,
+        0.8125
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.600446,
+        0.562501,
+        0.508928,
+        0.544642,
+        0.410713
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.396876,
+        0.146875,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.343553,
+        0.401737,
+        0.340742,
+        0.537956
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.149509,
+        0.6,
+        0.6,
+        0.3,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

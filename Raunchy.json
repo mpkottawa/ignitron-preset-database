@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56F829C89627B60E00FE3BD7",
+  "Name": "Raunchy",
+  "Version": "1.0",
+  "Description": "Modeled after I Avarice by Raunchy. Works for any sort of Hardcore/ Orange amp sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.271484,
+        0,
+        1,
+        0.515858
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.587437,
+        0,
+        0.477441
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        1,
+        0.401455,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.791437,
+        0.41208,
+        0.546937,
+        1,
+        1,
+        0.751185,
+        0.243359
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.359432,
+        0.774962,
+        0.35
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

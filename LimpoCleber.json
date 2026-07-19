@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "555BAD1673D5270019000001",
+  "Name": "Limpo Cleber",
+  "Version": "1.0",
+  "Description": "limpo cleber",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.542857,
+        0.385715,
+        0.542857,
+        0.633334
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.013495,
+        0.52887,
+        0.6
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.436677,
+        0.33277,
+        0.229001,
+        0.649479,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.529121,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.260198,
+        0.377638,
+        0.617895,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.156732,
+        0.03716,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

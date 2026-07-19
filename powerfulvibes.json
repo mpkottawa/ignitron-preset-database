@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5225F51040782C0010000000",
+  "Name": "powerful vibes",
+  "Version": "1.0",
+  "Description": "soulful gain",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.113651,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.507164,
+        0.690596,
+        0.703125,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.716966,
+        0.517245,
+        0.766687,
+        0.159375,
+        0.7,
+        0.794332,
+        0.707676,
+        0.783594
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.66756,
+        0.598214,
+        0.460687,
+        0.841639,
+        0.540179
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.256043,
+        0.123828,
+        0.603776,
+        0.659952
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

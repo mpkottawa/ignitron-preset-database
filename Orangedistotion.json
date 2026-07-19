@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55CE253071EC710F007EFEF4",
+  "Name": "Orange distotion",
+  "Version": "1.0",
+  "Description": "The sky was The limit Jack Tham.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.233762,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.13422,
+        0.42062
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.807223,
+        0.773704,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.653942,
+        0.7,
+        0.507153,
+        0.196234,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.555174,
+        0.420918,
+        0.354592,
+        0.548619,
+        0.390313
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.137807,
+        0.115873,
+        0.261049,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.772414,
+        0.647518,
+        0.531212,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

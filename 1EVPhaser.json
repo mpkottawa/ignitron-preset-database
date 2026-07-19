@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "524545080C412D0016000000",
+  "Name": "1 EV Phaser",
+  "Version": "1.0",
+  "Description": "Erdzan Aliov",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.496819,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.013672,
+        0.841985,
+        0.824681,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.494152,
+        0.813794,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.721692,
+        0.151367,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.041992,
+        0.610441,
+        0.244043
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.401786,
+        0.524553,
+        0,
+        0.560268
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5314BEADB62595000C000000",
+  "Name": "U2 Clean",
+  "Version": "1.0",
+  "Description": "clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.351629,
+        0.292821,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.486616,
+        0.14798,
+        0.710417,
+        0.496695
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.551688,
+        0.583482,
+        0.315603,
+        0
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.99375,
+        0.6,
+        0.691967,
+        0.827017,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.570378,
+        0.544009,
+        0.837807,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.497024,
+        0.50119,
+        0.500893,
+        0.500298,
+        0.522619
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.5,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

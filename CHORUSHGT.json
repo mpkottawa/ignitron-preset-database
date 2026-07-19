@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56768DCF08742B0E00959A37",
+  "Name": "CHORUS HGT",
+  "Version": "1.0",
+  "Description": "Hoà ơi",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.074179,
+        0.380057,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.090201,
+        0.68238
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.639518,
+        0.523404,
+        0.475461,
+        0.307173,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.481561,
+        0.387618,
+        0.620452,
+        0.472883,
+        0.387302,
+        0.179532,
+        0.490902
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.221068,
+        0.606771,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.549817,
+        0.102056,
+        0.0448,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.103349,
+        0.628906,
+        0.264895,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52ACA0210A839C0010000000",
+  "Name": "dis 3",
+  "Version": "1.0",
+  "Description": "rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.887662,
+        0.862013,
+        0.594724,
+        0.486607
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.887929,
+        0.816692,
+        0.640906,
+        0.573719,
+        0.483688,
+        0.506136,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.477113,
+        0.677452,
+        0.6939,
+        0.673539,
+        0.470999,
+        0.501761,
+        0.489437
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.196811,
+        0.431704,
+        0.949152,
+        0.366409,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.323337,
+        0.29357,
+        0.20566,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

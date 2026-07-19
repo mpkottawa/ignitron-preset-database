@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "558A7D6016DEF60F00C9D924",
+  "Name": "Dejan Big Bass",
+  "Version": "1.0",
+  "Description": "Big full metal bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.6,
+        0.4,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.719822,
+        0.624754,
+        0.510291,
+        0.073469,
+        0.556134
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.733554,
+        0.508922,
+        0.558776,
+        0.766429,
+        0.380043
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.374146,
+        0,
+        0,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.609747,
+        0.185738,
+        0.754276,
+        0.701487
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

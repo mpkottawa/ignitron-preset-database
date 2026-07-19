@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BD589F8DC13E70012201BB0",
+  "Name": "Floyd muff",
+  "Version": "1.0",
+  "Description": "Lead tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.626042,
+        0.692396,
+        0.4,
+        0.686335
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.487424,
+        0.566605,
+        0.350476
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.483983
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.36043,
+        0.615002,
+        0.813514
+      ]
+    },
+    {
+      "Name": "Hiwatt103",
+      "IsOn": true,
+      "Parameters": [
+        0.774559,
+        0.447605,
+        0.688416,
+        0.679408,
+        0.599459,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.401348,
+        0.174184,
+        0.440671,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52EC36C58F92550009000000",
+  "Name": "5150 solo",
+  "Version": "1.0",
+  "Description": "solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.412524,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.878906,
+        0.562252,
+        0.484545,
+        0.517788,
+        0.43064,
+        0.700574,
+        1
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.3
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.841797,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.282323,
+        0.230063,
+        0.488047,
+        0.55211,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.242188,
+        0.300781,
+        0.228152,
+        0.6
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

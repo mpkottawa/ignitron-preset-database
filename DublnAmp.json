@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5951F2A8C54DE90349693890",
+  "Name": "Dublín Amp",
+  "Version": "1.0",
+  "Description": "Dublín U2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.570322,
+        0.450913,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.851965,
+        0.670347
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.522902,
+        0.686542,
+        0.331819,
+        0.006108,
+        0.518822,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.512489
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.669508,
+        0.6,
+        0.471114,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.009393,
+        0.5,
+        0.552964
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.193953,
+        0.698681,
+        0.407249,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

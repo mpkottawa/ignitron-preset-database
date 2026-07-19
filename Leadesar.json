@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "558DC5CB01D80E0F00866FC6",
+  "Name": "Lead esar",
+  "Version": "1.0",
+  "Description": "Fender",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.423723,
+        0.333064,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.530383,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.186215,
+        0.716793,
+        0.572629,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.705524,
+        0.6,
+        0.44375,
+        0.351606,
+        0.7,
+        0.642305,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.560349,
+        0.370344,
+        0.410714,
+        0.532539,
+        0.294791
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.788827,
+        0.4,
+        0.237215,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.098994,
+        0.20625,
+        0.184439,
+        0.905611,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

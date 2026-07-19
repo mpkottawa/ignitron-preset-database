@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5398C0042647880013000000",
+  "Name": "ORANGE LEAD DELAY DELAY",
+  "Version": "1.0",
+  "Description": "DELAY REVERSE",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.368098,
+        0.646628
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.66199,
+        0.531116,
+        0.99891,
+        0.274583,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.14608,
+        0.866071,
+        0.548741,
+        1,
+        0.660714
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": true,
+      "Parameters": [
+        0.835305,
+        0.113317,
+        0.099931,
+        0.112267,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.085694,
+        0.36007,
+        0.707362,
+        0.627508,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.822247,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

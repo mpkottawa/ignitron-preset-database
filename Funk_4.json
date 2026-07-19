@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54963D16165C860018000007",
+  "Name": "Funk",
+  "Version": "1.0",
+  "Description": "James Brown 9th chord heaven",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.809635,
+        0.816146
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.594792,
+        0.770573,
+        0.522806,
+        0.919295,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolator",
+      "IsOn": true,
+      "Parameters": [
+        0.12893,
+        0.755369,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.316623,
+        0.671287,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.828843,
+        0.700836,
+        0.49504,
+        0.760773,
+        0.649872
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

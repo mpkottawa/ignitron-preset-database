@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54ED206AD13A010012000002",
+  "Name": "Bogner",
+  "Version": "1.0",
+  "Description": "Bonés",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.276872,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.818479,
+        0.358041
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.499999,
+        0.313278,
+        0.444791,
+        0.48436
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.751063,
+        0.4,
+        0.839062,
+        0.959703
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.471973,
+        0.428571,
+        0.492208,
+        0.50017,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.141635,
+        0.222663,
+        0.356183,
+        0.57102,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

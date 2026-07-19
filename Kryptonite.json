@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "545664B97A8D230016000000",
+  "Name": "Kryptonite",
+  "Version": "1.0",
+  "Description": "3 Doors On Down",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.542857,
+        0.385715,
+        0.542857,
+        0.633334
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.064681,
+        0.3507,
+        0.6
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.622328,
+        0.700172,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.529121,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.260198,
+        0.377638,
+        0.617895,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.531569,
+        0.6,
+        0.3,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

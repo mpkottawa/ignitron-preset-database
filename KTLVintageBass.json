@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "537084B84BACDC0016000000",
+  "Name": "KTL Vintage Bass",
+  "Version": "1.0",
+  "Description": "1980's-ish Bass Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.90918,
+        0.565039
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.198136,
+        0.639063,
+        0.69043,
+        0.274471,
+        0.96875
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.806055,
+        0.965397,
+        0.604573,
+        0.384629,
+        0.860352
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.037036
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.159473,
+        0.709821,
+        0.715422,
+        0.851908,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

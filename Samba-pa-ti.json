@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C7CB0FDC8F60018000002",
+  "Name": "Samba-pa-ti",
+  "Version": "1.0",
+  "Description": "My Best try for the great sound of Santana!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "CrunchChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.848962,
+        0.4,
+        0.5,
+        0.5,
+        0.5,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.482031,
+        0.646764,
+        0.399878,
+        0
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.831135
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.555259,
+        0.373246,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

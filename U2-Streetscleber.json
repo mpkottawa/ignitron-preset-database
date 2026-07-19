@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5566327BC23EDC0018000004",
+  "Name": "U2 - Streets cleber",
+  "Version": "1.0",
+  "Description": "cleber ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.54307,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": false,
+      "Parameters": [
+        0.150681,
+        0.6,
+        0.6,
+        0.129588,
+        0.157949,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.166111,
+        0.394342,
+        0.652351,
+        0.89128,
+        0.760947
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.544062,
+        0.564112,
+        0.386292,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.338287,
+        0.150185,
+        0.308688,
+        0.466065
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.35591,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

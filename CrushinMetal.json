@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526EF1210839CE0014000000",
+  "Name": "Crushin' Metal",
+  "Version": "1.0",
+  "Description": "my first metal preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.086914,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.413707,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.214229
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.7,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.59323,
+        1,
+        1,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.629464,
+        0.466518,
+        0.325893,
+        0.350446,
+        0.28957
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.334468,
+        0.628906,
+        0.329197,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

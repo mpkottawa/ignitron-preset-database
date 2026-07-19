@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59EBA8A70A40E00011E72897",
+  "Name": "Bon Jovi - Dead or alive Acoustic - SCA",
+  "Version": "1.0",
+  "Description": "Acoustic simulator used with Fender Strato single coil pos 1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.04392,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.812031,
+        0.5
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.758896,
+        0.558333,
+        0.4,
+        0.667254,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0.122302,
+        0.551172,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.52839,
+        0,
+        0.581143
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.521973,
+        0.614285,
+        0.552721,
+        0.445622,
+        0.454224
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.68136,
+        0.595088,
+        0.5,
+        0.522624,
+        0.647924
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

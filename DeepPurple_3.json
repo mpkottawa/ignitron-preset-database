@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A83F7025521D000C000000",
+  "Name": "Deep Purple",
+  "Version": "1.0",
+  "Description": "Mid seventy's Purple,done with Gibson SG",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.33776,
+        0.096148,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.662819,
+        0.221844,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.661905,
+        0.51645,
+        0.533334,
+        0.52013,
+        0.495536
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.589906,
+        0.457081,
+        0.591584,
+        0.850139,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.131836,
+        0.404746,
+        0.832224,
+        0.141628,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.041712,
+        0.626953,
+        0.049051,
+        0.7
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

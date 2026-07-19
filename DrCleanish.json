@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52AD396232D3DF0012000000",
+  "Name": "Dr Cleanish",
+  "Version": "1.0",
+  "Description": "Dr Z, chorus, delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.353697,
+        0.922474,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.363623,
+        0.509375
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.357538,
+        0.6,
+        0.390985
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": true,
+      "Parameters": [
+        0.063336,
+        0.523912,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.153669,
+        0.079198,
+        0.317926,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

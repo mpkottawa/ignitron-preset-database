@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A272F68D5DA6A0029EA0348",
+  "Name": "KickAss Lead",
+  "Version": "1.0",
+  "Description": "Bill Johnson Almost Steve Kick Ass Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.180599,
+        0.062008,
+        0.676234
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.681695,
+        0.569725,
+        0.83994,
+        0.447287,
+        0.604048,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.196708,
+        0.32453,
+        0.6,
+        0.616065,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.515464,
+        0.617371,
+        0.820521,
+        0.72922,
+        0.562176
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A14CF79BC805A0011B24A74",
+  "Name": "Overdrive",
+  "Version": "1.0",
+  "Description": "Te ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.309591,
+        0.240055,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.756696,
+        0.506696,
+        0.247768,
+        0.658482
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.624438,
+        0.276875,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.406906,
+        0.37972,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.726356,
+        0.151663,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.34859,
+        0.558201,
+        0.901665,
+        0.756373,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

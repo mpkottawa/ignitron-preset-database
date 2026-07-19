@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CD3483F4E92A0013000001",
+  "Name": "Kirk Hammett  wah effect",
+  "Version": "1.0",
+  "Description": "mettallica",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.395355,
+        0.713604,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.285322,
+        0.731871,
+        0.613716,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.715625,
+        0.240314,
+        1,
+        0.721372,
+        0.522496,
+        0.438118,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.645888,
+        0.528571,
+        0.426191,
+        0.515584,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.478962,
+        0.277803,
+        0.054675,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.236849,
+        0.646875,
+        0.542593,
+        0.3
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.448991,
+        0.750563,
+        0.4,
+        0.659766,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

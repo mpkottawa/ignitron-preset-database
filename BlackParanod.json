@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F2C23FF017290016000000",
+  "Name": "Black Paranoïd",
+  "Version": "1.0",
+  "Description": "Plexi+OD tone bass - Old Sabbath Sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.414325,
+        0.431131,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.358508,
+        0.46246,
+        0.67739
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.473984,
+        0.61011,
+        0.586042,
+        0.359311,
+        0.893657,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.653734,
+        0.375,
+        0.446428,
+        0.723214,
+        0.558036
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.269277,
+        0.279688,
+        0.304993,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.261719,
+        0.61286,
+        0.162328,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

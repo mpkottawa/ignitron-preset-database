@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5978CAA7D407400010ABDC6B",
+  "Name": "Dorje",
+  "Version": "1.0",
+  "Description": "Dorje high gain tones",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.267211,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.462998,
+        0.304072,
+        0.410095,
+        0.5919,
+        1
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        0.64375,
+        0.875,
+        0.375066,
+        0.365973,
+        0.115447,
+        0.064252
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.386105,
+        0.371065,
+        0.55
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.7,
+        0.4,
+        0.6,
+        0.630563,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.17837,
+        0.635156,
+        0.108734,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.566074,
+        0.566228,
+        0.555044,
+        0.769652,
+        0.575892
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55D01087B3DD01F900498D7C",
+  "Name": "Pinkbreathe",
+  "Version": "1.0",
+  "Description": "Breathe in the air...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.280817,
+        0.144893,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.523653,
+        0.365716
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.62474,
+        0.7,
+        0.428906,
+        0.6,
+        0.5,
+        0.803238,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.049219,
+        0.344792,
+        0.772703
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.388333,
+        0.437609,
+        0.528337,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.111594,
+        0.186181,
+        0.595601,
+        0.510748,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

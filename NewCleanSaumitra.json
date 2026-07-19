@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56BB336156D61F0E006F6A62",
+  "Name": "NewCleanSaumitra",
+  "Version": "1.0",
+  "Description": "new clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.747635,
+        0.619808,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.676534,
+        0.593519,
+        0.766913,
+        0.589249,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.510045,
+        0.762175,
+        0.589536,
+        0.626745,
+        0.512439,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.264431,
+        0.254323,
+        0.499541,
+        0.146779,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.267349,
+        0.906877,
+        0.809145,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

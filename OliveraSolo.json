@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54EDC47CD7BF10001C000000",
+  "Name": "Olivera Solo",
+  "Version": "1.0",
+  "Description": "Solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.484665,
+        0.159733,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.789063,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.3,
+        0.7,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.507687,
+        0.393038,
+        0.520124,
+        0.530027,
+        0.486607
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.539062,
+        0.1821,
+        0.234106,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.159684,
+        0.283819,
+        0.208333,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

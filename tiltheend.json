@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D5976F0C613F001A000000",
+  "Name": "'til the end",
+  "Version": "1.0",
+  "Description": "rhythm and lead tone for one of my favorite songs from Toto",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.597753,
+        0.403773
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.66585,
+        0.428571,
+        0.596939,
+        0.657526,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.597663,
+        0.7,
+        0.723791,
+        0.615854,
+        0.695833,
+        0.702724,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.08452,
+        0.087084,
+        0.194791,
+        0.808844
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.186589,
+        0.176189,
+        0.285986,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.202759,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

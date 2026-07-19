@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C277604427D0E00143A600C",
+  "Name": "清音橘子",
+  "Version": "1.0",
+  "Description": "Xcw",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.6375,
+        0.649154,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.38125,
+        0.375
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.253829,
+        0.375938,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.987718,
+        0.676611,
+        0.6,
+        0.296048,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.838532,
+        0.339512,
+        0.25558,
+        0.683079,
+        0.666667
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.615273,
+        0.347179,
+        0.296875
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

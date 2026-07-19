@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "542FECBF394D450014000000",
+  "Name": "Killswitch",
+  "Version": "1.0",
+  "Description": "Jaz20",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.842773,
+        0.829834
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.162946,
+        0.463541,
+        0.879464,
+        0.741369,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.230951,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.900236,
+        0.569935,
+        0.6,
+        0.573815,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.48204,
+        0.458984,
+        0.642578,
+        0.088293,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.326696,
+        0.076172,
+        0.785531,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

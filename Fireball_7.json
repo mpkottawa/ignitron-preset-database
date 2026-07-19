@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5932FCB88D096C03CEFB6D5F",
+  "Name": "Fireball",
+  "Version": "1.0",
+  "Description": "Fireball with TS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.702452
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.315974,
+        0.445833,
+        0.502083,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.776954,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.61875,
+        0.633333,
+        0.372917,
+        0.700053,
+        1,
+        0.355553,
+        1
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.574999,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.19375,
+        0.04375,
+        0.7,
+        0.635417
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.310417,
+        0.522598,
+        0.44375,
+        0.513712,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5934177E0E8AAB063AAC177D",
+  "Name": "Luke Rectifier",
+  "Version": "1.0",
+  "Description": "Luke rectifier",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.3972,
+        0.798651,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.624504,
+        0.516705,
+        0.573748,
+        0.27568,
+        0.850082,
+        0.541487,
+        1
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.310715,
+        0.252673,
+        0.263791,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.196623,
+        0.226833,
+        0.493938,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.212745,
+        1,
+        0.2105,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

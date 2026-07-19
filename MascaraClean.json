@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "551613E46479220017000000",
+  "Name": "Mascara Clean",
+  "Version": "1.0",
+  "Description": "Tight, clean, and beautiful",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.542054,
+        0.193918,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.638124,
+        0.885177
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.557108,
+        0.756129,
+        0.915121,
+        0.276435,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.780009,
+        0.700893,
+        0.441965,
+        0.790179,
+        0.566964
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.058036,
+        0.201219,
+        0.136761,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.581778,
+        0.8207,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

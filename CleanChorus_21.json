@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F701CF9F05900015000002",
+  "Name": "Clean+Chorus",
+  "Version": "1.0",
+  "Description": "Clean Acoustic with a hint of chorus, reverb, & delay.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.8,
+        0.585714,
+        0.452381,
+        0.804762,
+        0.647619
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.828679,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.923277,
+        0.306105,
+        0.11029,
+        0.562225,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.0625,
+        0.0625,
+        0.175501,
+        0.620157
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.056258,
+        0.557345,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.054167,
+        0.205776,
+        0.822788,
+        0.3,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

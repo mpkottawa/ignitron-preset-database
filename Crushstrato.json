@@ -1,0 +1,74 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A3720FFDA2D430013E0D011",
+  "Name": "Crush strato",
+  "Version": "1.0",
+  "Description": "Clean and tube, Strato ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.837741,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.356218,
+        0.49564
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": false,
+      "Parameters": [
+        0.896875
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.425933
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.78866,
+        0.56295,
+        0.498021,
+        0.562307
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.226706,
+        0.597589,
+        0.05625,
+        0.474584,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

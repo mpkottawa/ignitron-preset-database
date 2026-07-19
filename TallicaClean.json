@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5261E62177A2670012000000",
+  "Name": "'Tallica Clean",
+  "Version": "1.0",
+  "Description": "Best clean I could make",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.543832,
+        0.458963,
+        0.100397,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.129962,
+        0.327083,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.25199,
+        1,
+        0.449575,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.604761,
+        0.778355,
+        0.710092,
+        0.848512
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.702426,
+        0.1375,
+        0.521618,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.072917,
+        0.739802,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

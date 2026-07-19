@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D0518398B954C001685360C",
+  "Name": "Zztop",
+  "Version": "1.0",
+  "Description": "Gongilbert zztop",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.157027,
+        0.113564,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.795918,
+        0.785714,
+        0.647959,
+        0.69898
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.189007,
+        0.720323,
+        0.104331,
+        0.822807
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.788343,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.857675,
+        0.828906,
+        0.649785,
+        0.6,
+        0.819951,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.275016,
+        0.605688,
+        0.311089,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.448509,
+        0.715038,
+        0.249848,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

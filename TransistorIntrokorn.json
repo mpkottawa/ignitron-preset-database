@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A7F36A748D16000B000003",
+  "Name": "Transistor Intro korn",
+  "Version": "1.0",
+  "Description": "Twisted Transistor LoFi Intro",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        1,
+        0.006597
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.309059,
+        0.59631,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.719531,
+        1,
+        1,
+        0.024919,
+        0,
+        0.439047,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.223214,
+        0.370536,
+        0.080357,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.022321,
+        0.521104,
+        0.341558,
+        0.582711
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.125,
+        0.169643,
+        0.339287,
+        0.383928,
+        0.544642
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.205357,
+        0.214286,
+        0.334822,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

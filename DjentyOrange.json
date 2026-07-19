@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54ABEF999AA793000E000007",
+  "Name": "Djenty Orange",
+  "Version": "1.0",
+  "Description": "For Djentlmen.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.649045,
+        0.696466,
+        0.399401
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.474093,
+        0.582901,
+        0.608808,
+        0.598446,
+        0.601297
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.677147
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.008364,
+        0
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.201312,
+        0.904318,
+        1,
+        0.572003,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.418912,
+        0.415765,
+        0.100139,
+        0.542477,
+        0.334074,
+        0.513746,
+        0.470851
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.044734,
+        1,
+        0.031986,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "525B3256BB5D29000D000001",
+  "Name": "Ripping Lead",
+  "Version": "1.0",
+  "Description": "This Marshall is on FIRE. Based on Kirk Hammett's Lead tone on Master of Puppets.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.537419,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.608421,
+        0,
+        0,
+        0.508333,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0,
+        0.252381,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0,
+        0.314285,
+        0.552381,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0,
+        0.285823,
+        0.490179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.389583,
+        1,
+        1,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5362F8C16B86CB001C000000",
+  "Name": "Tame Impala phase fuzz",
+  "Version": "1.0",
+  "Description": "psychedelic rockers Tame Impala have cool simple fuzz guitars. For the indie rocker in you guys because I'm tired of all these metal presets",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.527922,
+        0.621997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.754883,
+        0.829764
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.4,
+        0.664047,
+        0.6,
+        0.6,
+        0.373208
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.270609,
+        0.005289,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

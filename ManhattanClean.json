@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5667121BC9D1D20E00C0368D",
+  "Name": "Manhattan Clean",
+  "Version": "1.0",
+  "Description": "My take on Eric Johnson's clean tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.146429,
+        0.147987,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.464377,
+        0.385496,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.57526,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.228546,
+        0.2,
+        0.261017,
+        0.512884
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.344145,
+        0.285232,
+        0.517531,
+        0.450066,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.382289,
+        0.6,
+        0.447034,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56E4593294B0C00E00EEA04B",
+  "Name": "clean attilrace",
+  "Version": "1.0",
+  "Description": "Sss",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.300945,
+        0.400955
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.222175,
+        0.645183
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.683674,
+        0.785715,
+        0.755103,
+        0.785714,
+        0.377552
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.622395,
+        0.437304,
+        0.855542,
+        0.678279,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.119417,
+        0.0049,
+        0.281004,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.263429,
+        0.387727,
+        0.64222,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

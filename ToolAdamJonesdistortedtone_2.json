@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "595D01D9A39A080010FF40E4",
+  "Name": "Tool Adam Jones distorted tone",
+  "Version": "1.0",
+  "Description": "acoustic- roll back volume: use single coils or middle or neck. large sound: bridge hum, stomp for more (not more than jimmy would have) phase for Kashmir ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.629764,
+        0.261589,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.750391,
+        0.655834,
+        0.25,
+        0.642969,
+        0.228634
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.723706,
+        0.71212,
+        0.522729,
+        0.477409,
+        0.601541
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.376087,
+        0.118359,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.740852,
+        1,
+        0.915525,
+        0.643266,
+        0.7,
+        0.483022,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.216961,
+        0.698908,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

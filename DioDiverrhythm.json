@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A74ADACB994CB00138715BA",
+  "Name": "Dio Diver rhythm",
+  "Version": "1.0",
+  "Description": "Vivian Campbell's rhythm tone on Dio's 'Holy Diver' and 'Last in Line' albums",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.005859,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.370135,
+        0.43782,
+        0.519334
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.60022
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.310221,
+        0.6,
+        0.849286,
+        0.566681,
+        0.467373
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.553572,
+        0.727679,
+        0.604546,
+        0.739043,
+        0.573863
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.468808,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

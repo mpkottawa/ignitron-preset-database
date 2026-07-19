@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F595C0F16FFF0014000000",
+  "Name": "British Steel",
+  "Version": "1.0",
+  "Description": "Marshall Tone & Rat",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.386719,
+        0.5
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.475,
+        0.6,
+        0.426326,
+        0.357813,
+        0.514192,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.299124,
+        0.252832,
+        0.209039,
+        0.644531,
+        0.814453,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.04603,
+        0.11284,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.34445,
+        0.140161,
+        0.147663,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.266506,
+        0.466559,
+        0.459375,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

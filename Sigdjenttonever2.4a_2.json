@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C2C47194BC72000E000000",
+  "Name": "Sig djent tone ver 2.4a'",
+  "Version": "1.0",
+  "Description": "First,turn down the volume, please!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.948944,
+        0.899647,
+        0.348275
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.848648,
+        0.204479
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.60493,
+        0.200088,
+        1,
+        0.746494,
+        0.602837,
+        0.897887
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.431713,
+        0.495453,
+        0.75303,
+        0.160603,
+        0.50035
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.252937,
+        0.250821,
+        0.531904,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

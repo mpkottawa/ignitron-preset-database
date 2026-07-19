@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539A68C304A846000E000000",
+  "Name": "SRV Strat Cleaner",
+  "Version": "1.0",
+  "Description": "I used a modified Dumble from bias and tweaked, use TS for little wing to make it shine hard.Played with Fender FSR 2014 strat, Texas Special pups!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.089058,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.682045,
+        0.556914,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.783008,
+        0.848924,
+        0.641034,
+        0.4,
+        0.774219,
+        0.777734
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.698809,
+        0.190051,
+        0.523258,
+        0.421557,
+        0.656633
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.131494,
+        0,
+        0.39671,
+        0.510283
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.114314,
+        0.497354,
+        0.557944,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,92 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51CBAA16186E770016000000",
+  "Name": "novallo jamup tone",
+  "Version": "1.0",
+  "Description": "jamup tone for novallo based off the DAR fbm100",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.68286,
+        1,
+        0.63348,
+        0.820423,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.073944
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.921118,
+        0.547569,
+        0.331433,
+        0.843639,
+        0.7,
+        0.707833,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.18662,
+        0.630666,
+        0.717211,
+        1,
+        0.5,
+        0.584412
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.293468,
+        1,
+        0.263251,
+        0.799843,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.324364,
+        0.697266,
+        0.345039,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

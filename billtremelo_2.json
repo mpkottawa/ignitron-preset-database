@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A52F9885EE2F200132C7507",
+  "Name": "bill tremelo",
+  "Version": "1.0",
+  "Description": "The Bill Show",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.847279,
+        0.951982,
+        1
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.889495,
+        0.6,
+        0.324516,
+        0.304306,
+        0.727897
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.287743,
+        0.920116,
+        0.683177
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.377394,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

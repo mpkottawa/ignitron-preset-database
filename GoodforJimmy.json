@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52FC454002EC850015000002",
+  "Name": "Good for Jimmy",
+  "Version": "1.0",
+  "Description": "A2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.40342,
+        0.664541,
+        1,
+        0.111884,
+        0.695833,
+        0.702724,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.77108,
+        0.455357,
+        0.316965,
+        0.669643,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.037666,
+        0.307345,
+        0.217832,
+        0.031529,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.481869,
+        0.366005,
+        0.341808,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

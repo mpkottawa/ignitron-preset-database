@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "576358B7F684F40E002E15C1",
+  "Name": "Tests",
+  "Version": "1.0",
+  "Description": "Jimmy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.536128,
+        0.459374,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.965377,
+        0.615263
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.8875,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.069167,
+        0.240119,
+        0.244271,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.7,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.01368,
+        0.289256,
+        0.386443
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.418431,
+        0.497354,
+        0.377394,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

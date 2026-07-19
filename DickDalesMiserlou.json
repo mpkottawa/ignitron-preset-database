@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531BDBB5E87FE5000B000002",
+  "Name": "Dick Dale's Miserlou",
+  "Version": "1.0",
+  "Description": "My attempt at recreating the Miserlou tone for a cover band I am in",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1875,
+        0.494374,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.33341,
+        0.383927,
+        0.584821,
+        0.649554,
+        0.606208
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.155405,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.486438
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.14581,
+        0.520117,
+        0.306614,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

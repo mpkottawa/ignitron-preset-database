@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5320C754D135A20013000000",
+  "Name": "Chitarra Acustica",
+  "Version": "1.0",
+  "Description": "Acoustic Guitar simulation",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.842773,
+        0.872446
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.466259,
+        0.933594,
+        0
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.36016,
+        0.631906,
+        0.29274,
+        0.756653,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.629464,
+        0.313987,
+        0.473214,
+        0.837351,
+        0.424107
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.300318,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.723686,
+        0.568274,
+        0.911526,
+        0.292359,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

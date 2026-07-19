@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540C35771A11040011000000",
+  "Name": "Full Harmonic",
+  "Version": "1.0",
+  "Description": "Romy_Harmonic ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.227525,
+        0.574239,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.992992,
+        1,
+        0.966012,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.666077,
+        0.559733,
+        0.46195,
+        0.742061,
+        0.639926,
+        0.60513,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.384955,
+        0.383707,
+        0.609832,
+        0.505877,
+        0.483419
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.278034,
+        0.500398,
+        0.479232,
+        0.337384,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.711062,
+        0.489765,
+        0.497143,
+        0.550781
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.22926,
+        0.628906,
+        0.373228,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6410205633C75A004DDD752D",
+  "Name": "fil Chicago blues",
+  "Version": "1.0",
+  "Description": "Chicago blues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.462537,
+        0.8,
+        0.6,
+        0.380173,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.567248,
+        0.254158,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.639544,
+        0.805643,
+        0.911864
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.795587,
+        0.493163,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.014736,
+        0.178127,
+        0.98026,
+        0.818367,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

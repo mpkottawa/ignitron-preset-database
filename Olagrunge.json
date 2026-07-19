@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57E2B071A886520F005AACA5",
+  "Name": "Ola grunge",
+  "Version": "1.0",
+  "Description": "Firm grunge",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.256334,
+        0.078732,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.546875,
+        0.5425,
+        0.4,
+        0.509375
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.910177,
+        0.93625,
+        0.277464,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.682999,
+        0.459375,
+        0.656815,
+        0.478617,
+        0.571322
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.178125,
+        0,
+        0.117161,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.246875,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

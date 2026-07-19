@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56819D488CC5530E001EB89D",
+  "Name": "Mayer solo",
+  "Version": "1.0",
+  "Description": "Early mayer solo sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.230512,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.871121,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.18383,
+        0.186424,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.802157,
+        1,
+        0.371186,
+        0.318763,
+        0.547945
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.619932,
+        0.687454,
+        0,
+        0.044078,
+        0.338648
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.095833,
+        0.087885,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.511912
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

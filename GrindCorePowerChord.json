@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59E6005D0B1D5F00114FAD3D",
+  "Name": "Grind Core Power Chord",
+  "Version": "1.0",
+  "Description": "UNHOLY GRAVE , AGATHOCLES , etc",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.715808,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.85633,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.229438,
+        0.6,
+        0.854013,
+        0.302853,
+        0.517969,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.865471,
+        0.639175,
+        0.731959,
+        0.192332,
+        0.627438
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.960624,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C44935C0F163200146A3007",
+  "Name": "Solo",
+  "Version": "1.0",
+  "Description": "Solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.736485,
+        0.241765,
+        0.801
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.662007,
+        0.712109,
+        1,
+        1,
+        0.547945
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.502055,
+        0.314338,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.797866,
+        0.87491,
+        0.667513,
+        0.413706,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.327449,
+        0.10115,
+        0.753027,
+        0.625106,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.604899,
+        0.226231,
+        0.315018,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

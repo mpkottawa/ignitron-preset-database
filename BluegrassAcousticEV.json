@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DE1CE0E2E02280016871BB1",
+  "Name": "Bluegrass Acoustic EV",
+  "Version": "1.0",
+  "Description": "Bluegrass acoustic simulator ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.314797,
+        0.785348,
+        0.65
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.676383,
+        0.893454
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.496107,
+        0.44593
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.461288,
+        0.466862,
+        0.591434,
+        0.521377,
+        0.714117,
+        0.467491,
+        0.389362
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.40975,
+        0.400007,
+        0.251719,
+        0.54469,
+        0.377104,
+        0.004
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.447644,
+        0.882199
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.454499,
+        0.653125,
+        0.460696
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

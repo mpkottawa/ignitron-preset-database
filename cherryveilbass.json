@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E0297E18A4660020000000",
+  "Name": "cherry veil bass",
+  "Version": "1.0",
+  "Description": "good for recording clean tone with thick bottom end",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.001,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.397079,
+        0.010998,
+        0.706412,
+        0.399978,
+        0.681125,
+        0.325191,
+        0.860657
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.537882,
+        0.705844,
+        0.65974,
+        0.758361,
+        0.659334
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.21582,
+        0.061328,
+        0.824503,
+        0.491733
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.356836,
+        0,
+        0.6625,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

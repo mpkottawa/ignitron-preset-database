@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5284490F816C00001B000000",
+  "Name": "Acoustic figfig",
+  "Version": "1.0",
+  "Description": "by CAT Chill",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.291896
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.691739,
+        0.129231
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.411208,
+        0.192383,
+        0.235962,
+        0.807334,
+        0.646709,
+        0.508716,
+        0.45452
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.214294,
+        0.462523,
+        0.442278,
+        0.271258
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.16854,
+        0.233431,
+        0.262233,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.398828,
+        0.236812,
+        0.675195,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.382469,
+        0.466988,
+        0.617514,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

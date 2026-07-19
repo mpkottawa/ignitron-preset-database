@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53318E301728EE0012000000",
+  "Name": "brootal bass",
+  "Version": "1.0",
+  "Description": "dirty bass tone. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.385197,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.637361,
+        0.710171,
+        0.443688,
+        0.474339,
+        0.610024,
+        0.773091
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.638732,
+        0.236414
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.316901,
+        0.443252,
+        0.659702
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.572646,
+        0.694385,
+        0.607873,
+        0.652083,
+        0.919643
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.582042,
+        0.582394,
+        0.582324,
+        0.697468,
+        0.665141,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.853873,
+        0.759516
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

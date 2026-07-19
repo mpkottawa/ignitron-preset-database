@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58D15EF9C4CFF90331F551B4",
+  "Name": "Overdrive",
+  "Version": "1.0",
+  "Description": "AC/DC ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.664476,
+        0.741877,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.8875,
+        0.6,
+        0.383993
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.232581,
+        0.252638,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.480447,
+        1,
+        0.499029
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.6,
+        0.41875,
+        0.797656,
+        0.291406,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.097656,
+        0.221661,
+        0.125724,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.529149,
+        0.566963,
+        0.674107,
+        0.826292,
+        0.66011
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FB202AC27CC0001147FA1F",
+  "Name": "CJ T-Rex",
+  "Version": "1.0",
+  "Description": "Hard rock / Metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.598671,
+        0.635561,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.622403,
+        0.5,
+        0.616007,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.612826,
+        0.303058,
+        0.488737,
+        0.5183,
+        0.465603,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.554528,
+        0.397959,
+        0.526148,
+        0.40306,
+        0.561224
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.503472,
+        0.659177,
+        0.383836,
+        0.47953,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

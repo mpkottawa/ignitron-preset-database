@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C357EF778E550013000000",
+  "Name": "Ocho",
+  "Version": "1.0",
+  "Description": "8",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.798008,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.265733,
+        1,
+        0.35
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.885564,
+        0.688931
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.662567,
+        0.857873,
+        0.652083,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.794379,
+        0.712419,
+        0.162933,
+        0.341889,
+        0.718297,
+        0.521561,
+        0.265102,
+        0.87595
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.327273,
+        0.513636,
+        0.609091,
+        0.491889,
+        0.52062
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.337481,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

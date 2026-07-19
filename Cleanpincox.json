@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58B9DC6F745D04002AB98C73",
+  "Name": "Clean pincox",
+  "Version": "1.0",
+  "Description": "yankt",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.326653,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.615779,
+        0.231161,
+        0.395498,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.16875,
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.673913,
+        0.298913,
+        0.603261,
+        1,
+        0.402174
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.316747,
+        0.45,
+        0,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

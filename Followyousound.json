@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530507D22C9ACC0011000000",
+  "Name": "Follow you sound",
+  "Version": "1.0",
+  "Description": "chitarra Rutherford",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.542857,
+        0.576191,
+        0.380952,
+        0.628571
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.290242,
+        0.499136,
+        0.460689
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.065257,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.542252,
+        0.540538,
+        0.6,
+        0.352644,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.316743,
+        0.416806,
+        0.460376,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

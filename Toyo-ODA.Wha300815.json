@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55E2C77820D8A00F004C2889",
+  "Name": "Toyo - OD/A.Wha300815",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.077192,
+        0.049694,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.65004,
+        0.548168,
+        0.548347,
+        0.39735,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.501042,
+        0.602962,
+        0.449648,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.799469,
+        0.646595,
+        0.749653,
+        0.493475,
+        0.840138,
+        0.398826,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.600034,
+        0.717516,
+        0.634787,
+        0.566367,
+        0.582588
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.329848,
+        0.260304,
+        0.104985
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.2917,
+        0.588319,
+        0.27617,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

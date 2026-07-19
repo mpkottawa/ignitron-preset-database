@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A3004704511770013F84AD6",
+  "Name": "Dream Delay 2 Boosted",
+  "Version": "1.0",
+  "Description": "Dream Delay 2 Boosted",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.113554,
+        0.779135,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.691375,
+        0.621478
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.635156,
+        0.5,
+        0.636719
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.570166,
+        0.563353,
+        0.540104,
+        0.562543,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.265505,
+        0.210966,
+        0.690885,
+        0.638156
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.286198,
+        0.33156,
+        0.608397,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.093693,
+        0.626953,
+        0.159671,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "558DC543E78DD30F0096C09E",
+  "Name": "Clean esar loop",
+  "Version": "1.0",
+  "Description": "My clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.145742,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.433123,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.616001,
+        0.460852,
+        0.466532,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.552166,
+        0.346025,
+        0.4,
+        0.6,
+        0.610746,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.439599,
+        0.425172,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.19141,
+        0.7,
+        0.789807
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.94375,
+        0.538223,
+        0.919303,
+        0.34,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

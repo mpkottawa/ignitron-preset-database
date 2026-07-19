@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55901C10DB11C20F00147525",
+  "Name": "OverDr 1/16 Delay",
+  "Version": "1.0",
+  "Description": "Overdrive with 1/16 Delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.338542,
+        0.515034,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.409468,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.665644,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.45796,
+        0.739222,
+        0.6,
+        0.6,
+        0.806771
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.49629,
+        0.104167,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.028079,
+        0.651338,
+        0.62995,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

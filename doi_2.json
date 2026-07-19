@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5431DE30733D740015000002",
+  "Name": "do i",
+  "Version": "1.0",
+  "Description": "Abisal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.486724,
+        0.207515,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.661827,
+        0.450502
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.47633,
+        0.846273,
+        0.4,
+        0.690054,
+        0.555927,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.585715,
+        0.547619,
+        0.657144,
+        0.452381,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.688981,
+        0.620643,
+        0.500058
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.074152,
+        0.310417,
+        0.152687,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

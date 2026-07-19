@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "528D5872AA5CE8000A000003",
+  "Name": "ONEDGE 3 Wise men (WIP)",
+  "Version": "1.0",
+  "Description": "using the stuff created by Ola, Loomis and Merrow",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.626953,
+        0.093917,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.589852
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.53125,
+        0.546875,
+        0.736607,
+        0.589286,
+        0.6875
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.752353,
+        0.66875,
+        0.422751,
+        0.340065,
+        0.569585,
+        0.580358,
+        0.508789,
+        0.628
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.611328,
+        0.869141,
+        0.5,
+        0.5,
+        0.5,
+        0.518554
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.257284,
+        0.467364,
+        0,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.305053,
+        0.617503,
+        0.626623,
+        0.097836,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

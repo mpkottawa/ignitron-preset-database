@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "547D03B316EDFC0018000000",
+  "Name": "Bryguy rhythm",
+  "Version": "1.0",
+  "Description": "Heavy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.305092,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.75625,
+        0.6,
+        0.756051,
+        0.565781,
+        0.56875,
+        0.360441,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.538095,
+        0.500297,
+        0.525,
+        0.647619,
+        0.499701
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.121903,
+        0.265882,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.036039,
+        0.256281,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.53552,
+        1,
+        0.226668,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

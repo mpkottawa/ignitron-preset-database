@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "549178B7DE4801000E000002",
+  "Name": "Clarity - for headphone",
+  "Version": "1.0",
+  "Description": "For headphone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.71153
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.494364,
+        0.15926
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.799915,
+        0.591979,
+        0.696495,
+        0.524391,
+        0.842615
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.711795,
+        0.474373,
+        0.662609,
+        0.540179,
+        0.599137
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721374,
+        0.688295,
+        0.538168,
+        0.637405,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.099609,
+        0.091992,
+        0.349897,
+        0.495232,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.252237,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

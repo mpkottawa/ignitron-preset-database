@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "538C29C00A1BF0001B000002",
+  "Name": "Blood Clean",
+  "Version": "1.0",
+  "Description": "clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.51301,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6625,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.486608,
+        0.776041,
+        0.72991,
+        0.73244,
+        0.52381
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.8375,
+        0.650202,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.523784,
+        0.266154,
+        0.789583,
+        0.642211
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.62632,
+        0.601899,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.130154,
+        0.26692,
+        0,
+        0.348393,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

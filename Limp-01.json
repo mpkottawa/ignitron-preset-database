@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A03CFF6A8788F0011C735EA",
+  "Name": "Limp-01",
+  "Version": "1.0",
+  "Description": "HuascarL",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.860196,
+        0.702563,
+        0.538147,
+        0.606903,
+        0.995193
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.689348,
+        0.414375,
+        0.3625,
+        0.396782
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.659375,
+        0.150099,
+        0.09375,
+        0.796875
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.249887,
+        0.155151,
+        0.550511,
+        0.448245
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.171875,
+        0.316569,
+        0.392702,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.324482,
+        0.6,
+        0.3,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

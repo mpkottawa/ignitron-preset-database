@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B0A209EC3DEB0015000002",
+  "Name": "HolyWars",
+  "Version": "1.0",
+  "Description": "Megadeth Guitar tone HolyWars álbum ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.477083
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.727757,
+        1
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.709453,
+        0.754167,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.092894,
+        0.455796,
+        1,
+        0.736391,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.538043,
+        0.668478,
+        0.472826,
+        0.684783,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.102083,
+        0.360417,
+        0.229167,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

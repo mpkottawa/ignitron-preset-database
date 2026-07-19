@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5255EB12B0BDC70010000000",
+  "Name": "Xavi's Recto",
+  "Version": "1.0",
+  "Description": "Straight Mesa",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.557973,
+        0.652975,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.670462,
+        0.755228,
+        0.960938
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.713208,
+        0.896756,
+        0.666512,
+        0.318821,
+        0.93513,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.890803,
+        0.718463
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.109887,
+        0.367286,
+        0.318461,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.135375,
+        0.166365,
+        0.458476,
+        0.844922
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.15,
+        0.70561,
+        0.079593,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

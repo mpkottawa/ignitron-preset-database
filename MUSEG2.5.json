@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "554BC09EE5D327000F000000",
+  "Name": "MUSE G2.5",
+  "Version": "1.0",
+  "Description": "Guitar Version 2.5",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.612379,
+        0.580638,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.72416,
+        0.673633,
+        0.446279
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.837123,
+        0.762647,
+        0.432739
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.490227,
+        0.251516,
+        0.792695,
+        0.657199,
+        0
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.335749,
+        0.4,
+        0.586958,
+        0.88645,
+        0.81518
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.422831,
+        0.462372,
+        0.720026,
+        0.786039,
+        0.169582
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.846556,
+        0.514297,
+        0.345873,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

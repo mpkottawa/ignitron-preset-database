@@ -1,0 +1,79 @@
+{
+  "BPM": 120.0,
+  "Checksum": "33",
+  "Description": "A good approximation of JP's sound on the first two Led Zeppelin albums.",
+  "Icon": "icon.png",
+  "Name": "Zep I and II - lead",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "Noisegate",
+      "Parameters": [
+        0,
+        0.01,
+        0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "LA2AComp",
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "LA2AComp",
+      "Parameters": [
+        1,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Overdrive",
+      "Parameters": [
+        0.3335,
+        0.4845,
+        0.7143
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Deluxe65",
+      "Parameters": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "SpringReverb",
+      "Parameters": [
+        0.5308,
+        0.2783,
+        0.1036,
+        0
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "DelayRe201",
+      "Parameters": [
+        0.6545,
+        0.3417,
+        0,
+        0.2581,
+        1
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "564F226FC854540E0055FD5D",
+  "Version": "0.7"
+}

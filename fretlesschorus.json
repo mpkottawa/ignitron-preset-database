@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F66E17F251500010000004",
+  "Name": "fretless chorus",
+  "Version": "1.0",
+  "Description": "lucs fretless chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.742188,
+        0.128045,
+        0.578841,
+        1
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.729282,
+        0.598798,
+        0.434636,
+        0.749259,
+        0.700055,
+        0.524639,
+        0.587446
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.498619,
+        0.659194,
+        0.376231,
+        0.675694,
+        0.517956,
+        0.501323
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.220636,
+        0.970496,
+        0.200979,
+        0.4
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.10389,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.802084,
+        0.577603
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

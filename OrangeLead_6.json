@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B95E6AF428EC000D000002",
+  "Name": "Orange Lead",
+  "Version": "1.0",
+  "Description": "Sup Orange Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.758993,
+        0.665621,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.621605,
+        0.765888,
+        0.497636
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.492659,
+        0.523719,
+        0.663206,
+        0.6,
+        0.340987,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.579116,
+        0.290476,
+        0.67381,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.28575,
+        0.157141,
+        0.503141,
+        0.646978,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.389583,
+        0.5,
+        0.342545,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

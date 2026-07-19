@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C8171091861C100149D8360",
+  "Name": "Clean iRig1",
+  "Version": "1.0",
+  "Description": "Clean iRig 1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3625,
+        0.36,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.267845,
+        0.48125
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.50625,
+        0.4,
+        0.9625,
+        0.049023
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.855401,
+        0.667247,
+        0.458188,
+        0.562718,
+        0.803136
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.735669,
+        0.6,
+        0.6,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.15,
+        0.491733,
+        0.726092,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.117631,
+        0.5,
+        0.5,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

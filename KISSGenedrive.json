@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "560CB893247B750F0033E9CA",
+  "Name": "KISS Gene drive",
+  "Version": "1.0",
+  "Description": "Old school bass drive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.50283,
+        1,
+        0.449297,
+        1
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        1,
+        0.527276,
+        0.70625,
+        0.69729,
+        0.49375
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.452994,
+        0.749294,
+        0.507506,
+        0.495678,
+        0.708786,
+        0.500865
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.507799,
+        0.502617,
+        0.497463,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.165738,
+        0.21377,
+        0.340227,
+        0.622457
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

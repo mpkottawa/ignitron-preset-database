@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59168B52A928CD00464D70FE",
+  "Name": "Wizard",
+  "Version": "1.0",
+  "Description": "Some doom tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.542586,
+        0.621146,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.037545,
+        0.440833,
+        0.416815,
+        0
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.710313,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.378055,
+        0.054,
+        0.6,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.88601,
+        0.15022,
+        0.836872,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.277325,
+        0.838091,
+        0.853486,
+        0.381318,
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

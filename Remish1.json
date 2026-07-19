@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "65427F23A3C800AF407CF3E7",
+  "Name": "Remish 1",
+  "Version": "1.0",
+  "Description": "Teymur Remısh",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.005107,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.832039
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.993959,
+        0.642433,
+        0.221453,
+        0.462025,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.405319,
+        0.30491,
+        0.320413,
+        0.436053,
+        0.535576
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0.385417
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.347085,
+        0.12222,
+        0.240524,
+        0.726207,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.261131,
+        0.630274,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

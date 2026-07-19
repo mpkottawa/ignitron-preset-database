@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53C70280392725000B000000",
+  "Name": "For Record",
+  "Version": "1.0",
+  "Description": "Orange 30",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.842773,
+        0.872446
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.893751,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.175,
+        0.733333,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.427795,
+        0,
+        0.462474,
+        0.680952,
+        0.77619
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.730392,
+        0.658719,
+        0.110283,
+        0.164849,
+        0.847917,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.134321,
+        0.332544,
+        0.177083,
+        0.501634,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.10625,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51510637B35AED0009000000",
+  "Name": "Your Touch",
+  "Version": "1.0",
+  "Description": "Black Keys tone for the song Your Touch.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.262822,
+        0.409511
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.672915,
+        0.757269,
+        0.73125,
+        0.810417,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.361905,
+        0.47619,
+        0.657143,
+        0.647619,
+        0.833335
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.185618,
+        0.681828,
+        0.334629,
+        0.586034
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.108971,
+        0.5625,
+        0.427083,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.789583,
+        0.589583,
+        0.722917,
+        0.3,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

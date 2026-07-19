@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5467FEBB74B147000E000000",
+  "Name": "delay solo",
+  "Version": "1.0",
+  "Description": "Smooth vibe with delay. A cool clean sound with lots of pop.  Great for funk rhythms as well as blues and mellow rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.491211,
+        0.498498,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.337662,
+        0.662013,
+        0.490179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.709375,
+        0.553711,
+        0.574219,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": false,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.612442,
+        0.750391,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.938583,
+        1,
+        0.279825,
+        0.598182,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

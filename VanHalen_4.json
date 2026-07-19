@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B2B46A59E1E5D0013E2D41B",
+  "Name": "Van Halen",
+  "Version": "1.0",
+  "Description": "Ain’t talkin bout love",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.361765,
+        0.495896,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.500784,
+        0.621491
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.519151,
+        0.612582
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.65,
+        0.571698,
+        0.240104,
+        0.568311,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.324457,
+        0,
+        0.001302,
+        0.619321
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.283974,
+        0.6,
+        0.579758,
+        0.540659,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.207239,
+        0.192708,
+        0.294271,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

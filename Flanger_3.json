@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "65427EE9A3C800AF407CEAE2",
+  "Name": "Flanger",
+  "Version": "1.0",
+  "Description": "Teymur Flanger",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.005107,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.832039
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.180515,
+        0.301186,
+        0.623623,
+        0.868185
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.222436,
+        0.320413,
+        0.466981,
+        0.628359
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.372251,
+        0.051555,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.784403,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.261131,
+        0.630274,
+        0.115274,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

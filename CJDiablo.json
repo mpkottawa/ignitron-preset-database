@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FB3E2C371C800011D2E158",
+  "Name": "CJ Diablo",
+  "Version": "1.0",
+  "Description": "Hard rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.509873,
+        0.595022,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.779114,
+        0.48,
+        0.666612,
+        0.628993
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.633507,
+        0.636367,
+        0.79409,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.461289,
+        0.51321,
+        0.511666,
+        0
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.836171,
+        0.808049,
+        0.834171,
+        0.703375,
+        0.6
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.433985,
+        0.692249
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.478733,
+        0.570703,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

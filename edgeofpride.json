@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C2EEC60B18B8001100000A",
+  "Name": "edge of pride",
+  "Version": "1.0",
+  "Description": "my take on an iconic tone. How close am I?",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.783355,
+        0.995695,
+        0.181384,
+        0.354951,
+        0.83386
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.383337,
+        0.439935,
+        0.552922,
+        0.669724,
+        0.618425
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.207872,
+        0.6,
+        0,
+        0.413776,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.673826,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

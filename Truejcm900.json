@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5411D50067C9C5000D000009",
+  "Name": "True jcm900",
+  "Version": "1.0",
+  "Description": "As it",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.203212,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.484568,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.815504,
+        0.6,
+        0.4,
+        0.6375,
+        0.604297,
+        0.671484
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.472727,
+        0.527273,
+        0.531818,
+        0.509091
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.165854,
+        0.158961,
+        0.049219,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.334468,
+        0.628906,
+        0.491306,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

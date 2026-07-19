@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5435A5BDDACA960012000004",
+  "Name": "Long ReverbShort Delay",
+  "Version": "1.0",
+  "Description": "Clean REVERB & Medium DELAY",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": false,
+      "Parameters": [
+        0.575937,
+        0,
+        0,
+        0.369059,
+        0.558816,
+        0.421135,
+        0.879658
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.176499,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.810206,
+        0.372281,
+        0.325,
+        0.478011
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.747343,
+        0.67513,
+        0.334782,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.364512,
+        0.433188,
+        0.520355,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

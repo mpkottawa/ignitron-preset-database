@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57A38240398D560E00D2A75E",
+  "Name": "Rabea Massaad style sound (attempt 2)",
+  "Version": "1.0",
+  "Description": "I have tailored this sound to sound as close to Rabea's tone as possible. Gets quite close to the tones heard on the Toska EP.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0.776211
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.120258
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.380965,
+        0.393603,
+        0.784396,
+        0.6625,
+        0.7,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.349741,
+        0.733027,
+        0.686983,
+        0.568506,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1875,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.181897,
+        0.235694,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.278157,
+        0.25774,
+        0.712366,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

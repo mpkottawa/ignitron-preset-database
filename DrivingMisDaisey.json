@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C74585FE27C60014000000",
+  "Name": "Driving MisDaisey",
+  "Version": "1.0",
+  "Description": "Overdriven Orange tweaked with mids and lots of sustain. Great for solos requiring articulate picking.  Roll off volume for better control of gain.  Sits great in the mix.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.470606,
+        0.472502,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.343764,
+        0.730987,
+        0.818728,
+        0.907315,
+        0.510387,
+        0.423828
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.504343,
+        0.783482,
+        0.401786,
+        0.310268,
+        0.607143
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.527002,
+        0.794474,
+        0.172796,
+        0.929807
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": false,
+      "Parameters": [
+        0.001369,
+        1,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.800515,
+        0.533714,
+        0.320312,
+        0.91543,
+        0.47017,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.495929,
+        0.4625,
+        0.455469,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

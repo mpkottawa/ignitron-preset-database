@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C96568A904C1001B000000",
+  "Name": "DB Dew Drops",
+  "Version": "1.0",
+  "Description": "Nice phaser and delay mix...for neck pickups",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.496484,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.600117,
+        0.4,
+        0.350976
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.398822,
+        0.689453,
+        0.3875,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.500991,
+        0.361905,
+        0.67381,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.254883,
+        0.31122,
+        0.598161,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

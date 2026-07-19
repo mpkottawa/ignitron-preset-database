@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58936DC4C8CDEE00BFCC040F",
+  "Name": "Mercy",
+  "Version": "1.0",
+  "Description": "Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.4,
+        0.49273,
+        0.436865,
+        0.538379,
+        0.706437
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.362245,
+        0.395492,
+        0.545711,
+        0.571111,
+        0.517219
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.582464,
+        0.94401
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.539358,
+        0.476258,
+        0.671287,
+        0.558919,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.303348,
+        0.324288,
+        0,
+        0.534551,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.369399,
+        0.757812,
+        0.2875,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

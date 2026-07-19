@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BD863B077E26001C000004",
+  "Name": "universo trem",
+  "Version": "1.0",
+  "Description": "j harp ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.173828,
+        0.376954
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.34,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.294302,
+        0.482992,
+        1,
+        0.271056,
+        0.486851
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.955078,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.136719,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

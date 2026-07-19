@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53ACE9624B6D7D0011000000",
+  "Name": "AtsarAcoustic",
+  "Version": "1.0",
+  "Description": "backup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.334307,
+        0.326653,
+        0.676234,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.414583,
+        0.63,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.517892,
+        0.707185,
+        0.639208
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.476191,
+        0.595238,
+        0.576191,
+        0.714584,
+        0.761905
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.645207,
+        0.655614,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "548DBBE9E71FF8001F000000",
+  "Name": "Clean All",
+  "Version": "1.0",
+  "Description": "HollyClean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.867487,
+        0.972258
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.058685,
+        0.60625,
+        0.187006,
+        0.4
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        1,
+        0.828236,
+        0.515895,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.703301,
+        0.367657,
+        0.785378,
+        0.738748,
+        0.272166
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.29375,
+        0.2,
+        0.351665,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "549F02595E1ECC0012000015",
+  "Name": "Bells",
+  "Version": "1.0",
+  "Description": "Campanile.DG.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.089818,
+        0.079167,
+        0.454518
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.124876,
+        0.526127,
+        0.472501
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.635458,
+        0.892892,
+        0.157626,
+        0.481504,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.83505,
+        0.040469,
+        1,
+        0.455037
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.858333,
+        0,
+        1,
+        0.436557
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.474144,
+        0.468077,
+        0.760679,
+        0.662224,
+        0
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0,
+        1,
+        0.7,
+        0.6,
+        0.4,
+        0.35
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

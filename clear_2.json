@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "524541CB0C412D0013000000",
+  "Name": "clear",
+  "Version": "1.0",
+  "Description": "pino cagnetta",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.158203,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.455144,
+        0.673893,
+        0.522806,
+        0.818176,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.341046,
+        0.996094,
+        0.079253,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.199219,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.345117,
+        0.443758,
+        0.482813,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.605781,
+        0.503392,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

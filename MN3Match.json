@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "545AED02F3D11F0010000009",
+  "Name": "MN3 Match",
+  "Version": "1.0",
+  "Description": "Matchless amp with effects V1, reverb, delay tap tempo. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.183012,
+        0.296576,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.648719,
+        0.687863
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.39159,
+        0.360593,
+        0.325766,
+        0.401254,
+        0
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.490625,
+        0.774323,
+        0.248182,
+        0.654256
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.492843,
+        0.468722,
+        0.750598,
+        0.581575,
+        0.432481
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.484375,
+        0.394836,
+        0.490782,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.274265,
+        0.374404,
+        0.386362,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

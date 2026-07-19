@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C23C31017737002E000002",
+  "Name": "DB ROCKSTR SOLO",
+  "Version": "1.0",
+  "Description": "ENGL with a nice bite",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.605469,
+        0.5,
+        0.263642
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.37793,
+        0.568206,
+        0.600586,
+        0.682617,
+        0.5,
+        0.720703,
+        0.402344
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.619035,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.701805,
+        0.527883,
+        0.577602,
+        0.7,
+        0.604297,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.357143,
+        0.660714,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.306742,
+        0.255242,
+        0.574357,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

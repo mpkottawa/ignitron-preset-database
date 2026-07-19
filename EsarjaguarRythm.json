@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "557B2A88DAD087001700000A",
+  "Name": "Esar ( jaguar Rythm)",
+  "Version": "1.0",
+  "Description": "Fender jaguar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.308427,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.252925,
+        0.726791,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.284625,
+        0.606796
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.485387,
+        0.488551,
+        0.488737,
+        0.636507,
+        0.627291,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.613936,
+        0.479274,
+        0.479275,
+        0.621655,
+        0.458549
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.339368,
+        0.205229,
+        0.366713
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.316772,
+        0.210332,
+        0.689913,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

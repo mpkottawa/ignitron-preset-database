@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "615980529F779100176090D6",
+  "Name": "Metallica",
+  "Version": "1.0",
+  "Description": "Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.106505,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.599212,
+        0.7375,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.144943,
+        1,
+        1,
+        0.99844
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.513458,
+        0.5106,
+        0.50552,
+        0.360383,
+        0.522029,
+        0.514641,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.565527,
+        0.235602,
+        0,
+        0.589975,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.5125,
+        0.399205,
+        0.396568,
+        0.503418,
+        1
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.5,
+        1,
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

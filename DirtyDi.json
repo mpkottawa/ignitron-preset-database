@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540407C587F3B30018000000",
+  "Name": "Dirty Di",
+  "Version": "1.0",
+  "Description": "All around metal tone. Di, LA comp, 4 band EQ, hpf, GK, Reverb, and Gate.  ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.463669,
+        0.779576,
+        0.300585,
+        0.511697,
+        0.84331,
+        0.708032
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.648565,
+        0.401387
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.409091,
+        0.159794,
+        0.226804,
+        0.576383,
+        0.665885
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.66478,
+        0.638852
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.753282,
+        0.489352,
+        0.005033,
+        0.294014,
+        0.505464,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.307658,
+        0.339983,
+        0.316846,
+        0.295774,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.675261,
+        0.32522,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

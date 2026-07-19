@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "7e31d289-f5e8-48ae-a106-f7afbfc46e65",
+  "Name": "Silverchair Tommorrow ",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1383,
+        0.2246,
+        0.0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0.0,
+        0.9452,
+        0.2144
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.6615,
+        0.6976,
+        0.0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6961,
+        0.4724,
+        0.4532,
+        0.5492,
+        0.3622
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": false,
+      "Parameters": [
+        0.1996,
+        0.0
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.2931,
+        0.6467,
+        0.7112,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": true,
+      "Parameters": [
+        0.2857,
+        0.4084,
+        0.2895,
+        0.3883,
+        0.5821,
+        0.65,
+        0.2
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

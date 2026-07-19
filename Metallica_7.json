@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A412577B685480013B58724",
+  "Name": "Metallica",
+  "Version": "1.0",
+  "Description": "sad but true AA H6",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.018623,
+        0.108007,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.24335,
+        0,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.895597,
+        0.339666,
+        0.893988
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.755388,
+        0.697469,
+        0.778161,
+        0.512219,
+        0.784512,
+        0.817184,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.517428,
+        0.48539,
+        0.552923,
+        0.526543,
+        0.707061
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.124497,
+        0.092561,
+        0.780879,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.224623,
+        0.801667,
+        0.247413,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

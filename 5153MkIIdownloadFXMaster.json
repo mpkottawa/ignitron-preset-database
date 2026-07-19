@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B92B4262DA5C001B00000A",
+  "Name": "5153 MkII download FX Master",
+  "Version": "1.0",
+  "Description": "a tone cloud download with some eq and a Merrow stomp box",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.697523
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.553571,
+        0.564732,
+        0.830357,
+        0.564732,
+        0.604911
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.691608,
+        0.426758,
+        0.763612
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.65
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.641711,
+        0.514355,
+        0.565146,
+        0.614722,
+        0.577356,
+        0.647797
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.648438,
+        0.868164,
+        0.636719,
+        0.5,
+        0.647461,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

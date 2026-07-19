@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "548F29C305D349001E000000",
+  "Name": "900lb Baby Breaker",
+  "Version": "1.0",
+  "Description": "JCM900 with Beef",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.601337,
+        0.403007,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.812906,
+        0.370833
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.596875,
+        0.503125,
+        0.540625,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.55,
+        0.4,
+        0.7,
+        0.75,
+        0.796875
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.5,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.635017,
+        0.559783,
+        0.899069,
+        0.538043,
+        0.573563
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

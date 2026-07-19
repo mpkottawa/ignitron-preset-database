@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CD942C2FD32B400145F22BB",
+  "Name": "Acoustic Chorus",
+  "Version": "1.0",
+  "Description": "TPC -  Acoustic Chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.608917,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.654582,
+        0.5,
+        0.5,
+        0.615544
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": false,
+      "Parameters": [
+        0.560813,
+        0.360243,
+        0.768823,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.703424,
+        0.522755,
+        0.53663,
+        0.611217,
+        0.666376
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.753774,
+        0.505214,
+        0.50014,
+        0.667286,
+        0.789972
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.320025,
+        0.324854,
+        0.491432,
+        0.821869,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

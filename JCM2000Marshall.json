@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5221DE34878E7F0012000000",
+  "Name": "JCM 2000 Marshall.",
+  "Version": "1.0",
+  "Description": "Lead Guitar Tone.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.26003,
+        0.379152,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.830963,
+        0.490736,
+        0.503348,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.727856,
+        0.401841,
+        0.902783,
+        0.756745,
+        0.53009,
+        0.776408,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.517254,
+        0.353199,
+        0.707808,
+        0.802464
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.572018,
+        0.676487,
+        0.640476,
+        0.648661,
+        0.437499
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.375214,
+        0.182692,
+        0.725801,
+        0.581928,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.16024,
+        0.628906,
+        0.170237,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

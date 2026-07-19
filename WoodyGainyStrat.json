@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527C25F29DFEB5000B000002",
+  "Name": "Woody Gainy Strat",
+  "Version": "1.0",
+  "Description": "mid pickup tone rolled completely off",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.608398,
+        0.916539
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.474516,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.596745,
+        0.602605,
+        0.306985,
+        0.197723,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512152,
+        0.533482,
+        0.550974,
+        0.540747,
+        0.683036
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.240287,
+        0.6,
+        0,
+        0.085531,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.321831,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

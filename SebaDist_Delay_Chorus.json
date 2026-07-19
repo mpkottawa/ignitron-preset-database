@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55901B5C5F7CB60F00605603",
+  "Name": "Seba Dist_Delay_Chorus",
+  "Version": "1.0",
+  "Description": "Disto Delay Chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.281341,
+        0.002604,
+        0.35
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.527049,
+        0.420161
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.66382,
+        0.629225,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.397552,
+        0.637056,
+        0.535178,
+        0.436606,
+        0.474577
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.502419,
+        0.49629,
+        0.331525,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.76222,
+        0.64195,
+        0.625918,
+        0.5,
+        0.5,
+        0.827617,
+        0.445313
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

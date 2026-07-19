@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C6D5D7BAAF8AA0014057ADE",
+  "Name": "Acoustic:ch",
+  "Version": "1.0",
+  "Description": "Acoustic Style",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.2625,
+        0.29375,
+        0.4
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2875,
+        0.843746,
+        0.7375,
+        0.5,
+        0.5,
+        0.668637
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.832877,
+        0.325,
+        0.6,
+        0.6,
+        0.7,
+        0.001
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.288443,
+        0.4
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.764002,
+        0.6,
+        0.563963,
+        0.55625,
+        0.7,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.347761,
+        0.497354,
+        0.377394,
+        0.7
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.7875,
+        0.63125
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

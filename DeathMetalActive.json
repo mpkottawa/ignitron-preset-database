@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55CBCBAC330A200F00B3A35D",
+  "Name": "Death Metal Active",
+  "Version": "1.0",
+  "Description": "Hihg gain metal distortion used whit Actives Pickups",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.070645,
+        0.006473,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.469322,
+        0.88151,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.716884,
+        0.837214,
+        0.391581,
+        0.604042,
+        0.7,
+        0.726457,
+        0
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.474255,
+        0.297074,
+        0.887679
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.137618,
+        0.511048,
+        0.166595,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.594944,
+        0.639894,
+        0.355857,
+        0.588851,
+        0.375639,
+        0.553536,
+        0.529948
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.51027,
+        0.178834,
+        0.052631,
+        0,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

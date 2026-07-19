@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6159812EDD120F001731AF61",
+  "Name": "Hetfield Clean",
+  "Version": "1.0",
+  "Description": "Hetfield Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.028125,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.710398,
+        0.042302,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.619295,
+        0.623922,
+        0.237239
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.410261,
+        0.578029,
+        0.307763,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.510471,
+        0,
+        0,
+        0.541885,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.166472,
+        0.647081,
+        0.940625
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

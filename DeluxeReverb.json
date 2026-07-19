@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "541CC01454CDF20069000002",
+  "Name": "Deluxe Reverb",
+  "Version": "1.0",
+  "Description": "clean tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.39859,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.499648
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.40176,
+        0.570071,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.397705,
+        0.729801,
+        0.47954,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.592784,
+        0.659794,
+        0.762887,
+        0.716495
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolator",
+      "IsOn": false,
+      "Parameters": [
+        0.434544,
+        0.483649,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

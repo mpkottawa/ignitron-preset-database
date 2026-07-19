@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "532FC2811FEFBF000F000002",
+  "Name": "AC30 Delay",
+  "Version": "1.0",
+  "Description": "Lush",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.162355,
+        0.382524,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609091,
+        0.257143,
+        0.695454,
+        0.195455,
+        0.604545
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.608203,
+        0.765456,
+        0.727158
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": false,
+      "Parameters": [
+        0.328933,
+        0.775629,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.378642,
+        0.644173,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.704206,
+        0.727216,
+        0.45,
+        0.585559,
+        0.752938,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.735554,
+        0.33866,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "520455C688FCDE0011000002",
+  "Name": "satchurator",
+  "Version": "1.0",
+  "Description": "great satch tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.46942,
+        0.787108,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.721707,
+        0.595833,
+        0.65625,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.54625,
+        0.6,
+        0.602083,
+        0.922917,
+        0.348042,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.647619,
+        0.504761,
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.3004,
+        0.407827,
+        0.453527,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.599368,
+        0.3
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.539587,
+        0.2,
+        0.245833,
+        0.857105
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

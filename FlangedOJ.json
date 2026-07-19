@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52AD386830BECF0016000002",
+  "Name": "Flanged OJ",
+  "Version": "1.0",
+  "Description": "some orange flange",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.380302,
+        0.913574,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.644922,
+        0.5,
+        0.773283,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.019922,
+        0.503256,
+        0.50301
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.386716,
+        0.361257,
+        0.407644,
+        0.477808,
+        0.694676,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.493304,
+        0.5,
+        0.513393,
+        0.339285,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.373492,
+        0.385156,
+        0.526943,
+        0.713411,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

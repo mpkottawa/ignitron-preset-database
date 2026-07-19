@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5478B5BE67457E0013000002",
+  "Name": "OHEM Rythm 2",
+  "Version": "1.0",
+  "Description": "A good 5150 sound, at least for me...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.237299,
+        0.321039,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.199477,
+        0.380995,
+        0.427748,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.682031,
+        0.440703,
+        0.602428,
+        0.265067,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.582031,
+        0.537055,
+        0.5,
+        0.567584,
+        0.364517,
+        0.5,
+        0.557292
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.71741,
+        0.70487,
+        0.790252,
+        0.739703,
+        0.384427
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.051277,
+        0.5,
+        0.156478,
+        0.6
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.650525,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531494C3B625950009000000",
+  "Name": "Overture1928",
+  "Version": "1.0",
+  "Description": "Dream Theater Overture 1928 I think this is based on a Mark II C+",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.305855,
+        0.747003,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.79129,
+        0.5,
+        0.962547,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.597808,
+        0.526984,
+        0.612861,
+        0.641751,
+        0.507589,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.535714,
+        0.758929,
+        0.799107,
+        0.6875,
+        0.741072
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.27101,
+        0.370779,
+        0.725784,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

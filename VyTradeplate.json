@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "525786DF2B6DC8001B000000",
+  "Name": "Vy Tradeplate",
+  "Version": "1.0",
+  "Description": "Shred",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.709171,
+        0.689648,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.713138,
+        0.34877,
+        0.793359,
+        0.25625,
+        0.691148,
+        0.670313,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.153178,
+        0.648832,
+        0.651559
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.339604,
+        0.292411,
+        0.308435,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.235924,
+        0.626953,
+        0.365234,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

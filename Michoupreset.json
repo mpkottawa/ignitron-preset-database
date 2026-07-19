@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D8536F668B8B0015000000",
+  "Name": "Michou preset",
+  "Version": "1.0",
+  "Description": "Michou",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.376891,
+        0.447394,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.456122,
+        0.742002,
+        0.938116,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.633908,
+        0.653711,
+        0.391486,
+        0.486217,
+        0.83109,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.557025,
+        0.453608,
+        0.693331,
+        0.885404,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.46412,
+        0.6,
+        0,
+        0.439948,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.109284,
+        0.168208,
+        0.950446,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.199219,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58BFD629B932F700100ADC1E",
+  "Name": "Fender Frontman",
+  "Version": "1.0",
+  "Description": "Frontman 212",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.311216,
+        0.21825,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.857108,
+        0.528787,
+        0.364583,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.617773,
+        0.30551,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.732813,
+        0.370429,
+        0.645432,
+        0.865253,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.723169,
+        0.509722,
+        0.486607
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.585896,
+        0.390933,
+        0.053734,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

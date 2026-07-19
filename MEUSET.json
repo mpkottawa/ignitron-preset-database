@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D5275FDAE40B9001689C00A",
+  "Name": "MEU SET",
+  "Version": "1.0",
+  "Description": "Green box stack with gainy AC 30",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.301882,
+        0.790149,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.483722,
+        0.623828,
+        0.359001,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.845113,
+        0.640272,
+        0.249217,
+        0.210134,
+        0.389646
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.70896,
+        0.507343,
+        0.829666
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": false,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.4,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.666396,
+        0.6,
+        0.752232,
+        0.607214,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

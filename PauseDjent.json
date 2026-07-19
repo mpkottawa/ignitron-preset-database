@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "549A82E4D6608A000E000002",
+  "Name": "Pause Djent",
+  "Version": "1.0",
+  "Description": "HTTP://pausedjent.bandcamp.com",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.162946,
+        0.463541,
+        0.879464,
+        0.741369,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.842773,
+        0.317055
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.830735,
+        0.7,
+        1,
+        0.6,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.179256,
+        0.348544,
+        0.672709
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.073676,
+        0.963999
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.131987,
+        0,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

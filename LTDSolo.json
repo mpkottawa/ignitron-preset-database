@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "537B76B8460D13000B000002",
+  "Name": "LTD Solo",
+  "Version": "1.0",
+  "Description": "Brian Poole",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.145898,
+        0.732653,
+        0.685156,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.8,
+        0.6,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": false,
+      "Parameters": [
+        0.652329,
+        0.835741,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.244707,
+        0.131409,
+        0.328454,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.482143,
+        0.640625,
+        0.566964,
+        0.421875,
+        0.385416
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.173212,
+        0.208172,
+        0.671287,
+        0.245583,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

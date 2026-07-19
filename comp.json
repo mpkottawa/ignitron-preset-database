@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5307203873790B000C000004",
+  "Name": "comp",
+  "Version": "1.0",
+  "Description": "wasa say",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.177017,
+        0.029475,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.759413,
+        0.219149,
+        0.772129,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.474287,
+        0.760122
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.460085,
+        0.457302,
+        0.44228,
+        0.543614,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.505455,
+        0.524554,
+        0.591518,
+        0.540179,
+        0.622768
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.294611,
+        0.312736,
+        0.560682,
+        0.362402,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.326112,
+        0.506869,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52BAFBCBAD88700011000005",
+  "Name": "CB_Slash",
+  "Version": "1.0",
+  "Description": "Slash",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.162331,
+        0.180645,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.37207,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.275391,
+        0.2,
+        0.460746,
+        0.468987
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.661586,
+        0.557024,
+        0.691722,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.813234,
+        0.6,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.5032,
+        0.270222,
+        0.74453,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.447391,
+        0.453525,
+        0.490789,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

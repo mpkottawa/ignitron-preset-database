@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52602E82738E640011000000",
+  "Name": "Emdon Metal 1",
+  "Version": "1.0",
+  "Description": "Goes well with my mahogany RG321, Seymour Duncan Invader in the bridge.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.247164,
+        0.309861,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.610451,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.533119,
+        0.303351,
+        0.709849,
+        1,
+        0.542459,
+        0.240249,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.700893,
+        0.508928,
+        0.691965,
+        0.816964,
+        0.553571
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.054968,
+        0.179894,
+        0.051986,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

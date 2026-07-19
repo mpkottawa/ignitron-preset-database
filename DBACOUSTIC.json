@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5436BAC545BCE80010000006",
+  "Name": "DB ACOUSTIC",
+  "Version": "1.0",
+  "Description": "BMYDg",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.581068,
+        0.446894,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.630274,
+        0.551289,
+        0.155859,
+        0.846094
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.316476,
+        0.4,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.206633,
+        0.712053,
+        0.5,
+        0.952168
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.035898,
+        0.6,
+        0.260718,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.454797,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204294,
+        0.118504,
+        0.682648,
+        0.3,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

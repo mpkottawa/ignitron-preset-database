@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527E52EE2AE9E50010000000",
+  "Name": "tele lead II",
+  "Version": "1.0",
+  "Description": "A telecaster lead JCM preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.237625,
+        0.016935,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.72109,
+        0,
+        0.401889,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.342857,
+        0.757143,
+        0.652381,
+        0.3,
+        0.82381
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.246725,
+        0.295364,
+        1,
+        0.200179,
+        0.7625,
+        0.897917,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.110417,
+        0.126512,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.114193,
+        0.380885,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C9E57E620CF6000B000000",
+  "Name": "Yamaha Apx500",
+  "Version": "1.0",
+  "Description": "Acoustic ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.098439,
+        0.259305,
+        0.35
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.216819,
+        0.410745,
+        0,
+        0.992958,
+        0.871479,
+        0.661546,
+        0.481524
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.082844,
+        0.550931,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.071028,
+        0.156012,
+        0.178998,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.751034,
+        0.640869
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.637638,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

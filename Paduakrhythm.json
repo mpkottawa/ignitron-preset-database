@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53067F882309D3001C000000",
+  "Name": "Paduak rhythm",
+  "Version": "1.0",
+  "Description": "drive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.145192,
+        0.519918,
+        0
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.842544,
+        0.80057
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.798117,
+        0.450347,
+        0.729841,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.877166,
+        0.608203,
+        0.466164,
+        0.435767,
+        0.632568,
+        0.741016,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.305943,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.631345,
+        0.534766,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

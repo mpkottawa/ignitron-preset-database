@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "570F19009A03E60E00B03553",
+  "Name": "FX",
+  "Version": "1.0",
+  "Description": "soundcloud.com/marciopachecojunior",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.5,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.601795,
+        0.7,
+        0.303932,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.263209,
+        0.355925,
+        0,
+        0.332786,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.743009,
+        0.433921,
+        0.446875,
+        0.146875,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

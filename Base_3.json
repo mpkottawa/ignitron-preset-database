@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B1941AE975F790013170290",
+  "Name": "Base",
+  "Version": "1.0",
+  "Description": "X",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.05591,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.502307,
+        0.334874,
+        0.481932,
+        0.49918
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.627604,
+        0.839849
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5,
+        0,
+        0.7,
+        0.6,
+        0.4,
+        0.518006
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.500153,
+        0.498585,
+        0.500102,
+        0.583804,
+        0.5,
+        0.499615,
+        0.5
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": false,
+      "Parameters": [
+        0.783854
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.499883,
+        0.00644
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54A2E00B986F340017000008",
+  "Name": "Peavey metals",
+  "Version": "1.0",
+  "Description": "Peavy metals",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.499791
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.361195,
+        0.830986,
+        0.929578,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.80242,
+        0.651551,
+        0.70779,
+        0.596919,
+        0.65735,
+        0.709199,
+        0.782621
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.804489,
+        0.252566,
+        0.35
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.752201,
+        0.78838,
+        0.779823,
+        0.709023,
+        0.619728,
+        0.74198,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.263138,
+        0.3015,
+        0.201911,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.122276,
+        0.665493,
+        0.004649,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

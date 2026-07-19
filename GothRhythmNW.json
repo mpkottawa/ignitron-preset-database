@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F4ACCD0F862E0014000004",
+  "Name": "Goth Rhythm NW",
+  "Version": "1.0",
+  "Description": "Twisted flanger",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "Tremolator",
+      "IsOn": true,
+      "Parameters": [
+        0.625391,
+        0.34043,
+        0
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.916389,
+        0.840336,
+        0.3,
+        0.569727,
+        0.685691,
+        0.448707,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.288633,
+        0.896875,
+        0.756078,
+        0.589394,
+        0
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": true,
+      "Parameters": [
+        0.478906,
+        0.234189,
+        0.98248,
+        0.444555,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

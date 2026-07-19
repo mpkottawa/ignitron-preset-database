@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5763E7398B755D0E002AF39E",
+  "Name": "Anb0t Cleans",
+  "Version": "1.0",
+  "Description": "Cleans",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.74479,
+        1,
+        0.733498,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.498926,
+        0.455204,
+        0
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.35
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.847036,
+        0.619684,
+        0.810907,
+        0.522521,
+        0.5582,
+        0.6,
+        0.350521,
+        0.55067
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.536547,
+        0.153646,
+        0.184334,
+        0.564815,
+        0.635687,
+        0.59375,
+        0.692054
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.611675,
+        0.271574,
+        0.444162,
+        0.505076,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.404411,
+        0.622414,
+        0.607555,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

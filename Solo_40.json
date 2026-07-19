@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BC27F8340142C00120B1A16",
+  "Name": "Solo",
+  "Version": "1.0",
+  "Description": "LeadIglesia",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.196718,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.830751,
+        0.458549,
+        0.664148,
+        0.603627,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.360001,
+        0.495472,
+        0.888073
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.519042,
+        0.700678,
+        0.648867,
+        0.199482,
+        0.869802,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.199059,
+        0.5,
+        0,
+        0.679816,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.701854,
+        0.5,
+        0.395165,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

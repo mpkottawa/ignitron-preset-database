@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D5BF11A396360009000000",
+  "Name": "Milkysmooth",
+  "Version": "1.0",
+  "Description": "smooth as a baby's ass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.69375,
+        0.4,
+        0.741285,
+        1
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": false,
+      "Parameters": [
+        0.98125,
+        0.580928,
+        0.6,
+        0.525276,
+        0.6
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.161211,
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.215644,
+        0.527734,
+        0.6,
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.679461,
+        0.6,
+        0.604648,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

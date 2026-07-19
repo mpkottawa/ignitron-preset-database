@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5488285E190814001C000002",
+  "Name": "Green Fiddy",
+  "Version": "1.0",
+  "Description": "Boosted rhythm channel. Progressive metalcore tone.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.607436,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.774482,
+        0.795031
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.130623,
+        0.945992,
+        0.960912,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.163043,
+        0.798914,
+        0.657608,
+        0.086957,
+        0.511743
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.893712,
+        0.735231,
+        0.619795,
+        0.279846,
+        0.343208,
+        0.656273,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.423706,
+        0.499563,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.096393,
+        0.058288,
+        0.001533,
+        0.648021,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

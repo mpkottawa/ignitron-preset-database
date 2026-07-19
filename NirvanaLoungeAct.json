@@ -1,0 +1,82 @@
+{
+  "BPM": 120.0,
+  "Checksum": "CA",
+  "Description": "",
+  "Icon": "icon.png",
+  "Name": "Nirvana Lounge Act",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "bias.noisegate",
+      "Parameters": [
+        0.6571,
+        0.043
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "LA2AComp",
+      "Parameters": [
+        0.0,
+        0.7126,
+        0.7248
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "DistortionTS9",
+      "Parameters": [
+        0.6945,
+        0.7525,
+        0.8227
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "OrangeAD30",
+      "Parameters": [
+        0.6,
+        0.7,
+        0.5602,
+        0.6,
+        0.7
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Tremolo",
+      "Parameters": [
+        0.4541,
+        0.6999,
+        0.5962
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "DelayMono",
+      "Parameters": [
+        0.3818,
+        0.3983,
+        0.7363,
+        0.6,
+        0.0
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "bias.reverb",
+      "Parameters": [
+        0.3593,
+        0.5067,
+        0.4179,
+        0.3008,
+        0.6023,
+        0.5941,
+        0.0
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "38bb4cf8-e4dc-40d2-ba95-80046e25eb91",
+  "Version": "0.7"
+}

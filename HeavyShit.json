@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54D54868B4D26B0015000000",
+  "Name": "Heavy Shit",
+  "Version": "1.0",
+  "Description": "Heavy Shit BZ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.023665,
+        0.15495,
+        0.417689,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.772705,
+        0.6,
+        0.53131,
+        0.818131,
+        0.630478,
+        0.858484,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.619141,
+        0.004883,
+        0.278166,
+        0.648267,
+        0.643555,
+        0.63101,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.146875,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.201172,
+        0,
+        0.51674,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.180503,
+        0.626953,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

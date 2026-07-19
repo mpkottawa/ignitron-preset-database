@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "572147686EE0C10E009FBBAC",
+  "Name": "AC clean/scream",
+  "Version": "1.0",
+  "Description": "Back off the NPU for a lovely clean, punch in the stomps for the screan",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.051328,
+        0.952015,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.412591,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.778171,
+        0.625097,
+        0.364032,
+        0.418947,
+        0.701965,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.662959,
+        0.705925,
+        0.410797,
+        0.303672,
+        0.670483
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.283904,
+        0.134896,
+        1,
+        0.625619
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.552823,
+        0.115885,
+        0.206111,
+        0.328363,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.28125,
+        0.826515,
+        0.820198,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

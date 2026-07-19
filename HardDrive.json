@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54B00078977CDA000F000004",
+  "Name": "HardDrive",
+  "Version": "1.0",
+  "Description": "A quitté heart tone !",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.734533,
+        0.68928,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.856234,
+        0.624682,
+        0.573791,
+        0.782443,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.854765,
+        0.901521,
+        0.951017
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.685988,
+        0.75678,
+        0.550727,
+        0.542256,
+        0.848494,
+        0.726213,
+        0.85244,
+        0.952715
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.669634,
+        0.587909,
+        0.734304,
+        0.481811,
+        0.825094,
+        0.665395,
+        0.366274
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.63,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

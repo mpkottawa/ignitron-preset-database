@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "570917776702790E00C03704",
+  "Name": "Kravitz 1",
+  "Version": "1.0",
+  "Description": "Lipi kravitz 1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.632757,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.885188,
+        0.6,
+        0.871985
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.757701,
+        0.982082,
+        0.73569,
+        0.786458,
+        0.360918,
+        0.998698,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.352578,
+        0.25779,
+        0,
+        0.455669,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.100681,
+        0.603741,
+        0.828061,
+        0.776871,
+        0.672281
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.429643,
+        0.207279,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

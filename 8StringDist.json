@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "551B16308146420016000001",
+  "Name": "8 String Dist.",
+  "Version": "1.0",
+  "Description": "Dj0nt",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.138562,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.403553,
+        0.667512,
+        0.550762,
+        1,
+        0.545685
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.717474,
+        0.677989,
+        0.496456,
+        0.672604,
+        0.856771,
+        0.947664,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.712751,
+        0.5947,
+        0.859914,
+        0.599662,
+        0.073046,
+        0.307175,
+        0.367855
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.413604,
+        0.42953,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

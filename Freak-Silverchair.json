@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "342b205a-6cc4-4425-932f-8f4e7a54ef5a",
+  "Name": "freak - silverchair",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.137,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.5206,
+        0.8364,
+        0.1391,
+        0.4075
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.7663,
+        0.5342,
+        0.8,
+        0.0
+      ]
+    },
+    {
+      "Name": "ADClean",
+      "IsOn": true,
+      "Parameters": [
+        0.6771,
+        0.5704,
+        0.5316,
+        0.3412,
+        0.9467
+      ]
+    },
+    {
+      "Name": "GuitarEQ6",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.3127,
+        0.2599,
+        0.4393,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.2654,
+        0.3793,
+        0.2945,
+        0.5995,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": false,
+      "Parameters": [
+        0.2857,
+        0.4084,
+        0.2895,
+        0.3883,
+        0.5821,
+        0.65,
+        0.2
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

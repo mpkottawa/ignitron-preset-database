@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AF0BB176E8EA900133AAB73",
+  "Name": "Funkadelic - Maggot brain",
+  "Version": "1.0",
+  "Description": "Made on a les Paul, use treble switch NOT rhythm.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.458659,
+        0.461083,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        1,
+        0,
+        0.486607
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.442959,
+        0,
+        0.951163
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.5711,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.296374,
+        0.028089,
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

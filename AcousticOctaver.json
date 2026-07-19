@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E1A7EA26C5B10018000000",
+  "Name": "Acoustic / Octaver",
+  "Version": "1.0",
+  "Description": "plugged acoustic guitar without the amp can get the best results, plus a little bit of octaver can add a bass sound if you're in to jazz music. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.174712,
+        0.212749,
+        0
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.123836,
+        1,
+        0.270803
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.705358,
+        0.647321,
+        0.629762,
+        0.694641,
+        0.625
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.583638,
+        0.5425,
+        0.646094,
+        0.442475
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": false,
+      "Parameters": [
+        0.365395,
+        0.242169,
+        0.552548,
+        0.355596,
+        0.480986,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.273815,
+        0.6,
+        0.431296,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

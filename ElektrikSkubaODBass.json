@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5898B94C02BACF0010F65038",
+  "Name": "Elektrik Skuba OD Bass",
+  "Version": "1.0",
+  "Description": "OD Bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.490362,
+        0.494112,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.839498,
+        0.6,
+        0.6,
+        0.6,
+        0.541622,
+        0.578428
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0,
+        1,
+        0.7,
+        0.6,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.725888,
+        0.769036,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.282235,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.413101,
+        0.383825,
+        0.174238,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

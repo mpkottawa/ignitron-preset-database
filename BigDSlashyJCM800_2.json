@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52238F9D0863E60012000002",
+  "Name": "Big D Slashy JCM 800",
+  "Version": "1.0",
+  "Description": "Simple 800 tubescreamer tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.602378,
+        0.678508,
+        0.620036,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        1,
+        0.6,
+        0.440638,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.354911,
+        0.408482,
+        0.497768,
+        0.613839,
+        0.540178
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.165286,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.063822,
+        0.113099,
+        0.563757,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

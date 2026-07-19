@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A931ABC4417370013C77B7C",
+  "Name": "Washburn rhythm",
+  "Version": "1.0",
+  "Description": "Works well with guitars that have less mid range",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.49996,
+        0.601749
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.365186,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.756696,
+        0.506696,
+        0.762887,
+        0.658482
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.667411,
+        0.674107,
+        0.625,
+        0.625
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7875,
+        0.606908,
+        0.59609,
+        0.877155,
+        0.293222,
+        0.569931,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.236332,
+        0.339176,
+        0.22161,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

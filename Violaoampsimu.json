@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5761FFFBAC60FB0E004FBA02",
+  "Name": "Violao amp simu",
+  "Version": "1.0",
+  "Description": "Wade violao acustico",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.21108,
+        0.84022,
+        0.16137
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.646104,
+        0.624748,
+        0.695605,
+        0.715169,
+        0.5,
+        0.646811,
+        0.641269
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.436063,
+        0.716152,
+        0.658379,
+        0.443108,
+        0.623643,
+        0.004
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.588335,
+        0.57475,
+        0.455608,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.261545,
+        0.064968,
+        0.79772,
+        0.720485,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

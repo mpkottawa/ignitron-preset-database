@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5469527E719419001300000B",
+  "Name": "PurpleHead",
+  "Version": "1.0",
+  "Description": "Like LOUDNSS sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.303418,
+        0.638293,
+        0.20122,
+        0.55542
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.754678,
+        0.179628
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.262869,
+        0.93125,
+        0.74765,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.777413,
+        0.688414,
+        0.601341,
+        0.590625,
+        0.808277,
+        0.797932,
+        0.624369
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.8875,
+        0.184557
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.529332
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.443132,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

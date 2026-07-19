@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5396ED097EB51C0011000006",
+  "Name": "Mesa MK IIIX",
+  "Version": "1.0",
+  "Description": "Personal test",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.345857,
+        0.725936,
+        0.934136,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.731729,
+        0.575254,
+        0.482031,
+        0.137134
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.513393,
+        0.5,
+        0.174107
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.4,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.397321,
+        0.5,
+        0.357143,
+        0.272321,
+        0.598214
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.512247,
+        0.599609
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

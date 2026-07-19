@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540C2D2B1A1104000E000000",
+  "Name": "Raksasa",
+  "Version": "1.0",
+  "Description": "Romeo Full Harmonic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.030318,
+        0.139699,
+        0.579482,
+        0.495255,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.510843,
+        0.401786,
+        0.501913,
+        0.640305,
+        0.396684
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.294523,
+        0.294427,
+        0.330624,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.489765,
+        0.497143,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.22926,
+        0.628906,
+        0.373228,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

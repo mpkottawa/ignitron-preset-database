@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AC1801B77C19600134F73C3",
+  "Name": "Modern Metal",
+  "Version": "1.0",
+  "Description": "Merrow 5153 tweaked to get a chunky refined tone that'll sit well in a mix",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.110697,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.917465,
+        0.266414
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.95278,
+        0.880053,
+        0.752203,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.871733,
+        0.953866
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.855527,
+        0.869675,
+        0.642826,
+        0.726876,
+        0.433517,
+        0.528903,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.885348,
+        0.697333,
+        0.893479,
+        0.667343,
+        0.907396,
+        0.621077,
+        0.262138
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.740131,
+        0.185567,
+        0.645292,
+        0.717509,
+        0.523316
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

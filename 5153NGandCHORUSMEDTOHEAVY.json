@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531E1376EFD90E0014000000",
+  "Name": "5153 NG and CHORUS MED TO HEAVY",
+  "Version": "1.0",
+  "Description": "80s to 90s to current. Great for chugging,rhythms and articulate Nuno-ish soloing.  Hot rodded Marshall tone with little to no fizziness.  Noise gate really cleans up the signal and real light effect on chorus (modify to suit your needs).  I try to add for everyone to include what is in the patch to make it easier until Posiitive adds it (unless I don't know how to do that)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.64403,
+        0.561924,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.832905,
+        0.5,
+        0.840767,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": false,
+      "Parameters": [
+        0.632536,
+        0.6,
+        0.3,
+        0.680274,
+        0.7,
+        0.837172,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.651298,
+        0.696104,
+        0.82427,
+        0.550243
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.171615,
+        0.146875,
+        0.770169,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.634766,
+        0.626953,
+        0.818638,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

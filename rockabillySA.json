@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B776973EB790001B000000",
+  "Name": "rockabilly SA",
+  "Version": "1.0",
+  "Description": "Slapback rockabilly - Marc C.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.433425,
+        0.809435
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.106445,
+        0.440779,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.187275,
+        0.155273,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.481055,
+        0.57811,
+        0.410102,
+        0.749414,
+        0.414928
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.009766,
+        0.593781,
+        0.489898,
+        0.096129,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.104911,
+        1,
+        0.743304,
+        0.341518,
+        0.238609
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.119736,
+        1,
+        0.75,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

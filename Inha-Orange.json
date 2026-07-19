@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D76D8A7D42170011000003",
+  "Name": "Inha-Orange",
+  "Version": "1.0",
+  "Description": "Higain preset with Orange and SansAmp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.428029,
+        0.501507,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.647619,
+        0.485714,
+        0.619047,
+        0.742857,
+        0.697862
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.416667,
+        0.6,
+        0.632132,
+        0.612345,
+        0.88752
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.7,
+        0.4,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.5,
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.181189,
+        0.484159,
+        0.103185,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

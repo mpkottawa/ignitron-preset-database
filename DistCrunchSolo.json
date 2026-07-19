@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D6694BA39636000C000002",
+  "Name": "Dist Crunch Solo",
+  "Version": "1.0",
+  "Description": "Gerardo Pulgar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.355129,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.810248,
+        0.68835,
+        0.507124,
+        1
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.50349,
+        0.964844,
+        0.75,
+        0.300647,
+        0.810938
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.543401,
+        0.446428,
+        0.665179,
+        0.803572,
+        0.42857
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.757285,
+        0.871094,
+        0.401386,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.484766,
+        0.06475,
+        0.265442,
+        1
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": false,
+      "Parameters": [
+        0.823598,
+        0.025119,
+        0.6,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "518BBC48AA3307001A000000",
+  "Name": "JG S DLY PHS N",
+  "Version": "1.0",
+  "Description": "Just The Amp drive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.179145,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.524631,
+        0,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.383588,
+        0.051954,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.677409,
+        0.166073,
+        0.642096,
+        0.51098,
+        0.707666,
+        0.371819,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.514069,
+        0.660389,
+        0.744372,
+        0.53539,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.103125,
+        0.041016,
+        0.476953,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.067304,
+        0.239583,
+        0.166296,
+        0.559028,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

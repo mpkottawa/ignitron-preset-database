@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5431DEAB733D740010000004",
+  "Name": "special k distor",
+  "Version": "1.0",
+  "Description": "Abisal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.486724,
+        0.207515,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.661827,
+        0.450502
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.47633,
+        0.846273,
+        0.4,
+        0.690054,
+        0.90625,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.585715,
+        0.547619,
+        0.657144,
+        0.452381,
+        0.5
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.718808,
+        0.389739,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.531664,
+        0.6,
+        0.41609,
+        0.354294,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

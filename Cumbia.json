@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "589BA77358651300106D87A2",
+  "Name": "Cumbia",
+  "Version": "1.0",
+  "Description": "Sonido básico para \"el hueso\"Cumbianchero ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.696238,
+        0.396733,
+        0.701544,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.294915,
+        0.2,
+        0.509048,
+        0.488804
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.117085,
+        0.199173,
+        0.165515,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.193628,
+        0.604295,
+        0.311062,
+        0.3
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.695309,
+        0.521867,
+        0.655318,
+        0.38468,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

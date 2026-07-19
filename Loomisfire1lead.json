@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D26360009E61000E000000",
+  "Name": "Loomis fire 1 lead",
+  "Version": "1.0",
+  "Description": "Labrek preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.442924,
+        0.24125,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.364292,
+        0.643954,
+        0.6
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.806008,
+        0.385465,
+        0.658119,
+        0.66636,
+        0.493749,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.773908,
+        0.498458,
+        0.575015,
+        0.854166,
+        0.878222,
+        0.656682,
+        0.633334
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.181806,
+        0.322536,
+        0,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.168498,
+        0.475,
+        0.298433,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

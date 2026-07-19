@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540C38AAD6BB030014000000",
+  "Name": "Slash",
+  "Version": "1.0",
+  "Description": "HIGH dist",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.124577,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.668119,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.683491,
+        0.629118,
+        0.086289,
+        0.159509,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.744898,
+        0.867347,
+        0.867347,
+        0.117347,
+        0.484694
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.087979,
+        0.485403,
+        0.245678,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.243924,
+        0.212682,
+        0.608647,
+        0.438489,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.294083,
+        0.497675
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

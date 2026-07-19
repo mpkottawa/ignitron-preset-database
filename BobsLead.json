@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52100EAA38282F0042000000",
+  "Name": "Bobs Lead",
+  "Version": "1.0",
+  "Description": "Jeff Loomis Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.64403,
+        0.561924,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.832905,
+        0.5,
+        0.840767,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.871671,
+        0.243317,
+        0.487589,
+        0.927568,
+        0.63851,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.668402,
+        0.566477,
+        0.642533,
+        0.726056,
+        0.728814
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.171615,
+        0.146875,
+        0.770169,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.243556,
+        0.626953,
+        0.818638,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

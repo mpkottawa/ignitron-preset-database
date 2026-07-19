@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "62C51011DCBC920015DC0F3C",
+  "Name": "Heavy JCM",
+  "Version": "1.0",
+  "Description": "Heavy JCM tone by Ninja Bomb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.741877,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.506034,
+        0.735884
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.503889,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.570651,
+        1,
+        1,
+        0.563186,
+        0.890921,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.445926,
+        0.732248,
+        0.7125,
+        0.910573
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1,
+        0.743456
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.301258,
+        0.565204,
+        0.561272,
+        0.82531,
+        0.5,
+        0.36875
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "549200ABDE4801000E00000A",
+  "Name": "Get Off",
+  "Version": "1.0",
+  "Description": "Get Off - Amp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.751628
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.275818,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": true,
+      "Parameters": [
+        0.31,
+        1,
+        0.155284,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.817187,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.674783,
+        0.648069,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.319489,
+        0.307312,
+        0.538064,
+        0.34,
+        1
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.375932,
+        0.369066,
+        0.736719,
+        0.4,
+        0.500262
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

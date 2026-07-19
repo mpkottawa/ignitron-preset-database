@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55A89AE304E24BE20086E092",
+  "Name": "Andy Lead DD",
+  "Version": "1.0",
+  "Description": "Warm driven sound with two delays (375 and 500) that is similar to Andy Timmons sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.240257,
+        0.307586
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.475,
+        0.6,
+        0.692732,
+        0.6,
+        0.577105,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.159966,
+        0.213104,
+        0.583455,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.161297,
+        0.208052,
+        0,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.763623,
+        0.723353,
+        0.777292,
+        0.630937
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.244319,
+        0.275,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

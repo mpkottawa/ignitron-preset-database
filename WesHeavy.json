@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54ABDA903FE8D7000D000002",
+  "Name": "Wes Heavy",
+  "Version": "1.0",
+  "Description": "Wes Borland Heavy ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.420755,
+        0.372047,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.676458,
+        0.618229,
+        0.493302,
+        0.578063,
+        0.504164,
+        0.585814,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.367857,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.633165,
+        0.717425,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

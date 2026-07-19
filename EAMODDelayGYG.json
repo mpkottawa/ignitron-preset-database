@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57FD327F6315FE000F5E62C5",
+  "Name": "EAM OD/Delay GYG",
+  "Version": "1.0",
+  "Description": "Overdrive Delay Reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.786454,
+        0.487876,
+        0.592309
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.85,
+        0.675,
+        0.8375,
+        0.707767,
+        0.047667,
+        0.886923
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.775614,
+        0.511616,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.165665,
+        0.220394,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.083443,
+        0.605688,
+        0.311089,
+        0.4
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.237855,
+        0.315384,
+        0.396723,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.85625,
+        0.784208,
+        0.672472,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

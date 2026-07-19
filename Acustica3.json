@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "549F01F65E1ECC0017000005",
+  "Name": "Acustica 3",
+  "Version": "1.0",
+  "Description": "Simula chitarra acustica.DG.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.920833,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.586803
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.516616,
+        0.510093,
+        0.76526,
+        0.674676,
+        0.620536
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.761719,
+        0.430078,
+        0.518833,
+        0.591199,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.495978,
+        0.437801,
+        0.304063,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.561232,
+        0.291334,
+        1,
+        0.112219,
+        1
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

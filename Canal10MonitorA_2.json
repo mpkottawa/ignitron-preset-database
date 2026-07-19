@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DB8230E778C7A00168E461D",
+  "Name": "Canal 10 Monitor A",
+  "Version": "1.0",
+  "Description": "A",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.748438
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.239261,
+        0.63382,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.413151,
+        0.312487,
+        0.324009,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.628281,
+        0.623438,
+        0.373958,
+        0.602344,
+        0.647307,
+        0.902344,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.552902,
+        0.665343,
+        0.324828,
+        0.6796,
+        0.327732,
+        0.455469,
+        0.388021
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

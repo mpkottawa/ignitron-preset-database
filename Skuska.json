@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C1EFA5C41EAC0016000002",
+  "Name": "Skuska",
+  "Version": "1.0",
+  "Description": "Clean British AC 30 tone with slight chorus and delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.907934,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.889346,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.911133
+      ]
+    },
+    {
+      "Name": "SuperBassman",
+      "IsOn": false,
+      "Parameters": [
+        0.44043,
+        0.5,
+        1,
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.182139,
+        0.256675,
+        0.726451,
+        0.49802,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.652516,
+        0.726953,
+        0.095687,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.537735,
+        0.526927,
+        0.324778,
+        0.996094
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

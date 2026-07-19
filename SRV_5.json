@@ -1,0 +1,83 @@
+{
+  "BPM": 120.0,
+  "Checksum": "CA",
+  "Description": "4-Metal",
+  "Icon": "icon.png",
+  "Name": "SRV",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "bias.noisegate",
+      "Parameters": [
+        0.0755,
+        0.0816,
+        1.0
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Compressor",
+      "Parameters": [
+        0.435,
+        0.6476
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Overdrive",
+      "Parameters": [
+        0.648,
+        0.7,
+        0.4582
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "TwoStoneSP50",
+      "Parameters": [
+        0.5809,
+        0.5077,
+        0.611,
+        0.3971,
+        0.6503
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Phaser",
+      "Parameters": [
+        0.3365,
+        0.6096,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "DelayRe201",
+      "Parameters": [
+        0.2654,
+        0.3793,
+        0.2945,
+        0.5995,
+        1.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "bias.reverb",
+      "Parameters": [
+        0.6371,
+        0.5067,
+        0.4179,
+        0.3008,
+        0.6023,
+        0.5941,
+        0.0
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "d9a26ab0-abb9-4ac6-b0d0-c12ac4a79236",
+  "Version": "0.7"
+}

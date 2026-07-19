@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "573791C686E6810E00C1568E",
+  "Name": "Acoustic delight",
+  "Version": "1.0",
+  "Description": "For acoustic electric guitars, not for simulating them. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.834284,
+        0.601445,
+        0.37565,
+        0.274253,
+        0.497591,
+        0.224507,
+        0.701942
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.6,
+        0.4,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.017328,
+        1,
+        0.220446
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.637311,
+        0.2,
+        0.692573,
+        0.777186
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.393885,
+        0.223791,
+        0.851322,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.244929,
+        0.6,
+        0.085645,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

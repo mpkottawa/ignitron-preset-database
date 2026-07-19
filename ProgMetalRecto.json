@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5619D11FEFB3179F034F5010",
+  "Name": "Prog Metal Recto",
+  "Version": "1.0",
+  "Description": "No need for any upgrades other than Pro.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.613938,
+        0.093239,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.192711,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.743948,
+        0.802083,
+        0.483152,
+        0.606884,
+        0.466666,
+        0.780418,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.497483,
+        0.642857,
+        0.576531,
+        0.601403,
+        0.39477
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.470126,
+        0.164719,
+        0.551172,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.226694,
+        0,
+        0.089497,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.477111,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

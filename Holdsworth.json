@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B71B12C12EE680013AB355D",
+  "Name": "Holdsworth",
+  "Version": "1.0",
+  "Description": "Holdsworth UD Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.3,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.630229,
+        0.410976,
+        0.554427,
+        0.551468,
+        0.724105,
+        0.796615,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.147166,
+        0.125999,
+        0.395778,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.169314,
+        0.124219,
+        0.330469,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.144383,
+        0.120947,
+        0.666965,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.15293,
+        0.115367,
+        0.865592,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.651182,
+        0.634398,
+        0.430479,
+        0.177905,
+        0.595157
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

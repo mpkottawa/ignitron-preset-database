@@ -1,0 +1,87 @@
+{
+    "PresetNumber": 127,
+    "UUID": "00981ea0-6f9f-49e6-b446-6877f8add178",
+    "Name": "BettenBrown solo ",
+    "Version": "0.7",
+    "Description": "",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.0897,
+                0.3605,
+                1
+            ]
+        },
+        {
+            "Name": "LA2AComp",
+            "IsOn": true,
+            "Parameters": [
+                0,
+                0.6109,
+                0.0868
+            ]
+        },
+        {
+            "Name": "ProCoRat",
+            "IsOn": true,
+            "Parameters": [
+                0.1716,
+                0.5,
+                0.7914
+            ]
+        },
+        {
+            "Name": "6505Plus",
+            "IsOn": true,
+            "Parameters": [
+                0.66,
+                0.3289,
+                0.3318,
+                0.6073,
+                0.9472
+            ]
+        },
+        {
+            "Name": "GuitarEQ6",
+            "IsOn": true,
+            "Parameters": [
+                0.5073,
+                0.5,
+                0.5,
+                0.5,
+                0.5323,
+                0.5564,
+                0.6667
+            ]
+        },
+        {
+            "Name": "VintageDelay",
+            "IsOn": true,
+            "Parameters": [
+                0.7999,
+                0.4569,
+                0.2512,
+                0
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": false,
+            "Parameters": [
+                0.3817,
+                0.9913,
+                0,
+                0.1753,
+                0.6869,
+                0.286,
+                0.6,
+                1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

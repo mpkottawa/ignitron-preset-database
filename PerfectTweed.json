@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "546EBD5F2B46FA000F000006",
+  "Name": "Perfect Tweed",
+  "Version": "1.0",
+  "Description": "Smooth broken up Tweed. Place OD before and you'll get her going. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.148099,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.413707,
+        0.165755,
+        0.817233
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.625718,
+        0.497348,
+        0.6,
+        0.721398,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.558524,
+        0.670483,
+        0.515267,
+        0.5,
+        0.340909
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.334468,
+        0.628906,
+        0.329197,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

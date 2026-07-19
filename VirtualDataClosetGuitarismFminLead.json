@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53FA1BE5068D940017000000",
+  "Name": "Virtual Data Closet Guitarism Fmin Lead",
+  "Version": "1.0",
+  "Description": "Match30 amp overdrive with noise gate and effects. Dark and Moody with edge.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.457864
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.103291,
+        0.664135,
+        0.812824
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "MatchlessDC30",
+      "IsOn": true,
+      "Parameters": [
+        0.510813,
+        0.414193,
+        0.525704,
+        0.207759,
+        0.713028
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.232063,
+        0.769212,
+        0.514664,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.743385,
+        0.893564,
+        0.452494,
+        0.434201,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

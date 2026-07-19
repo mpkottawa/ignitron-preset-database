@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A412A5116D88D001375A0B7",
+  "Name": "Footloose",
+  "Version": "1.0",
+  "Description": "Footloose",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.114618,
+        0.219819,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.010518,
+        0.143383,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.58656,
+        0.586315
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.606782,
+        0.523908,
+        0.599392,
+        0.686576,
+        0.950521
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.566839,
+        0.585416,
+        0.589924,
+        0.579719,
+        0.513689
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.086143,
+        0.020273,
+        0.083799,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.147328,
+        0.251081,
+        0.741128,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E06200D0A9D6001A000000",
+  "Name": "British death",
+  "Version": "1.0",
+  "Description": "custom amp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0.129005
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.301981,
+        0.638892
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.501502,
+        0.648087,
+        0.390625,
+        0.701636,
+        0,
+        0.600307
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.52424,
+        0,
+        0,
+        1,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.622512,
+        0,
+        0,
+        0.000545,
+        0,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

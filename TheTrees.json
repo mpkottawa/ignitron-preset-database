@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54562C7FBBB849001000001D",
+  "Name": "The Trees",
+  "Version": "1.0",
+  "Description": "Alex Lifeson tone Rush",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.7,
+        0.835547,
+        0.799219,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.85
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.537062,
+        0.232738,
+        0.700893,
+        0.65625,
+        0.634225
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.452798,
+        1,
+        0.703598
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.097656,
+        0.253501,
+        0.665914,
+        0.905611,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.241962,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.48702,
+        0.0598,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

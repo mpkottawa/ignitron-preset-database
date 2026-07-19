@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "544A7E845B540D001000000B",
+  "Name": "Mesa Ruins",
+  "Version": "1.0",
+  "Description": "Within The Ruins",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.842773,
+        0.872446
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.893751,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.175,
+        0.733333,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.070652,
+        0.592391,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.603125,
+        0.203719,
+        0.42064,
+        0.512518,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.293563,
+        0.678886,
+        0.687431,
+        0.558333,
+        0.838273,
+        0.646139,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.134321,
+        0.249211,
+        0.177083,
+        0.501634,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59B4E7B023EC7B0243BFEE9A",
+  "Name": "Clean3Vive",
+  "Version": "1.0",
+  "Description": "Soft amp sound for balad and arpegio",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.062193,
+        0.201692,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.778017,
+        0.318143,
+        0.688844,
+        0.628759,
+        0.943489,
+        0.366424,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.408738,
+        0.45452,
+        0.625063,
+        0.374331,
+        0.700818,
+        0.305501,
+        0.543649
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.360791,
+        0.982439,
+        0.4,
+        0.8127,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.378309,
+        0.321175,
+        0.183041,
+        0.651886,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.327589,
+        0.78451,
+        0.191555,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B7703B167BE5001D000000",
+  "Name": "extreme lead SA",
+  "Version": "1.0",
+  "Description": "heavily effected lead tone - Marc C.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.549219,
+        0.656641,
+        0.4
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.674277,
+        0.523828,
+        0.549219,
+        0.2,
+        0.424609,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.596973,
+        0.53125,
+        0.535715,
+        0.383929,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.176823,
+        0.033203,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.305819,
+        0.2,
+        0.430469,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.216406,
+        0.53125,
+        0.063169,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

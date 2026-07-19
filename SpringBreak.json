@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "535F6B32F562590019000002",
+  "Name": "Spring Break",
+  "Version": "1.0",
+  "Description": "Classic Rock Sound. If you pu back the stomps you become a very clean sound. Sounds done with Fender Stratocaster, Studio Headphones (AKG) and Alesis iODock II",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.570316,
+        0.48,
+        0.337189,
+        0.901524
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.777916,
+        0.351103,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.731087,
+        0.275817,
+        0.21043,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.4,
+        0.664047,
+        0.336816,
+        0.6,
+        0.479653
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.565723,
+        0,
+        0,
+        0.63539,
+        0.752232
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.316723,
+        0.058181,
+        0.494529,
+        0.61838,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

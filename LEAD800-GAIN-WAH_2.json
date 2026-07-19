@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5659EB104C4CC70E008E8387",
+  "Name": "LEAD 800 -GAIN -WAH",
+  "Version": "1.0",
+  "Description": "-TPC-",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.608917,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.167762,
+        1,
+        1,
+        0.552462,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.431488,
+        0.510152,
+        0.53457,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.4875,
+        0.619479,
+        1,
+        0.64375,
+        0.821228,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.767857,
+        0.414508,
+        0.606218,
+        0.930804,
+        0.766891
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.686764,
+        0.453668,
+        0.469212,
+        0.813098,
+        0.800281
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.320025,
+        0.324854,
+        0.491432,
+        0.821869,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

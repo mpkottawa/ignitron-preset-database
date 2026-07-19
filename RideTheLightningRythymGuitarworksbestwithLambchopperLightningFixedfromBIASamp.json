@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58A4F06037F743001010F6A3",
+  "Name": "Ride The Lightning Rythym Guitar (works best with \"Lambchopper Lightning Fixed\" from BIAS amp)",
+  "Version": "1.0",
+  "Description": "REQUIRES \"Lambchopper Lightning Fixed\" from BIAS amp to sound correctly, but after long hoursbof meticulous editing, i think i have finally nailed the rythym RTL tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.000216,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.6,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.212231,
+        0,
+        0,
+        0.147114
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.477509,
+        0,
+        0.375433,
+        0.601647,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.16875,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.774758,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.834483,
+        0.415225,
+        0,
+        0.906897,
+        0.347023
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

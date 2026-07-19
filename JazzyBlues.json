@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D2C4F02856F5001A000000",
+  "Name": "Jazzy Blues",
+  "Version": "1.0",
+  "Description": "Chicago Blues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.8,
+        0.6,
+        0.377368,
+        0.7
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.701815,
+        0.535714,
+        0.526786,
+        0.65625,
+        0.404463
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.349793,
+        0.372809,
+        0.595601,
+        0.069418,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.696992,
+        0.494938,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

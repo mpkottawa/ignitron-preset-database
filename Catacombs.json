@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C1BCAE0177370009000004",
+  "Name": "Catacombs",
+  "Version": "1.0",
+  "Description": "Just updated my app and was looking around to see what was different. Now I put more than one of each pedal in the signal. So I tried three three reverbs, two delays, and a filter. Wow, sounds awesome! Just don't play to hard or it'll strart screeching.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.485877,
+        0.404859,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.272026,
+        0.496516,
+        0.254761,
+        0.495835,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.438169,
+        0.480225,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.301826,
+        0.497842,
+        0.199952,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.480701,
+        0.516802,
+        0.968627,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.357143,
+        0.685714,
+        0.490476,
+        0.266667,
+        0.319048
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.6,
+        0.4,
+        0.8,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

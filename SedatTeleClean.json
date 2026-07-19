@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E1A266C8BE18B00169C7FED",
+  "Name": "SedatTele Clean",
+  "Version": "1.0",
+  "Description": "Humbucker Warm tone ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.402523,
+        0.617091,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.497194,
+        0.658825,
+        0.567622,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.519289,
+        0.521445
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.571235,
+        0.625436,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.815522,
+        0.288804,
+        0.388041,
+        0.693384,
+        0.415001
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.167969,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.343411,
+        0.183108,
+        0.858073,
+        0.294081,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

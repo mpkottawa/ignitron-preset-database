@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5761FF49AC60FB0E004FBA01",
+  "Name": "Violao jumbo",
+  "Version": "1.0",
+  "Description": "Wade jumbo violao",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.527667,
+        0.673822
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.646104,
+        0.355822,
+        0.449954,
+        0.835938,
+        0.5,
+        0.501935,
+        0.536211
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.261545,
+        0.225124,
+        0.782095,
+        0.720485,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.922909,
+        1,
+        0.326217,
+        0.494544,
+        0.29938,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.588335,
+        0.804169,
+        0.527977,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

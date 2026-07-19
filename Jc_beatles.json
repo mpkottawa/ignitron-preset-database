@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B708B0A473E7001B000000",
+  "Name": "Jc_beatles",
+  "Version": "1.0",
+  "Description": "Nice 60s Beatles sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.542054,
+        0.193918,
+        0
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.447275,
+        0.634943,
+        0.263686
+      ]
+    },
+    {
+      "Name": "Deluxe57",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.65,
+        0.776741,
+        0.822148
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.624397,
+        0.588648,
+        0.839924,
+        0.708546,
+        0.722576
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.058036,
+        0.201219,
+        0.136761,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.105868,
+        0.205652,
+        0.341394
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.186956,
+        0.673695,
+        0.159671,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

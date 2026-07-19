@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58A4059737F743001010F49E",
+  "Name": "Metal 3",
+  "Version": "1.0",
+  "Description": "Alright metal tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.740682,
+        0.737843,
+        0
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.864903,
+        0.81725,
+        0.801349
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.86875,
+        0.73125,
+        0.245073,
+        0.721194,
+        0.965887,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.763535,
+        0.05625,
+        0.36766,
+        0.511626,
+        0.149007,
+        0.865237,
+        0.84375
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.271484,
+        0,
+        1,
+        0.515858
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.28125,
+        0.6,
+        0.4,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.584624,
+        0.253826,
+        0.134983,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

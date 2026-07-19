@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "520484D782BD8F000D000000",
+  "Name": "Misha Rhythm",
+  "Version": "1.0",
+  "Description": "Basic Misha Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.791785,
+        0.734827,
+        0.508844
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.747917,
+        0.295833,
+        0.232627,
+        0.158894,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.342858,
+        0.357143,
+        0.704762,
+        0.890476,
+        0.455195
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.330053,
+        0.461834,
+        0.665914,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.763871,
+        0.873251,
+        1,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

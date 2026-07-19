@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "560CB82EC225120F001FEB35",
+  "Name": "Rex Brown Drive",
+  "Version": "1.0",
+  "Description": "Trying to emulate pantera Rex brown mild drive sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        1,
+        0.442901,
+        0.70625,
+        0.69729,
+        0.49375
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.452994,
+        0.749294,
+        0.573876,
+        0.495678,
+        0.708786,
+        0.495299
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.130656,
+        0.21377,
+        0.340227,
+        0.622457
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

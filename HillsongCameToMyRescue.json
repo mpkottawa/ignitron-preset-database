@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5258D2C34EEFE90010000000",
+  "Name": "Hillsong Came To My Rescue",
+  "Version": "1.0",
+  "Description": "dotted 8th delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.73738,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.425675,
+        0.803599,
+        0.661305,
+        0.343455,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.544643,
+        0.625,
+        0.772322,
+        0.78125,
+        0.660714
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.473917,
+        0.475535,
+        0.98566,
+        0.370337,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.058401,
+        0.117559,
+        0.050626,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

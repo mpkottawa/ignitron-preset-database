@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54F0CFD9C33BB50018000000",
+  "Name": "Renegade X",
+  "Version": "1.0",
+  "Description": "DOWNLOAD \"Renegade X\" amp from Bias! Swap it in! My all-purpose patch for recording lead and rhythm tracks. All knobs set to noon so you can adjust according to your equipment.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.605833,
+        0.788071
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.328125,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.357143,
+        0.497023,
+        0.700893,
+        0.573958,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.325,
+        0.6625,
+        0.4
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.005333,
+        0.028045,
+        0.030168,
+        0.01342,
+        0.02251,
+        0.024603
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.259321,
+        0.355131,
+        0,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

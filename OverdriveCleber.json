@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "555BAD3372DA600013000004",
+  "Name": "Overdrive Cleber",
+  "Version": "1.0",
+  "Description": "overdrive cleber",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.423891,
+        0.869563,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.427762,
+        0.34803,
+        0.210606,
+        0.649479,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.726871,
+        0.542857,
+        0.385715,
+        0.542857,
+        0.425212
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.529121,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.260198,
+        0.377638,
+        0.617895,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.156732,
+        0.03716,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5877F6CEE9BEDF01C83140C7",
+  "Name": "弦さん",
+  "Version": "1.0",
+  "Description": "gensan2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.5625,
+        0.373113,
+        0.440872,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.309952,
+        0.697668,
+        0.168185,
+        0.491645,
+        0.823584,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.375433,
+        0.437716,
+        0.344291,
+        0.686851,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.237941,
+        0.696265,
+        0.881185,
+        0.22708,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.54375,
+        0.791676,
+        0.505395,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.389526,
+        0.124567,
+        0.534536,
+        0.845711
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

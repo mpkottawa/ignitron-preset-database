@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C45BE76BFF7C80014226B87",
+  "Name": "Green Crunch",
+  "Version": "1.0",
+  "Description": "Green Crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.008927,
+        0.3772,
+        0.489132
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.661238,
+        0.712109,
+        0.680093,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.502055,
+        0.314338,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.797866,
+        0.941236,
+        0.697969,
+        0.621828,
+        0.611675
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.327449,
+        0.10115,
+        0.753027,
+        0.625106,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.201759,
+        0.226231,
+        0.315018,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

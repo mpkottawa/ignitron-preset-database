@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A7F37A91B20B000D000000",
+  "Name": "Klean Intro korn",
+  "Version": "1.0",
+  "Description": "clean Intro effect",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.364638,
+        0.644642,
+        0.74762,
+        0.401786,
+        0.540179
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.809375,
+        0.665548,
+        0.170386,
+        0.331055,
+        0.486659,
+        0.009766,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.327401,
+        0.220264,
+        0.218471
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.135156,
+        0.351139,
+        0.222952
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.139624,
+        0.552246,
+        0.551309,
+        0.8
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.346521,
+        0.949837,
+        0.739409,
+        0.320028,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

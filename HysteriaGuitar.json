@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B2BB3E5A77D80009000000",
+  "Name": "Hysteria Guitar",
+  "Version": "1.0",
+  "Description": "Hysretia Guitar test1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.7625,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.416667,
+        0.450867,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.090692,
+        0.538095,
+        0.771429,
+        0.561905,
+        0.057143
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.614887,
+        0.12793
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.872352,
+        0.570452,
+        0.567241,
+        0.003477,
+        0.44261,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.289727,
+        0.380921,
+        0.362633,
+        0.484682,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

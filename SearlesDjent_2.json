@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CCFAA3FFEF1F0016000000",
+  "Name": "Searles Djent",
+  "Version": "1.0",
+  "Description": "Rhythm guitar tone for Djent style playing",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.782651,
+        0.020508,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.55996,
+        0.714345,
+        0.576406,
+        0.676503
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.115773,
+        0.491173,
+        0.71537
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.780078,
+        1,
+        0.701172,
+        0.646355,
+        0.961914,
+        0.854492
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.073667,
+        0.857942,
+        0.206167,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.162729,
+        0.218522,
+        0.033446,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

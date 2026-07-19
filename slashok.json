@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5218FE5531F5200019000000",
+  "Name": "slash ok",
+  "Version": "1.0",
+  "Description": "slash guns",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.656338,
+        0.729524,
+        0.652707,
+        0.716088,
+        0.772412,
+        0.834061
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.480591,
+        0.6,
+        0.247183,
+        0.47699,
+        0.66808,
+        0.547126,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.230139,
+        0.6,
+        0.396993,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.6,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        0.302242
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

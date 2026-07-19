@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F9C1D9575E07D0016615DCC",
+  "Name": "Demon Lead",
+  "Version": "1.0",
+  "Description": "Loomis Lead sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.471068,
+        0.546719,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.514948,
+        0.6,
+        0.25,
+        0.63866,
+        0.7,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.595361,
+        0.532341,
+        0.628301,
+        0.5,
+        0.86786,
+        0.881339,
+        0.634021
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.157999,
+        0.626953,
+        0.173276,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.141382,
+        0.146875,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.004124,
+        0.361067,
+        0.153608,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

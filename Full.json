@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5853357F7E1A9C0010487EF6",
+  "Name": "Full",
+  "Version": "1.0",
+  "Description": "Voz",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.099958,
+        0.114447,
+        0.05,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.351557,
+        0.688129,
+        0.675001,
+        0.325662,
+        0.641765,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.270445,
+        0.129092,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.185417,
+        0.112269,
+        0.6,
+        0.316225,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.351459,
+        0.910928,
+        0.636966,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.51674,
+        0.500736,
+        0.504026,
+        0.50162,
+        0.687276
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

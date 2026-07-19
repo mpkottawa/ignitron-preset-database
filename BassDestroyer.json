@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5204850B7E9AC00012000001",
+  "Name": "Bass Destroyer",
+  "Version": "1.0",
+  "Description": "My Fav Bass Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.791785,
+        0.734827,
+        0.508844
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.664741,
+        1,
+        0.598923,
+        0.771922,
+        0.731048,
+        0.403853
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.281147,
+        0.13025,
+        0.5,
+        0.513414,
+        0.660451,
+        0.36,
+        0.337737
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.795238,
+        0.409524,
+        0.704762,
+        0.919048,
+        0.279004
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.632179,
+        0.319081
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.334468,
+        0.628906,
+        0.329197,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

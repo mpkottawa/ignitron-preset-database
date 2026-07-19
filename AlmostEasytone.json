@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F4E3A4E833850019000004",
+  "Name": "Almost Easy tone",
+  "Version": "1.0",
+  "Description": "Similar tone to Almost Easy by Avenged Sevenfold",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.370769,
+        0.024308,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.828216,
+        0.5,
+        0.631605,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.550813,
+        0.07162,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.567805,
+        0.693562,
+        0.335805,
+        0.642011,
+        0.7,
+        0.485809,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.618557,
+        0.624855,
+        0.705523,
+        0.635633,
+        0.459334
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.192863,
+        0.273646,
+        0.551172,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.849571,
+        1,
+        0.159671,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B552472E25ED20013E94CEC",
+  "Name": "Guitarra 1",
+  "Version": "1.0",
+  "Description": "Guitarra 1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.110125,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.239583,
+        0.781126
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.4,
+        0.6,
+        0.367804,
+        0.827493
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.268142,
+        0.776785,
+        0.166454,
+        0.874362,
+        0.235296
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.156785,
+        0.307834,
+        0.984936,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.352046,
+        0.628906,
+        0.724717,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

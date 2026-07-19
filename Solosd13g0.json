@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B5FF83BEFEB10012000000",
+  "Name": "Solos d13g0",
+  "Version": "1.0",
+  "Description": "Digitacion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.149093,
+        0.637895,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.159803,
+        0.370071,
+        0.24811
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.23698,
+        0.339864,
+        0.034626,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.502754,
+        0.379766,
+        0.6,
+        0.16522,
+        0.118358,
+        0.504158,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.221885,
+        0.26638,
+        0.365312,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.22524,
+        0.120513,
+        0.041667,
+        0.506814,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

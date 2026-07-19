@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F62F54F0B59F60016C5D836",
+  "Name": "Have a cigar",
+  "Version": "1.0",
+  "Description": "Bridge pickup ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.611681,
+        0.462963,
+        0.65
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.591182,
+        0.6,
+        0.6,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.347583,
+        0.718529
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.509877,
+        0.100404,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Hiwatt103",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.611111,
+        0.631106,
+        0.786797,
+        0.9,
+        0.981535,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.315069,
+        0.183838,
+        0.595062,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.303118,
+        0.5,
+        0.371987,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

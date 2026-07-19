@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FB3AE2371C800011D2E148",
+  "Name": "CJ Rookie",
+  "Version": "1.0",
+  "Description": "Trad rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.309397,
+        0.695627,
+        0.806353,
+        0.798182
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.636398,
+        0.475772,
+        0.238663,
+        1
+      ]
+    },
+    {
+      "Name": "MiniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.145703,
+        0.355719,
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.16779,
+        0.175781,
+        0.494658,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.815705,
+        0.7,
+        0.670474,
+        0.8,
+        0.547945
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.21221,
+        0.447662
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

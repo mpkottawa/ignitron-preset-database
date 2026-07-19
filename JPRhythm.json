@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "533A3FF09295F10017000004",
+  "Name": "JP Rhythm",
+  "Version": "1.0",
+  "Description": "John Petrucci rocks",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.193623,
+        0.305686,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.398937,
+        0.335882,
+        0.276093,
+        0.316837,
+        0.746994,
+        0.80342,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.783482,
+        0.475446,
+        0.59375,
+        0.888394,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.044095,
+        0.508789,
+        0.04515,
+        0.7
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.450704,
+        0.600352
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.391983,
+        0.447698,
+        0.479473,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

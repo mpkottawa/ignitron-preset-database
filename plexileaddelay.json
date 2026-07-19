@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "535F18B8244F54001B000002",
+  "Name": "plexi lead delay",
+  "Version": "1.0",
+  "Description": "q",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.977373,
+        1,
+        0.842797,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.880814,
+        0.709526,
+        0.619586,
+        0.774922,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.612729,
+        0.213759,
+        0.093079,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.558337,
+        0.264935,
+        0.268182,
+        0.540179,
+        0.341152
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.38041,
+        0.757812,
+        0.2875,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

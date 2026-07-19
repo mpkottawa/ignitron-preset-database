@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "24f2a949-1aea-4231-ba59-622c0e97a091",
+  "Name": "Soundgarden - Spoonman",
+  "Version": "0.7",
+  "Description": "The Beatles Riffs",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.5645,
+        0.6762,
+        1.0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0.0,
+        0.7126,
+        0.8114
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5992,
+        0.2442,
+        0.624
+      ]
+    },
+    {
+      "Name": "YJM100",
+      "IsOn": true,
+      "Parameters": [
+        0.6039,
+        0.7804,
+        0.3831,
+        0.6231,
+        0.61
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4541,
+        0.6999,
+        0.0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.0,
+        0.3983,
+        0.7363,
+        0.6,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": true,
+      "Parameters": [
+        0.0702,
+        0.4084,
+        0.2895,
+        0.3883,
+        0.5821,
+        0.65,
+        0.2,
+        1.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

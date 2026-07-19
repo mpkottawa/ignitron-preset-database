@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "570C53E31A29A70E00130BB9",
+  "Name": "WAH",
+  "Version": "1.0",
+  "Description": "Comp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.436657,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.901196,
+        0.677618
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.628893,
+        0.478806,
+        0.606949,
+        0.53855
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.425851,
+        0.912109
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.386582,
+        0.328428,
+        0.69962,
+        0.4,
+        0.54606,
+        0.6
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.516401,
+        0.213383,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.510259,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

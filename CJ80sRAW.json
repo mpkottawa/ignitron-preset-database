@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C7E1C4B480B001A000004",
+  "Name": "CJ 80s RAW",
+  "Version": "1.0",
+  "Description": "Sound of the 80s",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.206403,
+        0.489606,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.957031,
+        0.558125,
+        0.488513,
+        0.675713
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.388965,
+        0.7,
+        0.654768,
+        0.396875,
+        0.621094,
+        0.334395,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.52181,
+        0.726055,
+        0.492371,
+        0.749108,
+        0.700893
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.173967,
+        0.159337,
+        0.580703,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BA471CD33C96400128059A3",
+  "Name": "Heavy clean",
+  "Version": "1.0",
+  "Description": "Heavy Cleans",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.050781,
+        0.645833,
+        0.197597,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.351438,
+        0.749001,
+        0.510178,
+        0.554707,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.402234,
+        1,
+        0.85573
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.688232,
+        0.435491,
+        0.584258,
+        0.876714,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.027083,
+        0.220414,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.574224,
+        0.200734,
+        1,
+        0.463955,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

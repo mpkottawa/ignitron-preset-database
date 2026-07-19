@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5574C4FAC289580012000009",
+  "Name": "EMG",
+  "Version": "1.0",
+  "Description": "Emg",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.016119,
+        0.02606,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.698257,
+        0.715662,
+        0.766597,
+        1
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.795174,
+        0.495983,
+        0.142022,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.277919,
+        0.748193,
+        0.520454,
+        0.723339,
+        0.760381,
+        1
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.498167
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.522321,
+        0.455357,
+        0.446429,
+        0.910076,
+        0.867347
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.080469,
+        0.289152,
+        0.401384
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

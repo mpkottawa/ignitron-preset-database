@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53C3D9A9887CE00014000000",
+  "Name": "FLG LEAD1",
+  "Version": "1.0",
+  "Description": "リード",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.143389,
+        0.137396,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.724999,
+        0.619366,
+        0.370422,
+        0.710563,
+        0.791549,
+        0.654085,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.527152,
+        0.478166,
+        0.5,
+        0.64044,
+        0.438144
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.387641,
+        0.641067,
+        0.25954,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.230282,
+        0.665141,
+        0.525628
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.274285,
+        0.6,
+        0.088777,
+        0.188522,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

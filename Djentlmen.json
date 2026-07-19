@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55855AF1170ECF0F00FF4D5B",
+  "Name": "Djentlmen",
+  "Version": "1.0",
+  "Description": "Got Djent?",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.842773,
+        0.829834
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.319793,
+        0.09375,
+        0.35
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.612387,
+        0.701883,
+        0.94132,
+        0.468173,
+        0.590674
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.614134,
+        0.5,
+        0.788683,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.2,
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.337145,
+        0.664281,
+        0.270625
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.350116,
+        0.2,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

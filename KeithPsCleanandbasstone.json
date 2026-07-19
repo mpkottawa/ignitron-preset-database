@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D97AD14AD4EC70016CB421D",
+  "Name": "Keith P's Clean and bass tone",
+  "Version": "1.0",
+  "Description": "Do all clean Guitar AND Bass tone. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.391821,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.604899,
+        0.299148,
+        0.315018,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.773535,
+        0.742212,
+        0.998698,
+        0.287167,
+        0.547945
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.702194,
+        0.630339,
+        0.41122,
+        0.115917,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.336382,
+        0.2,
+        0.197138,
+        0.822622
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.428367,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

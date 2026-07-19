@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "536FBF9925E64D0015000001",
+  "Name": "TSSF",
+  "Version": "1.0",
+  "Description": "Pop Punk",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.266667,
+        0.364583
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.327659,
+        0.627082,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.257822,
+        1,
+        0.65
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0,
+        0.202501,
+        0.58506,
+        0.645977,
+        0.658631
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.827778,
+        0.646234,
+        1,
+        0.839586,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.37619,
+        0.509524
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

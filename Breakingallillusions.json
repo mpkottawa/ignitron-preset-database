@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D9FD0CCB3BB310016C490A0",
+  "Name": "Breaking all illusions",
+  "Version": "1.0",
+  "Description": "ola metal ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.716493,
+        0.668725,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.386546,
+        0.512407,
+        0.728564
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.510976,
+        0.603593,
+        1,
+        1,
+        0.895067,
+        0.372593,
+        0.690553,
+        0.968595
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.568707,
+        0.545918,
+        0.596599,
+        0.491311,
+        0.478402
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.001172,
+        0.077854,
+        0.046474,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.525108,
+        0.16927,
+        0.6,
+        0.417603,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.07227,
+        0.023906,
+        0.011212,
+        0.3,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

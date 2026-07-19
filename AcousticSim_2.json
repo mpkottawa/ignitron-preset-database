@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54D7C05F0E850F0019000006",
+  "Name": "Acoustic Sim",
+  "Version": "1.0",
+  "Description": "Acoustic sim for single coil -Marc C.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.503727,
+        0.495396
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.4,
+        0.6,
+        0,
+        0.7,
+        0.001
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.122744,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.033226,
+        0.061962,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.052398,
+        0.5,
+        0.125192,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

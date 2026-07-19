@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CC72865D627BF0014584DA9",
+  "Name": "CrustBass",
+  "Version": "1.0",
+  "Description": "Grinding bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.864928,
+        0.16,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.556968
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.31068,
+        0.498056,
+        0.698982
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.446941,
+        0.6,
+        0.6,
+        0.646901,
+        0.682101
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        1,
+        0.7,
+        0.6,
+        0.4,
+        0.586979
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.443153,
+        0.482345,
+        0.456252,
+        0.631377,
+        0.285277
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

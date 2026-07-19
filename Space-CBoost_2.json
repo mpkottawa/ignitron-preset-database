@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5351AD01EA28370009000000",
+  "Name": "Space-C Boost",
+  "Version": "1.0",
+  "Description": "Vibrato, Reverb, Delay, AC Boost",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.53428,
+        0.595667
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": true,
+      "Parameters": [
+        0.082412,
+        0.672086,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.418815,
+        0.383419,
+        0.403226,
+        0.383871,
+        0.642869,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.648312,
+        0.723214,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.095833,
+        0.176956,
+        0.134841,
+        0.670319,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.013567,
+        0.725677,
+        0.529206,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

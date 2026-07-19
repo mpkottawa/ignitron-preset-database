@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56D471756B14580E00750D09",
+  "Name": "Jimmy Ironheart",
+  "Version": "1.0",
+  "Description": "Angry & Loud Overdrive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.455021,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.530614,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.505348,
+        0.038231,
+        1,
+        1,
+        0.7864,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        1,
+        0.060798,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.816005,
+        0.950797,
+        0.4957,
+        0.853481,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.2,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.409337,
+        0.355888,
+        0.273634,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

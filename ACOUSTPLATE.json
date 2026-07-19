@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D9A98702299E000E000000",
+  "Name": "ACOUST PLATE",
+  "Version": "1.0",
+  "Description": "Semi-acústica com som limpo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.730709,
+        0.005,
+        1,
+        0.460916,
+        0.4,
+        0.6,
+        0.005
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.375036,
+        0.786476,
+        0.467989,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": false,
+      "Parameters": [
+        0.120868,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.119345,
+        0.281337,
+        0.281676,
+        0.448135,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.319629,
+        0.288377,
+        0.360083,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

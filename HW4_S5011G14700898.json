@@ -1,0 +1,81 @@
+{
+  "UUID": "9A74BF73-1B09-4065-A19C-972871D044FC",
+  "Name": "Polly",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "BBEOpticalComp",
+      "IsOn": false,
+      "Parameters": [
+        1.0,
+        0.5077,
+        0.0
+      ]
+    },
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": false,
+      "Parameters": [
+        0.0,
+        0.0066,
+        0.0014
+      ]
+    },
+    {
+      "Name": "OverDrivenLuxVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.0954,
+        0.0,
+        0.4,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "Name": "MiniVibe",
+      "IsOn": true,
+      "Parameters": [
+        0.1522,
+        0.0
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": false,
+      "Parameters": [
+        0.0001,
+        0.0116,
+        0.0129,
+        0.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": false,
+      "Parameters": [
+        0.3357,
+        0.2536,
+        0.5208,
+        0.2813,
+        0.2014,
+        0.2014,
+        0.6,
+        1.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

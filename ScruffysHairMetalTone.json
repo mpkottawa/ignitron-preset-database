@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54EE7FDF6E28CF005A000000",
+  "Name": "Scruffy's Hair Metal Tone",
+  "Version": "1.0",
+  "Description": "This tone is a lot like Ratt or Dokken. Not overly distorted, but really nasty if you dig into it!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.301879,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.268446,
+        0.462364,
+        0.696239
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.099377,
+        0.2,
+        0.7,
+        0.482543
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.558753,
+        0.826399,
+        0.372459,
+        0.334253,
+        0.781775,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.607144,
+        0.462053,
+        0.665179,
+        0.505951,
+        0.526934
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.336357,
+        0.508203,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.056024,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F55F99D08CDC000D000000",
+  "Name": "Dreamy Clean",
+  "Version": "1.0",
+  "Description": "clean chorus ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.325172,
+        0.328037,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.248017,
+        0.118567
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.694564,
+        0.4,
+        0.935802,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.858134,
+        0.669154,
+        0.475447,
+        0.569805,
+        0.813636
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.15482,
+        0.5,
+        0.761354,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.734119,
+        0.421326,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.172086,
+        0.5,
+        0.318849,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

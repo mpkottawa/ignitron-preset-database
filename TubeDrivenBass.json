@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D0AB2541F0870016000002",
+  "Name": "Tube Driven Bass",
+  "Version": "1.0",
+  "Description": "Bass 360 with Tube Driver and Reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.384579,
+        0.603908,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.73738,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.748083,
+        0.483501,
+        0.303016,
+        1
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        0.6,
+        0.6,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.81265,
+        0.60491,
+        0.553869,
+        0.529465,
+        0.495536
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.256814,
+        0.545376,
+        0.628157,
+        0.044804,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.243533,
+        0.191962,
+        0.235441,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

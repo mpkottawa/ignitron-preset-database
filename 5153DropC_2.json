@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58ABC59C159F1C03C303BA72",
+  "Name": "5153 Drop C",
+  "Version": "1.0",
+  "Description": "Drop C 5153 using iPhone 5 with iRig cord plugged into an amp with a aux cord make sure not to clip ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.696616,
+        0.715484,
+        0.444663,
+        0.581741,
+        0.423143,
+        0.507046,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.518128,
+        0.071574,
+        0.133878,
+        0.893539,
+        0.681361,
+        0.496366,
+        0.499652
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.653189,
+        0.483335,
+        0.714135,
+        0.790829
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.710273,
+        0.195394
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.671505
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.33892,
+        0.34905,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

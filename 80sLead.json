@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52885080A8C31F001C000002",
+  "Name": "80s Lead",
+  "Version": "1.0",
+  "Description": "80s Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.213021,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.512098,
+        0.678508,
+        0.479002,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.498827,
+        0.715234,
+        0.855752,
+        0.471094,
+        0.728383,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.561899,
+        0.428571,
+        0.388393,
+        0.553571,
+        0.575892
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.230018,
+        0.448058,
+        0.516484,
+        0.204095,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.348948,
+        0.628906,
+        0.174692,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

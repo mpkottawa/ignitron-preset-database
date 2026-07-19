@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B7C60C7F221F10013E69ECB",
+  "Name": "chameleon dist",
+  "Version": "1.0",
+  "Description": "dist",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.293401,
+        0.586942,
+        0.788045,
+        0.913706,
+        0.791749
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.791727,
+        1,
+        1,
+        0.533582,
+        0.487057,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.000617,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.71424,
+        0.241588
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.100213,
+        0.313375,
+        0.304285,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.723631,
+        0.816662,
+        0.213448
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.10459,
+        0.171343,
+        0.591701,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

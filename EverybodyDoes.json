@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "572BE04C5F54230E00479668",
+  "Name": "Everybody Does",
+  "Version": "1.0",
+  "Description": "Julien Baker acoustic sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.362223,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.755091,
+        0.54375,
+        0.21875,
+        0.61819,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.623527,
+        0.547128,
+        0.63527,
+        0.716495,
+        0.692792
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.23046,
+        0.421859,
+        0.679835,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.397266,
+        0.692578,
+        0.240921,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

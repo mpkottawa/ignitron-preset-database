@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5955CC2F1DFA6C02ED371264",
+  "Name": "CHORUS",
+  "Version": "1.0",
+  "Description": "Dung dAlAt Chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.074179,
+        0.380057,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.150469,
+        0.68238
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.642367,
+        0.655147,
+        0.504107,
+        0.304569,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.292509,
+        0.561343,
+        0.615328,
+        0.41446,
+        0.819555,
+        0.254086,
+        0.446631
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.168823,
+        0.592658,
+        0.660937,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.549817,
+        0.102056,
+        0.165226,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.146803,
+        0.686501,
+        0.264895,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

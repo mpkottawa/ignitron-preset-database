@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "582B3DD3ADAB2800109011EA",
+  "Name": "Haikuotiankong",
+  "Version": "1.0",
+  "Description": "海阔天空",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.7,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.263911,
+        0.259868,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.446429,
+        0.533163,
+        0.5,
+        0.510204,
+        0.488478
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.481474,
+        7.9e-05,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.615447,
+        0.486136,
+        1,
+        0.119326,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.478632,
+        0.49058,
+        1,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

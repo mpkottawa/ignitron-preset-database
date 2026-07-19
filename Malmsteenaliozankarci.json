@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "531342EE270865000C000000",
+  "Name": "Malmsteen ali ozan karci",
+  "Version": "1.0",
+  "Description": "Malmsteen",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.434876,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.763086,
+        0.505611
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.7,
+        0.4,
+        0.6,
+        0.713281,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.749414,
+        0.392709,
+        0.640625,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.705501,
+        0.528273,
+        0.745536,
+        0.587351,
+        0.236525
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.514736,
+        0.404967,
+        0.417021,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.22926,
+        0.628906,
+        0.373228,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

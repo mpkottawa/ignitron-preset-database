@@ -1,0 +1,81 @@
+{
+    "PresetNumber": 127,
+    "UUID": "63382bc1-e6eb-4a66-9c87-15aa650d589f",
+    "Name": "Whole Lotta Love Jimmy Page Led Zeppelin",
+    "Version": "0.7",
+    "Description": "jimmy page city",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                0.2733
+            ]
+        },
+        {
+            "Name": "LA2AComp",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                0.6932,
+                0.6873
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": true,
+            "Parameters": [
+                0.3423,
+                1,
+                0.5705
+            ]
+        },
+        {
+            "Name": "ADClean",
+            "IsOn": true,
+            "Parameters": [
+                0.6509,
+                0.7301,
+                0.7299,
+                0.702,
+                0.6509
+            ]
+        },
+        {
+            "Name": "Tremolo",
+            "IsOn": false,
+            "Parameters": [
+                0.4541,
+                0.6999,
+                0.5962
+            ]
+        },
+        {
+            "Name": "VintageDelay",
+            "IsOn": true,
+            "Parameters": [
+                0.1478,
+                0.3433,
+                0.2522,
+                0
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.5379,
+                0.5067,
+                0.4179,
+                0.3008,
+                0.6023,
+                0.5941,
+                0
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

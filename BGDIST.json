@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5674C93112EF040E00B4C64B",
+  "Name": "BG DIST",
+  "Version": "1.0",
+  "Description": "Dung dAlAt Dist BG",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.062193,
+        0.3319,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.477304,
+        0.338618,
+        0.707231,
+        0.237175
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.746834,
+        0.357205,
+        0.552221,
+        0.693863,
+        0.740466,
+        0.366424,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.408738,
+        0.42327,
+        0.625063,
+        0.456089,
+        0.700818,
+        0.305501,
+        0.496774
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.360791,
+        0.982439,
+        0.4,
+        0.8127
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.378309,
+        0.156594,
+        0.117937,
+        0.651886,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.280714,
+        0.603229,
+        0.026305,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

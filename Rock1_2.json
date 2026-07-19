@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540AE041DE9E13000F000000",
+  "Name": "Rock 1",
+  "Version": "1.0",
+  "Description": "Rock tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.121094,
+        0.099609,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.883873,
+        0.582816
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.587133,
+        0.496748,
+        0.501171,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.90822,
+        0.532224
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.898438,
+        0.821314,
+        0.600608,
+        0.600381,
+        0.797576,
+        0.619623,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.399399,
+        0.118803,
+        0.102884,
+        0.630903,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.239251,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

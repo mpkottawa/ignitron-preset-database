@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "524457A10C412D000E000000",
+  "Name": "Merrow Fiahhhhh",
+  "Version": "1.0",
+  "Description": "Compressed & Boosted Merrow Fire",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.512165,
+        0.709173
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.362309,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.285866,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.330787,
+        0.81493,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.670013,
+        0.426026,
+        0.6,
+        0.489199,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.633287,
+        0.408879,
+        0.289645,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.528571,
+        0.347619,
+        0.542858,
+        0.419047,
+        0.595238
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

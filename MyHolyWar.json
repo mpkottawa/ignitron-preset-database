@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5270153852FFF8000A000000",
+  "Name": "My Holy War",
+  "Version": "1.0",
+  "Description": "Tight chunky rhythm sound for Megadeth's Holy Wars... The Punishment Due",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.729323,
+        0.423628,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.301505,
+        0.906629,
+        0.572397,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.154065,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.599924,
+        0.604229,
+        1,
+        0.631589,
+        0.765151,
+        0.841113,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.773313,
+        0.383929,
+        0.584822,
+        0.857143,
+        0.62048
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.054976,
+        0.043607,
+        0.416036,
+        0.148302,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.302931,
+        0.028219
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

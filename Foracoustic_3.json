@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56C88F25C926940E003C1A7A",
+  "Name": "For acoustic",
+  "Version": "1.0",
+  "Description": "_____",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.268546,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.719141,
+        0.701544
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.395585,
+        0.100657,
+        0.757605,
+        0
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.4,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.47826,
+        0.537267,
+        0.450057,
+        0.972826,
+        0.856741
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.144562,
+        0.453642,
+        1,
+        0.448486,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.168359,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

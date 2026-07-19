@@ -1,0 +1,87 @@
+{
+    "PresetNumber": 127,
+    "UUID": "8a6b9ca2-adef-4bf5-a885-12b353978655",
+    "Name": " 80\u2019s-90\u2019s Hair Metal Shred",
+    "Version": "0.7",
+    "Description": "Tubescreamer, Fireball, EQ, Reverb",
+    "Icon": "icon.png",
+    "BPM": 123,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.3487,
+                0.3409,
+                1
+            ]
+        },
+        {
+            "Name": "BlueComp",
+            "IsOn": true,
+            "Parameters": [
+                0.4863,
+                0.5253,
+                0.4931,
+                0.6441
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": true,
+            "Parameters": [
+                0.5011,
+                0.6034,
+                0.6489,
+                0
+            ]
+        },
+        {
+            "Name": "SwitchAxeLead",
+            "IsOn": true,
+            "Parameters": [
+                0.7004,
+                0.504,
+                0.1554,
+                0.6031,
+                0.7905
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": true,
+            "Parameters": [
+                0.4051,
+                0.0996,
+                0.3918,
+                0.3971
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": true,
+            "Parameters": [
+                0.2008,
+                0.1268,
+                0.6021,
+                0.3,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.2,
+                0.3536,
+                0.2895,
+                0.2068,
+                0.4871,
+                0.5123,
+                0.2,
+                1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

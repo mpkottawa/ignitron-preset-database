@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "638D00AC2F709A00153697B8",
+  "Name": "Did",
+  "Version": "1.0",
+  "Description": "Nice tone from Joel",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.142612,
+        0.001171,
+        0.5
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.739589,
+        0.646608,
+        0.3775
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.585609,
+        0.991212,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.883016,
+        0.717518,
+        0.69622,
+        0.720615,
+        0.749677,
+        0.84023,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.364938,
+        0.319048,
+        0.431032,
+        0.427167,
+        0.274919
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.152777,
+        0.187337,
+        0.087629,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

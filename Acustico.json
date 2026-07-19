@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54AAB566E54910000E000006",
+  "Name": "Acustico",
+  "Version": "1.0",
+  "Description": "Acoustic guitar! Set your pickup selector in the middle and control with eq The bass frequency....enjoy!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.399366,
+        0.679687,
+        0.187594,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.663073,
+        0.71091
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.890262,
+        0.4,
+        0.747136,
+        0.6,
+        0.661652,
+        0.005
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.413486,
+        0.385496,
+        0.531521,
+        0.47055,
+        0.502544
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.639189,
+        0.506835,
+        0.573005,
+        0.626924,
+        0.493858,
+        0.729581,
+        0.514922
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.607938,
+        0.386445,
+        0.148487
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5338E6E6B5D34A000F000000",
+  "Name": "echorama",
+  "Version": "1.0",
+  "Description": "lots of echo & reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.87546,
+        0.653906,
+        0.589453,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.544352,
+        0.580769
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.773913,
+        0.324879,
+        0.482813,
+        0.436469,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.410714,
+        0.379464,
+        0.491071,
+        0.482142,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.574957,
+        0.6,
+        0.595585,
+        0.518397,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.306235,
+        0.391215,
+        0.530775,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

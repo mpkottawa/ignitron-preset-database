@@ -1,0 +1,81 @@
+{
+    "PresetNumber": 127,
+    "UUID": "2ff47f4b-57f1-43e1-a1ef-158b8d6d9bff",
+    "Name": "GnR Lead",
+    "Version": "0.7",
+    "Description": "4-Metal",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.0938,
+                0.0816,
+                1
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": false,
+            "Parameters": [
+                0.435,
+                0.6476
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": true,
+            "Parameters": [
+                0.57,
+                0.5,
+                0.62
+            ]
+        },
+        {
+            "Name": "Plexi",
+            "IsOn": true,
+            "Parameters": [
+                0.7273,
+                0.2717,
+                0.552,
+                0.5917,
+                0.348
+            ]
+        },
+        {
+            "Name": "Tremolo",
+            "IsOn": false,
+            "Parameters": [
+                0.4541,
+                0.6999,
+                0.5962
+            ]
+        },
+        {
+            "Name": "VintageDelay",
+            "IsOn": true,
+            "Parameters": [
+                0.5706,
+                0.2683,
+                0.1549,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.237,
+                0.15,
+                0.5,
+                0.3464,
+                0.3699,
+                0.35,
+                0.1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

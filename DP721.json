@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B570EC4124B2E001391CE31",
+  "Name": "DP 7 21",
+  "Version": "1.0",
+  "Description": "Dual",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.716837,
+        1,
+        0,
+        0.70229
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.647959,
+        1,
+        0.456633,
+        0.216285
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.669211,
+        1,
+        0.486005,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.10306,
+        0.817246,
+        0.263866,
+        0.188839,
+        0.284932,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.48138,
+        0.372031,
+        0.459382,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.052705,
+        0.203222,
+        0.571226,
+        0.375514,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.123956,
+        0.588931,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

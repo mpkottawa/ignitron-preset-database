@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5271CDAF6F56180013000000",
+  "Name": "Gemanon Live v1",
+  "Version": "1.0",
+  "Description": "Ryan's live tone for Gemanon shows.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.703852,
+        0.668987,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.44961,
+        0.623047,
+        0.518883,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.75181,
+        0.156836,
+        0.342596,
+        0.598451,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.608983,
+        0.270671,
+        0.783482,
+        0.703125,
+        0.573471
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.131765,
+        0.249687,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.03418,
+        0.720117,
+        0.803321,
+        0.026206,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

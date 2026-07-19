@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "563631F3D25CF30E00E4FEBE",
+  "Name": "Ed",
+  "Version": "1.0",
+  "Description": "Crunch 1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.625393,
+        0.68042,
+        0.101519,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.684752,
+        0.2,
+        1,
+        0.577344
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.11353,
+        0.142832,
+        0.148438,
+        0.347864,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.325448,
+        0.22404,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.505198,
+        0.662667,
+        0.738918,
+        0.567857,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.590164,
+        0.692969,
+        0.297475,
+        0,
+        0.608854,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C989926500B7C001451C67D",
+  "Name": "XSONIC CLEAN",
+  "Version": "1.0",
+  "Description": "Warm，glassy clean tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.883214,
+        0.880776
+      ]
+    },
+    {
+      "Name": "Hiwatt103",
+      "IsOn": true,
+      "Parameters": [
+        0.426491,
+        0.6,
+        0.595001,
+        0.613423,
+        0.522075,
+        0.920828,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.578534,
+        0.5,
+        0.609948,
+        0.698953
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.252505,
+        0.27753,
+        0.668787,
+        0.571342,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.292708,
+        0.6,
+        0.049498,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

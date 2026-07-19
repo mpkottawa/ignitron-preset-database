@@ -1,0 +1,76 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539930C22647880015000000",
+  "Name": "Orange Cream Soda",
+  "Version": "1.0",
+  "Description": "EQ and BAssmaster in front of the AD200 with HPF and LA comp on the back. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.745045,
+        0.206071,
+        0
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.772917
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.547407,
+        0.724891,
+        0.640692,
+        0.45836,
+        0.545048
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.84171,
+        0.634315,
+        0.641442,
+        0.523263,
+        0.504096
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.074963,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.800556,
+        0.354277
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

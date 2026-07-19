@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56D63E95E63D250E00DAD276",
+  "Name": "Vox meets Slayer",
+  "Version": "1.0",
+  "Description": "Heavenly Clean, Hellish Distortion: Use DiMarzio Liquifire pickups for the neck position and Seymour Duncan Dimebucker for the bridge position in your Guitar ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.800191,
+        0.738809,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1,
+        0.592784
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.984375,
+        0.499584,
+        0.99375,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.490916,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.50625,
+        1,
+        1,
+        0.501258,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.717917,
+        0.490279,
+        0.505391,
+        0.3
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.471795,
+        1,
+        0.468685
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

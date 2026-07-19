@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5CDB3A586329840014D5143E",
+  "Name": "SATRIANI_@@@",
+  "Version": "1.0",
+  "Description": "Surf with the alien",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.84375
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.505968,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.21476,
+        0.695154,
+        0.593583,
+        0.672231
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.623203,
+        0.320677,
+        0.679862,
+        0.801974,
+        0.778125,
+        0.825941,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.433025,
+        0.241816
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.114167,
+        0.248232,
+        0.217446,
+        0.50782,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.184085,
+        0.5,
+        0.167174,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

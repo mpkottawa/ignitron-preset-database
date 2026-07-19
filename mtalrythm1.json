@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54BE965A5F1B990017000006",
+  "Name": "métal rythm 1",
+  "Version": "1.0",
+  "Description": "Métal basic présent",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.117561,
+        0.36478,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.419922,
+        0.32975
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.48714,
+        0.270877,
+        0.843263,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.352679,
+        0.65625,
+        0.888393,
+        0.709821,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.471094,
+        0.772265,
+        0.549218,
+        0.725886,
+        0.809375,
+        0.584375,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.155127,
+        0.533827,
+        0.764834,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.140295,
+        0.626953,
+        0.505616,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

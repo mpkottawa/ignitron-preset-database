@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "582F92192D1E0700109928A0",
+  "Name": "ENVELOPE BASS",
+  "Version": "1.0",
+  "Description": "Bass tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.90625,
+        0.161016,
+        0.465628
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.56,
+        0.4,
+        0.4,
+        1,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.791349,
+        0.772082,
+        0.527922,
+        0.621997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.367684,
+        0.600859,
+        0.385185,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.657552,
+        0.735171,
+        0.256619,
+        0.5,
+        0.274707,
+        0.31604,
+        0.5
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.33,
+        0.4,
+        0.4,
+        0.882969,
+        0.897326,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

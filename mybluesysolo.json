@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54289D3624C20E0012000000",
+  "Name": "my bluesy solo",
+  "Version": "1.0",
+  "Description": "sustain til orgasim",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.630513,
+        0.006282,
+        0.65
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.821486,
+        0.759325,
+        0.646875,
+        0.765422,
+        0.759375,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.421875,
+        0.568359,
+        0.346686,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.44434,
+        0.447916,
+        0.572619,
+        0.446726,
+        0.499918
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.600601
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

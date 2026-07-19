@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521014CEE530B00016000001",
+  "Name": "Fretless",
+  "Version": "1.0",
+  "Description": "Chorus and reverb. Perfect for backing acoustic guitars or for ballads. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.852576,
+        0.352083,
+        0.720834,
+        0.502083,
+        0.616346,
+        0.646053,
+        0.595582
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.498619,
+        0.659194,
+        0.376231,
+        0.675694,
+        0.517956,
+        0.501323
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.499494,
+        0.5,
+        0.200979,
+        0.7
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.027083,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.802084,
+        0.748655
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

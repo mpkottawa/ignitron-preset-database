@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F8A5043F49A10018000000",
+  "Name": "Clean SamX",
+  "Version": "1.0",
+  "Description": "Clean sound, try it!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.499817,
+        0.503347,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.806407,
+        0.599728,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "SexyChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.703305,
+        0.890234,
+        0.626953,
+        0.5,
+        0.717066,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.648746,
+        0.354272,
+        0.540477,
+        0.731314,
+        0.571429
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.607064,
+        0.332125,
+        0.404253,
+        0.49614
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.221091,
+        0.08957,
+        0.602766,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.300113,
+        0.598943,
+        0.333226,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

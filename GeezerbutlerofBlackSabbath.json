@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5951B0F86EF49501CCA4BDF5",
+  "Name": "Geezer butler of Black Sabbath",
+  "Version": "1.0",
+  "Description": "Use with Pbass or jazz bass with tone rolled off almost all the way and middle pickup all the way ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.770397,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.227191,
+        0.6,
+        0.6,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.193678,
+        0.866084,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.34697,
+        0.476843,
+        0.902353
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        1,
+        0.678636,
+        0.194396,
+        0.819305,
+        0.682727
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

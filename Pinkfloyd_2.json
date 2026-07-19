@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53FCA0CA28E15D001B000000",
+  "Name": "Pink floyd",
+  "Version": "1.0",
+  "Description": "N/gate Fuzz Lead 800 Eq D/Dly  D/Rvb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.364765
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.585279,
+        0.3,
+        0.70554,
+        0.517969,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.004213,
+        0.505027,
+        0.110427
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.539578,
+        0.781249,
+        0.611607,
+        0.65625,
+        0.620536
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.249631,
+        0.429253,
+        0.343781,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.462036,
+        0.628906,
+        0.165286,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

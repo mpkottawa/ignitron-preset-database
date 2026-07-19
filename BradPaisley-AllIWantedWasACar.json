@@ -1,0 +1,82 @@
+{
+  "BPM": 120.0,
+  "Checksum": "33",
+  "Description": "Vox, tape slapback, compression - use tele bridge pickup",
+  "Icon": "icon.png",
+  "Name": "Brad Paisley - All I Wanted Was A Car",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "Noisegate",
+      "Parameters": [
+        0.33,
+        0.2126,
+        0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Compressor",
+      "Parameters": [
+        0.6772,
+        0.2832
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "DelayRe201",
+      "Parameters": [
+        0,
+        0.1958,
+        0.0688,
+        0.2747,
+        1
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "GraphicalEQ7",
+      "Parameters": [
+        0.3238,
+        0.7619,
+        0.6,
+        0.5,
+        0.419
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "AC Boost",
+      "Parameters": [
+        0.6541,
+        0.3502,
+        0.4033,
+        0.3539,
+        0.8237,
+        1
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Noisegate",
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "FreeVerb",
+      "Parameters": [
+        0.6348,
+        0.627,
+        0.3652,
+        0.4
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "513EB4B2EF99B7000C000006",
+  "Version": "0.7"
+}

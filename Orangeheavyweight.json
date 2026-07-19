@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5504B08F48BBDD0015000000",
+  "Name": "Orange heavyweight",
+  "Version": "1.0",
+  "Description": "Oranged sound for heavy riffs",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.495257,
+        0.491528,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.38125,
+        0.543035
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.439928,
+        0.618729,
+        0.301703,
+        0.425484,
+        0.182286,
+        0.896157
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.778164,
+        0.44672,
+        0.511353,
+        0.884261,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.449332,
+        0.427428,
+        0.454854,
+        0.551874,
+        0.419655,
+        0.44742,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.28528,
+        0.517974,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.063951,
+        0.647861,
+        0.395326,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

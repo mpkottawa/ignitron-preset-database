@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C9AD937BE574000D000000",
+  "Name": "Woof (wha wha)",
+  "Version": "1.0",
+  "Description": "clean autowha",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.501959,
+        0.466087,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.434026,
+        0.60491,
+        0.566964,
+        0.364408,
+        0.649553
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.564407,
+        0.855186,
+        0.469624,
+        0.821159,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.45384,
+        0.301801,
+        0.392399,
+        0.315023,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.115218,
+        0.102379,
+        0.377561,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.322321,
+        0.212241,
+        0.767859,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54BA396F5478920011000006",
+  "Name": "Slap 1",
+  "Version": "1.0",
+  "Description": "Ampeg slap",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.208512,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.6875,
+        0.807763,
+        0.512673,
+        0,
+        0.867049
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.309127,
+        0.5
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.371875,
+        0.455961,
+        0.299601,
+        0.496984,
+        0.846875,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.167245,
+        0.163876,
+        0.685879,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.728261,
+        0.418478,
+        0.641304,
+        0.565217,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

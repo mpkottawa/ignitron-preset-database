@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54FB8A5BEE8F800019000001",
+  "Name": "Authentic Crunch",
+  "Version": "1.0",
+  "Description": "for Strat",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.644033,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.681883,
+        0.258424,
+        0.831837,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.369153,
+        0.271344,
+        0.133333,
+        0.480747,
+        0.992188,
+        0.491389,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.579757,
+        0.235331,
+        0.095192,
+        0.459821,
+        0.598851
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.158804,
+        0.079022,
+        0.665914,
+        0.234767,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.165286,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

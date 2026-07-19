@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AA79AE5C6F0F1001378D5C8",
+  "Name": "Clean 2",
+  "Version": "1.0",
+  "Description": "Clean 2",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.605927,
+        0.799558,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.098643,
+        0.299021
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.236149,
+        0.324219,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.785964,
+        0.7,
+        0.6,
+        0.8,
+        0.547945
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.319048,
+        0.5,
+        0.671429,
+        0.60417
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.066142,
+        0.645627,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.221432,
+        1,
+        0.488212
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

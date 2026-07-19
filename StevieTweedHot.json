@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F2C5BC8F20310014000004",
+  "Name": "Stevie Tweed Hot",
+  "Version": "1.0",
+  "Description": "Cool Drive Chorus Bassman",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.738555,
+        0.459821,
+        0.638392,
+        0.879464,
+        0.616071
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.32249,
+        0.297457,
+        0.7,
+        0.727734
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.269277,
+        0.681689,
+        0.177484,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.260098,
+        0.518444,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.095032,
+        0.617366,
+        0.644793,
+        0.3
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.8,
+        0.6,
+        0.6,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

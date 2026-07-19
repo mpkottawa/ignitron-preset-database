@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D471F98951280015000000",
+  "Name": "alt rock?",
+  "Version": "1.0",
+  "Description": "good for foo fighters,blink 182 etc",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.653657,
+        0.60004,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.18652,
+        0.81472,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.70315,
+        0.981014,
+        0.302083,
+        1
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.629583,
+        0.503539,
+        0.676571,
+        0.610224,
+        0.7,
+        0.684745
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.814286,
+        0.47619,
+        0.819047,
+        0.680952,
+        0.538988
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.127712,
+        0.335417,
+        0.527707,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.255412,
+        0.19431,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

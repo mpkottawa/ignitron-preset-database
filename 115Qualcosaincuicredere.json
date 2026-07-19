@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "586BDC931E46BB0010585537",
+  "Name": "115Qualcosa in cui credere",
+  "Version": "1.0",
+  "Description": "SuperMe ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.415347,
+        0.587418
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.357299,
+        0.65,
+        0.45,
+        0.442026,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.475726,
+        0.23237,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.759388,
+        0.624352,
+        0.790155,
+        0.759067,
+        0.428743
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.59043,
+        0.007174,
+        0.015725,
+        0.169935,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1125,
+        0.165837,
+        0.359965
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63125,
+        0.352614
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

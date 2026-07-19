@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C5D8461AEE8E0010000000",
+  "Name": "TF LEAD",
+  "Version": "1.0",
+  "Description": "LEAD ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.481398,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.353174,
+        0.708334
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.83633,
+        0.36333,
+        0.888244,
+        0.130908,
+        0,
+        0.831747
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.577702,
+        0.43457,
+        0.255986,
+        0.814267,
+        0.14042,
+        0.538877
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.088633,
+        0.2,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.113562,
+        0.289802,
+        0.121389,
+        0.525024,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320938,
+        0.071289,
+        0,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

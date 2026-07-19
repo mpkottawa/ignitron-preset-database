@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F9D46DB07B30000C000000",
+  "Name": "Freeze blues",
+  "Version": "1.0",
+  "Description": "cold shot sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.275792,
+        0.006841,
+        0
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.477876,
+        0.908014,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.789062,
+        0.4153
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0,
+        1,
+        0.560185,
+        0.902905,
+        0.538506,
+        0.333499
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.064022,
+        0.215168,
+        0.691797,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.30361,
+        0.579324,
+        0.737394,
+        0.632822,
+        0.30146
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.469606,
+        0.538209,
+        0.73784,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

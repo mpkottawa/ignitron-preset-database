@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C5AD59340B1C500147E088C",
+  "Name": "Kogda soło",
+  "Version": "1.0",
+  "Description": "AutoWah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.43,
+        0.4,
+        0.4,
+        0.52347,
+        0.680006,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.212836,
+        0.335944,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.512612,
+        0.949757,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.400698,
+        0.605201,
+        0.427578,
+        0.697635,
+        0.652204,
+        0.57708,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.24148,
+        0.119214,
+        0.632049,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.208951,
+        0.801667,
+        0.331077,
+        0.4
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.199706,
+        0.276559
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

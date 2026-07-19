@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "80dd2593-0e13-490d-a230-284e92466411",
+  "Name": "Silver Chair- Israel's Son",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.8508,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1.0,
+        0.9369,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1.0,
+        0.4428,
+        0.9467,
+        0.4019,
+        0.5272
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.6044,
+        0.663,
+        0.6552
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.3818,
+        0.3983,
+        1.0,
+        0.6,
+        1.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": false,
+      "Parameters": [
+        1.0,
+        0.0554,
+        0.0,
+        1.0,
+        0.9944,
+        1.0,
+        0.5,
+        0.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

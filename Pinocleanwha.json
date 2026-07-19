@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530B5FBBE7D0220010000002",
+  "Name": "Pino clean wha",
+  "Version": "1.0",
+  "Description": "pino cagnetta",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.638738,
+        0.673893,
+        0.687845,
+        0.818176,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.630589,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.159032,
+        0.33631,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.270627,
+        0.199219,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.191797,
+        1,
+        0.372718,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.209532,
+        0.467851,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

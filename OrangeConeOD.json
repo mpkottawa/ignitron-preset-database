@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D9EF86733C450013000004",
+  "Name": "Orange Cone OD",
+  "Version": "1.0",
+  "Description": "Made for my Fender Jazz with flats, this is the AD200 with a bit of paper cone fuzz via an HPF and a BDDI in front of the amp. LA Comp on the backside. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.796032
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.843749,
+        0.098481,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.599256,
+        0.636608,
+        0.605506,
+        0.396726,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.142289,
+        1
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.436354,
+        0.720834,
+        0.6,
+        0.098221,
+        0.460417
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.6375,
+        0.816666,
+        0.4,
+        0.410784,
+        0.7
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.907363,
+        0.198324
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

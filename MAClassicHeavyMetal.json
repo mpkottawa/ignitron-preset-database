@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527AB63C7E8B420009000000",
+  "Name": "MA Classic Heavy Metal",
+  "Version": "1.0",
+  "Description": "Classic Metal preset ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.213752,
+        0.133789,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.504903,
+        0.881004
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.391667,
+        0.671873,
+        0.731367
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.765422,
+        0.698551,
+        0.319728,
+        0.644562,
+        0.59036,
+        0.503789,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.44355,
+        0.454613,
+        0.578424,
+        0.604762,
+        0.488244
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0,
+        0.7
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.154604,
+        0.042183,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,80 @@
+{
+    "PresetNumber": 127,
+    "UUID": "794d08ad-0108-4fd9-b988-fbb8a8568058",
+    "Name": "The Cure - Pictures of you",
+    "Version": "0.7",
+    "Description": "based on Johnny Clean... Pink Floyd - Run Like Hell - Marc C.",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.1348,
+                0,
+                1
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                0.435,
+                0.6476
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": true,
+            "Parameters": [
+                0.767
+            ]
+        },
+        {
+            "Name": "Twin",
+            "IsOn": true,
+            "Parameters": [
+                0.6961,
+                0.3717,
+                0.4532,
+                0.5492,
+                0.8031
+            ]
+        },
+        {
+            "Name": "Flanger",
+            "IsOn": true,
+            "Parameters": [
+                0.6791,
+                0.7207,
+                0.3174
+            ]
+        },
+        {
+            "Name": "VintageDelay",
+            "IsOn": true,
+            "Parameters": [
+                0.3584,
+                0.6878,
+                0.7182,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.8,
+                0.1805,
+                0.5786,
+                0.6786,
+                0.6249,
+                0.3571,
+                0.5,
+                1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "612112AEE0AEA2001750B155",
+  "Name": "Rhythm",
+  "Version": "1.0",
+  "Description": "Rhythm",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.61171,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.672755,
+        0.689395
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.495126,
+        0.181082,
+        0.836723,
+        0.2,
+        0.617607,
+        0.833378,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.19525,
+        0.186605,
+        0.749658,
+        0.615295,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.352352,
+        0.6,
+        0.611372,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.485194,
+        0.2,
+        0.272114,
+        0.666528
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

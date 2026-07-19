@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52ECD2654939C10014000000",
+  "Name": "Main Clean",
+  "Version": "1.0",
+  "Description": "A nice warm clean tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.72198,
+        0.448039,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.487129,
+        0.474609,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.30697,
+        0.051111,
+        0.188601,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.044268,
+        0.830078,
+        0.574524,
+        0.782508,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.053571,
+        0.522321,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.39728,
+        0.080078,
+        0.151082,
+        0.187166
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FCA6C95D544B0009000000",
+  "Name": "A1 Crunch ENGL Scarico",
+  "Version": "1.0",
+  "Description": "Crunch ENGL",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.325781,
+        0.6,
+        0.4,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.265102,
+        0.322821,
+        0.285911,
+        0.9951,
+        0.510104
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.600789,
+        0.418751,
+        0.448052,
+        0.513636,
+        0.671347
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.326901,
+        0,
+        0.93903,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.405829,
+        0.324035,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A20C3B252B710016000002",
+  "Name": "Solo laut",
+  "Version": "1.0",
+  "Description": "bla",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.140279,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.412673,
+        0.578552,
+        0.514467,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.872995,
+        0.969383,
+        0.617097,
+        0.127506,
+        0.593939,
+        0.486883,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.519048,
+        0.397619,
+        0.369495,
+        0.542857,
+        0.595982
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.621241,
+        0.58462,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "511070F944FCC6000B000000",
+  "Name": "jym666 lead with delay",
+  "Version": "1.0",
+  "Description": "good lead tone for sweeps",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.360417,
+        0.14375,
+        0.4
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.719044,
+        0.619566,
+        0.5,
+        0.645833,
+        0.61875,
+        0.660417,
+        0.383333
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.8625,
+        0.770833
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.789584,
+        1,
+        0.6,
+        0.391667,
+        0.846529,
+        0.587785,
+        0.325,
+        0.685416
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

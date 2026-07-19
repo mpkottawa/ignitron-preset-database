@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "569A984E4150000E000DA261",
+  "Name": "Bluesmetal",
+  "Version": "1.0",
+  "Description": "P",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        1,
+        0.6,
+        0.2,
+        0.7,
+        0.979096,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.536474,
+        0.526209,
+        0.528078,
+        0.455752,
+        0.707098,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.334058,
+        0.458086,
+        0.587598
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.343459,
+        0.374066,
+        0.866329
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.012403,
+        0.537584,
+        0.2891,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.196538,
+        0.419518,
+        0.3,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

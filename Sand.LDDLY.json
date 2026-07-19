@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5426C80EDB599E0010000006",
+  "Name": "Sand.   LD/DLY",
+  "Version": "1.0",
+  "Description": "Metallica Black Album lead w/ delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.608203,
+        0.6,
+        0.348047
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.687868,
+        0.648781,
+        0.436444,
+        0.147172,
+        0.558985
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.1875,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        0
+      ]
+    },
+    {
+      "Name": "JCM900",
+      "IsOn": true,
+      "Parameters": [
+        0.557969,
+        0.650885,
+        0.462501,
+        1,
+        0.7,
+        0.65
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.267188,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

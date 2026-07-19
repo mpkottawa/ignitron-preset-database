@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51DED894233E7F0013000000",
+  "Name": "En tu luz",
+  "Version": "1.0",
+  "Description": "En espiritu y en verdad ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.488101,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.818482
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.727543,
+        0.516667,
+        0.609552
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.862078,
+        0.853531,
+        0.425735,
+        0.320967,
+        0.725,
+        0.795292,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.383337,
+        0.439935,
+        0.552922,
+        0.669724,
+        0.618425
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.215279,
+        0.366909,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.135915,
+        0.541016,
+        0.113361,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

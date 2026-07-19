@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BCA11ABEE22BE00123575EC",
+  "Name": "PATTISON bass sim with chorus 2",
+  "Version": "1.0",
+  "Description": "This is a bass sim for guitar with a chorus effect",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.449546,
+        0.385357,
+        0.603206,
+        1,
+        0.342772,
+        0.363688,
+        0.991694
+      ]
+    },
+    {
+      "Name": "SuperBassman",
+      "IsOn": true,
+      "Parameters": [
+        0.419591,
+        0.644963,
+        0.988504,
+        1,
+        0.898439,
+        0.5451,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.752714,
+        0.820042,
+        0,
+        0.713159
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.75,
+        0.165746
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        0.648103
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.733711,
+        0.22705,
+        0.718098,
+        0.867414
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

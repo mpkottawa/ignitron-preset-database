@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527AB7053B80AF000E000000",
+  "Name": "MA Pre Amp",
+  "Version": "1.0",
+  "Description": "Use with direct into amp or into a Pod HD, Boss GT pedal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.708446,
+        0.383036
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.267261,
+        0.21776,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": false,
+      "Parameters": [
+        0.316461,
+        0.550307,
+        0.552656
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.076069,
+        0.994427
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.612509,
+        0.493756,
+        0.476858,
+        0.402847,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.494889,
+        0.51265,
+        0.542709,
+        0.56012,
+        0.508334
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

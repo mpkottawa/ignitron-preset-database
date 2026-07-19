@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "569ED651D9E8260E0053B065",
+  "Name": "Cañero",
+  "Version": "1.0",
+  "Description": "For all kind of metal music ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.340685,
+        0.46187,
+        0.5
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.675,
+        0.453774,
+        0.521682,
+        0.477985,
+        0.6,
+        0.453442
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.932829
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.430278,
+        0.453167,
+        0.495209
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.2,
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.08125,
+        0.129253,
+        0.075,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

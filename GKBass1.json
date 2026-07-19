@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58D57B4DEEB9D20010A6BB81",
+  "Name": "GKBass1",
+  "Version": "1.0",
+  "Description": "Funk bass sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.269647,
+        0.377879,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.6,
+        0.4,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.467215,
+        0.303109,
+        0.438931,
+        0.424976,
+        0.494176
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.336282
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.297356,
+        0.191146,
+        0.407848,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.25026,
+        0.210016,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

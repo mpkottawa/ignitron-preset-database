@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5341E9B6ED1B8C0010000002",
+  "Name": "Epiphany",
+  "Version": "1.0",
+  "Description": "Arpeggio",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.254883,
+        0.308398,
+        0.405107,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.597575,
+        0.769674,
+        0.174709
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.669633,
+        0.800152,
+        0.194132,
+        0.507849,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.725446,
+        0.483036,
+        0.613839,
+        0.658483,
+        0.424255
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.079412,
+        0.105838,
+        0.414586,
+        0.273975,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.317399,
+        0.324219,
+        0.408877,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

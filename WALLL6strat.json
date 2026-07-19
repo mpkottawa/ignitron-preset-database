@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B213BB397B400001371596E",
+  "Name": "WALL  L6 strat",
+  "Version": "1.0",
+  "Description": "The wall strat 1  dite Line 6 port",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.423036,
+        0.523165,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.586173,
+        0.616524
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.368801,
+        0.661573,
+        0.524551,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.289517,
+        0.136316
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.506378,
+        0.102941,
+        0.457718,
+        0.626222,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.096061,
+        0.500819,
+        0.051884,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

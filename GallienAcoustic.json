@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55DEA92F6EE552E30063329D",
+  "Name": "Gallien Acoustic",
+  "Version": "1.0",
+  "Description": "Pw",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.23101,
+        0.24854,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.476271,
+        0.356302,
+        0.496354,
+        0.617127
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.697656,
+        0.4375,
+        0.40102
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.438841,
+        0.343294,
+        0.343155,
+        0.757552,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.132038,
+        0.213501,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.19264,
+        0.068882,
+        0.510232,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

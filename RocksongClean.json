@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A0DD766E82960012000000",
+  "Name": "Rocksong Clean",
+  "Version": "1.0",
+  "Description": "Clean Sound with Chorus",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.601777,
+        0.581687,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.53864,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.422216,
+        0.656462,
+        0.465846,
+        0.387249,
+        0.889808,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.308125,
+        0.228106,
+        0.400191,
+        0.488241,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.574909,
+        0.694366
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.119847,
+        0.5,
+        0.263748,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

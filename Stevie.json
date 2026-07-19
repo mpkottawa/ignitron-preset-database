@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D2C5432856F50013000002",
+  "Name": "Stevie",
+  "Version": "1.0",
+  "Description": "Slow Blues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.109155,
+        0.447394,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.456122,
+        0.742002,
+        0.938116,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.109284,
+        0.168208,
+        0.950446,
+        0
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.319757,
+        0.6,
+        0.522345,
+        0.157432,
+        0.992223,
+        0.867958
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.557025,
+        0.453608,
+        0.769862,
+        0.535914,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.46412,
+        0.6,
+        0,
+        0.439948,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.199219,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

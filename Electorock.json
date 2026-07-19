@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "589CF825451E9C0010CF03D7",
+  "Name": "Electorock",
+  "Version": "1.0",
+  "Description": "Electrorock feel with less bass!!! Please Enjoy!!! I'll be posting more later!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.556034,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.50625,
+        1,
+        0.781689,
+        0.2,
+        0.964407,
+        0.850099,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.91875
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.099609,
+        0.253501,
+        0.665914,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.447916,
+        0.572619,
+        1,
+        0.499918
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

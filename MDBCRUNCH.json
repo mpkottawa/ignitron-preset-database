@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52E8180CF802390017000002",
+  "Name": "MDB CRUNCH",
+  "Version": "1.0",
+  "Description": "MDB",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.851562,
+        0.626413,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.850065,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.424898,
+        0.899903,
+        0.644027,
+        0.084939,
+        0.498828,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.330357,
+        0.535714,
+        0.55387,
+        0.591964,
+        0.482143
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.136198,
+        0.064923,
+        1,
+        0.948438
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.337378,
+        0.972989,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.527188,
+        0.3774,
+        0.738037,
+        0.457122,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

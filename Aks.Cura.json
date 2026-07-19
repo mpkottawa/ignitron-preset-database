@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BC9A73CBBCC620012A3519E",
+  "Name": "Aks. Cura",
+  "Version": "1.0",
+  "Description": "Bekir baglama cura",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.700779,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.012231
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.799748,
+        0.300094,
+        0.772354,
+        0.403646,
+        0.97526,
+        0.572024,
+        0.5
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.481381,
+        0.416611,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.366143,
+        0.06331,
+        0.345402,
+        0.080477,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.374487,
+        0.855315,
+        0.649684,
+        0.4
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.351557,
+        0.688129,
+        0.675001,
+        0.325662,
+        0.641765,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

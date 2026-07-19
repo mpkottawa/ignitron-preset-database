@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "537BD09D460D130017000002",
+  "Name": "Citric Rhythm",
+  "Version": "1.0",
+  "Description": "Good rhythm tone for all kinds of metal. ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.842773,
+        0.829834
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.567439,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.756696,
+        0.506696,
+        0.247768,
+        0.658482
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.667411,
+        0.674107,
+        0.625,
+        0.625
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.758333,
+        0.538897,
+        0.790624,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.219439,
+        0.821998,
+        0.255224,
+        0.381683,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

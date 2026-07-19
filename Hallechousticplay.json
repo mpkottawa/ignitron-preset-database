@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "568595A2FDCA400E004F179C",
+  "Name": "Hall echoustic play",
+  "Version": "1.0",
+  "Description": "Echo'y hall reverb acoustic :)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.768878,
+        0.6,
+        0.685938
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.847609,
+        0.927482,
+        0.957031,
+        0.80006,
+        0.746671,
+        0.601562,
+        0.687284
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.701815,
+        0.535714,
+        0.526786,
+        0.65625,
+        0.404463
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.005,
+        0.7,
+        0.6,
+        0.584489,
+        0.696281,
+        0.005
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.333476,
+        0.383444,
+        0.474639,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.576524,
+        0.778102,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "573E493D5A6D3E0E00A4D00A",
+  "Name": "Orange Bassboost",
+  "Version": "1.0",
+  "Description": "Orange Bassboost Ktulkx",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.924916
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.851755,
+        0.793444
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.695652,
+        0.461957,
+        0.418478,
+        0.891304,
+        0.23913
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.892674,
+        0.6,
+        0.4,
+        0.770624,
+        0.861945
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Cloner",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

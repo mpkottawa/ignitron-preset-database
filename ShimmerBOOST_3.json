@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527A5BCB7E8B42000F000000",
+  "Name": "Shimmer BOOST",
+  "Version": "1.0",
+  "Description": "BDOTSON tones v5",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.064583,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.628571,
+        0.280953,
+        0.352381,
+        1,
+        0.2
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.669221,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.866679,
+        0.65,
+        0.600689,
+        0.272082,
+        0.397864,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.275932,
+        0.219447,
+        0.075206,
+        0.65809,
+        0
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.697633
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

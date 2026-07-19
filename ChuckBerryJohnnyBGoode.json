@@ -1,0 +1,83 @@
+{
+    "PresetNumber": 127,
+    "UUID": "e58b54a1-f406-42ac-b74b-1a984c278449",
+    "Name": "Chuck Berry - Johnny B Goode",
+    "Version": "0.7",
+    "Description": "Reminds me to Chuck Berry",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.1158,
+                0.4869
+            ]
+        },
+        {
+            "Name": "BlueComp",
+            "IsOn": true,
+            "Parameters": [
+                0.4397,
+                0.862,
+                0.6442,
+                0.7274
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": true,
+            "Parameters": [
+                0.372,
+                0.7914,
+                0.5359
+            ]
+        },
+        {
+            "Name": "Twin",
+            "IsOn": true,
+            "Parameters": [
+                0.6961,
+                0.844,
+                0,
+                0.5492,
+                0.8031
+            ]
+        },
+        {
+            "Name": "Tremolo",
+            "IsOn": false,
+            "Parameters": [
+                0.4541,
+                0.6999,
+                0.5962
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.064,
+                0.2152,
+                0.6918,
+                0.4,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": false,
+            "Parameters": [
+                0.0385,
+                0.8125,
+                0.144,
+                0.231,
+                0.3346,
+                0.413,
+                0.2
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

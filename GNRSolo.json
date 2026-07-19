@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57D1E95C6FC0320F007A5D82",
+  "Name": "GNR Solo",
+  "Version": "1.0",
+  "Description": "Deebo1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.611067,
+        0.636393,
+        0.594596,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.581445,
+        0.481401,
+        0.4,
+        0.638086
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.302539,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "VintageDelay",
+      "IsOn": true,
+      "Parameters": [
+        0.280596,
+        0.131303,
+        0.63418,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.5,
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.998698,
+        0.542302,
+        0.721419,
+        0.566507,
+        0.438638
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

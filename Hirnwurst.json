@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52FF28D9ED982B0015000004",
+  "Name": "Hirnwurst",
+  "Version": "1.0",
+  "Description": "hirnwurst",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.276083,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.597656,
+        0.498544
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.573873,
+        0.5,
+        0.550276,
+        1
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        0.710915,
+        0.508679,
+        0.645774
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.7,
+        0.4,
+        0.6,
+        0.682747,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.563632,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.165779,
+        0.513819,
+        0.291091,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

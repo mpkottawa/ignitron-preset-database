@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "548DBF1BE71FF8000E000000",
+  "Name": "Akkustik 1",
+  "Version": "1.0",
+  "Description": "Akkustik 1",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.649664,
+        0.832578,
+        0.780044,
+        0.142943,
+        0.970756,
+        0.004
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.334218,
+        0.617346,
+        0.693878,
+        0.851403,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.123308,
+        0.272991,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C52D1C592F4F800146BA988",
+  "Name": "Classic Marshall",
+  "Version": "1.0",
+  "Description": "Classic Marshall 70's rock tone with overdrive and reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.500059,
+        0.666403,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.714664,
+        0.545234,
+        0.706813
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.171734,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.877383,
+        0.53335,
+        0.906156,
+        0.702774,
+        0.902919,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.830948,
+        0.619387,
+        0.789564,
+        0.950195,
+        0.272321
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.31543,
+        0.074389,
+        0.7,
+        0.632244
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.173794,
+        0.19405,
+        0,
+        0.3,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

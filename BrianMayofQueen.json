@@ -1,0 +1,83 @@
+{
+    "PresetNumber": 127,
+    "UUID": "b8eb5fb2-6042-4a44-ad19-18e70f51093c",
+    "Name": "Brian May of Queen",
+    "Version": "0.7",
+    "Description": "",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.0999,
+                0,
+                1
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                0.6492,
+                0.3572
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                1,
+                1
+            ]
+        },
+        {
+            "Name": "AC Boost",
+            "IsOn": true,
+            "Parameters": [
+                1,
+                0.8091,
+                0.5458,
+                0.5316,
+                0.2379
+            ]
+        },
+        {
+            "Name": "ChorusAnalog",
+            "IsOn": true,
+            "Parameters": [
+                0.0444,
+                1,
+                0.2859,
+                0.7436
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": true,
+            "Parameters": [
+                0.0098,
+                0.237,
+                0.5186,
+                0.6,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.1265,
+                0.2393,
+                0.5,
+                0.4964,
+                0.3393,
+                0.6394,
+                0.7
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526002A42CBB610017000000",
+  "Name": "Pink Floyd Bass mod",
+  "Version": "1.0",
+  "Description": "Dynamic blues tone driven by screamer",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.771531,
+        0.852367,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.814881,
+        0.5625,
+        0.71012,
+        0.8375,
+        0.625
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.334307,
+        0.326653,
+        0.676234,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.297937,
+        0.450726,
+        0.6,
+        0.666393,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.548773,
+        0.143553,
+        0.465956,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

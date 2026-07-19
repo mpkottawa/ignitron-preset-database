@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "540C38941A11040012000000",
+  "Name": "RORY GALLA",
+  "Version": "1.0",
+  "Description": "Natural distortion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.124577,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.82047,
+        0.355269,
+        0.010034,
+        0.178453,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.637755,
+        1,
+        1,
+        1,
+        0.428571
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.126624,
+        0.343458,
+        0.016597,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.243924,
+        0.212682,
+        0.608647,
+        0.438489,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.294083,
+        0.497675
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,89 @@
+{
+  "BPM": 120.0,
+  "Checksum": "CA",
+  "Description": "",
+  "Icon": "icon.png",
+  "Name": "Drain You-Nirvana",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "bias.noisegate",
+      "Parameters": [
+        0.7356,
+        0.2739,
+        1.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "BlueComp",
+      "Parameters": [
+        0.4863,
+        0.5253,
+        0.4931,
+        0.6441
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "GuitarMuff",
+      "Parameters": [
+        0.51,
+        0.554,
+        0.75
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "FlatAcoustic",
+      "Parameters": [
+        0.3791,
+        1.0,
+        1.0,
+        0.8825,
+        0.5963
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "GuitarEQ6",
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "DelayRe201",
+      "Parameters": [
+        0.7203,
+        0.5975,
+        0.7797,
+        0.4486,
+        1.0
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "bias.reverb",
+      "Parameters": [
+        0.1309,
+        0.2393,
+        0.5,
+        0.4964,
+        0.3393,
+        0.6394,
+        0.7,
+        0.0
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "405e4626-235d-4968-a58c-87b2ad7244a2",
+  "Version": "0.7"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F3A5D70F862E001C000000",
+  "Name": "Haunted Bombfare",
+  "Version": "1.0",
+  "Description": "Based on the Haunted Shores arrangement of the famous track written by Nobuo Uematsu \"Prelude Bombfare\" from Final Fantasy VII",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.659874,
+        0.713924
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.491071,
+        0.883928,
+        0.96875,
+        0.558036,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.392857,
+        0.919643,
+        0.799108,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.631702,
+        0.695247,
+        0.570684,
+        0.539141,
+        0.715997,
+        0.055536
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.351158,
+        0.271718,
+        0.023159,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.65
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.738222,
+        0.426165,
+        0.450548,
+        0.152524,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

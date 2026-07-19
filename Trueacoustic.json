@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5721DE9C6EE0C10E009FBBBF",
+  "Name": "True acoustic",
+  "Version": "1.0",
+  "Description": "True acoustic adil",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.387987,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.876302,
+        0.4
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.233274,
+        0.409185,
+        0
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.503623,
+        0.611733,
+        0.632552
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.681261,
+        0.384224,
+        0.610687,
+        0.495466,
+        0.56824
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.53099,
+        0.356561,
+        0.191276,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.199219,
+        0.325064,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

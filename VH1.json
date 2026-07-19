@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FAD87F947CA60017000000",
+  "Name": "VH  1",
+  "Version": "1.0",
+  "Description": "Crank it up",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.15,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        1,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.304745,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.40621,
+        0.427595,
+        0.318528,
+        0.82899,
+        0.7,
+        0.696594,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.242111,
+        0.16875,
+        0.239842,
+        0.336909,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.155277,
+        0.35625,
+        0.825363,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,91 @@
+{
+  "PresetNumber": 127,
+  "UUID": "1219817b-376f-4d7a-8832-d036eafc9222",
+  "Name": "The Ultimate Sabbath Tone",
+  "Version": "0.7",
+  "Description": "",
+  "Icon": "icon.png",
+  "BPM": 120.0,
+  "Pedals": [
+    {
+      "Name": "bias.noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.0933,
+        0.0629,
+        1.0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5002,
+        0.6476
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6302,
+        0.5639,
+        0.6493,
+        0.0
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.6965,
+        0.761,
+        0.2461,
+        0.2283,
+        0.8606,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "GuitarEQ6",
+      "IsOn": true,
+      "Parameters": [
+        1.0,
+        0.3342,
+        0.342,
+        0.6089,
+        0.2392,
+        0.1064,
+        0.419
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.6111,
+        0.6048,
+        0.5444,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "Name": "bias.reverb",
+      "IsOn": true,
+      "Parameters": [
+        0.7228,
+        0.3714,
+        0.5964,
+        0.3607,
+        0.6429,
+        0.3393,
+        0.4,
+        1.0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

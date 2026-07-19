@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D869FD92BC4E000D000002",
+  "Name": "DjentyOneFifty",
+  "Version": "1.0",
+  "Description": "NG-5153-EQ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.501771,
+        0.768205,
+        0.35
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.781989,
+        0.62677
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        1,
+        0.187805
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.494286,
+        0.589104,
+        0.695536,
+        0.608334,
+        0.7,
+        0.648056,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.695238,
+        0.690476,
+        0.633333,
+        0.714286,
+        0.628571
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.593729,
+        0.360875,
+        0.22417,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.029167,
+        0.223394,
+        0,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

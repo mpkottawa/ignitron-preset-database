@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F79C56FA0C720012000004",
+  "Name": "Octiv_]",
+  "Version": "1.0",
+  "Description": "Simple base with octave and chorus petals",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.018555,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.744921,
+        0.472317,
+        0.585352,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.689072,
+        0.205859,
+        0.377734,
+        0.308478
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.101986,
+        0.582876,
+        0.129284
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.385352,
+        0.39474,
+        0.121191,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.253979,
+        0.130117,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

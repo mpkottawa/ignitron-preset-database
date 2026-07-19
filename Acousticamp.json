@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55057EAD48BBDD0014000000",
+  "Name": "Acoustic amp",
+  "Version": "1.0",
+  "Description": "Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.667969,
+        0.344651
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.533424,
+        0.582465,
+        0.208791
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        0.309962,
+        0.6,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.647583
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.260217,
+        0.496136,
+        0.523675,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.18792,
+        0.067304,
+        0.216404,
+        0.880056,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.207526,
+        0.35887,
+        0.290519,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

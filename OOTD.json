@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5280DDF8DEB631000E000000",
+  "Name": "OOTD",
+  "Version": "1.0",
+  "Description": "beta",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.970026,
+        0.593979,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.458712,
+        0.544643,
+        0.732441,
+        0.775,
+        0.5625
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.216231,
+        0.85597
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.649987,
+        0.696839,
+        0.86087,
+        0.409867,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.682805,
+        0.090133,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.028622,
+        0.735672,
+        0.453215,
+        0.6
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.821781,
+        0.473814,
+        0.4,
+        0.485628,
+        0.339807,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

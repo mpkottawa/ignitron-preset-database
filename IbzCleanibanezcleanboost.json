@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "542305120E6A340067000004",
+  "Name": "Ibz Cleanibanez clean boost",
+  "Version": "1.0",
+  "Description": "Ibanez clean boost",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.652083,
+        0.519801,
+        0.524584,
+        0.349039,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.23913,
+        0.538043,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.506817,
+        0.48,
+        0.4,
+        0.472917
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.613196,
+        0.154603,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.534577,
+        0.204167,
+        0.834149,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.320833,
+        0.647917,
+        0.358333,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.183415,
+        0.398523,
+        0.834056,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

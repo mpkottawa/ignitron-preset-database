@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53DFAB4AB9E603000C000002",
+  "Name": "Metal Lead with Wah",
+  "Version": "1.0",
+  "Description": "Mesa Rectifier with Wah in midde position",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.723812,
+        0.495313,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.515993,
+        0.819996,
+        0.620126
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.457143,
+        0.504762,
+        0.77619,
+        1,
+        0.719047
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        0.270329
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.461373
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.329579,
+        0.122917,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.795446,
+        0.227083,
+        0,
+        0.578264,
+        0.577648,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

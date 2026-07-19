@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "533BA36500C8D7000A000002",
+  "Name": "No Woman No Cry",
+  "Version": "1.0",
+  "Description": "cool phaser and boost on PhDZ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.50153
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.236092,
+        0.002266,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.613147
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.502995,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.942412
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.533482,
+        0.691964,
+        0.370536,
+        0.383929,
+        0.667411
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.255096,
+        0.043532,
+        0.661523,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53160A57A7981E000A000001",
+  "Name": "Now that's what I call tone, VOL1",
+  "Version": "1.0",
+  "Description": "Djent metal ect..made tone on ibanez S series iron label 8. dimarzio deactivators ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.182535,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.324935,
+        0.750674,
+        0.501689
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.533333,
+        0.661905,
+        0.885714,
+        0.638095,
+        0.839827
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.43125,
+        0.320257,
+        0.650851,
+        0.625189,
+        0.602858,
+        0.673768,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.618182,
+        0.563636,
+        0.677273,
+        0.4,
+        0.413636
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

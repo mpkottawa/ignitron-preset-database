@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56E9E7E210214B0E005CA241",
+  "Name": "Riff",
+  "Version": "1.0",
+  "Description": "Riff",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.3
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.762057,
+        0.829834
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.225521,
+        0.22307,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.5625,
+        0.48,
+        0.618255,
+        0.706154
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.564573,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.728916,
+        0.632617,
+        0.853856,
+        0.341889,
+        0.69121,
+        0.487905,
+        0.329608,
+        0.886299
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.334321,
+        0.482141,
+        0,
+        0.474942,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

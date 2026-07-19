@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D95F2E16E30F0015000006",
+  "Name": "rock fuzz",
+  "Version": "1.0",
+  "Description": "Rock fuzz",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.438466,
+        0.390041,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.673075,
+        0.418137
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.6,
+        0.719458,
+        0.917278
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.605901,
+        0.415177,
+        0.687501,
+        0.428572,
+        0.522321
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.233464,
+        0.368592,
+        0.554406,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.275655,
+        0.287637,
+        0.123047,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

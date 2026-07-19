@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "64CFFE6ECAF823FA321B65D0",
+  "Name": "Black album",
+  "Version": "1.0",
+  "Description": "Metallica BA",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.21224,
+        0.003728,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.742207,
+        0.521022,
+        0.513005
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.642135,
+        0.518695,
+        0.701848,
+        0,
+        0.617865,
+        0.855798,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.403418,
+        0.15435,
+        0.11025,
+        0.569786,
+        0.817368
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.345511,
+        0.119236,
+        0.779948,
+        0.190643,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.257773,
+        0.661767,
+        0.098463,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

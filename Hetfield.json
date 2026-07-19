@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54888B9983C002001A000004",
+  "Name": "Hetfield",
+  "Version": "1.0",
+  "Description": "My take on a Mesa/Boogie Mark IIC+",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.23913,
+        0.5,
+        0.652174,
+        0.635869,
+        0.75
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.8624,
+        0.284893,
+        0.65095,
+        0.25,
+        0.6,
+        0.384322
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.715868,
+        0.352083,
+        0.185329,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.601042,
+        0.44375,
+        0.454167,
+        0.597917,
+        0.5,
+        0.579167,
+        0.556249
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.772916,
+        0.59616,
+        0.187876,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.0375,
+        0.6,
+        0.734622,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

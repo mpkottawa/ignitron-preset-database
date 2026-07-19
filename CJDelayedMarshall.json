@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C7684FDC8F60015000002",
+  "Name": "CJ Delayed Marshall",
+  "Version": "1.0",
+  "Description": "Rock-sound on a Marshall Lead 800",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.448929,
+        0.682633,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.668643,
+        0.230904,
+        0.285626,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.135639,
+        1,
+        0.722644,
+        0.8,
+        0.509987,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.723214,
+        0.616071,
+        0.714286,
+        0.553571
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.732219,
+        0.502007,
+        0.419684,
+        0.369402,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

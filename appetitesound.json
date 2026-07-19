@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "536B54A5D23262001C000003",
+  "Name": "appetite sound",
+  "Version": "1.0",
+  "Description": "little slashy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.285968,
+        0.17133,
+        0.35
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.555953,
+        0.745535,
+        0.808334,
+        0.696875,
+        0.794643
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.109597,
+        0.716497,
+        0.124507,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.504235,
+        0.506684,
+        0.228955,
+        0.402148,
+        0.718297,
+        0.795257
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.658966,
+        0.018285
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.176659,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.320532,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

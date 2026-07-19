@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53AD89EA534FEC000A000000",
+  "Name": "Fireballz",
+  "Version": "1.0",
+  "Description": "My favourite setup. I'm using this for almost every song that I play. Just add a bit of eq and a fine comp and ROCK!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.347481,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.607422,
+        0.378906
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.625341,
+        0.625127,
+        0.491379
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.533753,
+        0.667946,
+        0.702039,
+        0.415521,
+        0.801349,
+        0.760182
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.584198,
+        0.161971
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.500695,
+        0.44711,
+        0.664219,
+        0.5,
+        0.918556,
+        0.686523,
+        0.489258
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A5F30BBC9CE3A0013D33DF3",
+  "Name": "Heroic clean",
+  "Version": "1.0",
+  "Description": "Heroic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.910156,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.568537,
+        0.666469,
+        0.580769,
+        0.576563
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.55355,
+        0.396615,
+        0.199346,
+        0.797396
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.428646,
+        0.195671,
+        0.734336
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.210938,
+        0.331796,
+        0,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.272987,
+        0.109625,
+        0.270752,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.529149,
+        0.566963,
+        0.495535,
+        0.553572,
+        0.318911
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

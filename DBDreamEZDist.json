@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51DCACF8106F12000C000002",
+  "Name": "DB Dream EZ Dist",
+  "Version": "1.0",
+  "Description": "Distortion channel used in Dream Easy.  Switch on the chorus for a smoother tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.354492,
+        0.570312,
+        0.612305,
+        0.659575,
+        0.523199,
+        0.723633,
+        0.40086
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.579594,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.358789,
+        0.498438,
+        0.588498,
+        0.7,
+        0.602344,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.103118,
+        0.161914,
+        0.7,
+        0.691602
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.514384,
+        0.321428,
+        0.658482,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.240922,
+        0.145898,
+        0.553306,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

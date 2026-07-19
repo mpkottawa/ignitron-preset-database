@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A43D05F8A59B0014000000",
+  "Name": "AAL Clean",
+  "Version": "1.0",
+  "Description": "Geg",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.654224,
+        0.704589
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.346242,
+        0.544833,
+        0.613061,
+        0.678059,
+        0.666013,
+        0.245075,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.816406,
+        0.127335,
+        0.625635,
+        0.351272
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.741211,
+        0.544511,
+        0.098891,
+        0.331432,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.373613,
+        1,
+        0.410017,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.442164,
+        0.450229,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.719388,
+        0.5,
+        0.895408
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FC14E3D61B83001A000000",
+  "Name": "Stephens Fretless",
+  "Version": "1.0",
+  "Description": "A fretless sound. bright & deep with a vibrato to give it a more upright feel",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.620062,
+        0.226143,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.259919,
+        0.344902
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.528954,
+        0.598701,
+        0.405275,
+        0.526219,
+        0.378084
+      ]
+    },
+    {
+      "Name": "SuperBassman",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.526161,
+        0.508203,
+        0,
+        0.148438,
+        0.679753,
+        0
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": true,
+      "Parameters": [
+        0.110156,
+        0.018063,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.356836,
+        0,
+        0.6625,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.109086,
+        0.622304,
+        0.962746,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

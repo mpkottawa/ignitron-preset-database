@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "565F23041B1B600E00B5A7C1",
+  "Name": "Merrow MII",
+  "Version": "1.0",
+  "Description": "Works great with EMG 81 - Metal tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.487851,
+        0.827683
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.217435,
+        0.276953,
+        0.60157
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.402415,
+        0.942387,
+        0.328019,
+        0.629529,
+        0.521636,
+        0.528138,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05828,
+        0.295562,
+        0.52539,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.711667,
+        0.482798,
+        0.555342,
+        0.634431,
+        0.311738,
+        0.64112,
+        0.482319
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.134889,
+        0.045067,
+        0.069921,
+        0.4,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

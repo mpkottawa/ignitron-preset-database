@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "545106C5FD2382001000000A",
+  "Name": "Acoustic Sim Pong",
+  "Version": "1.0",
+  "Description": "Acoustic Sim Pong Concert",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.721052,
+        0.5,
+        0.680934,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.306302,
+        0.417364,
+        0
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.746538,
+        0.4,
+        0.6,
+        0.6,
+        0.7,
+        0.005
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.71046,
+        0.5,
+        0.511753,
+        0.497998
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.319557,
+        0.400379,
+        0.6,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.495963,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.855857,
+        0.014071,
+        0.189236,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

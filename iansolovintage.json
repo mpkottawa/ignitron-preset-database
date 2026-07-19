@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56C05F39B25AB50E00C9EE92",
+  "Name": "ian solo vintage",
+  "Version": "1.0",
+  "Description": "solo vintage",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.688752,
+        0.308244,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.329746,
+        0.587891,
+        0.758789,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.464286,
+        0.540179,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.908951,
+        0.276217,
+        0.333454,
+        0.89388,
+        0.545601,
+        0.679286,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.383764,
+        0.26749,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.320898,
+        0.319922,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

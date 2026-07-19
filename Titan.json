@@ -1,0 +1,93 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54BEF54C2121F10018000000",
+  "Name": "Titan",
+  "Version": "1.0",
+  "Description": "Engl type of tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.454082,
+        0.5,
+        0.627551,
+        0.375,
+        0.640306
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.22449,
+        0.510204,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.666617,
+        0.588973,
+        0.295962,
+        0.692082,
+        0.694421,
+        0.390754,
+        0.583125
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.575957,
+        0.380263,
+        0.65192,
+        0.888084,
+        0.726119,
+        0.510627,
+        1
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.110166,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.507205,
+        0,
+        0.375104,
+        0.602049,
+        0,
+        0.593396
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

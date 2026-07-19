@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A7F348748D16000B000001",
+  "Name": "Klean Intro Mod korn",
+  "Version": "1.0",
+  "Description": "\"Kill You\" Clean Intro",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.607123,
+        0.351265,
+        0.305176,
+        0.481334,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.141658,
+        0.056805,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.452416,
+        0.286274,
+        0.508,
+        0.229131,
+        1
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.047035,
+        0.334424,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.464932,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.593948,
+        0.230114,
+        0.732403,
+        0.573232
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.034548,
+        0.830469,
+        0.542593,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55857BAA1259BE0F0030F616",
+  "Name": "80-s Shredding",
+  "Version": "1.0",
+  "Description": "80-s Style ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.277773,
+        0.580729,
+        0.65
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.713246,
+        0.753646,
+        0.889701
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.986979,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.443456,
+        0.683584,
+        0.807132,
+        0.788689,
+        0.597686,
+        0.505208,
+        0.647832
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.214172,
+        0.659896,
+        0.424148,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.5794,
+        0.785668,
+        0.358775,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

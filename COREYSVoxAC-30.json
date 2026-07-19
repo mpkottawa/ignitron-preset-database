@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "566B252C5614350E005F0086",
+  "Name": "(COREYS) Vox AC-30",
+  "Version": "1.0",
+  "Description": "Vox AC-30, Dry with pedals set to drag in as desired like a real live amp set up.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.1875,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.048591,
+        0.499091,
+        0.470925
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.097916,
+        0.050261,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.489605,
+        0.492624,
+        0.491952,
+        0.496093,
+        0.489293,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.152915,
+        0.298422,
+        0.35176,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.497887,
+        0.5,
+        0.208343,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

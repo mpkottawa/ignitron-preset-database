@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "542FDD99394D450011000000",
+  "Name": "RATM - Killing. In the Name",
+  "Version": "1.0",
+  "Description": "Rage Against The Machine's - Killing in The Name.  Tom Morello's Tone. Made with a Fender Strat, bridge pickup, and EMG 81 active pickup.Use Phaser on intro, and delay and shifter in solo. Enjoy!!!!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.489391,
+        0.016402,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.937326,
+        0.5,
+        0.276675,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.916487,
+        0.778201,
+        1,
+        0.229765,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.002486,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.739796,
+        0.568878,
+        0.586735,
+        0.693878,
+        0.408163
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.258888,
+        0.278822,
+        0.2387,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.763922,
+        0,
+        0.5,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

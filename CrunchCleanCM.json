@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "549FE5A01AB5F10015000000",
+  "Name": "Crunch Clean CM",
+  "Version": "1.0",
+  "Description": "Clean Crunch Carlos Morgado",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.494444,
+        0.492247
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.764577,
+        0.5,
+        0.740398,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.359399,
+        0.236663,
+        0.45,
+        0.05,
+        0.417359,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.373698,
+        0.2,
+        0.595834,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.674107,
+        0.651298,
+        0.696104,
+        0.82427,
+        0.550243
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.303125,
+        0.299219,
+        0.199527,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.228649,
+        0.626953,
+        0.818638,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

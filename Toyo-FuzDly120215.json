@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54DC4667042D730014000006",
+  "Name": "Toyo - Fuz&Dly/120215",
+  "Version": "1.0",
+  "Description": "guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.077844,
+        0.047741,
+        0.5
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.402344,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.303385,
+        0.301539,
+        0.804426
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.850415,
+        0.858374,
+        0.693827,
+        0.074921,
+        0.840138,
+        0.467185,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.536259,
+        0.615476,
+        0.683087,
+        0.515477,
+        0.500358
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.379296,
+        0.701562,
+        0.600403,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.255459,
+        0.674989,
+        0.312054,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

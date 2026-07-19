@@ -1,0 +1,82 @@
+{
+  "BPM": 120.0,
+  "Checksum": "CA",
+  "Description": "As close to Ed as you can get I believe ",
+  "Icon": "icon.png",
+  "Name": "Eddie Van Halen",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "bias.noisegate",
+      "Parameters": [
+        0.4926,
+        0.5122
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "BlueComp",
+      "Parameters": [
+        0.6,
+        0.5675,
+        0.575,
+        0.7679
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Booster",
+      "Parameters": [
+        0.767
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "EVH",
+      "Parameters": [
+        0.6,
+        0.6202,
+        0.6375,
+        0.6,
+        0.6208
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "ChorusAnalog",
+      "Parameters": [
+        0.3063,
+        0.1063,
+        0.6521,
+        1.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "DelayMono",
+      "Parameters": [
+        0.4165,
+        0.1625,
+        0.4902,
+        0.4,
+        0.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "bias.reverb",
+      "Parameters": [
+        0.2857,
+        0.4084,
+        0.2895,
+        0.3883,
+        0.5821,
+        0.65,
+        0.2
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "fce366ed-caaa-4031-8da1-28234bc7a197",
+  "Version": "0.7"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51FD61512DECCA0019000001",
+  "Name": "Funky Ola NW",
+  "Version": "1.0",
+  "Description": "Funky clean sound, bit of chorus for added fun. Add the phaser for some more action.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.283424,
+        0.535316,
+        0.4
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.5,
+        0.565871
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.75918,
+        0.772852,
+        0.481836,
+        0.714961,
+        0.65,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.351298,
+        0.662013,
+        0.490179,
+        0.641152
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.4126,
+        0.374251,
+        0.351367,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.529176,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

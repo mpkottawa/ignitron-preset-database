@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "582C9A4AFDDADA0010DCA81C",
+  "Name": "5153 live",
+  "Version": "1.0",
+  "Description": "Improved patch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.514519,
+        0.051424,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.01875,
+        0.595228,
+        0.6
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.379844,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.799663,
+        0.600196,
+        0.598443,
+        0.589782,
+        0.499554,
+        0.598771,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.733016,
+        0,
+        0.247346,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.321326,
+        0.348352,
+        0.347459,
+        0.642149,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.678125,
+        0.390795,
+        0.8,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

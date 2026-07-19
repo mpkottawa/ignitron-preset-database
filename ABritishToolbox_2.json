@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E2CB38B384510010000002",
+  "Name": "A British Toolbox",
+  "Version": "1.0",
+  "Description": "A Vox flavour that can turn into a 12 String too",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.151667,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.581583,
+        0.728813,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.400929,
+        0.65,
+        0.45,
+        0.084607,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.130309,
+        0.856597,
+        0.417166
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.428571,
+        0.568831,
+        0.571997,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.160416,
+        0.312497,
+        0.671287,
+        0.511393,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.255412,
+        0.403003,
+        0.186424,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

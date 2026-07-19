@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "568BE2525EADC40E00F48528",
+  "Name": "Clean Rock Precision Bass",
+  "Version": "1.0",
+  "Description": "My Clean Rock Bass tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.156884,
+        0.191696
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.60625,
+        0.859298,
+        0.298023,
+        0.951752,
+        0.284354,
+        0.597176
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.004023,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.679348,
+        0.35845,
+        0.428769,
+        0.535426,
+        0.53983
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.72335,
+        0.077356,
+        0.401015,
+        0,
+        0.637683
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.692823,
+        0,
+        0.55625,
+        0.4,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

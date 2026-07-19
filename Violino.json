@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D474E90A85FB0018000000",
+  "Name": "Violino",
+  "Version": "1.0",
+  "Description": "For Violin",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.014177,
+        0.308256,
+        0.35
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.188145,
+        0.013754
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.244459,
+        0.054938
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.519777,
+        0.488339,
+        0.115084,
+        0.414515,
+        1,
+        0.259505,
+        0.414763
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.482131,
+        0.314215,
+        0.474822
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.793359,
+        0.2,
+        0.7,
+        0.670313,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "543BC909152A070016000008",
+  "Name": "Dual Rectifier",
+  "Version": "1.0",
+  "Description": "una ganancia con cuerpo para tocar death metal o estilos agresivos  ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.991803,
+        0.047742,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.18002,
+        0.29463,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.416771,
+        0.677294,
+        0.63315,
+        0.830959,
+        0.278062,
+        0.495676,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.690217,
+        0.423913,
+        0.375,
+        0.548913,
+        0.470303
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.036791,
+        0.222897,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5496E5831D641A000E000002",
+  "Name": "Roland1",
+  "Version": "1.0",
+  "Description": "Nice clean preset.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.427023,
+        0.490309,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.651305,
+        0.510603,
+        1
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.4,
+        0.512645,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.329517,
+        0.461832,
+        0.433842,
+        0.487277,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.329427,
+        0.35571,
+        0.339767,
+        0.335937,
+        0.612583,
+        0.747396,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.724104,
+        0.183168,
+        0.153457,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.385966,
+        0.617595,
+        0.419271,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

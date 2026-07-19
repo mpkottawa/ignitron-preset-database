@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "530D04EA784D070017000004",
+  "Name": "5153 Labrek Metal",
+  "Version": "1.0",
+  "Description": "Labrek preset",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.442924,
+        0.24125,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.699335,
+        0.414985
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.509815,
+        0.576697,
+        0.625933,
+        0.76354,
+        0.454882,
+        0.787349,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.468586,
+        0.498458,
+        0.669742,
+        0.939257,
+        0.693992,
+        0.732854,
+        0.561068
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.177748,
+        0.302322,
+        0,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.116015,
+        0.6,
+        0.5,
+        0.149479,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

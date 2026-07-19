@@ -1,0 +1,70 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A43AE191B9B40012000000",
+  "Name": "FSM Acoustic",
+  "Version": "1.0",
+  "Description": "Acoustic guitar preset (no amp) from the song \"Fate Of Souls\" ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.822627,
+        0.438612
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.605902,
+        0.423149,
+        0.540179,
+        0.599809,
+        0.667091
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.366808,
+        0.238089,
+        0.223786,
+        1,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.431895,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.339722,
+        0.597553,
+        0.327035,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5ACA8E7D6CE2E10013ED586E",
+  "Name": "Metal",
+  "Version": "1.0",
+  "Description": "Generic Metal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.71159,
+        0.612494,
+        0.80441
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.875,
+        1,
+        0.59241,
+        0.815715,
+        0.7,
+        0.819775
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.620663,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.406782,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.462419,
+        0.661851,
+        0.972305,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.266641,
+        0.352009,
+        0.405871,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

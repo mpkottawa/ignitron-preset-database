@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59533D2989AFE50205A032F3",
+  "Name": "Metal",
+  "Version": "1.0",
+  "Description": "Met",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.53173,
+        0.157594
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.625402,
+        0.655716
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.55,
+        0.65,
+        0.45,
+        0.05,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.478023
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.703046,
+        0.30203,
+        0.236041,
+        0.807107,
+        0.260204
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.130208,
+        0.218311,
+        0.206728,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

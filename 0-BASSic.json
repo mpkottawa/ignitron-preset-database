@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52F33F5FF01729001A000000",
+  "Name": "0-BASSic",
+  "Version": "1.0",
+  "Description": "Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.485742,
+        0.32668,
+        0.378516,
+        0.407125
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.658482,
+        0.5,
+        0.5,
+        0.676339
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.4,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GK700RBII",
+      "IsOn": true,
+      "Parameters": [
+        0.436328,
+        0.819727,
+        0.592188,
+        0.497461,
+        0.4,
+        0.454688,
+        0.388086
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.341406,
+        0.361847,
+        0.263867,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

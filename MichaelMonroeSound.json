@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59EE496132B8A0005B1506A7",
+  "Name": "Michael Monroe Sound",
+  "Version": "1.0",
+  "Description": "Dry flat",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.487538,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.202484,
+        0.511417,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.525018,
+        0.992205,
+        0.834595,
+        0.598852
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.744583,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.640225,
+        0.033152,
+        1,
+        0.685908,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.829833,
+        0.464558,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.077865,
+        1,
+        0.103324,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

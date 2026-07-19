@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "546A0BDA38BE56000D000004",
+  "Name": "Fireball Tone",
+  "Version": "1.0",
+  "Description": "Romeo Fireball",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.111979,
+        0.384557,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.604934,
+        0.5,
+        0.613663
+      ]
+    },
+    {
+      "Name": "ENGL",
+      "IsOn": true,
+      "Parameters": [
+        0.930581,
+        0.678165,
+        0.232157,
+        0.592218,
+        0.612082,
+        0.511459
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.571429,
+        0.591837,
+        0.540816,
+        0.581633,
+        0.494898
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.52353,
+        0,
+        0.585341,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.680837,
+        0.445046,
+        0.465049,
+        0.617182
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

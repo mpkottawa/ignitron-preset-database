@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "548DBCB9CA6F630018000000",
+  "Name": "DTH Delay",
+  "Version": "1.0",
+  "Description": "DTH Delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.719141,
+        0.701544
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148649,
+        0.207552,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.685561,
+        0.513281,
+        0.764063,
+        0.55,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.522993,
+        0.428571,
+        0.537013,
+        0.590179,
+        0.280654
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.335515,
+        0.38125,
+        0.436505,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.170456,
+        0.473782,
+        0.671287,
+        0.637479,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

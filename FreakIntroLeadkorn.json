@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A7F35A748D16001A000000",
+  "Name": "Freak Intro Lead korn",
+  "Version": "1.0",
+  "Description": "Dirty Freak Intro",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.73425,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.924711,
+        0.749085,
+        0.835974,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.44265,
+        0.325761,
+        0.607609,
+        0.229131,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.205357,
+        0.5,
+        0.491071,
+        0.5
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.464932,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.593948,
+        0.230114,
+        0.732403,
+        0.573232
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.034548,
+        0.830469,
+        0.542593,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

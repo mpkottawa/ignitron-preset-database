@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "586BDD6C1E46BB001058553B",
+  "Name": "Veleno 125",
+  "Version": "1.0",
+  "Description": "SuperMe ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.758586
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.310929,
+        0.380612,
+        0.456561,
+        0.788148,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.50351,
+        0.541451,
+        0.666575,
+        0.71102,
+        0.645078
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.218926,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.657812,
+        0.636625,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.15017,
+        0.297602,
+        0.6,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.499277,
+        0.940052
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

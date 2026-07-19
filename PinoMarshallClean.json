@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D9032B937059000E000000",
+  "Name": "Pino Marshall Clean",
+  "Version": "1.0",
+  "Description": "Pat Metheny Jazz Tone. Best with a hollowbody on neck PU & tone rolled off about 50%",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.511441,
+        0.499903,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.6,
+        0.5,
+        0.028708,
+        0
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.857773,
+        1,
+        0.4,
+        0.377734,
+        1,
+        0.146436,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.873295,
+        0.849162,
+        0.426339,
+        0.38685,
+        0.489651
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.087033,
+        0.566549,
+        0.289469,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539E207206111C0016000000",
+  "Name": "Classical Image Cordoba",
+  "Version": "1.0",
+  "Description": "Classical",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.777544,
+        0.633897,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.731171,
+        0.694384
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.748731,
+        0.989752,
+        0.279701,
+        1,
+        0.466797,
+        0.996187,
+        0.728027
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.447092,
+        0.002,
+        0.39829,
+        0.871774,
+        1,
+        0.591602,
+        0.002
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.801517,
+        0.235778,
+        0.684003,
+        0.706136,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.504474,
+        0.721046,
+        0.274221
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

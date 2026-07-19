@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C3696A778E550013000002",
+  "Name": "Pink Floyd Money Bass",
+  "Version": "1.0",
+  "Description": "Dynamic blues tone driven by screamer",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.11324,
+        0.008578,
+        0.65
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.700893,
+        0.823661,
+        0.908482,
+        0.727679,
+        0.685268
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0,
+        0,
+        0.582712,
+        0.446253,
+        0.475402,
+        0.483679
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.35064,
+        0.800538,
+        0.738088
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": true,
+      "Parameters": [
+        0.444725,
+        1,
+        0.848688,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.005078,
+        0.605688,
+        0.311089,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

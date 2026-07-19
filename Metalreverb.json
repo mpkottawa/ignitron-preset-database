@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52CE39828DD086001B000000",
+  "Name": "Metal reverb",
+  "Version": "1.0",
+  "Description": "Perfect sound for metal, excelent for solos.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.524371,
+        0.560969,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.709229,
+        1,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.351968,
+        0.880535,
+        0.299983,
+        0.530265,
+        0.863732,
+        0.708814,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.142711,
+        1,
+        0.484596,
+        0.3
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.528017,
+        1,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

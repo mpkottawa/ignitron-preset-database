@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "574F5A3DEF29240E00E9B9E6",
+  "Name": "Ginger Spice",
+  "Version": "1.0",
+  "Description": "I developed this tone on my old Teisco tulip. Might not sound as good on your guitar, but it sounds real good on mine.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.32219,
+        0.630886,
+        0.579733,
+        0.375,
+        0.808311,
+        0.522456,
+        0.417034
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.509883,
+        0.685696,
+        0.587263,
+        1
+      ]
+    },
+    {
+      "Name": "LeadChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.39375,
+        1,
+        0.64599,
+        1,
+        0,
+        0.64
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.623443,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.216643,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.155351,
+        0.6,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

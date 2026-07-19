@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5239A5160B2676000A000000",
+  "Name": "looms2",
+  "Version": "1.0",
+  "Description": "tight face loomis",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.960035,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.138979,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.75169,
+        0.758204,
+        0.452054,
+        0.725977,
+        0.783834,
+        0.486133,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.57867,
+        0,
+        0.657739,
+        0.649407,
+        0.59375
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.618304,
+        0.419642,
+        0.790178,
+        0.529018,
+        0.535714
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75495,
+        0.079102
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

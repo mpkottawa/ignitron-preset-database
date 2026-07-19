@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BD8CB9ADD2AC500120CD714",
+  "Name": "Confortably Numb Tone",
+  "Version": "1.0",
+  "Description": "2nd solo ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.43937,
+        0.508349,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.512727,
+        0.643707
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.168307,
+        0.140258,
+        0.688071
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.833616,
+        0.293609,
+        0.296252
+      ]
+    },
+    {
+      "Name": "Hiwatt103",
+      "IsOn": true,
+      "Parameters": [
+        0.433766,
+        0.401338,
+        0.651958,
+        0.881461,
+        0.835188,
+        0.845774,
+        0
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.25,
+        0.146947,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.42706,
+        0.295557,
+        0.938244,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

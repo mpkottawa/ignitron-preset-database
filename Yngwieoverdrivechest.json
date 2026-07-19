@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6066E193F4C1E400163E3F71",
+  "Name": "Yngwie overdrive chest",
+  "Version": "1.0",
+  "Description": "Cool ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.749856,
+        1,
+        0.930758
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.126601,
+        0.077663,
+        0.096941,
+        0.278432
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.04662,
+        0.026042,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.465942,
+        0.431097,
+        0.373737,
+        0.380048,
+        0.5778
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.932292,
+        0.772345,
+        0.988183,
+        0.923892,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.224748,
+        0.370508,
+        0.361718,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.184338,
+        0.5,
+        0.5,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "64649D7DC68FFE0013926189",
+  "Name": "Clean+wah",
+  "Version": "1.0",
+  "Description": "Clean funky tone with auto wah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.514379,
+        0.586007,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.844699,
+        1,
+        0.835093
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.621471,
+        0.777978,
+        0.602,
+        0.666597
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.347136,
+        0.321202,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.261343,
+        0.710504,
+        0.39079,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.372821,
+        0.24752,
+        0.660494,
+        0.498,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.802454,
+        0.990885,
+        0.517434,
+        0.483074,
+        1,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

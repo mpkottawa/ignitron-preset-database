@@ -1,0 +1,90 @@
+{
+  "PresetNumber": 127,
+  "UUID": "560CB861CBDE5F0F000A2797",
+  "Name": "Space drive",
+  "Version": "1.0",
+  "Description": "Bootsy Collins like tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        1,
+        1,
+        0.442901,
+        0.70625,
+        0.69729,
+        0.49375
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.554583,
+        0.43386,
+        0.307024,
+        1
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.496744,
+        0.749294,
+        0.573876,
+        0.495678,
+        0.708786,
+        0.495299
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": true,
+      "Parameters": [
+        0.66,
+        0.4,
+        0.4,
+        0.285689,
+        0.519714,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.241667,
+        0.316738,
+        0.45301,
+        0.668744,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.215625,
+        0.497818,
+        0.442345,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

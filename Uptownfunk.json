@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54D1F42B7A62900011000000",
+  "Name": "Uptown funk",
+  "Version": "1.0",
+  "Description": "As its Name ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.596252,
+        0.135222,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.660791,
+        0.73581
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.874551,
+        0.520573,
+        0.692513,
+        0.738468,
+        0.6,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.192962,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.632316,
+        0.843511,
+        0.652672,
+        0.276081,
+        0.624682
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.742347,
+        0.5,
+        0.619898,
+        0.5,
+        0.704082
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.254948,
+        0.757812,
+        0.2875,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

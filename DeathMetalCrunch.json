@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D45B6AE64B79001B000002",
+  "Name": "Death Metal Crunch",
+  "Version": "1.0",
+  "Description": "Good crunchy death metal sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.132074
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.683984,
+        0.755664,
+        0.732422,
+        0.3,
+        1,
+        1,
+        0.129645,
+        0.84894
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.612305
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0,
+        0.59375,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.533203
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.029499,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

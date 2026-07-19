@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5480CF3C1B5A9C0010000008",
+  "Name": "While descending",
+  "Version": "1.0",
+  "Description": "New very heavy posthardcore",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.808679,
+        0.726875,
+        0.7444
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.79,
+        0.6,
+        0.627442,
+        0.777083,
+        0.857535,
+        0.918766,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.622337,
+        0.566451,
+        0.566842,
+        0.513084,
+        0.53822,
+        0.582042,
+        0.534034
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.229982,
+        0.347725,
+        0.426219,
+        0.418715,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

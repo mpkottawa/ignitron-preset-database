@@ -1,0 +1,91 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54FC536AB8AA910018000002",
+  "Name": "Basi",
+  "Version": "1.0",
+  "Description": "YS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.813016
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.46728,
+        0.739601,
+        0.458596,
+        0.712806,
+        0.848305,
+        0.684003
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.421228,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.687989,
+        0.636346,
+        0.280521,
+        0.502604,
+        0.5,
+        0.737855,
+        0.412392
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.33003,
+        0.6,
+        0.510677,
+        0.677959,
+        0.706829,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.703785,
+        0.649219,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

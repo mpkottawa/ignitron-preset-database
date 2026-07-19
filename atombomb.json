@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "541F2B02BEDDA40049000002",
+  "Name": "atom bomb",
+  "Version": "1.0",
+  "Description": "another one of my ultra tones ! love it",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.866508,
+        0.327259,
+        0.859375,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.654546,
+        0.809091,
+        0.782805,
+        0.800905,
+        0.859399
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.497181,
+        0.966085,
+        0.897084,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.043975,
+        0.331243,
+        0.6,
+        0.896719
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.546104,
+        0.638727,
+        0.398023,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

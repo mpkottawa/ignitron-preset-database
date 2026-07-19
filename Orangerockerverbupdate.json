@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C3593A94BC720017000000",
+  "Name": "Orange rockerverb (update)",
+  "Version": "1.0",
+  "Description": "Close as I can get to a rockerverb.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.68453,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.469997,
+        0.6,
+        0.485417,
+        0.516107,
+        0.6,
+        0.562797
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.645413,
+        0.7,
+        0.4,
+        0.6,
+        0.762505,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.51143,
+        0.493402,
+        0.506268,
+        0.543759,
+        0.687638,
+        0.615148,
+        0.576338
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.097656,
+        0.253501,
+        0.665914,
+        0.905611,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.264895,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

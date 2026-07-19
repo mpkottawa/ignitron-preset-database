@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5372F79D643EF8001B000000",
+  "Name": "Danielo Lead",
+  "Version": "1.0",
+  "Description": "heavy delay ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.806338,
+        0.682923
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.64253,
+        0.6639,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.596573,
+        0,
+        0.763122,
+        0.7,
+        0.289148,
+        0.877799,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.538198,
+        0.72021,
+        0.728896,
+        0.459091,
+        0.530437
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.297359,
+        0.278691,
+        0.379754,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.330053,
+        0.511534,
+        0.665914,
+        0.456633,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

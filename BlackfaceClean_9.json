@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "582C40CB0414D50010404263",
+  "Name": "Blackface Clean",
+  "Version": "1.0",
+  "Description": "Crunch elv",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.527213,
+        0.677378,
+        0.842083,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.4425,
+        0.695386,
+        0.572896,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.566533,
+        0.593519,
+        0.599001,
+        0.303066,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.21138,
+        0.264658,
+        0,
+        0.620897,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.277956,
+        0.757812,
+        0.296364,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

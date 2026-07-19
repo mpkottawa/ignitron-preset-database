@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54FC51A0EBA0A40011000000",
+  "Name": "Slapping",
+  "Version": "1.0",
+  "Description": "YS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.655734
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.720307,
+        0.457286,
+        0.647852,
+        0.609598,
+        0.67247,
+        0.529381
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.403308,
+        0.540712,
+        0.782443,
+        0.706107,
+        0.5
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.344892,
+        0.758377,
+        0.6,
+        0.272044,
+        0.558636,
+        0.609115
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.703785,
+        0.649219,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

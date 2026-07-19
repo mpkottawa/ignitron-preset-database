@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "586BDDC41E46BB0010585541",
+  "Name": "In orbita rit",
+  "Version": "1.0",
+  "Description": "SuperMe ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.260784,
+        0.23237,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.806637,
+        0.300782
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.471527,
+        0.6,
+        0.6,
+        0.31875,
+        0.462621,
+        0.483874,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.326399,
+        0.427461,
+        0.656134,
+        0.800305,
+        0.604001
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.49375,
+        0.631028
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.370827,
+        0.5,
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.596761,
+        1,
+        0.804748
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

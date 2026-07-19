@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56E8F28ACDDBC00E00E3A7FA",
+  "Name": "Lead guitar",
+  "Version": "1.0",
+  "Description": "Lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.079553,
+        0.055882,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.803928,
+        0.5,
+        0.772586,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.394038,
+        0.48,
+        0.264632,
+        0.84375
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.626956,
+        0.521171,
+        0.465066,
+        0.661241,
+        0.342481,
+        0.415586,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.394559,
+        0.508927,
+        0.594685,
+        0.549234,
+        0.814256
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.194969,
+        0.230097,
+        0.838276,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.312437,
+        0.5,
+        0.27642,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

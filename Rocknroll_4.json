@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A41294D2A135D00D097D856",
+  "Name": "Rock'n'roll",
+  "Version": "1.0",
+  "Description": "Basic rock’n’roll",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.001963,
+        0.931868,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.75064,
+        0.025513,
+        0.708351
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.780124,
+        0.3131,
+        0.128924,
+        0.483264,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.412558,
+        0.434496,
+        0.609869,
+        0.578039,
+        0.507224
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.213734,
+        0.098443,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.195507,
+        0.188924,
+        0.281391,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

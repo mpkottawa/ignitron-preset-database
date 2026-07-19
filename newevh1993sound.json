@@ -1,0 +1,89 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E32755A6EF6A001C000000",
+  "Name": "new evh 1993 sound",
+  "Version": "1.0",
+  "Description": "high gain chourus solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.285417,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.393681,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.99455,
+        0.497547,
+        0.104908,
+        0.795304,
+        0.984013,
+        0.652393,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.628571,
+        0.5
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.779666,
+        0.804043,
+        0.661775,
+        0.610417
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.084762,
+        0.5,
+        0.5625,
+        0
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.135352,
+        0.345473,
+        0.500061,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54A18D0511F951000F000005",
+  "Name": "Bohemian",
+  "Version": "1.0",
+  "Description": "A bohemian solo for single coil",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        0.430882
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.186759,
+        0.775982,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.474219,
+        0.45,
+        0.05,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.284359,
+        0.395602,
+        0,
+        0.281808,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.386919,
+        0.544406,
+        0.326802,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

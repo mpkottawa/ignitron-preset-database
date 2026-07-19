@@ -1,0 +1,91 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A4362791B9B40015000004",
+  "Name": "FSM Bass SVT",
+  "Version": "1.0",
+  "Description": "Bass preset from the song \"Fate Of Souls\" ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.001769,
+        0.031203,
+        0
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        0.539402,
+        1,
+        0.294076,
+        0.381828,
+        0.567253,
+        0.823744
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5,
+        0.5,
+        0.610556,
+        0.640301,
+        0.787757,
+        0.650918
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.537882,
+        0.705844,
+        0.65974,
+        0.758361,
+        0.659334
+      ]
+    },
+    {
+      "Name": "QTron",
+      "IsOn": false,
+      "Parameters": [
+        0.15332,
+        0.398438,
+        0.514258,
+        0.470173,
+        0.708008,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.356836,
+        0,
+        0.6625,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

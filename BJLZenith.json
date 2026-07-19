@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5323FCD7C03D3B0019000000",
+  "Name": "BJL Zenith",
+  "Version": "1.0",
+  "Description": "As close to The Zenith Passage's rhythm tone as I can get. Guitar used: ESP LTD AX-50 with stock pickups.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.653879,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.38594,
+        0.232588,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.459822,
+        0.571429,
+        0.714286,
+        0.575,
+        0.5
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.50359,
+        0.343812,
+        0.598998,
+        0.523237,
+        0.611322,
+        0.489609,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.410715,
+        0.59375,
+        0.633929,
+        0.303572,
+        0.491072
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.240189,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.626953,
+        0.159671,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

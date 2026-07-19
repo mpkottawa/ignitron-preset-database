@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B881158AEFF570013439751",
+  "Name": "Howie Day",
+  "Version": "1.0",
+  "Description": "Strum like howie day in collide ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.870833,
+        0.73738,
+        0.880776
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.516741,
+        0.273932,
+        0.266913,
+        0.908836,
+        0.5
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.003,
+        0.651972,
+        0.708678,
+        0.723406,
+        0.860931,
+        0.003
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.11254,
+        0.2,
+        0.406615,
+        0.8
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.242903,
+        0.351436,
+        0.142813
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

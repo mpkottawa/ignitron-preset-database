@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52077A0516DE43000D000000",
+  "Name": "Sorrow Intro (Gilmour)",
+  "Version": "1.0",
+  "Description": "Ultra distorto con delay bridge pu",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.700738,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.763672,
+        0.638672
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.787891,
+        0.570703,
+        0.6,
+        0.2,
+        0.398084,
+        0.979918,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.644637,
+        0.845955,
+        0.644531,
+        0.179688,
+        0.462891,
+        0.478516,
+        0.580078
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.366845,
+        0.339583,
+        0.522917,
+        0.638209
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.438101,
+        0.588471,
+        0.665914,
+        0.657772,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.242671,
+        0.628906,
+        0.33392,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

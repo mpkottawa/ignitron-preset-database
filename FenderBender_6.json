@@ -1,0 +1,80 @@
+{
+  "BPM": 120.0,
+  "Checksum": "CA",
+  "Description": "Cool cleans with this classic.  Just a small amount of chorus with a punchy comp",
+  "Icon": "icon.png",
+  "Name": "Fender Bender",
+  "Pedals": [
+    {
+      "IsOn": true,
+      "Name": "bias.noisegate",
+      "Parameters": [
+        0.001,
+        0.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Compressor",
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "IsOn": false,
+      "Name": "Booster",
+      "Parameters": [
+        0.767
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "Twin",
+      "Parameters": [
+        0.5102,
+        0.63,
+        0.6,
+        0.6,
+        0.58
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "ChorusAnalog",
+      "Parameters": [
+        0.2433,
+        0.0,
+        0.7,
+        0.5949
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "DelayMono",
+      "Parameters": [
+        0.064,
+        0.2152,
+        0.6918,
+        0.7,
+        0.0
+      ]
+    },
+    {
+      "IsOn": true,
+      "Name": "bias.reverb",
+      "Parameters": [
+        0.2857,
+        0.4084,
+        0.2895,
+        0.3883,
+        0.5821,
+        0.65,
+        0.2
+      ]
+    }
+  ],
+  "PresetNumber": 127,
+  "UUID": "ea388f22-39e0-438a-987b-4766c3240ae5",
+  "Version": "0.7"
+}

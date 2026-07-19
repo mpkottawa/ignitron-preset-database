@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C960743673950010000000",
+  "Name": "kinda 12str ricknbkr",
+  "Version": "1.0",
+  "Description": "trying to get early Beatles/Lennon sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.462982,
+        0.153626,
+        0.42169,
+        0.69479
+      ]
+    },
+    {
+      "Name": "OrangeAD200",
+      "IsOn": true,
+      "Parameters": [
+        0.520816,
+        1,
+        0.657692,
+        0.476569,
+        0.236271
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.084821,
+        0.330357,
+        0.689732,
+        0.622768,
+        0.308036
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.135352,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

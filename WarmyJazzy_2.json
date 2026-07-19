@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57E7ED2DF4F1490F00E8FB8A",
+  "Name": "Warmy Jazzy",
+  "Version": "1.0",
+  "Description": "Jazzy with delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.75625,
+        0.63,
+        0.6,
+        0.18108,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.554545,
+        0.486364,
+        0.464377,
+        0.413636,
+        0.699919
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.103516,
+        0.136313,
+        0.116259,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.627127,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.511151,
+        0.424534,
+        0.624622,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

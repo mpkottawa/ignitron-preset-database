@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51D8090C7957F80016000002",
+  "Name": "kolman preset",
+  "Version": "1.0",
+  "Description": "it's ok",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.618808,
+        0.411005,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.478136,
+        0.652669,
+        0.474005,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.487321,
+        0.6,
+        0.3,
+        0.484773,
+        0.699985,
+        0.509307,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.42381,
+        0.619048,
+        0.490477,
+        0.442857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.378586,
+        0,
+        0.551172,
+        0.3,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.727873,
+        0.498389,
+        0.127843,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

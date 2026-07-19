@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "557FD81C91A88D0F00FC41EE",
+  "Name": "Dry high",
+  "Version": "1.0",
+  "Description": "Dry high",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.001065,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.010742,
+        0.7038,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.474368,
+        0.48,
+        0.530673,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.203125,
+        0.252232,
+        0.646428,
+        0.59375,
+        0.641667
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.498837,
+        0.502189,
+        0.71382,
+        0.163014,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.02474,
+        0.609657,
+        0,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.332624,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

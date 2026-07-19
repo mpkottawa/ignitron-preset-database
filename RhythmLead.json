@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AD6E13D508F600013860F15",
+  "Name": "Rhythm & Lead",
+  "Version": "1.0",
+  "Description": "both",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.262789,
+        0.596083,
+        0.743475,
+        0.839671,
+        0.817259
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.765104,
+        0.511458,
+        0.181218,
+        0.865809,
+        0.964104,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.230589,
+        0.192269,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.093202,
+        0.317316,
+        0.123751,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.212557,
+        0.171343,
+        0.591701,
+        0.8
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.091497,
+        0.784982,
+        0.621025,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

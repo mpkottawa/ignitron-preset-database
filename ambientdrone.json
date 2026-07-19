@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F4B3BCC40AA6001C000000",
+  "Name": "ambient drone",
+  "Version": "1.0",
+  "Description": "It is what it says on the tin",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.213125,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.441797,
+        0.203125,
+        0.536906,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0,
+        0,
+        0.642857
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.316403,
+        0.671287,
+        0.750677,
+        1
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.728516,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

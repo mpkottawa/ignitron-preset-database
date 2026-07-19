@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "532970268DA4420016000002",
+  "Name": "clean worship lead",
+  "Version": "1.0",
+  "Description": "worship",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.193447,
+        0.167209,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.774086,
+        0.62954,
+        0.614234,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.579058,
+        0.374545,
+        0.348805,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.941406,
+        0.208724
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.439063,
+        0.861101,
+        0.180613,
+        0.602949,
+        0.734225
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.837197,
+        0.648809,
+        0.541369,
+        0.678869,
+        0.682954
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.561751,
+        0.333041,
+        0.436007,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

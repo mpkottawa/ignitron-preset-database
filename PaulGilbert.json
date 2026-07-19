@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54977988E5A35C000E000008",
+  "Name": "Paul Gilbert",
+  "Version": "1.0",
+  "Description": "Paul Gilbert crunch with flanger",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.837531,
+        0.467541,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.769013,
+        0.49233,
+        0.683226,
+        0.202157,
+        0.764459,
+        0.742253,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.821625,
+        0.372176
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.052817,
+        0.363722,
+        0.614085
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.106649,
+        0.154912,
+        0.882695,
+        0.685827,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

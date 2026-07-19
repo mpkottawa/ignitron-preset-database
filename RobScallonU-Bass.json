@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54384382684898000D000005",
+  "Name": "Rob Scallon U-Bass",
+  "Version": "1.0",
+  "Description": "U-bass settings for the Mini Concert video",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.361095,
+        0.344186,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.163038,
+        1,
+        0.680001
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.617063,
+        0.417514,
+        0.884457,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.488334,
+        0.909046,
+        0.25669,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.412695,
+        0.731959,
+        0.713489,
+        0.441585,
+        0.486607
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.253314,
+        0.139811,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.402308,
+        0.450069,
+        0.849077,
+        0.818367,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

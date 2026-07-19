@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54CA7CC997B0AD0017000001",
+  "Name": "Fire ch.3",
+  "Version": "1.0",
+  "Description": "Heavy metal!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.077144,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.714844,
+        0.555757
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.62842,
+        0.482019,
+        0.288932,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.448555,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.570233,
+        0.782316,
+        0.264502,
+        0.483961,
+        0.765927,
+        0.384029
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.373176,
+        0.120656,
+        0.270659,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.180614,
+        0.403155,
+        0.001279,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

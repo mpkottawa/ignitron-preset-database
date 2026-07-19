@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56B24B7C8927980E001E4444",
+  "Name": "Sustain solo",
+  "Version": "1.0",
+  "Description": "Sustain cool solo ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.847111,
+        0.472518,
+        0.699249,
+        1
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": true,
+      "Parameters": [
+        0.13656,
+        0.307589,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.774605,
+        0.490259,
+        0.519968,
+        0.726399,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.475588,
+        0.743939,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.635503,
+        1,
+        0.730877,
+        0.295918,
+        0.671556
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.627447,
+        0.509068,
+        0.503454,
+        0.293249,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

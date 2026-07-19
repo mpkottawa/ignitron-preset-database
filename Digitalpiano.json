@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "548EEDED05D3490012000002",
+  "Name": "Digital piano",
+  "Version": "1.0",
+  "Description": "Homemade piano",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.664476,
+        0.741877,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.714438,
+        0.189453
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.240815,
+        0.721875,
+        0.054305
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": false,
+      "Parameters": [
+        0.837281,
+        0,
+        0.955699,
+        0.775,
+        0.48125,
+        0.65625,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.731011,
+        0.871275,
+        0.697596
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.505435,
+        0.407609,
+        0.695652,
+        0.38587,
+        0.320652
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

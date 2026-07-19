@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59D97D148AFDB5006F964139",
+  "Name": "Metallica: Ride The Lightning",
+  "Version": "1.0",
+  "Description": "For corresponding bias amp. Not intended for use with stock amp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.709074,
+        1,
+        0.663968
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.2,
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.487884,
+        1,
+        0.397683,
+        0.7
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.23043,
+        0,
+        0.008141,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.824245,
+        0.124567,
+        0.634257,
+        0.647523,
+        0.441379
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.68944,
+        0.325546,
+        0.700465,
+        0.596301,
+        0.531141
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.021827,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

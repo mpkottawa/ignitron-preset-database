@@ -1,0 +1,82 @@
+{
+    "PresetNumber": 127,
+    "UUID": "f76ee20b-7f7d-4fff-9cee-7ed004d2f02d",
+    "Name": "Pink Floyd Time ",
+    "Version": "0.7",
+    "Description": "David Gilmour / Pink Floyd - Time Solo",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.1042,
+                0.673
+            ]
+        },
+        {
+            "Name": "LA2AComp",
+            "IsOn": false,
+            "Parameters": [
+                0,
+                0.7,
+                0.7
+            ]
+        },
+        {
+            "Name": "DistortionTS9",
+            "IsOn": true,
+            "Parameters": [
+                0.4212,
+                0.5,
+                0.6382
+            ]
+        },
+        {
+            "Name": "AmericanHighGain",
+            "IsOn": true,
+            "Parameters": [
+                0.7091,
+                0.4311,
+                0.5562,
+                0.4951,
+                0.6333
+            ]
+        },
+        {
+            "Name": "Flanger",
+            "IsOn": true,
+            "Parameters": [
+                0.0055,
+                0.2668,
+                0.4072
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": true,
+            "Parameters": [
+                0.3283,
+                0.2739,
+                0.466,
+                0.6,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.2857,
+                0.4084,
+                0.2895,
+                0.3883,
+                0.5821,
+                0.65,
+                0.2
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5503639F80AE380011000000",
+  "Name": "Djent disto pause",
+  "Version": "1.0",
+  "Description": "Pause djent disto",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.225115,
+        0.497845
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.833114
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.733131,
+        0.723821,
+        0.809375,
+        0.632999,
+        0.516582,
+        0.494963,
+        0.709374
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.488352,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.434896,
+        0.615049,
+        0.377604,
+        0.666539,
+        0.398616,
+        0.5,
+        0.296605
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.747475
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

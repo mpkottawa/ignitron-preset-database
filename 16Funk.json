@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "555027627620F1001B000008",
+  "Name": "16 Funk",
+  "Version": "1.0",
+  "Description": "For 16-beat funk rhythm. Enjoy!",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.484769,
+        0.497291,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.511146
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.330905,
+        0.766648,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.721973,
+        0.580855,
+        0.677484,
+        0.626473,
+        0.711097
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.821699,
+        0.183418,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.154038,
+        0.170252,
+        0.187011,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.340534,
+        0.487293,
+        0.650185,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

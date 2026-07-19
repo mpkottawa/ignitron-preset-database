@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5616956D44329F0F00523943",
+  "Name": "Metall Zone",
+  "Version": "1.0",
+  "Description": "Metall distortion",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.963772
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.364946,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.963259,
+        0.25,
+        1,
+        0.6,
+        0.50625
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.35059,
+        0.498128,
+        0.397478,
+        0.4,
+        0.684375,
+        0.572771
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.554348,
+        0.326087,
+        0.304347,
+        0.652174,
+        0.606325
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.523801,
+        0.248202,
+        1,
+        0.75663,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.07277,
+        0.628906,
+        0.33392,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

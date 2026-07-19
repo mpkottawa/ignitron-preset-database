@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526B5F197BA7AE000B000002",
+  "Name": "lead Mesa",
+  "Version": "1.0",
+  "Description": "Mesa boogie lead tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.975352,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.918889,
+        0.5,
+        0.844316
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.35
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.52018,
+        0.6,
+        0.159169,
+        0.720971,
+        0.7,
+        0.804225,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.467958,
+        0.687528,
+        0,
+        0.867958
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.388654,
+        0.352331,
+        0.755736,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.394567,
+        0.5,
+        0.6387,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

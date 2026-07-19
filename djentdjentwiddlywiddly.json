@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "528C228E4F7D2F001B000002",
+  "Name": "djent djent widdly widdly",
+  "Version": "1.0",
+  "Description": "first amp using bias, decent for chug",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.711768,
+        0.313017,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.582287,
+        1,
+        1,
+        0.542325,
+        0.679666,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.677117,
+        0.15545,
+        0.730371,
+        0.896534,
+        1,
+        0.370363
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.700464,
+        0.645022,
+        0.523377,
+        0.949513,
+        0.54797
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.41233,
+        0.35
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.308453,
+        0.541016,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

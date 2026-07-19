@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BE02E0AD75661001205A8E3",
+  "Name": "DB 360 Kick",
+  "Version": "1.0",
+  "Description": "dafanbao6",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.314011,
+        0.479856,
+        0.35
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": false,
+      "Parameters": [
+        0.388086,
+        0.649414
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.37793,
+        0.568206,
+        0.600586,
+        0.682617,
+        0.5,
+        0.720703,
+        0.402344
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.229708,
+        0.386641,
+        0.245737
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.48,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.171756,
+        0.5,
+        0.5,
+        0.6,
+        0.720834,
+        0.75,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5479D4A86A03FB001E000000",
+  "Name": "Cam-L",
+  "Version": "1.0",
+  "Description": "Pure Filth",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.222089,
+        0.008997,
+        1,
+        0.7,
+        0.790828,
+        1
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.892892,
+        0.371934
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.31886,
+        0.234361,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.289582,
+        0.281056,
+        0.561755
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.461519,
+        0.670298,
+        0.255881,
+        0.654477,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.22757,
+        0.265638,
+        0.186973,
+        0.3
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0.19661
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53A3AC9C61AEE20017000000",
+  "Name": "Gurus Crunch",
+  "Version": "1.0",
+  "Description": "Drive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.368836,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.645159,
+        0.500613,
+        0.456212,
+        1
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": false,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.153213,
+        0.21582,
+        1
+      ]
+    },
+    {
+      "Name": "CrunchChannel",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.60699,
+        0.5,
+        0.5,
+        0.5,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.264258,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

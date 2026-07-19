@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "532A4AC60C7DA40012000000",
+  "Name": "Schilling Plexy Juice",
+  "Version": "1.0",
+  "Description": "Brown juicy tubes of doom!!! Enjoy...",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.068344,
+        0.042999,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.780262,
+        0.130479,
+        0.530976,
+        0.402651,
+        0.847884,
+        0.919414
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.746177,
+        0.363869
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.527449,
+        0.093137,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.603499,
+        0.687499,
+        0.674107,
+        0.491072,
+        0.57719
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.273026,
+        0.126599,
+        0.657586,
+        0.865949,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

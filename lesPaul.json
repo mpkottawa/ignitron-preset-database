@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E76161B01488F00167989EF",
+  "Name": "les Paul",
+  "Version": "1.0",
+  "Description": "Guitarra Les Paul",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.856327
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.702287,
+        0.604321,
+        0.820576,
+        0.943299,
+        0.733588
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.535444,
+        0.485672,
+        0.821408,
+        0.833716,
+        0.852587
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.431056,
+        0.146875,
+        0.7875,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.203834,
+        0.193059,
+        0.671287,
+        0.611144,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148379,
+        0.645803,
+        0.530164,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.663042,
+        1,
+        0.512962,
+        0.2278,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

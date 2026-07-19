@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51F4FE0308493B001B000001",
+  "Name": "list do m lead",
+  "Version": "1.0",
+  "Description": "Apogee jam min gain. Both humbuckers, bridge full on neck vol and tone rolled off a bit. First solo can be played on neck pickup, second on both, last solo add boost pedal.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.842188,
+        0.146484,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.39502,
+        0.803516,
+        0.615183,
+        0.566959,
+        1,
+        0.904102,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.489814,
+        0.36924,
+        0.213758,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.33125,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.661905,
+        0.361905,
+        0.233334,
+        0.542857,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

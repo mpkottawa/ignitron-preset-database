@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51CF4811F9835C0016000000",
+  "Name": "Metal EQ Deep Spike",
+  "Version": "1.0",
+  "Description": "low mids, high bass and treble",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.263765,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.776127,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.679169,
+        0.321293,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.832589,
+        0.165179,
+        0.167411,
+        0.834821,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.165179,
+        0.834821,
+        0.834821,
+        0.167411,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.832589,
+        0.667411,
+        0.5,
+        0.334821,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.332589,
+        0.5,
+        0.665178,
+        0.832589,
+        0.520089
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B2169CD3F9C56001320197F",
+  "Name": "Lead Lite",
+  "Version": "1.0",
+  "Description": "Bills most used",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.180599,
+        0.062008,
+        0.676234
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.308429,
+        0.569725,
+        0.83994,
+        0.447287,
+        0.899204,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.325363,
+        0.562665,
+        1,
+        0.490924,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.515464,
+        0.617371,
+        0.695521,
+        0.627439,
+        0.562176
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

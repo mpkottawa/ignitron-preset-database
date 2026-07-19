@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53512FF12744120013000004",
+  "Name": "We Are Here For You",
+  "Version": "1.0",
+  "Description": "by Matt Redman - CCM",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.061459,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.649296,
+        0.5,
+        0.638432,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.714283,
+        0.178667
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.174296,
+        0.5
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.754675,
+        0.690585,
+        0.45,
+        0.322789,
+        0.821016,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.034859,
+        0.113918,
+        0.705053
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.1,
+        0.18662,
+        0.398146
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

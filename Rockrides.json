@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F47BE29C5778E0016E60D05",
+  "Name": "Rockrides",
+  "Version": "1.0",
+  "Description": "Bass drive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.406542,
+        0.498425
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.368372,
+        0.323008,
+        0.409682,
+        0.482214,
+        0.788313,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.685493,
+        0.380952,
+        0.595238,
+        0.92381,
+        0.614286
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.824475,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.87349,
+        0.167969,
+        0.829933,
+        0.828765,
+        0.627354,
+        0.673534
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.5,
+        0.5,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

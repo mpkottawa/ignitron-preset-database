@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521713DF869A0D0017000000",
+  "Name": "la mia pedaliera",
+  "Version": "1.0",
+  "Description": "il mio set up",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.85
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.48125,
+        0.816018
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.637579,
+        0.208219,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.527249,
+        0.613136,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.564583,
+        1,
+        0.858842,
+        0.733333,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

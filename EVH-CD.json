@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "549D7FFE0B978C001A000006",
+  "Name": "EVH-CD",
+  "Version": "1.0",
+  "Description": "Evh",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.617761,
+        0.6,
+        0.508034,
+        0
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.463658,
+        0.6,
+        0.395202,
+        0.620205,
+        0.755838,
+        0.8491,
+        1
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5675,
+        0.575,
+        0.767894
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.174349,
+        0.1625,
+        0.490227,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.30625,
+        0.10625,
+        0.652083,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.246557,
+        0.512069,
+        0.321255,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

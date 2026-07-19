@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "524B22CA04F2870014000000",
+  "Name": "Shreddy Lead",
+  "Version": "1.0",
+  "Description": "Liquid chorus, controlled delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.056806,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.204167
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.633334,
+        0.696173,
+        0.178535,
+        0.4,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.675001,
+        0.589584,
+        0.608572,
+        0.535417,
+        0.258343,
+        0.5,
+        0.622917
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.4375,
+        0.171616,
+        0.216667,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.301804,
+        0.8
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C5FAFED727443001410E030",
+  "Name": "Fade to Black",
+  "Version": "1.0",
+  "Description": "Neck single coils",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.892943,
+        0,
+        0.495165
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.771729,
+        0,
+        0.440521
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.678007,
+        0.350981,
+        0.161549,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticImg",
+      "IsOn": true,
+      "Parameters": [
+        0.658854,
+        0,
+        1,
+        0.708301,
+        0.470312,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.429506,
+        0.799742,
+        0.416115,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.379579,
+        0.463584,
+        1,
+        0.4,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

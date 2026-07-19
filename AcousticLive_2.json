@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "68E544229274FE349E643AE0",
+  "Name": "Acoustic Live",
+  "Version": "1.0",
+  "Description": "2b",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.336231,
+        0.5
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.56,
+        0.5,
+        0.807765,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.024073,
+        0.640626,
+        0,
+        1,
+        0.314486,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.154719,
+        0.517398
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.299987,
+        0.497411,
+        0.98643,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": false,
+      "Parameters": [
+        0.403125,
+        0.075,
+        0.156876,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

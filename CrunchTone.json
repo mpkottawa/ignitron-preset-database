@@ -1,0 +1,76 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DB20A9971A05500166FC5D0",
+  "Name": "Crunch Tone",
+  "Version": "1.0",
+  "Description": "Slightly breaking amp like Jhon Mayer’s semi-dirt tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.273529,
+        0.335635,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.372542,
+        0.690821,
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.796059
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.893679
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.809789,
+        1,
+        0.299389,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.149965,
+        0.198382,
+        0.671287,
+        0.592855,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.408314,
+        0.61875,
+        0.207277,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55E2C633DF058E0F007C99CF",
+  "Name": "Toyo - Dist&Wha/300815",
+  "Version": "1.0",
+  "Description": "Guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.047244
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.07553,
+        0.051629,
+        0.5
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.70026,
+        0.504681,
+        0.598804
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.298827,
+        0.300102,
+        0.25436,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.850415,
+        0.858374,
+        0.693827,
+        0.074921,
+        0.879728,
+        0.501039,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.551565,
+        0.475169,
+        0.466328,
+        0.548602,
+        0.566898
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.201687,
+        0.840167,
+        0.408248,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

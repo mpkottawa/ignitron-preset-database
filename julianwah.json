@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "529961B3614B110017000000",
+  "Name": "julian wah",
+  "Version": "1.0",
+  "Description": "wah",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.8247
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.822184,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.683984,
+        0.4,
+        0.435968,
+        0.725108,
+        0.633044,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.593751,
+        0.729911,
+        0.658482,
+        0.649554,
+        0.47991
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.666406,
+        0.213867
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.298174,
+        0.511505,
+        0.663052,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.6869,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B9D6C3AD88700016000000",
+  "Name": "blues crunch lead plexi",
+  "Version": "1.0",
+  "Description": "Marshall dirty Blues tone - Marc C.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.129261,
+        0.262894,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.24335,
+        0.087891,
+        0.7,
+        0.594922
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.604664,
+        0.324455
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.285715,
+        0.5,
+        0.5,
+        0.5,
+        0.705357
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.6,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.084521,
+        0.17654,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.214703,
+        0.541016,
+        0.117514,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

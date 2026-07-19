@@ -1,0 +1,81 @@
+{
+    "PresetNumber": 127,
+    "UUID": "70a688f5-fac2-4b07-a98d-5d581c4400a4",
+    "Name": "Fender Deluxe",
+    "Version": "0.7",
+    "Description": "Cool cleans with this classic.  Just a small amount of chorus with a punchy comp",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.001,
+                0,
+                1
+            ]
+        },
+        {
+            "Name": "Compressor",
+            "IsOn": true,
+            "Parameters": [
+                0.5,
+                0.5
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": false,
+            "Parameters": [
+                0.767
+            ]
+        },
+        {
+            "Name": "Deluxe65",
+            "IsOn": true,
+            "Parameters": [
+                0.3094,
+                0.4972,
+                0.4395,
+                0.4051,
+                0.8
+            ]
+        },
+        {
+            "Name": "Tremolo",
+            "IsOn": true,
+            "Parameters": [
+                0.4541,
+                0.6999,
+                0.4458
+            ]
+        },
+        {
+            "Name": "DelayRe201",
+            "IsOn": false,
+            "Parameters": [
+                0.2362,
+                0.4092,
+                0.7797,
+                0.7277,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.8343,
+                0.4084,
+                0.2895,
+                0.3883,
+                0.5821,
+                0.65,
+                0.2,
+                1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

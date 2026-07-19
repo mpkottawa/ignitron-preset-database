@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52D20D5AEC14410013000002",
+  "Name": "running alone",
+  "Version": "1.0",
+  "Description": "marc seal",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.678363,
+        0.428553,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.855652,
+        0.820312,
+        0.802734,
+        1
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.6,
+        0.4,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.309091,
+        0.313636,
+        0.436364,
+        0.485633,
+        0.511607
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.271484,
+        0,
+        1,
+        0.515858
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.383352,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.228438,
+        0.468059,
+        0.5,
+        0.215033,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51EAEB2E805E1D000C000000",
+  "Name": "rythmcleanover",
+  "Version": "1.0",
+  "Description": "clean with few overdrive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.262459,
+        0.155998,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.451131,
+        0.737956,
+        0.63769,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.684354,
+        0.337891,
+        0.894181,
+        0.448391,
+        0.338685,
+        0.319879
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.841518,
+        0.631696,
+        0.649554,
+        0.598214
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.646689,
+        0.956055
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.172917,
+        0.811794,
+        0.314065,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

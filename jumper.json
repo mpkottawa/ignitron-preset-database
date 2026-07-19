@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53221791A697B2001C000000",
+  "Name": "jumper",
+  "Version": "1.0",
+  "Description": "t",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.165183,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.516616,
+        0.303571,
+        0.76526,
+        0.674676,
+        0.620536
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.905472,
+        0.430078,
+        0.650083,
+        0.697656,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.495978,
+        0.437801,
+        0.304063,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.18763,
+        0.281247,
+        0.86665,
+        0.673893,
+        0
+      ]
+    },
+    {
+      "Name": "Vibrato01",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.23422,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

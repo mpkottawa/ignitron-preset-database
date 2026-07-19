@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53067F7F2309D3000E000002",
+  "Name": "Paduak Solo",
+  "Version": "1.0",
+  "Description": "solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.307327,
+        0.358297,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.842544,
+        0.80057
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.798117,
+        0.450347,
+        0.729841,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.504595,
+        0.502231,
+        0.504463,
+        0.502233,
+        0.497482
+      ]
+    },
+    {
+      "Name": "Bogner",
+      "IsOn": true,
+      "Parameters": [
+        0.853909,
+        0.608203,
+        0.466164,
+        0.500003,
+        0.598113,
+        0.741016,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.149764,
+        0.503469,
+        0.75,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.631345,
+        0.534766,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

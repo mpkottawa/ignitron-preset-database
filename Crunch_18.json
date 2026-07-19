@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C449301B464700014BBC430",
+  "Name": "Crunch",
+  "Version": "1.0",
+  "Description": "Crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.736485,
+        0.241765,
+        0.002346
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.663728,
+        0.785026,
+        0.903646,
+        0.786458,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.502055,
+        0.314338,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.797866,
+        0.87491,
+        0.824873,
+        0.550762,
+        0.444163
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.327449,
+        0.10115,
+        0.753027,
+        0.625106,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.841609,
+        0.119939,
+        0.315018,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

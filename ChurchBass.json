@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5951A99F959A61019A37ECFE",
+  "Name": "Church Bass",
+  "Version": "1.0",
+  "Description": "Clean Bass with tone and reverb.   Define those notes no more muddy low end",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.509863,
+        0.469987,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.334307,
+        0.326653,
+        0.676234
+      ]
+    },
+    {
+      "Name": "Acoustic360",
+      "IsOn": true,
+      "Parameters": [
+        0.445467,
+        0.5,
+        0.5,
+        0.6,
+        0.6,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.68586,
+        0.716103,
+        0.614359,
+        0.804943,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.160967,
+        0.29662,
+        0.177054,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.31,
+        0.863379,
+        0.276041,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

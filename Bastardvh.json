@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55C964E55432F60F0086DA08",
+  "Name": "Bastard vh",
+  "Version": "1.0",
+  "Description": "Phase vh lead tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.42842
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.535302,
+        0.028646,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.626155,
+        0.853167,
+        0.629596
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.573617,
+        0.6,
+        0.6,
+        0.4,
+        0.7,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.204167,
+        0.484224,
+        0.477254,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.772643,
+        0.58559,
+        0.346943,
+        0.572804,
+        0.840788,
+        0.394531,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.147263,
+        0.504837,
+        0.26221,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

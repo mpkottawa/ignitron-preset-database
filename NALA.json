@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56F2AB2A06F9540E00D35188",
+  "Name": "NALA",
+  "Version": "1.0",
+  "Description": "Sumbuli",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.65,
+        0.233745,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.55,
+        0.295611,
+        0.667632,
+        0.05,
+        0.632092,
+        1
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.785749,
+        0.771401
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.115766,
+        0.254547,
+        0.724097,
+        0.24703,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.149607,
+        0.498618,
+        0.501013,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6375,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.565625
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

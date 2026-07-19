@@ -1,0 +1,76 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53341A6CF06760001A000000",
+  "Name": "treasure",
+  "Version": "1.0",
+  "Description": "my sound for treasure of Bruno mars",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.006126,
+        0.713835,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.406154
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.275545,
+        0.17229,
+        0.504721,
+        0.150815,
+        1
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.7,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.147033,
+        0.5,
+        0.26377,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BC9A8340B391D0012CEDC22",
+  "Name": "Aks. O. Drive 2",
+  "Version": "1.0",
+  "Description": "Bekir baglama drive II",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.815224,
+        0.872396
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.291021,
+        0.778805,
+        0.618338
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.68747,
+        0.369071,
+        0.325057
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.587799,
+        0.535305,
+        0.89561,
+        1,
+        0.596693
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.594358,
+        1,
+        0.408321,
+        0.4
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.351557,
+        0.505567,
+        0.484874,
+        0.325662,
+        0.641765,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D66E63C45FE4A0016B76C9A",
+  "Name": "Black Hole Sun Drive",
+  "Version": "1.0",
+  "Description": "Veder",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.497271,
+        0.404266,
+        0.332799,
+        0.565272
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.750478,
+        0.752344,
+        0.417546,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.700642,
+        0.723994,
+        0.518374
+      ]
+    },
+    {
+      "Name": "RolandJC120",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.668161,
+        0.406557,
+        0.575712,
+        0.718028
+      ]
+    },
+    {
+      "Name": "DelayEchoFilt",
+      "IsOn": true,
+      "Parameters": [
+        0.645253,
+        0.268283,
+        0.6,
+        0.129639,
+        1
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": true,
+      "Parameters": [
+        0.053266,
+        0.350071,
+        0.5,
+        0.478231,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.156034,
+        0.262978,
+        0.163657,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

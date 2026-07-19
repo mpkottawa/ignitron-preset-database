@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "563881706BEF1A0E00140D6C",
+  "Name": "2C AC 1/2notte",
+  "Version": "1.0",
+  "Description": "AC Mezzanotte",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.584822,
+        0.633929,
+        0.549106,
+        0.553572,
+        0.531981
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.331689,
+        0.520153,
+        1,
+        0.705841
+      ]
+    },
+    {
+      "Name": "PowerAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.539892,
+        0,
+        0.38204,
+        0.616797,
+        0.401674
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.723279,
+        0.577592,
+        0.590007,
+        0.547155,
+        0.723544,
+        0.755409,
+        0.402796
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.426389,
+        0.754557
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "557B29DADAD087005F000002",
+  "Name": "Esar Acoustic (nocaster)",
+  "Version": "1.0",
+  "Description": "Fender",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.512139,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.702253
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.626547,
+        0.6,
+        0.626773,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.538637,
+        0.665909,
+        0.634091,
+        0.665179,
+        0.525
+      ]
+    },
+    {
+      "Name": "AcousticReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.296501,
+        0.832887,
+        0.167608
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.8026,
+        0.6,
+        0.685253,
+        0.746516,
+        0
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.523177,
+        0.56289,
+        0.513953,
+        0.655006,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

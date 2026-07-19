@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5459D38AEE83840011000007",
+  "Name": "Ambient fx",
+  "Version": "1.0",
+  "Description": "Download my amp \"spacey\" in bias for this",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.378034,
+        0.2,
+        0.773616,
+        0.8
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.267775,
+        0.052134,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.63,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.388147,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.151633,
+        0.400504,
+        0.414113
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.542686,
+        0.399194,
+        0.665914,
+        0.62422,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.772285,
+        0.438226,
+        0.352075,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

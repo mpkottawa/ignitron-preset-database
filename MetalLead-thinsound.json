@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53DFA61223033E000C000000",
+  "Name": "Metal Lead - thin sound",
+  "Version": "1.0",
+  "Description": "thin distorted sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.550895,
+        0.495313,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.478084,
+        0.2981,
+        0.726671
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.457143,
+        0.504762,
+        0.77619,
+        1,
+        0.719047
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.786964,
+        0.191526,
+        1
+      ]
+    },
+    {
+      "Name": "NoiseFilter",
+      "IsOn": false,
+      "Parameters": [
+        0.461373
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.117079,
+        0.122917,
+        0
+      ]
+    },
+    {
+      "Name": "LaneyGH50",
+      "IsOn": true,
+      "Parameters": [
+        0.692766,
+        0.041667,
+        0.156352,
+        0.679651,
+        0.695833,
+        1,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

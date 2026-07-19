@@ -1,0 +1,83 @@
+{
+    "PresetNumber": 127,
+    "UUID": "43ae18f9-4a87-468a-ac8b-6908fe2c8851",
+    "Name": "Nolly Grind",
+    "Version": "0.7",
+    "Description": "1-Clean",
+    "Icon": "icon.png",
+    "BPM": 132,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.2214,
+                0.4795,
+                1
+            ]
+        },
+        {
+            "Name": "LA2AComp",
+            "IsOn": true,
+            "Parameters": [
+                0,
+                0.6665,
+                0.7515
+            ]
+        },
+        {
+            "Name": "ProCoRat",
+            "IsOn": true,
+            "Parameters": [
+                0.7514,
+                0.6102,
+                0.7125
+            ]
+        },
+        {
+            "Name": "GK800",
+            "IsOn": true,
+            "Parameters": [
+                0.6305,
+                0.4087,
+                0.3537,
+                0.693,
+                0.8858
+            ]
+        },
+        {
+            "Name": "Flanger",
+            "IsOn": false,
+            "Parameters": [
+                0.4138,
+                0.663,
+                0.6552
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.2417,
+                0.3983,
+                0.7363,
+                0.6,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": false,
+            "Parameters": [
+                0.8355,
+                0.5652,
+                0.6467,
+                0.6669,
+                0.4882,
+                0.2164,
+                0.3
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

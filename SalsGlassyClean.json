@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5340D8F500B555000A000004",
+  "Name": "Sal's Glassy Clean",
+  "Version": "1.0",
+  "Description": "Fender Supersonic, Blackface and Mesa Lonestar inspired ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.325172,
+        0.328037,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.840277,
+        0.669154,
+        0.908483,
+        0.720982,
+        0.773457
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.10179,
+        0.617188,
+        0.947971,
+        1
+      ]
+    },
+    {
+      "Name": "JC120Jeff",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.654542,
+        0.41809,
+        0.367824,
+        0.314419
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.734119,
+        0.6,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.334584,
+        0.373914,
+        0.11461,
+        0.4
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": true,
+      "Parameters": [
+        0.15482,
+        0.5,
+        0.761354,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

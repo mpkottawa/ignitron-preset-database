@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "524B0E9604F2870009000002",
+  "Name": "Crunk",
+  "Version": "1.0",
+  "Description": "Warm crunch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.455634,
+        0.618651,
+        0.207746,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.6,
+        0.4,
+        0.7,
+        0.7,
+        0.7,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.644042,
+        0.486877,
+        0.287987,
+        0.581818,
+        0.366368
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": true,
+      "Parameters": [
+        0.741129,
+        0.424296,
+        0.181189
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.097656,
+        0.253501,
+        0.665914,
+        0.226466,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.079393,
+        0.491488,
+        0.108632,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

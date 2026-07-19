@@ -1,0 +1,82 @@
+{
+    "PresetNumber": 127,
+    "UUID": "1a34809c-9a66-4865-8b79-c3c4d23e936e",
+    "Name": "Wish you were here",
+    "Version": "0.7",
+    "Description": "1-Clean",
+    "Icon": "icon.png",
+    "BPM": 132,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.055,
+                0.1153,
+                1
+            ]
+        },
+        {
+            "Name": "BlueComp",
+            "IsOn": true,
+            "Parameters": [
+                0.1182,
+                0.5527,
+                0.764,
+                1
+            ]
+        },
+        {
+            "Name": "Booster",
+            "IsOn": false,
+            "Parameters": [
+                0.77
+            ]
+        },
+        {
+            "Name": "ADClean",
+            "IsOn": true,
+            "Parameters": [
+                0.5512,
+                0,
+                0.5316,
+                0,
+                0.5197
+            ]
+        },
+        {
+            "Name": "Flanger",
+            "IsOn": false,
+            "Parameters": [
+                0.4138,
+                0.663,
+                0.6552
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.0573,
+                0.3983,
+                0.7363,
+                0.6,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": false,
+            "Parameters": [
+                0.0582,
+                0.4461,
+                0.6467,
+                0.6669,
+                0.4882,
+                0,
+                0.3
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

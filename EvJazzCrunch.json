@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5332705E8E34E30011000002",
+  "Name": "Ev Jazz Crunch",
+  "Version": "1.0",
+  "Description": "Crunch Rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.266842,
+        0.505372
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.281808,
+        0.841664,
+        0.307725,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.525273,
+        0.791735,
+        0
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.64,
+        0.567498,
+        0.705599,
+        0.789639,
+        0.922949,
+        0.428043,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.383929,
+        0.675595,
+        0.830356,
+        0.674404,
+        0.921875
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.399476,
+        0.355131,
+        0,
+        0.62066,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.365213,
+        0.778317,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

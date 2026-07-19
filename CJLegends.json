@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "58FB2A253EC0A50011945088",
+  "Name": "CJ Legends",
+  "Version": "1.0",
+  "Description": "Trad rock",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.599666
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.480859,
+        0.351605,
+        0.453887,
+        0.409988
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.285312,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": false,
+      "Parameters": [
+        0.182936,
+        0.89226,
+        0.6
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.767861,
+        0.842471,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.392857,
+        0.372449,
+        0.596939,
+        0.418367,
+        0.397959
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BCCC2644EEA890012ED48E8",
+  "Name": "Switcheroo eq",
+  "Version": "1.0",
+  "Description": "Go from lead to rhythm with one button ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.011887,
+        0.949757,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.212836,
+        1,
+        0.842169
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.637537,
+        0.782186,
+        0.652578,
+        0.776137,
+        0.802475,
+        0.823694,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.774611,
+        0.826425,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.517428,
+        0.48539,
+        0.310655,
+        0.21211,
+        0.577596
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.108667,
+        0.119214,
+        0.632049,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.206394,
+        0.801667,
+        0.331077,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

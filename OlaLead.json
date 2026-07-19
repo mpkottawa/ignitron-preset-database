@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59888B4247AC8D001024B963",
+  "Name": "Ola Lead",
+  "Version": "1.0",
+  "Description": "Ola Englund Lead tone ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.547288,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.7719,
+        0.852979,
+        0.684375,
+        0.219472,
+        0.818301,
+        0.925,
+        0.4,
+        0.94375
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.221984,
+        0.6,
+        0,
+        0.548743,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.171875,
+        0,
+        0.045384,
+        0.4
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.580471,
+        0.304952,
+        0.556968,
+        0.777452,
+        0.408873
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57516D6E168B760E000B4F3E",
+  "Name": "Pink Floyd-Shine on you crazy diamond",
+  "Version": "1.0",
+  "Description": "Pink Floyd - Shine on you crazy diamond",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.100163,
+        0.004613,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.497004,
+        0.699492,
+        0.602605,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.668873,
+        0.503882,
+        0.570652,
+        0.733499,
+        0.359782
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.410074,
+        0.703947,
+        0.810565,
+        0.002732,
+        0.801231,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.200937,
+        0.497559,
+        0.051884,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.031583,
+        0.6,
+        0.6,
+        0.4,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

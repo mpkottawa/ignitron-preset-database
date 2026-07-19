@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6517356E44F76FC9A305BF6F",
+  "Name": "Comfortably Numb solo",
+  "Version": "1.0",
+  "Description": "Pink Floyd",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.01,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.136266,
+        0.161714,
+        0.6
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.607902,
+        0.831192,
+        0.65735
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.748506,
+        0.70625,
+        0.823667
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.687365,
+        0.224967,
+        0.225764,
+        0.66875
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.711718,
+        0.444531,
+        0.439063,
+        0.44375,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": false,
+      "Parameters": [
+        0.23723,
+        0.280271,
+        0.217258,
+        0,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

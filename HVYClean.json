@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "59CC487B1B953200119416A3",
+  "Name": "HVY Clean",
+  "Version": "1.0",
+  "Description": "HVY Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.929376,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0.776211
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.120258
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.464537,
+        0.549501,
+        0.784396,
+        0.6625,
+        0.580946,
+        0.64,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.349741,
+        0.597157,
+        0.773939,
+        0.568506,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.228923,
+        0.497019,
+        0.205535,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.278157,
+        0.25774,
+        0.712366,
+        0.7,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5F06415F2FB6F10016A50203",
+  "Name": "Comfortably Numb",
+  "Version": "1.0",
+  "Description": "Gilmour Sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.718365
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.779586,
+        0.5,
+        0.957642
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.380886,
+        0.721887,
+        0.45,
+        0.053385,
+        0.545052,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.617873,
+        0.532718,
+        0.552922,
+        0.669724,
+        0.618425
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.16893,
+        0.216815,
+        0.887144,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.480613,
+        0.491417,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51C1738CF7BE850009000000",
+  "Name": "Morbid Metal",
+  "Version": "1.0",
+  "Description": "Just messing around with the new Metal Xpantion 2 pack with the Loomis rig.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.49706,
+        0.651408,
+        1
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.514085,
+        0.711268,
+        0.68486,
+        0.617606,
+        0.752495,
+        0.571305,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.407179,
+        0.81368,
+        1,
+        0.658451,
+        0.433987,
+        1,
+        0.550867
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.08871,
+        0.6,
+        0.5,
+        0.089864,
+        0
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": false,
+      "Parameters": [
+        0.42996,
+        0.124258,
+        0.454987,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

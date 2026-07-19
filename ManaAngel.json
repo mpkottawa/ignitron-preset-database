@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55A6B9339952D90F00D62147",
+  "Name": "Mana Angel",
+  "Version": "1.0",
+  "Description": "Angel de Amor Effect",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.626889,
+        0.683887
+      ]
+    },
+    {
+      "Name": "GuitarMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.65232,
+        0.397135,
+        0.511458
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.706154,
+        0.343052,
+        0.307117,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.757045,
+        0.419779,
+        0.592111,
+        0.800067,
+        0.567339,
+        0.90548,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.612882,
+        0.576083,
+        0.44816,
+        0.342776,
+        0.723517
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.06265,
+        0.761885,
+        0.5,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

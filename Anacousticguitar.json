@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "533EB296174FE40015000008",
+  "Name": "An acoustic guitar",
+  "Version": "1.0",
+  "Description": "Sound of an acoustic guitar",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.628664,
+        0.560359,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.308175,
+        0.483642
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.661381,
+        0.204658,
+        0.779708,
+        0.560523,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.641021,
+        0.798052,
+        0.826407,
+        0.633036,
+        0.427516
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.176096,
+        0.058333,
+        0.179999,
+        0.492819
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.113321,
+        0.162232,
+        0.416052,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.220155,
+        0.45301,
+        0.644031,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

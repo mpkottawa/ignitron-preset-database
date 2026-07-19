@@ -1,0 +1,79 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5367985F9885BE0017000000",
+  "Name": "jlmi",
+  "Version": "1.0",
+  "Description": "blues",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.750831,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.760681
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.578755,
+        0.552018,
+        0.380403,
+        0.625002,
+        0.573219,
+        0.647559
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.294922,
+        0.415337,
+        0.741211,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.549083,
+        0.3328,
+        0,
+        0.426112,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.02832,
+        0.688866,
+        0.730469
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

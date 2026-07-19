@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53BE5FDAB5475C000E000000",
+  "Name": "juli lead 2",
+  "Version": "1.0",
+  "Description": "lead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.017365,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.814889,
+        0.085417
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.687163,
+        0.337022,
+        0.447049,
+        0.692441,
+        0.7,
+        0.625502,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.536259,
+        0.561904,
+        0.572043,
+        0.585295,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.204167,
+        0,
+        0.551172,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.081949,
+        0.626953,
+        0.101572,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

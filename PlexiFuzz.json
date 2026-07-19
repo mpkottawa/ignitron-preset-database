@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52DD786CF4A16D0013000004",
+  "Name": "Plexi Fuzz",
+  "Version": "1.0",
+  "Description": "Plexi with Comp, Fuzzface, Delay, and Reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.396799,
+        0.348672
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.878906,
+        0.394531,
+        0.289462,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.76352,
+        1,
+        1,
+        1,
+        0.439009,
+        0.838331
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.106526,
+        0,
+        0.653301,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.01368,
+        0.289256,
+        0.386443
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.298332,
+        0.497354,
+        0.497447,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

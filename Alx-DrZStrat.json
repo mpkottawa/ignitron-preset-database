@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "534B1C75B1F92F000C000000",
+  "Name": "Alx - DrZ Strat",
+  "Version": "1.0",
+  "Description": "Classic Strat Crunch Tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        1
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.616016,
+        0.734562,
+        0.998047
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.902343,
+        0.291813
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.488147,
+        0.788948,
+        0.583127,
+        0.522321,
+        0.522321
+      ]
+    },
+    {
+      "Name": "UniVibe",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.6,
+        0.157801,
+        1,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.260156,
+        0.084374,
+        0.362271,
+        0.631971,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.148047,
+        0.202042,
+        0.339734,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

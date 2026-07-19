@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "562422C8B717F60F000D211A",
+  "Name": "S-E",
+  "Version": "1.0",
+  "Description": "fhbass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.466285,
+        0.656414,
+        0.811893,
+        0.806506,
+        0.537627
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.241924,
+        0.714583
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.571322,
+        0.32683,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.404995,
+        0.162012,
+        0.319156,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.335621,
+        0.812725,
+        0.544629,
+        0.7
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.773605,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

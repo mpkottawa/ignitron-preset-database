@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56A5E1E9F35C1B0E0007B290",
+  "Name": "Pull Me Clean",
+  "Version": "1.0",
+  "Description": "Pull Me Under Clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.1375,
+        0.297292,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.294317,
+        0.817063
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.323649,
+        0.467969,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.662949,
+        0.5,
+        0.525093,
+        0.527451,
+        0.547945
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.313471,
+        0.496015,
+        0.531088,
+        0.506481,
+        0.309524
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.375,
+        0.2,
+        0.7,
+        0.585117
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.571322,
+        0.13933,
+        0.671287,
+        0.690695,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

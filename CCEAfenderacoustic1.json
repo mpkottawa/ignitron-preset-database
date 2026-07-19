@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "526AD7B37BA7AE000A000004",
+  "Name": "CCEA fender acoustic 1",
+  "Version": "1.0",
+  "Description": "electric guitar with fishman bridge",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.01,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.456502,
+        0.48,
+        0.561236,
+        0.751409
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.348215,
+        0.473214,
+        0.294643,
+        0.712053,
+        0.703125
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.002705,
+        0.5
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.305467,
+        0.879693,
+        0.395119,
+        0.472348,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.530791,
+        0.278276,
+        0.275851,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.654536,
+        0.341659,
+        0,
+        0.258056,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

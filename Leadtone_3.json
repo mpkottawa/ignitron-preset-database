@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B577E1C665C70017000000",
+  "Name": "Lead tone",
+  "Version": "1.0",
+  "Description": "283",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionKeith",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.403626,
+        0.097917,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.860419,
+        0.523713,
+        0.352141
+      ]
+    },
+    {
+      "Name": "ENGLKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.455786,
+        0.554166,
+        0.579168,
+        0.381251,
+        0.643006,
+        0.606248
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": false,
+      "Parameters": [
+        0.497916,
+        0.493474,
+        0,
+        0.498956,
+        0.599762,
+        0.454167,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.100075,
+        0.151775,
+        0.395881,
+        0.476924,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.147469,
+        0.497917,
+        0.354287,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

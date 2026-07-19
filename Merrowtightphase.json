@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "546A501338BE560016000007",
+  "Name": "Merrow tight phase",
+  "Version": "1.0",
+  "Description": "Tight lead or dial gain down a bit for tight rhythm ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.392016,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.47096,
+        0.497727,
+        0.507812,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.538043,
+        0.103261,
+        0.706522,
+        0.701087,
+        0.641304
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.14959,
+        0,
+        0.4
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.264132,
+        0.026376,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.695694,
+        0.647917,
+        0.385417,
+        0.747917,
+        0.795095,
+        0.642083,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.147266,
+        0.485286,
+        0.159671,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

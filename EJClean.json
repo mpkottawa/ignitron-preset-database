@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57F92E9C04FBC9000F005E45",
+  "Name": "EJ Clean",
+  "Version": "1.0",
+  "Description": "Eric Johnson clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.148099,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.287722,
+        0.111734,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.725166,
+        0,
+        0.28735,
+        1
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.590568,
+        0.467935,
+        1,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.75394,
+        0.665804,
+        0.779793,
+        0.520725,
+        0.474093
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.171264,
+        0.103501,
+        0.484901,
+        0.346137,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.243779,
+        1,
+        0.459479,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

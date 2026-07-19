@@ -1,0 +1,78 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5DB4703358A06800163403B2",
+  "Name": "Crunch Tone EV",
+  "Version": "1.0",
+  "Description": "Slightly driven amp tone. Playing soft you get clean tones and playing hard can be really crunchy and rhythm tone. Nice for blues licks ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.893669,
+        0.235,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.260909,
+        0.751946,
+        0.3375,
+        0.744249
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.650465
+      ]
+    },
+    {
+      "Name": "Deluxe65",
+      "IsOn": true,
+      "Parameters": [
+        0.784789,
+        1,
+        0.32648,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.337182,
+        0.405804,
+        0.576872,
+        0.592855,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.187924,
+        0.61875,
+        0.207277,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

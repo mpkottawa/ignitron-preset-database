@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56265497F150E00E007C4C35",
+  "Name": "Retina dist octaver",
+  "Version": "1.0",
+  "Description": "Retina dist octaver",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.776173,
+        0.6,
+        0.213932,
+        0,
+        0.788542,
+        0.707422,
+        1
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.672359,
+        0.888021,
+        0.674835
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.861123,
+        0.614581,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.493211,
+        0.794922,
+        0.786806,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.943696,
+        0.604678,
+        0.470195,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.541178,
+        0.830831,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.549928,
+        0.42857,
+        0.495535,
+        0.553572,
+        0.282547
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

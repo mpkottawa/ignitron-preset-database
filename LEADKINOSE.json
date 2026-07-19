@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53FCB47AB497950019000003",
+  "Name": "LEAD KINOSE",
+  "Version": "1.0",
+  "Description": "lead（＾ν＾）",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.134023,
+        0.115469,
+        0
+      ]
+    },
+    {
+      "Name": "ProCoRat",
+      "IsOn": true,
+      "Parameters": [
+        0.509864,
+        0.686927,
+        0.706348
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.588398,
+        0.506881
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.679062,
+        0.372946,
+        0.556889,
+        0.648242,
+        0.745341,
+        0.619072,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.677904,
+        0.699425,
+        0.775618,
+        0.609525,
+        0.511586
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.433038,
+        0.11106,
+        0.304044,
+        0.3,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

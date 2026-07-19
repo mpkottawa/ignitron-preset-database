@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5894B6177DBA4C001046CCE9",
+  "Name": "Jyllinge",
+  "Version": "1.0",
+  "Description": "Jyllingevej",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.278504,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.508097,
+        0,
+        0.29153
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.562128
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        0.695984,
+        0.46462,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.318473,
+        0.207942,
+        0.53584,
+        0.440692
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.60533,
+        0.713747,
+        0.511857,
+        0.55598,
+        0.406553
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.246479,
+        0.703645,
+        0.638265,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

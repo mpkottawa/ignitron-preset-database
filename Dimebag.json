@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "615982623E368B0017D2B665",
+  "Name": "Dimebag",
+  "Version": "1.0",
+  "Description": "Dimebag",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.100077,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.60008,
+        0.492534,
+        0.742573
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.05625,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.28125,
+        0.591855,
+        0.418049,
+        0.499926,
+        0.590625,
+        0.635062,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.499576,
+        0.250561,
+        0.262464,
+        0.500972,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.34375,
+        0.3625,
+        0.355132,
+        0.371206,
+        1
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.14482,
+        0,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "542C69698B85F90016000003",
+  "Name": "djentleman",
+  "Version": "1.0",
+  "Description": "0-000-00",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.824964,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.357177,
+        0.570377,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.47926,
+        0.65
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.444544,
+        0.594669,
+        0.6,
+        0.123942,
+        0.7,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.422788,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.480467,
+        0.5,
+        0.833795,
+        0.53688,
+        0.228562,
+        0.4889,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.566071,
+        0.633333,
+        0.594345,
+        0.614286,
+        0.857143
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

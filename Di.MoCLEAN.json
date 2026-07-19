@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "65200237F6B6316CE658AC6D",
+  "Name": "Di.Mo CLEAN",
+  "Version": "1.0",
+  "Description": "Glassy clean",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.015351,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.32153,
+        0.608497
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.662163,
+        0.931543,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.487437,
+        0.487849,
+        0.62586,
+        0.722513,
+        0.612896
+      ]
+    },
+    {
+      "Name": "Leslie01",
+      "IsOn": false,
+      "Parameters": [
+        0.25,
+        0.2,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.24165,
+        0.361737,
+        0.566153,
+        0.627315,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.67448,
+        0.702749,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

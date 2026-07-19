@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57864F5286EBFE0E000E00F1",
+  "Name": "Remolinos",
+  "Version": "1.0",
+  "Description": "Remolinos",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.506167,
+        0.178761,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.013917,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "BassBigMuff",
+      "IsOn": true,
+      "Parameters": [
+        0.480809,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "B15",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.148452,
+        0.157877,
+        0.825407,
+        0.480433
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.570312,
+        0.36875
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

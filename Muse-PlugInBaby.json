@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53BDA4EC2C25E50016000002",
+  "Name": "Muse - Plug In Baby",
+  "Version": "1.0",
+  "Description": "Plug In Baby tone.  Use bridge pickup.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.251301,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.58061,
+        0.137043
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.795052,
+        0.498322,
+        0.768555,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.6,
+        0.86312,
+        0.047583,
+        0.832812,
+        0.847718,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.517428,
+        0.38539,
+        0.648377,
+        0.462906,
+        0.331475
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.734273,
+        0.545897
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

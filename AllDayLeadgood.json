@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "57B0B3B3B780240E00CBE5A3",
+  "Name": "All Day Lead good",
+  "Version": "1.0",
+  "Description": "Bill J",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.543358,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.37267,
+        0.587832,
+        0.471881,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.686416,
+        0.688191,
+        0.487958,
+        0.447287,
+        0.542755,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.05,
+        0.605688,
+        0.311089,
+        0.3
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.196708,
+        0.32453,
+        0.6,
+        0.616065,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.272917,
+        0.2,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.545695,
+        0.781535,
+        0.823072,
+        0.72922,
+        0.712686
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

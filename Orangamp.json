@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A3720C971817100139A39F5",
+  "Name": "Orang amp",
+  "Version": "1.0",
+  "Description": "Orange hard ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.754869,
+        0.419627,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.678833,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.746875,
+        0.444686,
+        0.4,
+        0.5125,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.834375
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.540626,
+        0.648869,
+        0.540024,
+        0.291357,
+        0.543085
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.465625,
+        0.252591,
+        0.11875,
+        0.542325,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

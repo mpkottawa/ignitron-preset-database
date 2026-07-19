@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53F0E3CCBEE9A90016000000",
+  "Name": "Rock VH",
+  "Version": "1.0",
+  "Description": "Good sound for solos and power chord",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.159852,
+        0.471764,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.690907,
+        0.373789,
+        0.4,
+        0.771875
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.917399,
+        0.516951,
+        0.519653,
+        1
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": true,
+      "Parameters": [
+        0.758477,
+        0.343371,
+        0.790277
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.505298,
+        0.36389,
+        0.268277,
+        0.487497,
+        1,
+        0.427678,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.172499,
+        0.5,
+        0.391602,
+        0.3
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

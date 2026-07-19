@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54BA3907EDEB47001C000002",
+  "Name": "Redhead SWR 2",
+  "Version": "1.0",
+  "Description": "Redhead",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0.2125,
+        0.371765,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.294297,
+        0.85
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.31,
+        0.103483,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.309375,
+        0.313664,
+        1,
+        0.111515,
+        0.3639,
+        0.605506
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.645886,
+        0.493788,
+        0.657608,
+        0.491562,
+        0.426824
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": false,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

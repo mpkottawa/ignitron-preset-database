@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5223CD1F3FAFFF0019000001",
+  "Name": "Deftones 800",
+  "Version": "1.0",
+  "Description": "Deftones setup",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.511241,
+        0.748253,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.415909,
+        0.497727,
+        0.697321,
+        0.519075,
+        0.487581
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.097656,
+        0.141183,
+        0.266818
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.512436,
+        0.444254,
+        0.503728,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.704453,
+        0.363672,
+        0.622656,
+        0.7,
+        0.698047,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.059857,
+        0.301648,
+        0.24914,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.072713,
+        0.357668,
+        0.730274,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

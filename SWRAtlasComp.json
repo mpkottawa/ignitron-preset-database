@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52C644BE105F810010000002",
+  "Name": "SWR Atlas Comp",
+  "Version": "1.0",
+  "Description": "thumpy red bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.662967,
+        0.52306,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.258015,
+        0.361328
+      ]
+    },
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        1,
+        0.821378,
+        0.644374,
+        0.821814,
+        0.710073,
+        0.421182,
+        0.532359
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.56,
+        0.754231,
+        0.226671,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.757498,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.186391,
+        0.313091,
+        0.652105,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.52122,
+        0.193109,
+        0.647447,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

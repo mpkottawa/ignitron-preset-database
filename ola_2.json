@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5C9E9DF58B2F9D0014B708AD",
+  "Name": "ola",
+  "Version": "1.0",
+  "Description": "ola metal ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.379239,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.623525,
+        0.699451,
+        0.728564
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.772864,
+        0.603593,
+        0.574337,
+        0.921903,
+        0.895067,
+        0.517805,
+        0.690553,
+        0.968595
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.568707,
+        0.545918,
+        0.596599,
+        0.542857,
+        0.556122
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.001172,
+        0.077854,
+        0.046474,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.07227,
+        0.023906,
+        0.011212,
+        0.3,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

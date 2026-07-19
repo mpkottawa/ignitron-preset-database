@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "527AB7D07E8B420014000002",
+  "Name": "MA Bad Ass Bass",
+  "Version": "1.0",
+  "Description": "Hard Rocking preset for Bass Guitar ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.032159,
+        0.070213,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.602044,
+        0.164388,
+        0.640121,
+        0.646484
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.453766,
+        0.676219
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": true,
+      "Parameters": [
+        0.351917
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.833578,
+        0.006378,
+        0.641152,
+        0.55172,
+        0.340766,
+        0.776777
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1,
+        0.7,
+        0.653506,
+        0.581041,
+        0.44668
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.502232,
+        0.321429,
+        0.732143,
+        0.799107,
+        0.591518
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

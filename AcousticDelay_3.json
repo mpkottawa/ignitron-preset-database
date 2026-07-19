@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55E536F16206B10F00CBC660",
+  "Name": "Acoustic Delay",
+  "Version": "1.0",
+  "Description": "Chasing the eighth note",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.719141,
+        0.701544
+      ]
+    },
+    {
+      "Name": "AcousticEQ",
+      "IsOn": true,
+      "Parameters": [
+        0.449751,
+        0.390899,
+        0.282362,
+        0.410853,
+        0.775438,
+        0.436427,
+        0.365173
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.653768,
+        0.223103,
+        0.225741,
+        0.649739
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.106771,
+        0.608535,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.156462,
+        0.164583,
+        0.652344,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": false,
+      "Parameters": [
+        0.671498,
+        0.739383,
+        0.434636,
+        0.443229,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

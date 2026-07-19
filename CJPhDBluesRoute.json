@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539C763252A865001A000004",
+  "Name": "CJ PhD Blues Route",
+  "Version": "1.0",
+  "Description": "Blues-rig on a PhD Z",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.6
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.814275,
+        0.600264,
+        0.616407,
+        0.6
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.4,
+        0.4,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "DrZ",
+      "IsOn": true,
+      "Parameters": [
+        0.261194,
+        0.281159,
+        0.705658
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.625391,
+        0.6,
+        0,
+        0.6
+      ]
+    },
+    {
+      "Name": "HPFPRObass",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.596873
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "590479EDA82602001011E893",
+  "Name": "Orange 30 metal",
+  "Version": "1.0",
+  "Description": "Orange 30 boosted mids ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "OverdriveJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.800666,
+        0.562039,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.399975,
+        0.686382,
+        0
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.438614,
+        0.634375,
+        0.408993,
+        0.490625,
+        0.571263,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.637172,
+        0.741143,
+        0.528949,
+        0.674358,
+        0.743924
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.399946,
+        0.355131,
+        0.585475,
+        0.348393,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.171875,
+        0,
+        0.045384,
+        0.4
+      ]
+    },
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

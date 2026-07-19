@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5543E410D2F11B001900000F",
+  "Name": "Lizzy lead",
+  "Version": "1.0",
+  "Description": "Classic Thin Lizzy sound",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.0625,
+        0.816139,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.798066,
+        0.7856,
+        0.926011,
+        0.951719
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.715183,
+        0.700959,
+        0.513096,
+        0.525696,
+        0.661767,
+        0.585251,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.66809,
+        0.620775,
+        0.639865,
+        0.598989,
+        0.578219,
+        0.738628,
+        0.653255
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.507657,
+        0.626953,
+        0.378486,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

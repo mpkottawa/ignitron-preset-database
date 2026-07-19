@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54E72A76BE8880001A000000",
+  "Name": "Metal fett regere",
+  "Version": "1.0",
+  "Description": "Metal Sound for Elody flute",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.002244,
+        0.54677,
+        0
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": true,
+      "Parameters": [
+        0
+      ]
+    },
+    {
+      "Name": "BassOctaveEBS",
+      "IsOn": true,
+      "Parameters": [
+        0.475886,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.842057,
+        0.870248,
+        0.885169,
+        0
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.2,
+        0.5,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.6,
+        0.846274,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.942424,
+        0.503836,
+        0.582482,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

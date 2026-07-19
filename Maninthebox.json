@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B52903FCA8D1B0013C4037D",
+  "Name": "Man in the box",
+  "Version": "1.0",
+  "Description": "Man in the box in a Fender Stratocaster and Champion 20 Amp",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.062193,
+        0.3319,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.657477,
+        0.48,
+        0.4,
+        0.670313
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.811938,
+        0.591133,
+        0.794375,
+        0.584337,
+        0.797758,
+        0.727832,
+        0
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.408738,
+        0.42327,
+        0.625063,
+        0.456089,
+        0.700818,
+        0.521743,
+        0.496774
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.371007,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.378309,
+        0.156594,
+        0.117937,
+        0.651886,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.280714,
+        0.631875,
+        0.512402,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

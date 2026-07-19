@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5926386442182600104188A4",
+  "Name": "Middy clean",
+  "Version": "1.0",
+  "Description": "Middy",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.971354
+      ]
+    },
+    {
+      "Name": "DistortionKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.546875,
+        0.76879,
+        0.404259
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.283854,
+        0.462238
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.561022,
+        0.718824,
+        0.797503,
+        0.784587,
+        0.4525,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.465786,
+        0.570167,
+        0.687368,
+        0.524771,
+        0.308036
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.034896,
+        0.384106,
+        0.305729,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.274507,
+        0.678114,
+        0.5,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

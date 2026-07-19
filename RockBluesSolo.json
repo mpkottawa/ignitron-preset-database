@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5B6700984402B20013BC3470",
+  "Name": "Rock Blues Solo",
+  "Version": "1.0",
+  "Description": "Classic Rock/Blues juicy lead solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.30012,
+        0.477559,
+        0.484593
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.208195,
+        0.186246,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.809115,
+        1,
+        0.77776,
+        0.796113
+      ]
+    },
+    {
+      "Name": "ENGLJeff",
+      "IsOn": true,
+      "Parameters": [
+        0.441986,
+        0.6,
+        0.971802,
+        0.206701,
+        0.864513,
+        0.279385,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.642494,
+        0.935115,
+        0.451654,
+        0.657761,
+        0.566158
+      ]
+    },
+    {
+      "Name": "DelayOla",
+      "IsOn": true,
+      "Parameters": [
+        0.575,
+        0.22924,
+        0.149508,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0,
+        0,
+        0.475666,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52106443CB3DDA0019000003",
+  "Name": "Screaming Duo",
+  "Version": "1.0",
+  "Description": "A cutting edge solo effect with a subtle harmony to fatten it up.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.378828,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.708581,
+        0.519684,
+        0.600359,
+        0.570834,
+        0.573758,
+        0.512294,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.424107,
+        0.263393,
+        0.25,
+        0.620536,
+        0.607143
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": true,
+      "Parameters": [
+        0.7,
+        0.101562,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.291479,
+        0.15272,
+        0.383215,
+        0.511406,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.129446,
+        0.657226,
+        0.159671,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "521F79849C8CCA001A000000",
+  "Name": "Drive hillsong - From Brazil",
+  "Version": "1.0",
+  "Description": "Used in my church. Hot drive for guitar. I recommend use with amp off for lead.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.193447,
+        0.167209,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.774086,
+        0.62954,
+        0.614234,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.579058,
+        0.374545,
+        0.348805,
+        0
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.941406,
+        0.208724
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.439063,
+        0.469786,
+        0.863523,
+        0.678126,
+        0.579155
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.837197,
+        0.648809,
+        0.541369,
+        0.678869,
+        0.682954
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.561751,
+        0.333041,
+        0.436007,
+        0.6,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

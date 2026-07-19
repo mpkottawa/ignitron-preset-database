@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "539886662DE8710011000002",
+  "Name": "disasTester 1",
+  "Version": "1.0",
+  "Description": "Simple distorted bass",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "MaestroBassmaster",
+      "IsOn": true,
+      "Parameters": [
+        0.126953,
+        0.594083,
+        1
+      ]
+    },
+    {
+      "Name": "GK800",
+      "IsOn": true,
+      "Parameters": [
+        0.692188,
+        0.259046,
+        0.275,
+        0.761372,
+        0.895899,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "MuTron",
+      "IsOn": false,
+      "Parameters": [
+        0.41,
+        0.5,
+        0.5,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.75,
+        0.50891
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.385352,
+        0.156219,
+        0.6,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.23268,
+        0.174736,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

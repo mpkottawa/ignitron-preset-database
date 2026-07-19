@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54A1102483B5070011000000",
+  "Name": "ABR Tone",
+  "Version": "1.0",
+  "Description": "August Burns Red type tone that I use. Used the song Indonesia for reference on this tone",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.493156,
+        0.489964,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.597743,
+        1,
+        0.791314,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.543869,
+        0.677306,
+        0.020551,
+        0.619827,
+        0.580762,
+        0.876014,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.704112,
+        0.660569,
+        0.360991,
+        0.714568,
+        0.696289,
+        0.44295,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.254108,
+        0.851957,
+        0.365234,
+        0.7
+      ]
+    },
+    {
+      "Name": "Whammy",
+      "IsOn": false,
+      "Parameters": [
+        0.3,
+        0.35008,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

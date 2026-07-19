@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "554377ABD2F11B001B000009",
+  "Name": "Plexi",
+  "Version": "1.0",
+  "Description": "Plexi for live use",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.519517,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.3
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.626195,
+        0.366994,
+        0.507764,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.178452,
+        0.928125,
+        0.4,
+        0.232736,
+        0.91009,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.125787,
+        0.211117,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.081107,
+        0.6,
+        0.05,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

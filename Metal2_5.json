@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "566C5A5C4BF1C20401E6D5CB",
+  "Name": "Metal2",
+  "Version": "1.0",
+  "Description": "Metal without mid",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.115516,
+        0.799848,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.512882,
+        0.337662,
+        0.662013,
+        0.594724,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.503778,
+        0.49048,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.438281,
+        0.6,
+        0.639062,
+        0,
+        0.642708,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.157516,
+        0.804427
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.173529,
+        0.142648,
+        0.6,
+        0.4,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.51955,
+        0.541016,
+        0.465494,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "6554E655CEF0A6C5660B375B",
+  "Name": "DNA Worship",
+  "Version": "1.0",
+  "Description": "Preste ambience Church",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.75,
+        0.4
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.119792,
+        0.136719,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.498438,
+        0.497582,
+        0.360102
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.59726,
+        0.431678,
+        0.583917,
+        0.536645,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.747747,
+        0.786818,
+        0.611193,
+        0.45255,
+        0.574236
+      ]
+    },
+    {
+      "Name": "DelayMultiHead",
+      "IsOn": true,
+      "Parameters": [
+        0.106329,
+        0.183169,
+        0.44857,
+        0.63,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.739574,
+        0.847892,
+        0.221208,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

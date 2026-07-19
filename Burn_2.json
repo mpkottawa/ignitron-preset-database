@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5307C356CC52E60014000000",
+  "Name": "Burn",
+  "Version": "1.0",
+  "Description": "Like JCM 800",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.369772
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.759776,
+        0.325195,
+        1
+      ]
+    },
+    {
+      "Name": "BiasAmp",
+      "IsOn": true,
+      "Parameters": [
+        0.934448,
+        0.5,
+        0.315108,
+        0.67982,
+        0.532871,
+        0.307635
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.514384,
+        0.263393,
+        0.662946,
+        0.508158,
+        0.486607
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.129207,
+        0.12322,
+        0.671287,
+        0.644928,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.672627,
+        0.0625,
+        0.362643,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

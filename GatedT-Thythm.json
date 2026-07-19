@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "587A237394D3AD0010089C0C",
+  "Name": "Gated T-Thythm",
+  "Version": "1.0",
+  "Description": "Tight periphery-esque tone, recommend using position 4 on a 5 way selector with the middle pickup height super low. (Bridge bucker split and middle mixed in series)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.532793,
+        0.618915,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.584608,
+        0.618347,
+        0.652747,
+        0.342446,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.241913,
+        0,
+        0.630958,
+        0.543094
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.034716,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

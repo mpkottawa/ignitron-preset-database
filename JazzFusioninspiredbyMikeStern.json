@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52B72A6F8EF962000C000000",
+  "Name": "Jazz Fusion inspired by Mike Stern",
+  "Version": "1.0",
+  "Description": "Based on Mike Stern sound. Use bridge pick-up. Comments are welcome ! :)",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.967973
+      ]
+    },
+    {
+      "Name": "Deluxe57",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.866796,
+        0.431641,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.590165,
+        0.103137,
+        0.876953,
+        0.342717
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.491071,
+        0.660714,
+        0.495536,
+        0.383929,
+        0.508929
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.740057,
+        0.422565
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.109037,
+        0.678489,
+        0.097445,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

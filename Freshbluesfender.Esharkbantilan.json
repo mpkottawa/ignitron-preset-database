@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54CEA929E157060015000009",
+  "Name": "Fresh blues (fender). !! Eshark bantilan",
+  "Version": "1.0",
+  "Description": "Fender jaguar curt cobain ed",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.764535,
+        0.6,
+        0.4,
+        0.382708,
+        0.61276,
+        0.495136,
+        1
+      ]
+    },
+    {
+      "Name": "Sansamp",
+      "IsOn": true,
+      "Parameters": [
+        0.611702,
+        0,
+        0.285731,
+        0.649756,
+        0.550354,
+        0.376398
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "AttackEQ",
+      "IsOn": false,
+      "Parameters": [
+        0.820255,
+        0.254617,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.194335,
+        0.414332,
+        0.226572,
+        0
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.435113,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.330053,
+        0.253501,
+        0.665914,
+        0.865949,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5BCF8960C228880012E10D54",
+  "Name": "Low L",
+  "Version": "1.0",
+  "Description": "Clavado en un bar - Manà",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.501986,
+        0.507587,
+        0.5
+      ]
+    },
+    {
+      "Name": "SABdriver",
+      "IsOn": true,
+      "Parameters": [
+        0.546365,
+        0.704599,
+        0.219929,
+        0
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.666668,
+        0.411825,
+        0.499235,
+        0.281832,
+        0.793229,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.476204,
+        0.262457,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.408506,
+        0.517629,
+        0.596548,
+        0.685234,
+        0.683207
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.332997,
+        0.535241,
+        0.175809,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.241667,
+        0.208333,
+        0.6,
+        0.896719,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

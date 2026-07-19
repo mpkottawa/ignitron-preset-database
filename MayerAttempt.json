@@ -1,0 +1,81 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5AAC3A55A7FC9E001302DCFA",
+  "Name": "Mayer Attempt",
+  "Version": "1.0",
+  "Description": "Not sure how close I got this tone to Mayer’s. Let me know.",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.363941,
+        0.5,
+        0.910676
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.340871,
+        0.20103,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.378877,
+        0.474474,
+        0.362643,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.327354,
+        1,
+        0,
+        0.23356,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.742062,
+        0.399553,
+        0.277922,
+        0.57289,
+        0.502232
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.096245,
+        0.453613,
+        0.072994,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "56CF235C0194830E00109359",
+  "Name": "CSTW",
+  "Version": "1.0",
+  "Description": "CSTW SRV",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Compressor",
+      "IsOn": true,
+      "Parameters": [
+        0.833333,
+        0.61527
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.601733,
+        0.907263,
+        0.610677,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.85159,
+        0.535567,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.040365,
+        0.801938,
+        0.679757,
+        0
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.306016,
+        0.460677,
+        0.116654,
+        1,
+        0.547945
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.09383,
+        0.284523,
+        0.520198,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.803398,
+        0.412804,
+        0.119898,
+        0.459752,
+        0.24426
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

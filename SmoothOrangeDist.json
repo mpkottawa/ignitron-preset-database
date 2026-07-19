@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "532FC3521FEFBF001A000002",
+  "Name": "Smooth Orange Dist",
+  "Version": "1.0",
+  "Description": "Great for rhythm ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.062699,
+        0.055228,
+        0.5
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.553381,
+        0.387921
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.5,
+        0.5,
+        0
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.871754,
+        0.413375,
+        0.583284,
+        0.330296,
+        0.627675,
+        1
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.20241,
+        0.301023,
+        0.290661,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.692785,
+        0.566963,
+        0.495535,
+        0.553572,
+        0.282547
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.253277,
+        0.313996,
+        0.207059,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

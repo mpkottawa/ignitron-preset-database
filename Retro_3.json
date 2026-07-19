@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D41356E1785EF0016143157",
+  "Name": "Retro",
+  "Version": "1.0",
+  "Description": "Retro",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.673835,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.757053,
+        0.434967,
+        0.435371
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        0.754679,
+        0.566396,
+        0.373403,
+        0.319857,
+        0.370377,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.684267,
+        0.448454,
+        0.329897,
+        0.82119,
+        0.679931
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.142474,
+        0.513645,
+        0.429682,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.793378,
+        0.252275,
+        0.3024,
+        0.511248,
+        1
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.297546,
+        0.2,
+        0.266046,
+        0.728032
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

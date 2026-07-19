@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "554377DCD2F11B0018000006",
+  "Name": "JCM800",
+  "Version": "1.0",
+  "Description": "Jcm800 for live use",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.411197,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.3
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.696656,
+        0.341498,
+        0.625692,
+        1
+      ]
+    },
+    {
+      "Name": "JCM800",
+      "IsOn": true,
+      "Parameters": [
+        0.112939,
+        0.018034,
+        0.646875,
+        0.268946,
+        0.85,
+        0.911799,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.609524,
+        0.428571,
+        0.576191,
+        0.542857,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.157179,
+        0.358638,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.125128,
+        0.617433,
+        0.111657,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

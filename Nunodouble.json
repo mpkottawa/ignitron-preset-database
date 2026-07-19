@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5413299FD76C48000E000008",
+  "Name": "Nuno double",
+  "Version": "1.0",
+  "Description": "Bau",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoisegateKeith",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.003579,
+        0.35
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.845013,
+        0.010312,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.8282,
+        0.006774,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.897341,
+        0.458365,
+        0.041377,
+        0.090789,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.966837,
+        0.795918,
+        0.571429,
+        0.808673,
+        0.522959
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.047852,
+        0.132144,
+        0.019974,
+        0.772342,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.14115,
+        0.628906,
+        0.284586,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

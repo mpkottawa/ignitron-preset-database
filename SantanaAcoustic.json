@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53B95E580875550013000002",
+  "Name": "Santana Acoustic",
+  "Version": "1.0",
+  "Description": "Carlos Santana Acoustic",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.694827,
+        0.645869,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.700475,
+        0.584168,
+        0.357339,
+        0.716918
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.707654,
+        0.558435,
+        0.616379,
+        0.777683
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        0.35131,
+        0.020601,
+        0.101248,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.58932,
+        0.344387,
+        0.300974,
+        1,
+        0.3125
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.095833,
+        0.312497,
+        0.671287,
+        0.818367,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.19916,
+        0.469292,
+        0.777918,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

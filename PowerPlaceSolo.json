@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5293F85C6A62FF0009000000",
+  "Name": "Power Place Solo",
+  "Version": "1.0",
+  "Description": "heavy solo",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.048828,
+        0.5
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": true,
+      "Parameters": [
+        0.494531,
+        0.641803,
+        0.630701,
+        0.664453
+      ]
+    },
+    {
+      "Name": "RectifierOla",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.717578,
+        0.232706,
+        0.3,
+        0.7,
+        0.857813,
+        1,
+        0.998191
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "Name": "ChorusOla",
+      "IsOn": false,
+      "Parameters": [
+        0.2,
+        0.5,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": true,
+      "Parameters": [
+        0.152702,
+        0.067225,
+        0.894738,
+        0.6,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.253875,
+        0.61646,
+        0.082031,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

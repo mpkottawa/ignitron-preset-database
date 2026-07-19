@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53D450A7793FA4000F000000",
+  "Name": "dreamt heater clean h",
+  "Version": "1.0",
+  "Description": "h",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.388658,
+        0.659188,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.85,
+        0
+      ]
+    },
+    {
+      "Name": "TwinOla",
+      "IsOn": true,
+      "Parameters": [
+        0.664538,
+        0.886406,
+        0.6,
+        0.587031,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.630811,
+        0.558631,
+        0.665179,
+        0.75,
+        0.576189
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": true,
+      "Parameters": [
+        0.732422,
+        0.153973,
+        0.550685,
+        0.70641
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.097656,
+        0.518307,
+        0.665914,
+        0.566075,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.88048,
+        0.734357,
+        0.433642,
+        0.7
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

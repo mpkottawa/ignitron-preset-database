@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51E968869836C30019000000",
+  "Name": "leobass",
+  "Version": "1.0",
+  "Description": "for bass passive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "RedHead",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0,
+        0.595508,
+        0.596641,
+        0.838893,
+        1,
+        0,
+        0.568263
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.613839,
+        0.8125,
+        0.5,
+        0.5,
+        0.633929
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.714286,
+        0.736607,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.910156,
+        0.582485
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.598214,
+        0.924107,
+        0.649554,
+        0.598214
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.3,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.2403,
+        0.386851,
+        0.186914,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

@@ -1,0 +1,85 @@
+{
+    "PresetNumber": 127,
+    "UUID": "8db78ab6-5684-472d-8d61-44f5122e7f38",
+    "Name": "Grungy \u2014 LARSON",
+    "Version": "0.7",
+    "Description": "Midboost Grunge Weezer Nirvana 90 90s",
+    "Icon": "icon.png",
+    "BPM": 120,
+    "Pedals": [
+        {
+            "Name": "bias.noisegate",
+            "IsOn": true,
+            "Parameters": [
+                0.2214,
+                0.5063,
+                1
+            ]
+        },
+        {
+            "Name": "LA2AComp",
+            "IsOn": true,
+            "Parameters": [
+                0,
+                0.5483,
+                0.6587
+            ]
+        },
+        {
+            "Name": "SABdriver",
+            "IsOn": true,
+            "Parameters": [
+                0.8591,
+                0.9635,
+                1,
+                0
+            ]
+        },
+        {
+            "Name": "OverDrivenJM45",
+            "IsOn": true,
+            "Parameters": [
+                0.6854,
+                0.5394,
+                0.6434,
+                0.3088,
+                0.657
+            ]
+        },
+        {
+            "Name": "Tremolo",
+            "IsOn": true,
+            "Parameters": [
+                0.4541,
+                0.6999,
+                0.5962
+            ]
+        },
+        {
+            "Name": "DelayMono",
+            "IsOn": false,
+            "Parameters": [
+                0.3818,
+                0.3983,
+                0.7363,
+                0.6,
+                1
+            ]
+        },
+        {
+            "Name": "bias.reverb",
+            "IsOn": true,
+            "Parameters": [
+                0.2069,
+                0.4084,
+                0.2895,
+                0.3883,
+                0.5821,
+                0.65,
+                0.2,
+                1
+            ]
+        }
+    ],
+    "Checksum": "CA"
+}

@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54D252DE3E50510012000004",
+  "Name": "HR2",
+  "Version": "1.0",
+  "Description": "HR2 metal mesa",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.707182,
+        0.511349,
+        0.553511,
+        1
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": true,
+      "Parameters": [
+        0.70306,
+        0.8081,
+        0.511305,
+        0.647097,
+        0.125044,
+        0.764648,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.505102,
+        0.409479,
+        0.681557,
+        0.780786,
+        0.723498
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        0.573784,
+        0.550077,
+        0.417129,
+        0.611719
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.353485,
+        0.465821,
+        0.365234,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

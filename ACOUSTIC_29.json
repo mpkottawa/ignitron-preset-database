@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5A2981BE3085D900FC0F6DAE",
+  "Name": "ACOUSTIC",
+  "Version": "1.0",
+  "Description": "Clean British AC 30 tone with slight chorus and delay",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0.075676,
+        1,
+        0.34881
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.438842,
+        0.093454,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.698583,
+        0.555797,
+        0.522756,
+        0.848642,
+        0.545802
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.003213,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.594358,
+        1,
+        0.408321,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.366143,
+        0.259925,
+        0.345402,
+        0.080477,
+        0
+      ]
+    },
+    {
+      "Name": "AC Boost",
+      "IsOn": false,
+      "Parameters": [
+        0.351557,
+        0.688129,
+        0.675001,
+        0.325662,
+        0.641765,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

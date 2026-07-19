@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5333EE4CDF369C000D000000",
+  "Name": "JG Crunch",
+  "Version": "1.0",
+  "Description": "Just Amp Drive",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "CryWah",
+      "IsOn": false,
+      "Parameters": [
+        0.3
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.524631,
+        0,
+        0.880776,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.24772,
+        0.120773,
+        0.642096,
+        0.505121,
+        0.670556,
+        0.39135,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.514069,
+        0.660389,
+        0.758008,
+        0.374676,
+        0.455357
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.105078,
+        0.02895,
+        0.476953,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.067304,
+        0.229817,
+        0.166296,
+        0.943892,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

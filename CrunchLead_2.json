@@ -1,0 +1,87 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54626625267C440016000004",
+  "Name": "Crunch Lead",
+  "Version": "1.0",
+  "Description": "Crunchy lead patch",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.125,
+        0.9125,
+        0,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.58984,
+        0.766964,
+        0.670265,
+        1
+      ]
+    },
+    {
+      "Name": "Plexi",
+      "IsOn": true,
+      "Parameters": [
+        0.580625,
+        0.436992,
+        0.7631,
+        0.174761,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.327273,
+        0.513636,
+        0.562699,
+        0.260775,
+        0.52062
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.190141,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.41605,
+        0.253483,
+        0.313962,
+        0.725344,
+        0
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.521514,
+        0.772003,
+        0.161561,
+        0.361516,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

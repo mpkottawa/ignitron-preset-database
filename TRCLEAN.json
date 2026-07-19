@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "595C57D503ACC60010269438",
+  "Name": "TR CLEAN",
+  "Version": "1.0",
+  "Description": "Ten Richter clean chorus reverb",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.281333,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.240885,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "AcousticPro",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.4,
+        0.6,
+        0.6,
+        0.7,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.505688,
+        0.571065,
+        0.655345,
+        0.508222,
+        0.586097
+      ]
+    },
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.179175,
+        0.138924,
+        0.776294,
+        0.7174
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.201221,
+        0.312497,
+        0.671287,
+        0.392712,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

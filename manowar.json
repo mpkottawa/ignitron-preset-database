@@ -1,0 +1,83 @@
+{
+  "PresetNumber": 127,
+  "UUID": "52A5EA91CA7D0E000B000000",
+  "Name": "manowar",
+  "Version": "1.0",
+  "Description": "Ross the boss",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.346005,
+        0.378265
+      ]
+    },
+    {
+      "Name": "EvhKeith",
+      "IsOn": true,
+      "Parameters": [
+        0.408079,
+        0.764027,
+        0.506816,
+        0.52456,
+        0.739062,
+        0.726986,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.657597,
+        0.330952,
+        0.125,
+        0.727679,
+        0.565029
+      ]
+    },
+    {
+      "Name": "Flanger",
+      "IsOn": false,
+      "Parameters": [
+        0.1,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.52237,
+        0.334459,
+        0.475401,
+        0.930636,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.297359,
+        0.628906,
+        0.264895,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

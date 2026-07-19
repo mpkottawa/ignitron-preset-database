@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "55B4E3868785040F00661D30",
+  "Name": "FT Acoustic",
+  "Version": "1.0",
+  "Description": "Francisco Tomas Acoustic Sim",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "ChorusAnalog",
+      "IsOn": false,
+      "Parameters": [
+        0.151745,
+        0.349414,
+        0.499421,
+        0.549102
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        0.70085,
+        0.50293,
+        0.976562,
+        1
+      ]
+    },
+    {
+      "Name": "Acoustic",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.399154,
+        0.522975,
+        0.804687,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0.446877,
+        0.504464,
+        0.5,
+        0.5,
+        0.583227
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        1,
+        0.250977
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.151758,
+        0.148955,
+        0.503846,
+        0.586107,
+        1
+      ]
+    },
+    {
+      "Name": "SpringReverb",
+      "IsOn": true,
+      "Parameters": [
+        0.197239,
+        0.39707,
+        0.101562,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

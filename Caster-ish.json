@@ -1,0 +1,77 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5D7861D1EC6EA300162F46BF",
+  "Name": "Caster-ish",
+  "Version": "1.0",
+  "Description": "MarkS",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "NoiseFilter",
+      "IsOn": true,
+      "Parameters": [
+        0.64473
+      ]
+    },
+    {
+      "Name": "Twin",
+      "IsOn": true,
+      "Parameters": [
+        0.486543,
+        0.424189,
+        0.859375,
+        0.659375,
+        1
+      ]
+    },
+    {
+      "Name": "TrebleBooster",
+      "IsOn": true,
+      "Parameters": [
+        0.946875
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.639188,
+        0.571941,
+        0.104377,
+        0.555408,
+        0.186483,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "RevbRoom",
+      "IsOn": true,
+      "Parameters": [
+        0.723199,
+        0.698453,
+        0.16875,
+        0.08097,
+        0
+      ]
+    },
+    {
+      "Name": "LA2AComp",
+      "IsOn": false,
+      "Parameters": [
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "Booster",
+      "IsOn": false,
+      "Parameters": [
+        0.801166
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

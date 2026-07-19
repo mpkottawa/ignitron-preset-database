@@ -1,0 +1,80 @@
+{
+  "PresetNumber": 127,
+  "UUID": "54EBB2C3051789001100000B",
+  "Name": "AM",
+  "Version": "1.0",
+  "Description": "M",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.826157,
+        0.998047,
+        0.5
+      ]
+    },
+    {
+      "Name": "Overdrive",
+      "IsOn": false,
+      "Parameters": [
+        0.5,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "Name": "Octave",
+      "IsOn": true,
+      "Parameters": [
+        0.048177,
+        0.722489,
+        0.877604
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.589537,
+        0.445593
+      ]
+    },
+    {
+      "Name": "Bassman",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.4,
+        0.610484,
+        0.225664,
+        0.62474,
+        0.866689
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.463111,
+        0.5,
+        0.102403,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.6,
+        0,
+        0.329774,
+        0
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

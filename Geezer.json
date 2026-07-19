@@ -1,0 +1,85 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5951B1B3959A61019A37ED02",
+  "Name": "Geezer",
+  "Version": "1.0",
+  "Description": "Scott reeder bass tone ",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.545536,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        1,
+        1,
+        0.7
+      ]
+    },
+    {
+      "Name": "DelayMono",
+      "IsOn": false,
+      "Parameters": [
+        0.6,
+        0.410028,
+        0.492973,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "Tremolo",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.41735,
+        0.748572
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.782759,
+        0.575862,
+        0.462069,
+        1,
+        0.151724
+      ]
+    },
+    {
+      "Name": "DistortionTS9",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.408451,
+        0.524648
+      ]
+    },
+    {
+      "Name": "SVT",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.5,
+        1,
+        0.5,
+        0.7,
+        0.042772,
+        1,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

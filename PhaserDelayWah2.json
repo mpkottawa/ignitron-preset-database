@@ -1,0 +1,84 @@
+{
+  "PresetNumber": 127,
+  "UUID": "51CD90553AF65F000F000002",
+  "Name": "Phaser Delay Wah 2",
+  "Version": "1.0",
+  "Description": "Mild Pulsing EFX",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        1,
+        0.569459,
+        0.5
+      ]
+    },
+    {
+      "Name": "Compressor",
+      "IsOn": false,
+      "Parameters": [
+        0.437422,
+        0.354343
+      ]
+    },
+    {
+      "Name": "Rectifier",
+      "IsOn": false,
+      "Parameters": [
+        0.40342,
+        0.741016,
+        0.597526,
+        0.395833,
+        0.695833,
+        0.755458,
+        0
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": true,
+      "Parameters": [
+        0,
+        0.517857,
+        0.870536,
+        0,
+        0.504464
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": true,
+      "Parameters": [
+        0.517077,
+        0.888638,
+        0.86507,
+        1,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": false,
+      "Parameters": [
+        0.326697,
+        0.347851,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": false,
+      "Parameters": [
+        0.222266,
+        0.467837,
+        0.348055,
+        0.4
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

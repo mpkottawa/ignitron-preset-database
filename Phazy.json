@@ -1,0 +1,82 @@
+{
+  "PresetNumber": 127,
+  "UUID": "53362B83CFD443000A000000",
+  "Name": "Phazy",
+  "Version": "1.0",
+  "Description": "Nice rock distortion with phaze",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "DistortionTS9",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.099746
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.780803,
+        0.711584,
+        0.4,
+        0.6,
+        0.590275,
+        1
+      ]
+    },
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.34839,
+        0.384169,
+        0
+      ]
+    },
+    {
+      "Name": "Phaser",
+      "IsOn": true,
+      "Parameters": [
+        0.080176,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.6,
+        0.478521,
+        0,
+        0.75,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.138014,
+        0.866084,
+        0.365512,
+        0.3
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

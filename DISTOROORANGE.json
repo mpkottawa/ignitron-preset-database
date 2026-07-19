@@ -1,0 +1,88 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5398BD3A264788000C000000",
+  "Name": "DISTORÇÃO ORANGE",
+  "Version": "1.0",
+  "Description": "FUZZ STOMP ORANGE",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.342459,
+        0,
+        0.5
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        0.28662,
+        0
+      ]
+    },
+    {
+      "Name": "Fuzz",
+      "IsOn": false,
+      "Parameters": [
+        0.686738,
+        1
+      ]
+    },
+    {
+      "Name": "MetalZoneMT2",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0,
+        0.25,
+        0.271569,
+        0.765007,
+        1
+      ]
+    },
+    {
+      "Name": "OrangeAD30",
+      "IsOn": true,
+      "Parameters": [
+        0.961697,
+        1,
+        1,
+        0.412527,
+        1,
+        1
+      ]
+    },
+    {
+      "Name": "PQ4Jeff",
+      "IsOn": true,
+      "Parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.796243
+      ]
+    },
+    {
+      "Name": "DelayReverse",
+      "IsOn": true,
+      "Parameters": [
+        0.707046,
+        0.441087,
+        0.068359,
+        0.627175,
+        1
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}

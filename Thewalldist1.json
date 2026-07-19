@@ -1,0 +1,86 @@
+{
+  "PresetNumber": 127,
+  "UUID": "5E9AE7F4F26D9C001607CE15",
+  "Name": "The wall dist 1",
+  "Version": "1.0",
+  "Description": "Strato Floyd dist",
+  "Icon": "icon.png",
+  "BPM": 120,
+  "Pedals": [
+    {
+      "Name": "Noisegate",
+      "IsOn": true,
+      "Parameters": [
+        0.240625,
+        0,
+        0
+      ]
+    },
+    {
+      "Name": "BlueComp",
+      "IsOn": false,
+      "Parameters": [
+        1,
+        0.48,
+        0.533537,
+        1
+      ]
+    },
+    {
+      "Name": "GraphicalEQ7",
+      "IsOn": false,
+      "Parameters": [
+        0.434183,
+        0.81797,
+        0.235963,
+        0.770008,
+        0.914469
+      ]
+    },
+    {
+      "Name": "AutoWah01",
+      "IsOn": false,
+      "Parameters": [
+        0.4,
+        0.6,
+        0.4,
+        1
+      ]
+    },
+    {
+      "Name": "EVH",
+      "IsOn": true,
+      "Parameters": [
+        0.939648,
+        0,
+        0.645618,
+        1,
+        0.346976,
+        0.423921,
+        1
+      ]
+    },
+    {
+      "Name": "DelayRe201",
+      "IsOn": true,
+      "Parameters": [
+        0.302486,
+        0.248968,
+        0.671287,
+        0.600715,
+        1
+      ]
+    },
+    {
+      "Name": "FreeVerb",
+      "IsOn": true,
+      "Parameters": [
+        0.148158,
+        0.5,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "Checksum": "CA"
+}
